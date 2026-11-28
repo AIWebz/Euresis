@@ -9612,3 +9612,9 @@
 - 2026-11-28 19:03 round 8724: velocity addition
 - 2026-11-28 19:04 round 8725: Compton scattering
 - 2026-11-28 19:05 round 8726: Cournot duopoly
+- 2026-11-28 19:06 round 8727: insurance and risk
+- 2026-11-28 19:08 round 8728: auction with a reserve price
+- 2026-11-28 19:10 round 8729: two-body decay
+- 2026-11-28 19:12 round 8730: collision
+- 2026-11-28 19:20 round 8731: driven oscillator
+- 2026-11-28 19:21 segment end: 8731 rounds, 5 discoveries, 2 known laws rediscovered
