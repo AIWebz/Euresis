@@ -4520779,7 +4520779,7 @@
   },
   "id": "emp-e0ca4c57d017",
   "kind": "empirical",
-  "novelty": "not checked",
+  "novelty": "KNOWN: standard atmosphere / hydrostatics (temperature, pressure and altitude, T \u221d P^(R\u00b7\u0393/g)) \u2014 not a discovery",
   "payload": {
    "dataset": "1aac768fcf36451e.csv",
    "doi": "10.5061/dryad.tx95x69v5",
@@ -4520796,5 +4520796,108 @@
   "statement": "In 'Precipitation and temperature shape the biogeography of arbuscular mycorrhizal fungi acros' (Zenodo, doi 10.5061/dryad.tx95x69v5): 'Mean_Temp_Wettest_Quarter' grows logarithmically in 'Annual_Mean_Temperature' (R\u00b2 = 0.941 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.tx95x69v5",
+   "held_out_r2": 0.9586,
+   "held_out_rows": 36,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-c4bf4f49e516",
+  "kind": "empirical",
+  "novelty": "KNOWN: standard atmosphere / hydrostatics (temperature, pressure and altitude, T \u221d P^(R\u00b7\u0393/g)) \u2014 not a discovery",
+  "payload": {
+   "dataset": "1aac768fcf36451e.csv",
+   "doi": "10.5061/dryad.tx95x69v5",
+   "form": "power law",
+   "params": [
+    0.6865059665590113,
+    0.8862009075773347
+   ],
+   "seed": 1958668926,
+   "x": "Annual_Mean_Temperature",
+   "y": "Mean_Temp_Warmest_Quarter"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Precipitation and temperature shape the biogeography of arbuscular mycorrhizal fungi acros' (Zenodo, doi 10.5061/dryad.tx95x69v5): 'Mean_Temp_Warmest_Quarter' follows a power law in 'Annual_Mean_Temperature' (R\u00b2 = 0.986 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.tx95x69v5",
+   "held_out_r2": 0.9464,
+   "held_out_rows": 36,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-35acc77fa689",
+  "kind": "empirical",
+  "novelty": "KNOWN: standard atmosphere / hydrostatics (temperature, pressure and altitude, T \u221d P^(R\u00b7\u0393/g)) \u2014 not a discovery",
+  "payload": {
+   "dataset": "1aac768fcf36451e.csv",
+   "doi": "10.5061/dryad.tx95x69v5",
+   "form": "power law",
+   "params": [
+    -1.0883872634601037,
+    1.1806870685310118
+   ],
+   "seed": 1958668926,
+   "x": "Annual_Mean_Temperature",
+   "y": "Mean_Temp_Coldest_Quarter"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Precipitation and temperature shape the biogeography of arbuscular mycorrhizal fungi acros' (Zenodo, doi 10.5061/dryad.tx95x69v5): 'Mean_Temp_Coldest_Quarter' follows a power law in 'Annual_Mean_Temperature' (R\u00b2 = 0.977 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.tx95x69v5",
+   "held_out_r2": 0.9281,
+   "held_out_rows": 36,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-41c20b51af42",
+  "kind": "empirical",
+  "novelty": "KNOWN: standard atmosphere / hydrostatics (temperature, pressure and altitude, T \u221d P^(R\u00b7\u0393/g)) \u2014 not a discovery",
+  "payload": {
+   "dataset": "1aac768fcf36451e.csv",
+   "doi": "10.5061/dryad.tx95x69v5",
+   "form": "linear",
+   "params": [
+    17.384753095628877,
+    0.7604057884529313
+   ],
+   "seed": 1958668926,
+   "x": "Max_Temp_Warmest_Month",
+   "y": "Mean_Temp_Warmest_Quarter"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Precipitation and temperature shape the biogeography of arbuscular mycorrhizal fungi acros' (Zenodo, doi 10.5061/dryad.tx95x69v5): 'Mean_Temp_Warmest_Quarter' is linear in 'Max_Temp_Warmest_Month' (R\u00b2 = 0.948 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": null,
+  "id": "emp-c85d441e35cf",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "1aac768fcf36451e.csv",
+   "doi": "10.5061/dryad.tx95x69v5",
+   "form": "exponential",
+   "params": [
+    4.3851907169128745,
+    0.004730222737270134
+   ],
+   "seed": 1958668926,
+   "x": "Mean_Temp_Wettest_Quarter",
+   "y": "Mean_Temp_Warmest_Quarter"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Precipitation and temperature shape the biogeography of arbuscular mycorrhizal fungi acros' (Zenodo, doi 10.5061/dryad.tx95x69v5): 'Mean_Temp_Warmest_Quarter' grows exponentially in 'Mean_Temp_Wettest_Quarter' (R\u00b2 = 0.933 on the discovery half)",
+  "status": "candidate",
+  "verifier": null
  }
 ]
