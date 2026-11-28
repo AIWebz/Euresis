@@ -6723,3 +6723,4 @@
 - 2026-11-28 22:49 FINDING (confirmed on held-out rows): In 'Data from: Unmanned aerial systems measure structural habitat features for wildlife across' (Zenodo, doi 10.5061/dryad.631q1): 'uas_canopycover_patch' grows logarithmically in 'uas_volume_patch' (R² = 0.934 on the discovery half); held-out R² = 0.916 [emp-d8678c583e87]
 - 2026-11-28 22:51 data feeds: 40288 datasets analysed so far, 5845 confirmed findings
 - 2026-11-28 23:33 data feeds: online
+- 2026-11-28 23:33 data feeds: 40309 datasets analysed so far, 5845 confirmed findings

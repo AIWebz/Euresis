@@ -4532369,5 +4532369,59 @@
   "statement": "Octal game 0.1115057 is completely solved: its Grundy values are periodic with pre-period 6 and period 19 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24022383",
+   "held_out_r2": 0.9458,
+   "held_out_rows": 221,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-2aa5c51cf104",
+  "kind": "empirical",
+  "novelty": "KNOWN: equation of state of a simulated fluid (pressure, density, temperature, chemical potential, kinetic energy) \u2014 not a discovery",
+  "payload": {
+   "dataset": "e6127e578b5cdb2d.csv",
+   "doi": "10.5281/zenodo.24022383",
+   "form": "power law",
+   "params": [
+    0.3791029567925905,
+    0.7771048568890079
+   ],
+   "seed": 1468650386,
+   "x": "pm25_first3yr_mean",
+   "y": "pm25_last3yr_mean"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Which Big Cities Cleaned Up Their Air? Decade trends in PM2.5 for 441 cities (Data Settles' (Zenodo, doi 10.5281/zenodo.24022383): 'pm25_last3yr_mean' follows a power law in 'pm25_first3yr_mean' (R\u00b2 = 0.929 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24372734",
+   "held_out_r2": -Infinity,
+   "held_out_rows": 123,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-67309cb68492",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "a41d74c1a11c51c0.csv",
+   "doi": "10.5281/zenodo.24372734",
+   "form": "logarithmic",
+   "params": [
+    522.8078066518358,
+    -106.06870337218359
+   ],
+   "seed": 4271988737,
+   "x": "anilist_pctile",
+   "y": "anilist_rank"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The Most Loved and Most Hated Anime Characters, ranked from fan-site favourites and hate v' (Zenodo, doi 10.5281/zenodo.24372734): 'anilist_rank' grows logarithmically in 'anilist_pctile' (R\u00b2 = 0.982 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
  }
 ]
