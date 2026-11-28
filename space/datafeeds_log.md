@@ -6659,3 +6659,4 @@
 - 2026-11-28 15:04 FINDING (confirmed on held-out rows): In 'Dataset: timeseries of temperatures and anomalies for the city of Paris (France) for Clima' (Zenodo, doi 10.5281/zenodo.3776500): 'tg_avg_oslo' is linear in 'tg_avg_paris' (R² = 0.911 on the discovery half); held-out R² = 0.913 [emp-5ae21fd128cf]
 - 2026-11-28 15:04 FINDING (confirmed on held-out rows): In 'Dataset: timeseries of temperatures and anomalies for the city of Paris (France) for Clima' (Zenodo, doi 10.5281/zenodo.3776500): 'tg_avg_oslo' is linear in 'tg_avg_freiburg' (R² = 0.908 on the discovery half); held-out R² = 0.906 [emp-5b32086def96]
 - 2026-11-28 15:04 data feeds: 39591 datasets analysed so far, 5798 confirmed findings
+- 2026-11-28 16:05 data feeds: online
