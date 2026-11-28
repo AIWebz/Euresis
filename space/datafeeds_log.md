@@ -6675,3 +6675,4 @@
 - 2026-11-28 16:54 data feeds: online
 - 2026-11-28 16:56 FINDING (confirmed on held-out rows): In 'DEAR-OWL validation scripts and data' (Figshare, doi 10.6084/m9.figshare.33941767.v3): 'padj' follows a power law in 'pvalue' (R² = 1.000 on the discovery half); held-out R² = 1.000 [emp-1d69149cadd2]
 - 2026-11-28 16:59 data feeds: 39892 datasets analysed so far, 5810 confirmed findings
+- 2026-11-28 18:01 data feeds: online
