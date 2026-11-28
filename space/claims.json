@@ -4487100,5 +4487100,59 @@
   "statement": "Octal game 0.1105172 is completely solved: its Grundy values are periodic with pre-period 4 and period 15 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.sr4rm",
+   "held_out_r2": 0.9351,
+   "held_out_rows": 57,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-78bc4c7d0eae",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "211afee1b53671c7.csv",
+   "doi": "10.5061/dryad.sr4rm",
+   "form": "exponential",
+   "params": [
+    6.5864987229642855,
+    0.11659995480795624
+   ],
+   "seed": 2089775290,
+   "x": "MAT",
+   "y": "DD_G_5"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Genetic variation in adaptive traits and seed transfer zones for Pseudoroegneri' (Zenodo, doi 10.5061/dryad.sr4rm): 'DD_G_5' grows exponentially in 'MAT' (R\u00b2 = 0.921 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.sr4rm",
+   "held_out_r2": 0.9225,
+   "held_out_rows": 57,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-47e4ff2574ad",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "211afee1b53671c7.csv",
+   "doi": "10.5061/dryad.sr4rm",
+   "form": "linear",
+   "params": [
+    -1694.281042051513,
+    190.04665553300651
+   ],
+   "seed": 2089775290,
+   "x": "MWMT",
+   "y": "DD_G_5"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Genetic variation in adaptive traits and seed transfer zones for Pseudoroegneri' (Zenodo, doi 10.5061/dryad.sr4rm): 'DD_G_5' is linear in 'MWMT' (R\u00b2 = 0.950 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]

@@ -6642,3 +6642,6 @@
 - 2026-11-28 13:05 data feeds: 39339 datasets analysed so far, 5783 confirmed findings
 - 2026-11-28 14:08 data feeds: online
 - 2026-11-28 14:11 data feeds: 39490 datasets analysed so far, 5783 confirmed findings
+- 2026-11-28 15:00 data feeds: online
+- 2026-11-28 15:00 FINDING (confirmed on held-out rows): In 'Data from: Genetic variation in adaptive traits and seed transfer zones for Pseudoroegneri' (Zenodo, doi 10.5061/dryad.sr4rm): 'DD_G_5' grows exponentially in 'MAT' (R² = 0.921 on the discovery half); held-out R² = 0.935 [emp-78bc4c7d0eae]
+- 2026-11-28 15:00 FINDING (confirmed on held-out rows): In 'Data from: Genetic variation in adaptive traits and seed transfer zones for Pseudoroegneri' (Zenodo, doi 10.5061/dryad.sr4rm): 'DD_G_5' is linear in 'MWMT' (R² = 0.950 on the discovery half); held-out R² = 0.922 [emp-47e4ff2574ad]
