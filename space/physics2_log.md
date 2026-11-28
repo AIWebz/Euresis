@@ -9671,3 +9671,11 @@
 - 2026-11-28 23:04 round 8775: insurance and risk
 - 2026-11-28 23:06 round 8776: auction with a reserve price
 - 2026-11-28 23:08 round 8777: two-body decay
+- 2026-11-28 23:09 round 8778: collision
+- 2026-11-28 23:12 round 8779: driven oscillator
+- 2026-11-28 23:14 round 8780: velocity addition
+- 2026-11-28 23:15 round 8781: Compton scattering
+- 2026-11-28 23:16 round 8782: Cournot duopoly
+- 2026-11-28 23:18 round 8783: insurance and risk
+- 2026-11-28 23:19 round 8784: auction with a reserve price
+- 2026-11-28 23:21 segment end: 8784 rounds, 5 discoveries, 2 known laws rediscovered
