@@ -4520717,10 +4520717,15 @@
   "verifier": "guy-smith-periodicity"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "doi": "10.5061/dryad.4f4qrfjbt",
+   "held_out_r2": 0.9579,
+   "held_out_rows": 30,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
   "id": "emp-025230fb0bfb",
   "kind": "empirical",
-  "novelty": "not checked",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
   "payload": {
    "dataset": "1c79ce5016266706.csv",
    "doi": "10.5061/dryad.4f4qrfjbt",
@@ -4520735,7 +4520740,61 @@
   },
   "source": "datafeeds.py",
   "statement": "In 'Isotopic data from: Coupled shifts in ectomycorrhizal communities and plant uptake of orga' (Zenodo, doi 10.5061/dryad.4f4qrfjbt): 'Green_leaf_delN' is linear in 'OI_delN' (R\u00b2 = 0.938 on the discovery half)",
-  "status": "candidate",
-  "verifier": null
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.tx95x69v5",
+   "held_out_r2": 0.8177,
+   "held_out_rows": 36,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-ce0ce587433a",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "1aac768fcf36451e.csv",
+   "doi": "10.5061/dryad.tx95x69v5",
+   "form": "linear",
+   "params": [
+    34.62159886622522,
+    1.1599094808865995
+   ],
+   "seed": 1958668926,
+   "x": "Annual_Mean_Temperature",
+   "y": "Max_Temp_Warmest_Month"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Precipitation and temperature shape the biogeography of arbuscular mycorrhizal fungi acros' (Zenodo, doi 10.5061/dryad.tx95x69v5): 'Max_Temp_Warmest_Month' is linear in 'Annual_Mean_Temperature' (R\u00b2 = 0.908 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.tx95x69v5",
+   "held_out_r2": 0.9451,
+   "held_out_rows": 36,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-e0ca4c57d017",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "1aac768fcf36451e.csv",
+   "doi": "10.5061/dryad.tx95x69v5",
+   "form": "logarithmic",
+   "params": [
+    -723.7450244918418,
+    176.714755129749
+   ],
+   "seed": 1958668926,
+   "x": "Annual_Mean_Temperature",
+   "y": "Mean_Temp_Wettest_Quarter"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Precipitation and temperature shape the biogeography of arbuscular mycorrhizal fungi acros' (Zenodo, doi 10.5061/dryad.tx95x69v5): 'Mean_Temp_Wettest_Quarter' grows logarithmically in 'Annual_Mean_Temperature' (R\u00b2 = 0.941 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]

@@ -6691,3 +6691,4 @@
 - 2026-11-28 20:44 data feeds: online
 - 2026-11-28 20:44 data feeds: 39955 datasets analysed so far, 5817 confirmed findings
 - 2026-11-28 21:38 data feeds: online
+- 2026-11-28 21:38 FINDING (confirmed on held-out rows): In 'Isotopic data from: Coupled shifts in ectomycorrhizal communities and plant uptake of orga' (Zenodo, doi 10.5061/dryad.4f4qrfjbt): 'Green_leaf_delN' is linear in 'OI_delN' (R² = 0.938 on the discovery half); held-out R² = 0.958 [emp-025230fb0bfb]
