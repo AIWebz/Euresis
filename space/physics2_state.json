@@ -123051,6 +123051,61 @@
    "family": "driven oscillator",
    "expr": "sqrt(r**4 + 4*r**2*z**2 + 1)/sqrt(4*r**2*z**2 + (1 - r**2)**2)",
    "why": "affine combination of known quantities (amplitude / static deflection, Acceleration Transmissibility [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 + u)/(1 - u)) * sqrt((1 + v)/(1 - v)) / sqrt((1 + (u + v)/(1 + u*v)) / (1 - (u + v)/(1 + u*v",
+   "why": "affine combination of known quantities (composed speed / c)"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt(1 - u**2) + sqrt(1 - v**2) / sqrt(-(u + v)**2/(u*v + 1)**2 + 1)",
+   "why": "affine combination of known quantities (composed speed / c, Relativistic Energy-Momentum Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2) / (u*v + 1)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "1 - c/(c*x + 1)",
+   "why": "not positive on the physical domain"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "(-5*c1/6 - 5*c2/6 + 1/6)**2/((1 - c1)**2 + (1 - c2)**2)",
+   "why": "affine combination of known quantities (output of firm 1, Cournot Price Deviation Index [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/(-p*sqrt(1 - L) + p - sqrt(1 - L) + 1)",
+   "why": "affine combination of known quantities (expected wealth, Insurance Risk Adjustment Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/(-p + sqrt(1 - L) + 1)",
+   "why": "affine combination of known quantities (expected wealth, Insurance Risk Adjustment Index [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "L*p/(-p*sqrt(1 - L) + p + sqrt(1 - L) - sqrt(-L*p + 1) + 1)",
+   "why": "affine combination of known quantities (expected wealth, Insurance Risk Sensitivity Index [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "L*p/(-2*sqrt(1 - L) + sqrt(-L*p + 1) + 1)",
+   "why": "affine combination of known quantities (expected wealth, Relative Risk Sensitivity Index [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(-2*r**3/3 + r**2*v + 2/3)/(4*r**3/3 + r**2*v - r**2 + 1/3)",
+   "why": "affine combination of known quantities (expected revenue, Welfare Reserve Efficiency with Seller Value [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "two-body decay",
+   "expr": "sqrt((1 - (a - b)**2)*(1 - (a + b)**2))/sqrt((-a**2 + b**2 + 1)**2 + (a**2 - b**2 + 1)**2)",
+   "why": "a power or product of known quantities"
   }
  ],
  "tried": [
@@ -134941,7 +134996,31 @@
   "collision|Square Root of Mass Ratio Plus Reciprocal of Coefficient of Restitution [model-proposed; physical meaning unverified]|Normalized Kinetic Energy Ratio of Projectile to Target [model-proposed; physical meaning unverified]",
   "collision|Kinetic Energy Ratio of Projectile to Target After Collision [model-proposed; physical meaning unverified]|Normalized Kinetic Energy Ratio of Projectile to Target [model-proposed; physical meaning unverified]",
   "collision|Mass Ratio Adjusted by Restitution [model-proposed; physical meaning unverified]|Normalized Kinetic Energy Ratio of Projectile to Target [model-proposed; physical meaning unverified]",
-  "collision|Kinetic Energy Ratio of Target to Projectile After Collision [model-proposed; physical meaning unverified]|Normalized Kinetic Energy Ratio of Projectile to Target [model-proposed; physical meaning unverified]"
+  "collision|Kinetic Energy Ratio of Target to Projectile After Collision [model-proposed; physical meaning unverified]|Normalized Kinetic Energy Ratio of Projectile to Target [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Markup Ratio for Firm 2 [model-proposed; physical meaning unverified]|Market Price to Marginal Cost Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Markup Ratio for Firm 2 [model-proposed; physical meaning unverified]|Price to Marginal Cost Ratio for Firm 2 [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Markup Ratio for Firm 2 [model-proposed; physical meaning unverified]|Price Deviation Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Markup Ratio for Firm 2 [model-proposed; physical meaning unverified]|Price Deviation from Monopoly Price [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Markup Ratio for Firm 2 [model-proposed; physical meaning unverified]|Market Price Variance Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Markup Ratio for Firm 2 [model-proposed; physical meaning unverified]|Total Welfare Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Markup Ratio for Firm 2 [model-proposed; physical meaning unverified]|Welfare Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Markup Ratio for Firm 2 [model-proposed; physical meaning unverified]|Total Welfare Deviation Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Markup Ratio for Firm 2 [model-proposed; physical meaning unverified]|Market Price Variance [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Markup Ratio for Firm 2 [model-proposed; physical meaning unverified]|Total Welfare Efficiency Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Markup Ratio for Firm 2 [model-proposed; physical meaning unverified]|Price Deviation Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Markup Ratio for Firm 2 [model-proposed; physical meaning unverified]|Cournot Equilibrium Deviation Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Markup Ratio for Firm 2 [model-proposed; physical meaning unverified]|Consumer Surplus to Total Welfare Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Markup Ratio for Firm 2 [model-proposed; physical meaning unverified]|Consumer Surplus Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Markup Ratio for Firm 2 [model-proposed; physical meaning unverified]|Cournot Price Deviation Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Markup Ratio for Firm 2 [model-proposed; physical meaning unverified]|Cournot Price Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Markup Ratio for Firm 2 [model-proposed; physical meaning unverified]|Price Competition Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Markup Ratio for Firm 2 [model-proposed; physical meaning unverified]|Total Welfare Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Markup Ratio for Firm 2 [model-proposed; physical meaning unverified]|Output Deviation Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Markup Ratio for Firm 2 [model-proposed; physical meaning unverified]|Total Welfare Deviation Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Markup Ratio for Firm 2 [model-proposed; physical meaning unverified]|Cournot Price Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Markup Ratio for Firm 2 [model-proposed; physical meaning unverified]|Welfare Deviation Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Markup Ratio for Firm 2 [model-proposed; physical meaning unverified]|Market Price Deviation from Monopoly [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Markup Ratio for Firm 2 [model-proposed; physical meaning unverified]|Lerner Index for Firm 1 (Standard) [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -153953,7 +154032,7 @@
    "k": "2/3"
   }
  ],
- "rounds": 8731,
+ "rounds": 8737,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
