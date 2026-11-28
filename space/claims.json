@@ -4495205,5 +4495205,32 @@
   "statement": "Octal game 0.1105704 is completely solved: its Grundy values are periodic with pre-period 4 and period 15 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.0nd4r91",
+   "held_out_r2": 0.9794,
+   "held_out_rows": 383,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-6e7995c4ff4c",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "fccd8e0498ebe7c7.csv",
+   "doi": "10.5061/dryad.0nd4r91",
+   "form": "linear",
+   "params": [
+    7.231692498855395,
+    0.13728760567718407
+   ],
+   "seed": 291645677,
+   "x": "Case.ID",
+   "y": "Study.ID"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Interactions between plant defence signalling pathways: evidence from bioassays' (Zenodo, doi 10.5061/dryad.0nd4r91): 'Study.ID' is linear in 'Case.ID' (R\u00b2 = 0.979 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]

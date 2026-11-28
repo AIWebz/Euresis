@@ -6660,3 +6660,4 @@
 - 2026-11-28 15:04 FINDING (confirmed on held-out rows): In 'Dataset: timeseries of temperatures and anomalies for the city of Paris (France) for Clima' (Zenodo, doi 10.5281/zenodo.3776500): 'tg_avg_oslo' is linear in 'tg_avg_freiburg' (R² = 0.908 on the discovery half); held-out R² = 0.906 [emp-5b32086def96]
 - 2026-11-28 15:04 data feeds: 39591 datasets analysed so far, 5798 confirmed findings
 - 2026-11-28 16:05 data feeds: online
+- 2026-11-28 16:06 FINDING (confirmed on held-out rows): In 'Data from: Interactions between plant defence signalling pathways: evidence from bioassays' (Zenodo, doi 10.5061/dryad.0nd4r91): 'Study.ID' is linear in 'Case.ID' (R² = 0.979 on the discovery half); held-out R² = 0.979 [emp-6e7995c4ff4c]
