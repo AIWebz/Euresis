@@ -6708,3 +6708,4 @@
 - 2026-11-28 21:42 FINDING (confirmed on held-out rows): In 'Cover crop impacts on soil organic matter dynamics and its quantification using UAV and pr' (Zenodo, doi 10.5281/zenodo.13224254): 'b10_614mea' follows a power law in 'b10_614sum' (R² = 0.931 on the discovery half); held-out R² = 0.932 [emp-697fbd530b79]
 - 2026-11-28 21:43 FINDING (confirmed on held-out rows): In 'Cover crop impacts on soil organic matter dynamics and its quantification using UAV and pr' (Zenodo, doi 10.5281/zenodo.13224254): 'b10_614med' follows a power law in 'b10_614sum' (R² = 0.926 on the discovery half); held-out R² = 0.929 [emp-694db292dbe3]
 - 2026-11-28 21:43 data feeds: 40019 datasets analysed so far, 5833 confirmed findings
+- 2026-11-28 22:45 data feeds: online
