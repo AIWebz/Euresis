@@ -122254,6 +122254,26 @@
    "family": "two-body decay",
    "expr": "sqrt((1 - (a - b)**2)*(1 - (a + b)**2))/sqrt((a**2 - b**2 + 1)**2 + (-a**2 + b**2 + 1)**2)",
    "why": "a power or product of known quantities"
+  },
+  {
+   "family": "collision",
+   "expr": "(-e**2*m**2/(m + 1)**2 - e**2*m/(m + 1) + 2)/(e**2*m**2/(m + 1)**2 + e**2*m/(m + 1))",
+   "why": "affine combination of known quantities (Fraction of Kinetic Energy Retained by the Projectile Relative to the Target [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "(-e**2*m**2/(m + 1)**2 - e**2*m/(m + 1) - (1 - e**2)/(m + 1) + 2)/(e**2*m**2/(m + 1)**2 + e**2*m/(m ",
+   "why": "affine combination of known quantities (target speed / initial speed, Ratio of Kinetic Energy of Projectile to Kinetic Energy of System After Collisio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "e**2*m**2/(m + 1)**2 + e**2*m/(m + 1) - 2*m*(1 - e**2)/(m + 1) + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, Fraction of kinetic energy transferred to the target relative to initial kinetic [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "e**2*m**2/((m + 1)**2*(-2*e**2*m**2/(m + 1)**2 - 2*e**2*m/(m + 1) + 2))",
+   "why": "affine combination of known quantities (target speed / initial speed, Ratio of Kinetic Energy of Target to Kinetic Energy of System [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -134006,7 +134026,25 @@
   "auction with a reserve price|Welfare Reserve Elasticity Ratio with Seller Value [model-proposed; physical meaning unverified]|reserve price elasticity of welfare [model-proposed; physical meaning unverified]",
   "auction with a reserve price|Welfare Reserve Elasticity Ratio with Seller Value [model-proposed; physical meaning unverified]|expected bidder surplus given reserve [model-proposed; physical meaning unverified]",
   "auction with a reserve price|Welfare Reserve Elasticity Ratio with Seller Value [model-proposed; physical meaning unverified]|reserve price elasticity of bidder surplus [model-proposed; physical meaning unverified]",
-  "auction with a reserve price|Welfare Reserve Elasticity Ratio with Seller Value [model-proposed; physical meaning unverified]|expected bidder surplus given reserve and seller's value [model-proposed; physical meaning unverified]"
+  "auction with a reserve price|Welfare Reserve Elasticity Ratio with Seller Value [model-proposed; physical meaning unverified]|expected bidder surplus given reserve and seller's value [model-proposed; physical meaning unverified]",
+  "collision|Ratio of Final Velocities of Target to Projectile [model-proposed; physical meaning unverified]|Relative Kinetic Energy Ratio of Target to Projectile [model-proposed; physical meaning unverified]",
+  "collision|Ratio of Final Velocities of Target to Projectile [model-proposed; physical meaning unverified]|Normalized Kinetic Energy Transfer to Target [model-proposed; physical meaning unverified]",
+  "collision|Ratio of Final Velocities of Target to Projectile [model-proposed; physical meaning unverified]|Kinetic Energy Ratio of Projectile to Target [model-proposed; physical meaning unverified]",
+  "collision|Ratio of Final Velocities of Target to Projectile [model-proposed; physical meaning unverified]|Mass Ratio Adjusted by Square of Coefficient of Restitution [model-proposed; physical meaning unverified]",
+  "collision|Ratio of Final Velocities of Target to Projectile [model-proposed; physical meaning unverified]|Fraction of Kinetic Energy Lost Relative to Initial [model-proposed; physical meaning unverified]",
+  "collision|Ratio of Final Velocities of Target to Projectile [model-proposed; physical meaning unverified]|Relative Kinetic Energy Ratio of Target to System [model-proposed; physical meaning unverified]",
+  "collision|Ratio of Final Velocities of Target to Projectile [model-proposed; physical meaning unverified]|Normalized Kinetic Energy Transfer Ratio [model-proposed; physical meaning unverified]",
+  "collision|Ratio of Final Velocities of Target to Projectile [model-proposed; physical meaning unverified]|Normalized Kinetic Energy Ratio of Target to System [model-proposed; physical meaning unverified]",
+  "collision|Ratio of Final Velocities of Target to Projectile [model-proposed; physical meaning unverified]|Kinetic Energy Ratio of Target to Projectile [model-proposed; physical meaning unverified]",
+  "collision|Ratio of Final Velocities of Target to Projectile [model-proposed; physical meaning unverified]|Kinetic Energy Ratio of Target to Projectile Relative to System [model-proposed; physical meaning unverified]",
+  "collision|Ratio of Final Velocities of Target to Projectile [model-proposed; physical meaning unverified]|Kinetic Energy Ratio of Target to System Adjusted by Mass [model-proposed; physical meaning unverified]",
+  "collision|Ratio of Final Velocities of Target to Projectile [model-proposed; physical meaning unverified]|Square Root of Kinetic Energy Ratio of Target to Projectile [model-proposed; physical meaning unverified]",
+  "collision|Ratio of Final Velocities of Target to Projectile [model-proposed; physical meaning unverified]|Mass Ratio Adjusted by Square Root of Coefficient of Restitution [model-proposed; physical meaning unverified]",
+  "collision|Ratio of Final Velocities of Target to Projectile [model-proposed; physical meaning unverified]|Mass Ratio Squared Plus Reciprocal of Coefficient of Restitution [model-proposed; physical meaning unverified]",
+  "collision|Ratio of Final Velocities of Target to Projectile [model-proposed; physical meaning unverified]|Coefficient of Restitution Adjusted by Mass Ratio [model-proposed; physical meaning unverified]",
+  "collision|Ratio of Final Velocities of Target to Projectile [model-proposed; physical meaning unverified]|Velocity Ratio of Target to Projectile After Collision [model-proposed; physical meaning unverified]",
+  "collision|Ratio of Final Velocities of Target to Projectile [model-proposed; physical meaning unverified]|Normalized Kinetic Energy Retention Ratio of Target [model-proposed; physical meaning unverified]",
+  "collision|Ratio of Final Velocities of Target to Projectile [model-proposed; physical meaning unverified]|Square Root of Coefficient of Restitution Plus Reciprocal of Mass Ratio [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -152728,9 +152766,75 @@
    "f": "Welfare Reserve Elasticity Ratio with Seller Value [model-proposed; physical meaning unverified]",
    "g": "expected bidder surplus given reserve [model-proposed; physical meaning unverified]",
    "k": "12/7"
+  },
+  {
+   "family": "collision",
+   "f": "Ratio of Final Velocities of Target to Projectile [model-proposed; physical meaning unverified]",
+   "g": "Relative Kinetic Energy Ratio of Target to Projectile [model-proposed; physical meaning unverified]",
+   "k": "3/4"
+  },
+  {
+   "family": "collision",
+   "f": "Ratio of Final Velocities of Target to Projectile [model-proposed; physical meaning unverified]",
+   "g": "Normalized Kinetic Energy Transfer to Target [model-proposed; physical meaning unverified]",
+   "k": "6"
+  },
+  {
+   "family": "collision",
+   "f": "Ratio of Final Velocities of Target to Projectile [model-proposed; physical meaning unverified]",
+   "g": "Mass Ratio Adjusted by Square of Coefficient of Restitution [model-proposed; physical meaning unverified]",
+   "k": "3/4"
+  },
+  {
+   "family": "collision",
+   "f": "Ratio of Final Velocities of Target to Projectile [model-proposed; physical meaning unverified]",
+   "g": "Fraction of Kinetic Energy Lost Relative to Initial [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "collision",
+   "f": "Ratio of Final Velocities of Target to Projectile [model-proposed; physical meaning unverified]",
+   "g": "Normalized Kinetic Energy Ratio of Target to System [model-proposed; physical meaning unverified]",
+   "k": "3/4"
+  },
+  {
+   "family": "collision",
+   "f": "Ratio of Final Velocities of Target to Projectile [model-proposed; physical meaning unverified]",
+   "g": "Kinetic Energy Ratio of Target to Projectile [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "collision",
+   "f": "Ratio of Final Velocities of Target to Projectile [model-proposed; physical meaning unverified]",
+   "g": "Kinetic Energy Ratio of Target to Projectile Relative to System [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "collision",
+   "f": "Ratio of Final Velocities of Target to Projectile [model-proposed; physical meaning unverified]",
+   "g": "Mass Ratio Adjusted by Square Root of Coefficient of Restitution [model-proposed; physical meaning unverified]",
+   "k": "3/4"
+  },
+  {
+   "family": "collision",
+   "f": "Ratio of Final Velocities of Target to Projectile [model-proposed; physical meaning unverified]",
+   "g": "Coefficient of Restitution Adjusted by Mass Ratio [model-proposed; physical meaning unverified]",
+   "k": "1/2"
+  },
+  {
+   "family": "collision",
+   "f": "Ratio of Final Velocities of Target to Projectile [model-proposed; physical meaning unverified]",
+   "g": "Velocity Ratio of Target to Projectile After Collision [model-proposed; physical meaning unverified]",
+   "k": "1/2"
+  },
+  {
+   "family": "collision",
+   "f": "Ratio of Final Velocities of Target to Projectile [model-proposed; physical meaning unverified]",
+   "g": "Normalized Kinetic Energy Retention Ratio of Target [model-proposed; physical meaning unverified]",
+   "k": "1/2"
   }
  ],
- "rounds": 8673,
+ "rounds": 8674,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
