@@ -4497898,5 +4497898,32 @@
   "statement": "Octal game 0.1105765 is completely solved: its Grundy values are periodic with pre-period 4 and period 15 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.33941767.v3",
+   "held_out_r2": 0.9997,
+   "held_out_rows": 1352,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-1d69149cadd2",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "1014a74fb4b1acdb.csv",
+   "doi": "10.6084/m9.figshare.33941767.v3",
+   "form": "power law",
+   "params": [
+    2.3750212633077545,
+    0.9444056040273542
+   ],
+   "seed": 1271005235,
+   "x": "pvalue",
+   "y": "padj"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'DEAR-OWL validation scripts and data' (Figshare, doi 10.6084/m9.figshare.33941767.v3): 'padj' follows a power law in 'pvalue' (R\u00b2 = 1.000 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]

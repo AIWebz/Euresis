@@ -6673,3 +6673,5 @@
 - 2026-11-28 16:08 FINDING (confirmed on held-out rows): In 'Data from: Mass extinctions alter extinction and origination dynamics with respect to body' (Zenodo, doi 10.5061/dryad.x69p8czhf): 'logvol' is linear in 'logsize' (R² = 0.948 on the discovery half); held-out R² = 0.954 [emp-d709551d5eb9]
 - 2026-11-28 16:08 data feeds: 39630 datasets analysed so far, 5809 confirmed findings
 - 2026-11-28 16:54 data feeds: online
+- 2026-11-28 16:56 FINDING (confirmed on held-out rows): In 'DEAR-OWL validation scripts and data' (Figshare, doi 10.6084/m9.figshare.33941767.v3): 'padj' follows a power law in 'pvalue' (R² = 1.000 on the discovery half); held-out R² = 1.000 [emp-1d69149cadd2]
+- 2026-11-28 16:59 data feeds: 39892 datasets analysed so far, 5810 confirmed findings
