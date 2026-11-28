@@ -6672,3 +6672,4 @@
 - 2026-11-28 16:08 FINDING (confirmed on held-out rows): In 'Data from: Mass extinctions alter extinction and origination dynamics with respect to body' (Zenodo, doi 10.5061/dryad.x69p8czhf): 'lad' is linear in 'fad' (R² = 0.903 on the discovery half); held-out R² = 0.907 [emp-60a04670a53b]
 - 2026-11-28 16:08 FINDING (confirmed on held-out rows): In 'Data from: Mass extinctions alter extinction and origination dynamics with respect to body' (Zenodo, doi 10.5061/dryad.x69p8czhf): 'logvol' is linear in 'logsize' (R² = 0.948 on the discovery half); held-out R² = 0.954 [emp-d709551d5eb9]
 - 2026-11-28 16:08 data feeds: 39630 datasets analysed so far, 5809 confirmed findings
+- 2026-11-28 16:54 data feeds: online
