@@ -4483407,5 +4483407,140 @@
   "statement": "Octal game 0.1105012 is completely solved: its Grundy values are periodic with pre-period 20 and period 16 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18506948",
+   "held_out_r2": 0.7586,
+   "held_out_rows": 57,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-ad1d0781e8e7",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "23b406a1b03368a1.csv",
+   "doi": "10.5281/zenodo.18506948",
+   "form": "linear",
+   "params": [
+    -0.3211192054310581,
+    0.029959083026035276
+   ],
+   "seed": 255398232,
+   "x": "mismatch",
+   "y": "gapopen"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Drivers of viral diversity and sharing in marine mammals (supporting data)' (Zenodo, doi 10.5281/zenodo.18506948): 'gapopen' is linear in 'mismatch' (R\u00b2 = 0.917 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18310769",
+   "held_out_r2": 0.8756,
+   "held_out_rows": 72,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-44537efa4b08",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "de267abc3d61ca23.csv",
+   "doi": "10.5281/zenodo.18310769",
+   "form": "linear",
+   "params": [
+    816.1045619847129,
+    12.77721089796347
+   ],
+   "seed": 2786649310,
+   "x": "HEAT FLUX",
+   "y": "IRRADIANCE"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Numerical Model and Dataset for \"Net heat\u2010flux measurement method for passive radiative co' (Zenodo, doi 10.5281/zenodo.18310769): 'IRRADIANCE' is linear in 'HEAT FLUX' (R\u00b2 = 0.909 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18310769",
+   "held_out_r2": 0.9877,
+   "held_out_rows": 72,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-aa2356f299e9",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "de267abc3d61ca23.csv",
+   "doi": "10.5281/zenodo.18310769",
+   "form": "linear",
+   "params": [
+    -0.5803104323005867,
+    1.0324805960061756
+   ],
+   "seed": 2786649310,
+   "x": "PRC TEMP.",
+   "y": "AIR TEMP."
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Numerical Model and Dataset for \"Net heat\u2010flux measurement method for passive radiative co' (Zenodo, doi 10.5281/zenodo.18310769): 'AIR TEMP.' is linear in 'PRC TEMP.' (R\u00b2 = 0.986 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18310769",
+   "held_out_r2": 0.9715,
+   "held_out_rows": 72,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-4cd08ddb2e1f",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "de267abc3d61ca23.csv",
+   "doi": "10.5281/zenodo.18310769",
+   "form": "exponential",
+   "params": [
+    5.408804837525692,
+    -0.06060874047110198
+   ],
+   "seed": 2786649310,
+   "x": "PRC TEMP.",
+   "y": "RH"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Numerical Model and Dataset for \"Net heat\u2010flux measurement method for passive radiative co' (Zenodo, doi 10.5281/zenodo.18310769): 'RH' grows exponentially in 'PRC TEMP.' (R\u00b2 = 0.971 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18310769",
+   "held_out_r2": 0.9864,
+   "held_out_rows": 72,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-72a792faa674",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "de267abc3d61ca23.csv",
+   "doi": "10.5281/zenodo.18310769",
+   "form": "exponential",
+   "params": [
+    5.373644909917615,
+    -0.05865332652484395
+   ],
+   "seed": 2786649310,
+   "x": "AIR TEMP.",
+   "y": "RH"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Numerical Model and Dataset for \"Net heat\u2010flux measurement method for passive radiative co' (Zenodo, doi 10.5281/zenodo.18310769): 'RH' grows exponentially in 'AIR TEMP.' (R\u00b2 = 0.983 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
