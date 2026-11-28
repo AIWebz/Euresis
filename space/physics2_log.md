@@ -9640,3 +9640,5 @@
 - 2026-11-28 20:46 round 8748: velocity addition
 - 2026-11-28 20:47 round 8749: Compton scattering
 - 2026-11-28 20:48 round 8750: Cournot duopoly
+- 2026-11-28 21:43 segment start (budget 30 min; model: Qwen3-8B; 5 discoveries so far)
+- 2026-11-28 21:43 round 8750: Cournot duopoly
