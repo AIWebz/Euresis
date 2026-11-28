@@ -6685,3 +6685,4 @@
 - 2026-11-28 18:03 FINDING (confirmed on held-out rows): In 'Title: Financing Climate Responsibility: Multi-Dimensional Accounting, Sectoral Exposure, ' (Zenodo, doi 10.5281/zenodo.21472307): 'fossil_co2_total_mtco2' is linear in 'ghg_share_of_global_pct' (R² = 0.916 on the discovery half); held-out R² = 0.915 [emp-a93e63fcdd94]
 - 2026-11-28 18:03 data feeds: 39940 datasets analysed so far, 5817 confirmed findings
 - 2026-11-28 18:49 data feeds: online
+- 2026-11-28 18:50 data feeds: 39940 datasets analysed so far, 5817 confirmed findings
