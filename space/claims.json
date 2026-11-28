@@ -4504641,5 +4504641,356 @@
   "statement": "Octal game 0.1110722 is completely solved: its Grundy values are periodic with pre-period 64 and period 14 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23293603",
+   "held_out_r2": 0.8688,
+   "held_out_rows": 33,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-df14637ac42a",
+  "kind": "empirical",
+  "novelty": "KNOWN: equation of state of a simulated fluid (pressure, density, temperature, chemical potential, kinetic energy) \u2014 not a discovery",
+  "payload": {
+   "dataset": "12baf43b02544fcd.csv",
+   "doi": "10.5281/zenodo.23293603",
+   "form": "power law",
+   "params": [
+    0.7853921740495676,
+    0.8547859623465545
+   ],
+   "seed": 2557411020,
+   "x": "valor_toal_investimento",
+   "y": "valor_ecoinvest"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Eco Invest Brasil: project monitor snapshot and auction results by bank' (Zenodo, doi 10.5281/zenodo.23293603): 'valor_ecoinvest' follows a power law in 'valor_toal_investimento' (R\u00b2 = 0.906 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23293603",
+   "held_out_r2": 0.9297,
+   "held_out_rows": 33,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-02c68cdd08d9",
+  "kind": "empirical",
+  "novelty": "KNOWN: equation of state of a simulated fluid (pressure, density, temperature, chemical potential, kinetic energy) \u2014 not a discovery",
+  "payload": {
+   "dataset": "12baf43b02544fcd.csv",
+   "doi": "10.5281/zenodo.23293603",
+   "form": "power law",
+   "params": [
+    2.5680069537223718,
+    0.8508594115231972
+   ],
+   "seed": 2557411020,
+   "x": "valor_toal_investimento",
+   "y": "valor_instituicao"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Eco Invest Brasil: project monitor snapshot and auction results by bank' (Zenodo, doi 10.5281/zenodo.23293603): 'valor_instituicao' follows a power law in 'valor_toal_investimento' (R\u00b2 = 0.904 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23293603",
+   "held_out_r2": 0.8965,
+   "held_out_rows": 33,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-800491ab76a3",
+  "kind": "empirical",
+  "novelty": "KNOWN: equation of state of a simulated fluid (pressure, density, temperature, chemical potential, kinetic energy) \u2014 not a discovery",
+  "payload": {
+   "dataset": "12baf43b02544fcd.csv",
+   "doi": "10.5281/zenodo.23293603",
+   "form": "power law",
+   "params": [
+    1.8629209402307083,
+    0.9909685583560196
+   ],
+   "seed": 2557411020,
+   "x": "valor_ecoinvest",
+   "y": "valor_instituicao"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Eco Invest Brasil: project monitor snapshot and auction results by bank' (Zenodo, doi 10.5281/zenodo.23293603): 'valor_instituicao' follows a power law in 'valor_ecoinvest' (R\u00b2 = 0.988 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.20517875",
+   "held_out_r2": 0.9855,
+   "held_out_rows": 1604,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-59db056436b2",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "905bacf7d88801f8.csv",
+   "doi": "10.5281/zenodo.20517875",
+   "form": "power law",
+   "params": [
+    -0.09340624408264324,
+    0.9923468655553672
+   ],
+   "seed": 3209395596,
+   "x": "volatility",
+   "y": "idio_vol"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Replication data for: Ownership Concentration and Firm Risk in Brazil' (Zenodo, doi 10.5281/zenodo.20517875): 'idio_vol' follows a power law in 'volatility' (R\u00b2 = 0.985 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.20517875",
+   "held_out_r2": 0.9485,
+   "held_out_rows": 1604,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-4433fe828c6d",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "905bacf7d88801f8.csv",
+   "doi": "10.5281/zenodo.20517875",
+   "form": "power law",
+   "params": [
+    -7.730782259160057,
+    1.6871706058172007
+   ],
+   "seed": 3209395596,
+   "x": "Top1",
+   "y": "HHI_own"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Replication data for: Ownership Concentration and Firm Risk in Brazil' (Zenodo, doi 10.5281/zenodo.20517875): 'HHI_own' follows a power law in 'Top1' (R\u00b2 = 0.944 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.20517875",
+   "held_out_r2": 0.9456,
+   "held_out_rows": 1604,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-940122fd65a8",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "905bacf7d88801f8.csv",
+   "doi": "10.5281/zenodo.20517875",
+   "form": "power law",
+   "params": [
+    -9.906444109752414,
+    2.0260607073653585
+   ],
+   "seed": 3209395596,
+   "x": "Top3",
+   "y": "HHI_own"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Replication data for: Ownership Concentration and Firm Risk in Brazil' (Zenodo, doi 10.5281/zenodo.20517875): 'HHI_own' follows a power law in 'Top3' (R\u00b2 = 0.937 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.20517875",
+   "held_out_r2": 0.9582,
+   "held_out_rows": 1604,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-67807e58c40c",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "905bacf7d88801f8.csv",
+   "doi": "10.5281/zenodo.20517875",
+   "form": "linear",
+   "params": [
+    -454.88801076297443,
+    9960.240793351079
+   ],
+   "seed": 3209395596,
+   "x": "HHI_own",
+   "y": "Top1_sq"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Replication data for: Ownership Concentration and Firm Risk in Brazil' (Zenodo, doi 10.5281/zenodo.20517875): 'Top1_sq' is linear in 'HHI_own' (R\u00b2 = 0.956 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.20517875",
+   "held_out_r2": 0.9454,
+   "held_out_rows": 1604,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-592ff336e750",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "905bacf7d88801f8.csv",
+   "doi": "10.5281/zenodo.20517875",
+   "form": "power law",
+   "params": [
+    9.672595370481886,
+    0.9245318570116103
+   ],
+   "seed": 3209395596,
+   "x": "HHI_own",
+   "y": "Top3_sq"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Replication data for: Ownership Concentration and Firm Risk in Brazil' (Zenodo, doi 10.5281/zenodo.20517875): 'Top3_sq' follows a power law in 'HHI_own' (R\u00b2 = 0.937 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.21472307",
+   "held_out_r2": 0.971,
+   "held_out_rows": 1389,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-cc2217e3d2c0",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "c6e2d7e22a1d8ab3.csv",
+   "doi": "10.5281/zenodo.21472307",
+   "form": "power law",
+   "params": [
+    -5.925485679180056,
+    0.9743989184426428
+   ],
+   "seed": 2497805041,
+   "x": "ghg_total_mtco2eq",
+   "y": "ghg_share_of_global_pct"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Title: Financing Climate Responsibility: Multi-Dimensional Accounting, Sectoral Exposure, ' (Zenodo, doi 10.5281/zenodo.21472307): 'ghg_share_of_global_pct' follows a power law in 'ghg_total_mtco2eq' (R\u00b2 = 0.975 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.21472307",
+   "held_out_r2": 0.9632,
+   "held_out_rows": 1389,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-d62978271500",
+  "kind": "empirical",
+  "novelty": "KNOWN: seawater carbonate chemistry (CO2SYS-type calculations) \u2014 not a discovery",
+  "payload": {
+   "dataset": "c6e2d7e22a1d8ab3.csv",
+   "doi": "10.5281/zenodo.21472307",
+   "form": "linear",
+   "params": [
+    -17.05826614741024,
+    0.786510450393349
+   ],
+   "seed": 2497805041,
+   "x": "ghg_total_mtco2eq",
+   "y": "fossil_co2_total_mtco2"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Title: Financing Climate Responsibility: Multi-Dimensional Accounting, Sectoral Exposure, ' (Zenodo, doi 10.5281/zenodo.21472307): 'fossil_co2_total_mtco2' is linear in 'ghg_total_mtco2eq' (R\u00b2 = 0.964 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.21472307",
+   "held_out_r2": 0.9151,
+   "held_out_rows": 1389,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-a93e63fcdd94",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "c6e2d7e22a1d8ab3.csv",
+   "doi": "10.5281/zenodo.21472307",
+   "form": "linear",
+   "params": [
+    -13.098106140504342,
+    324.55003481570714
+   ],
+   "seed": 2497805041,
+   "x": "ghg_share_of_global_pct",
+   "y": "fossil_co2_total_mtco2"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Title: Financing Climate Responsibility: Multi-Dimensional Accounting, Sectoral Exposure, ' (Zenodo, doi 10.5281/zenodo.21472307): 'fossil_co2_total_mtco2' is linear in 'ghg_share_of_global_pct' (R\u00b2 = 0.916 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.21472307",
+   "held_out_r2": 0.8817,
+   "held_out_rows": 1389,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-0bc3ab4ca20e",
+  "kind": "empirical",
+  "novelty": "KNOWN: seawater carbonate chemistry (CO2SYS-type calculations) \u2014 not a discovery",
+  "payload": {
+   "dataset": "c6e2d7e22a1d8ab3.csv",
+   "doi": "10.5281/zenodo.21472307",
+   "form": "power law",
+   "params": [
+    -2.210529854082642,
+    1.0399375404971254
+   ],
+   "seed": 2497805041,
+   "x": "fossil_co2_total_mtco2",
+   "y": "sector_industrial_combustion_mtco2eq"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Title: Financing Climate Responsibility: Multi-Dimensional Accounting, Sectoral Exposure, ' (Zenodo, doi 10.5281/zenodo.21472307): 'sector_industrial_combustion_mtco2eq' follows a power law in 'fossil_co2_total_mtco2' (R\u00b2 = 0.905 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.21472307",
+   "held_out_r2": 0.9057,
+   "held_out_rows": 1389,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-87b90c3d7af6",
+  "kind": "empirical",
+  "novelty": "KNOWN: seawater carbonate chemistry (CO2SYS-type calculations) \u2014 not a discovery",
+  "payload": {
+   "dataset": "c6e2d7e22a1d8ab3.csv",
+   "doi": "10.5281/zenodo.21472307",
+   "form": "linear",
+   "params": [
+    -0.38366090705259503,
+    0.7167233058994315
+   ],
+   "seed": 2497805041,
+   "x": "ghg_per_capita_tco2eq_per_capita",
+   "y": "fossil_co2_per_capita_tco2_per_capita"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Title: Financing Climate Responsibility: Multi-Dimensional Accounting, Sectoral Exposure, ' (Zenodo, doi 10.5281/zenodo.21472307): 'fossil_co2_per_capita_tco2_per_capita' is linear in 'ghg_per_capita_tco2eq_per_capita' (R\u00b2 = 0.916 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
