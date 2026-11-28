@@ -4520879,10 +4520879,15 @@
   "verifier": "held-out-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "doi": "10.5061/dryad.tx95x69v5",
+   "held_out_r2": 0.9033,
+   "held_out_rows": 36,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
   "id": "emp-c85d441e35cf",
   "kind": "empirical",
-  "novelty": "not checked",
+  "novelty": "KNOWN: standard atmosphere / hydrostatics (temperature, pressure and altitude, T \u221d P^(R\u00b7\u0393/g)) \u2014 not a discovery",
   "payload": {
    "dataset": "1aac768fcf36451e.csv",
    "doi": "10.5061/dryad.tx95x69v5",
@@ -4520897,7 +4520902,817 @@
   },
   "source": "datafeeds.py",
   "statement": "In 'Precipitation and temperature shape the biogeography of arbuscular mycorrhizal fungi acros' (Zenodo, doi 10.5061/dryad.tx95x69v5): 'Mean_Temp_Warmest_Quarter' grows exponentially in 'Mean_Temp_Wettest_Quarter' (R\u00b2 = 0.933 on the discovery half)",
-  "status": "candidate",
-  "verifier": null
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.tx95x69v5",
+   "held_out_r2": 0.9116,
+   "held_out_rows": 36,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-ad36e384f917",
+  "kind": "empirical",
+  "novelty": "KNOWN: standard atmosphere / hydrostatics (temperature, pressure and altitude, T \u221d P^(R\u00b7\u0393/g)) \u2014 not a discovery",
+  "payload": {
+   "dataset": "1aac768fcf36451e.csv",
+   "doi": "10.5061/dryad.tx95x69v5",
+   "form": "exponential",
+   "params": [
+    3.8243684943338025,
+    0.006363819889583991
+   ],
+   "seed": 1958668926,
+   "x": "Mean_Temp_Wettest_Quarter",
+   "y": "Mean_Temp_Coldest_Quarter"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Precipitation and temperature shape the biogeography of arbuscular mycorrhizal fungi acros' (Zenodo, doi 10.5061/dryad.tx95x69v5): 'Mean_Temp_Coldest_Quarter' grows exponentially in 'Mean_Temp_Wettest_Quarter' (R\u00b2 = 0.942 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.tx95x69v5",
+   "held_out_r2": 0.8388,
+   "held_out_rows": 36,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-0acf0d85bcf7",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "1aac768fcf36451e.csv",
+   "doi": "10.5061/dryad.tx95x69v5",
+   "form": "power law",
+   "params": [
+    -1.7893675258842172,
+    1.2937025845792867
+   ],
+   "seed": 1958668926,
+   "x": "Mean_Temp_Warmest_Quarter",
+   "y": "Mean_Temp_Coldest_Quarter"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Precipitation and temperature shape the biogeography of arbuscular mycorrhizal fungi acros' (Zenodo, doi 10.5061/dryad.tx95x69v5): 'Mean_Temp_Coldest_Quarter' follows a power law in 'Mean_Temp_Warmest_Quarter' (R\u00b2 = 0.934 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.4fq355k",
+   "held_out_r2": 0.8474,
+   "held_out_rows": 39,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-539f61a4bd3c",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "a58db2e123badbba.csv",
+   "doi": "10.5061/dryad.4fq355k",
+   "form": "power law",
+   "params": [
+    -2.892883570190163,
+    0.8486040136433011
+   ],
+   "seed": 1099896563,
+   "x": "C",
+   "y": "N"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Impact of local forest composition on soil fungal communities in a mixed boreal' (Zenodo, doi 10.5061/dryad.4fq355k): 'N' follows a power law in 'C' (R\u00b2 = 0.912 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.4fq355k",
+   "held_out_r2": 0.949,
+   "held_out_rows": 39,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-abf2b778f352",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "a58db2e123badbba.csv",
+   "doi": "10.5061/dryad.4fq355k",
+   "form": "linear",
+   "params": [
+    0.008668553059440325,
+    0.11858865697394277
+   ],
+   "seed": 1099896563,
+   "x": "N",
+   "y": "S"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Impact of local forest composition on soil fungal communities in a mixed boreal' (Zenodo, doi 10.5061/dryad.4fq355k): 'S' is linear in 'N' (R\u00b2 = 0.971 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.4fq355k",
+   "held_out_r2": 0.9149,
+   "held_out_rows": 39,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-b19b06edaf33",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "a58db2e123badbba.csv",
+   "doi": "10.5061/dryad.4fq355k",
+   "form": "power law",
+   "params": [
+    -0.3969644062784109,
+    0.7375578918046599
+   ],
+   "seed": 1099896563,
+   "x": "Ca",
+   "y": "Mg"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Impact of local forest composition on soil fungal communities in a mixed boreal' (Zenodo, doi 10.5061/dryad.4fq355k): 'Mg' follows a power law in 'Ca' (R\u00b2 = 0.952 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.vdncjsxzv",
+   "held_out_r2": 0.8415,
+   "held_out_rows": 33,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-77652aebc817",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "fdcfb32a5ca34105.csv",
+   "doi": "10.5061/dryad.vdncjsxzv",
+   "form": "linear",
+   "params": [
+    0.0006041771162230936,
+    0.9506152764046533
+   ],
+   "seed": 1183859746,
+   "x": "AGB_est_kg_01",
+   "y": "BGB_est_kg_01"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Symbiotic nitrogen fixation does not stimulate soil phosphatase activity under temperate a' (Zenodo, doi 10.5061/dryad.vdncjsxzv): 'BGB_est_kg_01' is linear in 'AGB_est_kg_01' (R\u00b2 = 0.942 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.vdncjsxzv",
+   "held_out_r2": 0.9643,
+   "held_out_rows": 33,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-6bae4a9c86a3",
+  "kind": "empirical",
+  "novelty": "KNOWN: equation of state of a simulated fluid (pressure, density, temperature, chemical potential, kinetic energy) \u2014 not a discovery",
+  "payload": {
+   "dataset": "fdcfb32a5ca34105.csv",
+   "doi": "10.5061/dryad.vdncjsxzv",
+   "form": "linear",
+   "params": [
+    0.0005305369216009721,
+    1.8503381310066656
+   ],
+   "seed": 1183859746,
+   "x": "AGB_est_kg_01",
+   "y": "Biomass_est_kg_01"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Symbiotic nitrogen fixation does not stimulate soil phosphatase activity under temperate a' (Zenodo, doi 10.5061/dryad.vdncjsxzv): 'Biomass_est_kg_01' is linear in 'AGB_est_kg_01' (R\u00b2 = 0.994 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.vdncjsxzv",
+   "held_out_r2": 0.8142,
+   "held_out_rows": 33,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-8f633708cd70",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "fdcfb32a5ca34105.csv",
+   "doi": "10.5061/dryad.vdncjsxzv",
+   "form": "linear",
+   "params": [
+    -0.00031582525026577327,
+    1.8328817510216253
+   ],
+   "seed": 1183859746,
+   "x": "BGB_est_kg_01",
+   "y": "Biomass_est_kg_01"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Symbiotic nitrogen fixation does not stimulate soil phosphatase activity under temperate a' (Zenodo, doi 10.5061/dryad.vdncjsxzv): 'Biomass_est_kg_01' is linear in 'BGB_est_kg_01' (R\u00b2 = 0.936 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.vdncjsxzv",
+   "held_out_r2": 0.9752,
+   "held_out_rows": 32,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-c034f64ed1d1",
+  "kind": "empirical",
+  "novelty": "KNOWN: equation of state of a simulated fluid (pressure, density, temperature, chemical potential, kinetic energy) \u2014 not a discovery",
+  "payload": {
+   "dataset": "06c7821166130ca3.csv",
+   "doi": "10.5061/dryad.vdncjsxzv",
+   "form": "power law",
+   "params": [
+    0.0712156511454505,
+    1.0100676069783745
+   ],
+   "seed": 232889259,
+   "x": "AGB_est_kg_04",
+   "y": "Biomass_est_kg_04"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Symbiotic nitrogen fixation does not stimulate soil phosphatase activity under temperate a' (Zenodo, doi 10.5061/dryad.vdncjsxzv): 'Biomass_est_kg_04' follows a power law in 'AGB_est_kg_04' (R\u00b2 = 0.986 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.vdncjsxzv",
+   "held_out_r2": 0.9215,
+   "held_out_rows": 32,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-f8b837bbf723",
+  "kind": "empirical",
+  "novelty": "KNOWN: equation of state of a simulated fluid (pressure, density, temperature, chemical potential, kinetic energy) \u2014 not a discovery",
+  "payload": {
+   "dataset": "06c7821166130ca3.csv",
+   "doi": "10.5061/dryad.vdncjsxzv",
+   "form": "power law",
+   "params": [
+    0.7148838910335208,
+    1.0065630439621909
+   ],
+   "seed": 232889259,
+   "x": "AGB_est_kg_04",
+   "y": "Biomass_est_kg_05"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Symbiotic nitrogen fixation does not stimulate soil phosphatase activity under temperate a' (Zenodo, doi 10.5061/dryad.vdncjsxzv): 'Biomass_est_kg_05' follows a power law in 'AGB_est_kg_04' (R\u00b2 = 0.945 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.vdncjsxzv",
+   "held_out_r2": 0.9311,
+   "held_out_rows": 32,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-c916969dc929",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "06c7821166130ca3.csv",
+   "doi": "10.5061/dryad.vdncjsxzv",
+   "form": "power law",
+   "params": [
+    2.51592425551499,
+    1.0361467397295454
+   ],
+   "seed": 232889259,
+   "x": "AGB_est_kg_04",
+   "y": "Biomass_g_N_04"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Symbiotic nitrogen fixation does not stimulate soil phosphatase activity under temperate a' (Zenodo, doi 10.5061/dryad.vdncjsxzv): 'Biomass_g_N_04' follows a power law in 'AGB_est_kg_04' (R\u00b2 = 0.960 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.vdncjsxzv",
+   "held_out_r2": 0.9005,
+   "held_out_rows": 32,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-415ea48fc681",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "06c7821166130ca3.csv",
+   "doi": "10.5061/dryad.vdncjsxzv",
+   "form": "power law",
+   "params": [
+    2.970720125470843,
+    1.0894351242815254
+   ],
+   "seed": 232889259,
+   "x": "AGB_est_kg_04",
+   "y": "Biomass_g_N_05"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Symbiotic nitrogen fixation does not stimulate soil phosphatase activity under temperate a' (Zenodo, doi 10.5061/dryad.vdncjsxzv): 'Biomass_g_N_05' follows a power law in 'AGB_est_kg_04' (R\u00b2 = 0.945 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.vdncjsxzv",
+   "held_out_r2": 0.9317,
+   "held_out_rows": 32,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-cb565eeaa48c",
+  "kind": "empirical",
+  "novelty": "KNOWN: equation of state of a simulated fluid (pressure, density, temperature, chemical potential, kinetic energy) \u2014 not a discovery",
+  "payload": {
+   "dataset": "06c7821166130ca3.csv",
+   "doi": "10.5061/dryad.vdncjsxzv",
+   "form": "power law",
+   "params": [
+    0.0829411966193978,
+    0.9588724077637492
+   ],
+   "seed": 232889259,
+   "x": "AGB_est_kg_05",
+   "y": "Biomass_est_kg_05"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Symbiotic nitrogen fixation does not stimulate soil phosphatase activity under temperate a' (Zenodo, doi 10.5061/dryad.vdncjsxzv): 'Biomass_est_kg_05' follows a power law in 'AGB_est_kg_05' (R\u00b2 = 0.968 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.vdncjsxzv",
+   "held_out_r2": 0.896,
+   "held_out_rows": 32,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-b497095065dd",
+  "kind": "empirical",
+  "novelty": "KNOWN: equation of state of a simulated fluid (pressure, density, temperature, chemical potential, kinetic energy) \u2014 not a discovery",
+  "payload": {
+   "dataset": "06c7821166130ca3.csv",
+   "doi": "10.5061/dryad.vdncjsxzv",
+   "form": "power law",
+   "params": [
+    1.0460954486459477,
+    0.9189583334399166
+   ],
+   "seed": 232889259,
+   "x": "AGB_est_kg_05",
+   "y": "Biomass_est_kg_06"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Symbiotic nitrogen fixation does not stimulate soil phosphatase activity under temperate a' (Zenodo, doi 10.5061/dryad.vdncjsxzv): 'Biomass_est_kg_06' follows a power law in 'AGB_est_kg_05' (R\u00b2 = 0.908 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.vdncjsxzv",
+   "held_out_r2": 0.832,
+   "held_out_rows": 32,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-0e087a23aabb",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "06c7821166130ca3.csv",
+   "doi": "10.5061/dryad.vdncjsxzv",
+   "form": "power law",
+   "params": [
+    2.3391302429468577,
+    1.005638995101989
+   ],
+   "seed": 232889259,
+   "x": "AGB_est_kg_05",
+   "y": "Biomass_g_N_05"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Symbiotic nitrogen fixation does not stimulate soil phosphatase activity under temperate a' (Zenodo, doi 10.5061/dryad.vdncjsxzv): 'Biomass_g_N_05' follows a power law in 'AGB_est_kg_05' (R\u00b2 = 0.909 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.vdncjsxzv",
+   "held_out_r2": 0.8627,
+   "held_out_rows": 32,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-c87a4298a494",
+  "kind": "empirical",
+  "novelty": "KNOWN: equation of state of a simulated fluid (pressure, density, temperature, chemical potential, kinetic energy) \u2014 not a discovery",
+  "payload": {
+   "dataset": "06c7821166130ca3.csv",
+   "doi": "10.5061/dryad.vdncjsxzv",
+   "form": "power law",
+   "params": [
+    -0.7681932246856389,
+    0.9491820403593897
+   ],
+   "seed": 232889259,
+   "x": "AGB_est_kg_06",
+   "y": "Biomass_est_kg_05"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Symbiotic nitrogen fixation does not stimulate soil phosphatase activity under temperate a' (Zenodo, doi 10.5061/dryad.vdncjsxzv): 'Biomass_est_kg_05' follows a power law in 'AGB_est_kg_06' (R\u00b2 = 0.905 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.vdncjsxzv",
+   "held_out_r2": 0.9282,
+   "held_out_rows": 32,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-4b3b07185313",
+  "kind": "empirical",
+  "novelty": "KNOWN: equation of state of a simulated fluid (pressure, density, temperature, chemical potential, kinetic energy) \u2014 not a discovery",
+  "payload": {
+   "dataset": "06c7821166130ca3.csv",
+   "doi": "10.5061/dryad.vdncjsxzv",
+   "form": "power law",
+   "params": [
+    0.08149460578388681,
+    0.9682653422782502
+   ],
+   "seed": 232889259,
+   "x": "AGB_est_kg_06",
+   "y": "Biomass_est_kg_06"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Symbiotic nitrogen fixation does not stimulate soil phosphatase activity under temperate a' (Zenodo, doi 10.5061/dryad.vdncjsxzv): 'Biomass_est_kg_06' follows a power law in 'AGB_est_kg_06' (R\u00b2 = 0.962 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.vdncjsxzv",
+   "held_out_r2": 0.8446,
+   "held_out_rows": 32,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-d434a331c70e",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "3b31d2afae7cf363.csv",
+   "doi": "10.5061/dryad.vdncjsxzv",
+   "form": "power law",
+   "params": [
+    0.7026725085498853,
+    1.0784725459086826
+   ],
+   "seed": 1110671377,
+   "x": "Diam_mm_01",
+   "y": "Canopy_length_cm_01"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Symbiotic nitrogen fixation does not stimulate soil phosphatase activity under temperate a' (Zenodo, doi 10.5061/dryad.vdncjsxzv): 'Canopy_length_cm_01' follows a power law in 'Diam_mm_01' (R\u00b2 = 0.907 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.vdncjsxzv",
+   "held_out_r2": 0.9296,
+   "held_out_rows": 32,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-71db027340f7",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "3b31d2afae7cf363.csv",
+   "doi": "10.5061/dryad.vdncjsxzv",
+   "form": "power law",
+   "params": [
+    0.6019271510372928,
+    1.0713962843936375
+   ],
+   "seed": 1110671377,
+   "x": "Diam_mm_01",
+   "y": "Canopy_width_cm_01"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Symbiotic nitrogen fixation does not stimulate soil phosphatase activity under temperate a' (Zenodo, doi 10.5061/dryad.vdncjsxzv): 'Canopy_width_cm_01' follows a power law in 'Diam_mm_01' (R\u00b2 = 0.901 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.vdncjsxzv",
+   "held_out_r2": 0.8936,
+   "held_out_rows": 32,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-474fb8954eda",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "3b31d2afae7cf363.csv",
+   "doi": "10.5061/dryad.vdncjsxzv",
+   "form": "power law",
+   "params": [
+    -11.311851996483766,
+    2.5548860733954597
+   ],
+   "seed": 1110671377,
+   "x": "Height_cm_04",
+   "y": "DBH_04"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Symbiotic nitrogen fixation does not stimulate soil phosphatase activity under temperate a' (Zenodo, doi 10.5061/dryad.vdncjsxzv): 'DBH_04' follows a power law in 'Height_cm_04' (R\u00b2 = 0.902 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.5cn37rr",
+   "held_out_r2": 0.9412,
+   "held_out_rows": 434,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-c8acc7168865",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "7523b2bf35c2f94d.csv",
+   "doi": "10.5061/dryad.5cn37rr",
+   "form": "linear",
+   "params": [
+    0.005077182713678745,
+    0.3720852916586462
+   ],
+   "seed": 1224189704,
+   "x": "plntmass",
+   "y": "sdms.plt"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Plant water use affects competition for nitrogen: why drought favors invasive s' (Zenodo, doi 10.5061/dryad.5cn37rr): 'sdms.plt' is linear in 'plntmass' (R\u00b2 = 0.943 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.8384851",
+   "held_out_r2": 0.9726,
+   "held_out_rows": 48,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-3def2ca90738",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "3196196207d14966.csv",
+   "doi": "10.5281/zenodo.8384851",
+   "form": "linear",
+   "params": [
+    0.002589154868801448,
+    0.2368720744968814
+   ],
+   "seed": 3493092301,
+   "x": "N [%]",
+   "y": "N [mg]"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '263 MAG annotations for three nested metagenomic studies describe crop-shrub-microbe inter' (Zenodo, doi 10.5281/zenodo.8384851): 'N [mg]' is linear in 'N [%]' (R\u00b2 = 0.907 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.8384851",
+   "held_out_r2": 0.9574,
+   "held_out_rows": 48,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-b2473147a09a",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "3196196207d14966.csv",
+   "doi": "10.5281/zenodo.8384851",
+   "form": "power law",
+   "params": [
+    -1.2290449750800863,
+    0.9750195552090755
+   ],
+   "seed": 3493092301,
+   "x": "C [%]",
+   "y": "C [mg]"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '263 MAG annotations for three nested metagenomic studies describe crop-shrub-microbe inter' (Zenodo, doi 10.5281/zenodo.8384851): 'C [mg]' follows a power law in 'C [%]' (R\u00b2 = 0.956 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.66t1g1k37",
+   "held_out_r2": 0.9823,
+   "held_out_rows": 47,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-292993fade32",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ece8ecf2e20637c1.csv",
+   "doi": "10.5061/dryad.66t1g1k37",
+   "form": "linear",
+   "params": [
+    -46.764933756876566,
+    120.76353916479428
+   ],
+   "seed": 3326450927,
+   "x": "Transect",
+   "y": "Elevation"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Changes in community-weighted trait mean, functional diversity, soil chemical properties a' (Zenodo, doi 10.5061/dryad.66t1g1k37): 'Elevation' is linear in 'Transect' (R\u00b2 = 0.988 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.66t1g1k37",
+   "held_out_r2": 0.8045,
+   "held_out_rows": 47,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-940ada2dbcb9",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "ece8ecf2e20637c1.csv",
+   "doi": "10.5061/dryad.66t1g1k37",
+   "form": "linear",
+   "params": [
+    7.555401705587135,
+    1.4609917409026196
+   ],
+   "seed": 3326450927,
+   "x": "soil.Ca",
+   "y": "CEC"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Changes in community-weighted trait mean, functional diversity, soil chemical properties a' (Zenodo, doi 10.5061/dryad.66t1g1k37): 'CEC' is linear in 'soil.Ca' (R\u00b2 = 0.913 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6071/Z7WC73",
+   "held_out_r2": 0.9412,
+   "held_out_rows": 1516,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-b2cc620b42bd",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "6f97e4d3610082cf.csv",
+   "doi": "10.6071/Z7WC73",
+   "form": "power law",
+   "params": [
+    -0.4501347704910092,
+    0.4198789597302967
+   ],
+   "seed": 1705440094,
+   "x": "CPU:20080215_LowMetN.CR1",
+   "y": "6129"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Southern Sierra Critical Zone Observatory (SSCZO), Providence Creek meteorological data, s' (Zenodo, doi 10.6071/Z7WC73): '6129' follows a power law in 'CPU:20080215_LowMetN.CR1' (R\u00b2 = 0.954 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.13224254",
+   "held_out_r2": 0.9263,
+   "held_out_rows": 100,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-60f73cc4116e",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "53dda714bc25006c.csv",
+   "doi": "10.5281/zenodo.13224254",
+   "form": "power law",
+   "params": [
+    -3.003752316963035,
+    0.8811356084488364
+   ],
+   "seed": 220065114,
+   "x": "b1_497sum",
+   "y": "b1_497mean"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Cover crop impacts on soil organic matter dynamics and its quantification using UAV and pr' (Zenodo, doi 10.5281/zenodo.13224254): 'b1_497mean' follows a power law in 'b1_497sum' (R\u00b2 = 0.925 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.13224254",
+   "held_out_r2": 0.9134,
+   "held_out_rows": 100,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-3843ee22efd9",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "53dda714bc25006c.csv",
+   "doi": "10.5281/zenodo.13224254",
+   "form": "power law",
+   "params": [
+    -3.009761865269774,
+    0.8888933577838944
+   ],
+   "seed": 220065114,
+   "x": "b1_497sum",
+   "y": "b1_497medi"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Cover crop impacts on soil organic matter dynamics and its quantification using UAV and pr' (Zenodo, doi 10.5281/zenodo.13224254): 'b1_497medi' follows a power law in 'b1_497sum' (R\u00b2 = 0.918 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.13224254",
+   "held_out_r2": 0.9325,
+   "held_out_rows": 100,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-697fbd530b79",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "53dda714bc25006c.csv",
+   "doi": "10.5281/zenodo.13224254",
+   "form": "power law",
+   "params": [
+    -2.986988166495057,
+    0.8930515078465642
+   ],
+   "seed": 220065114,
+   "x": "b10_614sum",
+   "y": "b10_614mea"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Cover crop impacts on soil organic matter dynamics and its quantification using UAV and pr' (Zenodo, doi 10.5281/zenodo.13224254): 'b10_614mea' follows a power law in 'b10_614sum' (R\u00b2 = 0.931 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.13224254",
+   "held_out_r2": 0.9286,
+   "held_out_rows": 100,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-694db292dbe3",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "53dda714bc25006c.csv",
+   "doi": "10.5281/zenodo.13224254",
+   "form": "power law",
+   "params": [
+    -2.9876515877088154,
+    0.8929998258064578
+   ],
+   "seed": 220065114,
+   "x": "b10_614sum",
+   "y": "b10_614med"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Cover crop impacts on soil organic matter dynamics and its quantification using UAV and pr' (Zenodo, doi 10.5281/zenodo.13224254): 'b10_614med' follows a power law in 'b10_614sum' (R\u00b2 = 0.926 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
