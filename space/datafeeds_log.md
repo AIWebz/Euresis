@@ -7028,3 +7028,4 @@
 - 2026-11-29 22:16 FINDING (confirmed on held-out rows): In 'Data from: The adaptive potential of subtropical rainbowfish in the face of climate change' (Zenodo, doi 10.5061/dryad.h40d8): 'N0.nsdhl' is linear in 'N0.hmgcs1' (R² = 0.905 on the discovery half); held-out R² = 0.869 [emp-e0cb08cecdf8]
 - 2026-11-29 22:16 FINDING (confirmed on held-out rows): In 'Limited potential for bird migration to disperse plants to cooler latitudes' (Zenodo, doi 10.5061/dryad.15dv41nx3): 'w_non' is linear in 'weight' (R² = 0.948 on the discovery half); held-out R² = 0.956 [emp-532d1b71394f]
 - 2026-11-29 22:21 data feeds: 41495 datasets analysed so far, 6107 confirmed findings
+- 2026-11-29 23:05 data feeds: online

@@ -4635824,5 +4635824,32 @@
   "statement": "Octal game 0.1144271 is completely solved: its Grundy values are periodic with pre-period 5 and period 15 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.17543025",
+   "held_out_r2": 0.9428,
+   "held_out_rows": 183,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-97d4a29ab322",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "4695a8435c2c5cb7.csv",
+   "doi": "10.5281/zenodo.17543025",
+   "form": "linear",
+   "params": [
+    -0.6344048215624083,
+    1.01369539142104
+   ],
+   "seed": 3351511930,
+   "x": "TN",
+   "y": "NO3_N"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Modelling of phytoplankton-zooplankton dynamics under environmental change in a temperate ' (Zenodo, doi 10.5281/zenodo.17543025): 'NO3_N' is linear in 'TN' (R\u00b2 = 0.945 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
