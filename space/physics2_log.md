@@ -10058,3 +10058,9 @@
 - 2026-11-29 22:37 round 9118: Cournot duopoly
 - 2026-11-29 22:38 round 9119: insurance and risk
 - 2026-11-29 22:40 round 9120: auction with a reserve price
+- 2026-11-29 22:43 round 9121: two-body decay
+- 2026-11-29 22:45 round 9122: collision
+- 2026-11-29 22:48 round 9123: driven oscillator
+- 2026-11-29 22:49 round 9124: velocity addition
+- 2026-11-29 22:51 round 9125: Compton scattering
+- 2026-11-29 22:52 segment end: 9125 rounds, 5 discoveries, 2 known laws rediscovered
