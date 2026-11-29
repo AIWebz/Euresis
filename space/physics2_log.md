@@ -10045,3 +10045,5 @@
 - 2026-11-29 21:38 round 9107: driven oscillator
 - 2026-11-29 21:40 round 9108: velocity addition
 - 2026-11-29 21:42 round 9109: Compton scattering
+- 2026-11-29 21:43 round 9110: Cournot duopoly
+- 2026-11-29 21:45 segment end: 9110 rounds, 5 discoveries, 2 known laws rediscovered
