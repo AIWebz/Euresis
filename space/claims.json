@@ -4606679,5 +4606679,545 @@
   "statement": "Octal game 0.1141246 is completely solved: its Grundy values are periodic with pre-period 4 and period 15 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24304516",
+   "held_out_r2": 0.9697,
+   "held_out_rows": 501,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-a0f898f4767d",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "2eac6b7431293083.csv",
+   "doi": "10.5281/zenodo.24304516",
+   "form": "linear",
+   "params": [
+    -2.1207940063737085e-07,
+    1.0177469318323966e-05
+   ],
+   "seed": 4273373452,
+   "x": "m_x",
+   "y": "m_z"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'TetraX Reference Data' (Zenodo, doi 10.5281/zenodo.24304516): 'm_z' is linear in 'm_x' (R\u00b2 = 0.971 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.4783280",
+   "held_out_r2": 0.8816,
+   "held_out_rows": 79,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-5f40c91f6c23",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "00b71f238d6dfc59.csv",
+   "doi": "10.5281/zenodo.4783280",
+   "form": "linear",
+   "params": [
+    0.000530424561920285,
+    11.335485488884888
+   ],
+   "seed": 2935191895,
+   "x": "beta",
+   "y": "alpha"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data for: Do all chlorophyll fluorescence emission wavelengths capture the spring recovery' (Zenodo, doi 10.5281/zenodo.4783280): 'alpha' is linear in 'beta' (R\u00b2 = 0.926 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.4783280",
+   "held_out_r2": 0.9079,
+   "held_out_rows": 79,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-e04e5cd40240",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "00b71f238d6dfc59.csv",
+   "doi": "10.5281/zenodo.4783280",
+   "form": "linear",
+   "params": [
+    0.09344597142670427,
+    0.9331736782178434
+   ],
+   "seed": 2935191895,
+   "x": "nbeta",
+   "y": "nalpha"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data for: Do all chlorophyll fluorescence emission wavelengths capture the spring recovery' (Zenodo, doi 10.5281/zenodo.4783280): 'nalpha' is linear in 'nbeta' (R\u00b2 = 0.912 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10065650",
+   "held_out_r2": 0.8872,
+   "held_out_rows": 75,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-d2995611dfb4",
+  "kind": "empirical",
+  "novelty": "KNOWN: seawater carbonate chemistry (CO2SYS-type calculations) \u2014 not a discovery",
+  "payload": {
+   "dataset": "fbb5d1dad99e63c3.csv",
+   "doi": "10.5281/zenodo.10065650",
+   "form": "logarithmic",
+   "params": [
+    109.47225605012767,
+    -2.7974487796048315
+   ],
+   "seed": 2213662411,
+   "x": "global pCO2 (mol)",
+   "y": "surface DIC_13C (o/oo)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'cGENIE Anthropocene d13C excursion' (Zenodo, doi 10.5281/zenodo.10065650): 'surface DIC_13C (o/oo)' grows logarithmically in 'global pCO2 (mol)' (R\u00b2 = 0.942 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10065650",
+   "held_out_r2": 0.8873,
+   "held_out_rows": 75,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-454e1b43463d",
+  "kind": "empirical",
+  "novelty": "KNOWN: seawater carbonate chemistry (CO2SYS-type calculations) \u2014 not a discovery",
+  "payload": {
+   "dataset": "fbb5d1dad99e63c3.csv",
+   "doi": "10.5281/zenodo.10065650",
+   "form": "logarithmic",
+   "params": [
+    -20.934959810819407,
+    -2.7954129436153194
+   ],
+   "seed": 2213662411,
+   "x": "global pCO2 (atm)",
+   "y": "surface DIC_13C (o/oo)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'cGENIE Anthropocene d13C excursion' (Zenodo, doi 10.5281/zenodo.10065650): 'surface DIC_13C (o/oo)' grows logarithmically in 'global pCO2 (atm)' (R\u00b2 = 0.942 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10065650",
+   "held_out_r2": 0.9498,
+   "held_out_rows": 75,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-9a326a2740b9",
+  "kind": "empirical",
+  "novelty": "KNOWN: seawater carbonate chemistry (CO2SYS-type calculations) \u2014 not a discovery",
+  "payload": {
+   "dataset": "fbb5d1dad99e63c3.csv",
+   "doi": "10.5281/zenodo.10065650",
+   "form": "exponential",
+   "params": [
+    -7.16319753904553,
+    3.5830738590910066e-19
+   ],
+   "seed": 2213662411,
+   "x": "global DIC (mol)",
+   "y": "benthic DIC (mol kg-1)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'cGENIE Anthropocene d13C excursion' (Zenodo, doi 10.5281/zenodo.10065650): 'benthic DIC (mol kg-1)' grows exponentially in 'global DIC (mol)' (R\u00b2 = 0.946 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10065650",
+   "held_out_r2": 0.9404,
+   "held_out_rows": 75,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-8e5ef4afc3ce",
+  "kind": "empirical",
+  "novelty": "KNOWN: seawater carbonate chemistry (CO2SYS-type calculations) \u2014 not a discovery",
+  "payload": {
+   "dataset": "fbb5d1dad99e63c3.csv",
+   "doi": "10.5281/zenodo.10065650",
+   "form": "logarithmic",
+   "params": [
+    916.5936286434295,
+    -21.525590491276482
+   ],
+   "seed": 2213662411,
+   "x": "global DIC (mol)",
+   "y": "benthic DIC_13C (o/oo)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'cGENIE Anthropocene d13C excursion' (Zenodo, doi 10.5281/zenodo.10065650): 'benthic DIC_13C (o/oo)' grows logarithmically in 'global DIC (mol)' (R\u00b2 = 0.931 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10065650",
+   "held_out_r2": 0.9543,
+   "held_out_rows": 75,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-b81d6b84c102",
+  "kind": "empirical",
+  "novelty": "KNOWN: seawater carbonate chemistry (CO2SYS-type calculations) \u2014 not a discovery",
+  "payload": {
+   "dataset": "fbb5d1dad99e63c3.csv",
+   "doi": "10.5281/zenodo.10065650",
+   "form": "exponential",
+   "params": [
+    -7.166083560205281,
+    480.80574841865547
+   ],
+   "seed": 2213662411,
+   "x": "global DIC (mol kg-1)",
+   "y": "benthic DIC (mol kg-1)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'cGENIE Anthropocene d13C excursion' (Zenodo, doi 10.5281/zenodo.10065650): 'benthic DIC (mol kg-1)' grows exponentially in 'global DIC (mol kg-1)' (R\u00b2 = 0.945 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10065650",
+   "held_out_r2": 0.9466,
+   "held_out_rows": 75,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-8ddb07644ff1",
+  "kind": "empirical",
+  "novelty": "KNOWN: seawater carbonate chemistry (CO2SYS-type calculations) \u2014 not a discovery",
+  "payload": {
+   "dataset": "fbb5d1dad99e63c3.csv",
+   "doi": "10.5281/zenodo.10065650",
+   "form": "logarithmic",
+   "params": [
+    -130.82243027471006,
+    -21.572895016289376
+   ],
+   "seed": 2213662411,
+   "x": "global DIC (mol kg-1)",
+   "y": "benthic DIC_13C (o/oo)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'cGENIE Anthropocene d13C excursion' (Zenodo, doi 10.5281/zenodo.10065650): 'benthic DIC_13C (o/oo)' grows logarithmically in 'global DIC (mol kg-1)' (R\u00b2 = 0.930 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10065650",
+   "held_out_r2": 0.9525,
+   "held_out_rows": 75,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-4be09e8c6218",
+  "kind": "empirical",
+  "novelty": "KNOWN: seawater carbonate chemistry (CO2SYS-type calculations) \u2014 not a discovery",
+  "payload": {
+   "dataset": "fbb5d1dad99e63c3.csv",
+   "doi": "10.5281/zenodo.10065650",
+   "form": "logarithmic",
+   "params": [
+    2.0889978542460355e+17,
+    2.8832711310208604e+16
+   ],
+   "seed": 2213662411,
+   "x": "benthic DIC (mol kg-1)",
+   "y": "global DIC_13C (mol)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'cGENIE Anthropocene d13C excursion' (Zenodo, doi 10.5281/zenodo.10065650): 'global DIC_13C (mol)' grows logarithmically in 'benthic DIC (mol kg-1)' (R\u00b2 = 0.943 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10065650",
+   "held_out_r2": 0.9566,
+   "held_out_rows": 75,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-521d6ed806ea",
+  "kind": "empirical",
+  "novelty": "KNOWN: seawater carbonate chemistry (CO2SYS-type calculations) \u2014 not a discovery",
+  "payload": {
+   "dataset": "fbb5d1dad99e63c3.csv",
+   "doi": "10.5281/zenodo.10065650",
+   "form": "logarithmic",
+   "params": [
+    -113.46014995510262,
+    -18.757825497461646
+   ],
+   "seed": 2213662411,
+   "x": "benthic DIC (mol kg-1)",
+   "y": "benthic DIC_13C (o/oo)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'cGENIE Anthropocene d13C excursion' (Zenodo, doi 10.5281/zenodo.10065650): 'benthic DIC_13C (o/oo)' grows logarithmically in 'benthic DIC (mol kg-1)' (R\u00b2 = 0.959 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10065650",
+   "held_out_r2": 0.9436,
+   "held_out_rows": 75,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-218dd3f7d6c6",
+  "kind": "empirical",
+  "novelty": "KNOWN: seawater carbonate chemistry (CO2SYS-type calculations) \u2014 not a discovery",
+  "payload": {
+   "dataset": "fbb5d1dad99e63c3.csv",
+   "doi": "10.5281/zenodo.10065650",
+   "form": "logarithmic",
+   "params": [
+    827.2495100770076,
+    -21.724891149009412
+   ],
+   "seed": 2213662411,
+   "x": "global DIC_13C (mol)",
+   "y": "benthic DIC_13C (o/oo)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'cGENIE Anthropocene d13C excursion' (Zenodo, doi 10.5281/zenodo.10065650): 'benthic DIC_13C (o/oo)' grows logarithmically in 'global DIC_13C (mol)' (R\u00b2 = 0.926 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24504637",
+   "held_out_r2": 0.967,
+   "held_out_rows": 42,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-ee73860e0594",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "a31f146c7563ce66.csv",
+   "doi": "10.5281/zenodo.24504637",
+   "form": "linear",
+   "params": [
+    -0.5024944804834253,
+    0.5062105906168366
+   ],
+   "seed": 2667615282,
+   "x": "GF_measured",
+   "y": "Kmeadia="
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'From Single Compounds to Ambient Aerosols: A Machine-Learning-Based Estimation of Organic ' (Zenodo, doi 10.5281/zenodo.24504637): 'Kmeadia=' is linear in 'GF_measured' (R\u00b2 = 0.955 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24504637",
+   "held_out_r2": 0.967,
+   "held_out_rows": 42,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-f04a346773b2",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "a31f146c7563ce66.csv",
+   "doi": "10.5281/zenodo.24504637",
+   "form": "linear",
+   "params": [
+    -0.5024944804834253,
+    0.5062105906168366
+   ],
+   "seed": 2667615282,
+   "x": "GF_measured",
+   "y": "Kmea100"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'From Single Compounds to Ambient Aerosols: A Machine-Learning-Based Estimation of Organic ' (Zenodo, doi 10.5281/zenodo.24504637): 'Kmea100' is linear in 'GF_measured' (R\u00b2 = 0.955 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10685648",
+   "held_out_r2": 0.9879,
+   "held_out_rows": 30,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-d0f7efc88796",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "14ff7cfa09298ca7.csv",
+   "doi": "10.5281/zenodo.10685648",
+   "form": "power law",
+   "params": [
+    -1.2038091781459577,
+    -1.0241432048429961
+   ],
+   "seed": 978833481,
+   "x": "gamma_eff",
+   "y": "D"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Dataset for \"Development of an automated reliable method to compute transport properties f' (Zenodo, doi 10.5281/zenodo.10685648): 'D' follows a power law in 'gamma_eff' (R\u00b2 = 0.995 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10685648",
+   "held_out_r2": 0.9646,
+   "held_out_rows": 30,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-b76acd94a0c7",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "14ff7cfa09298ca7.csv",
+   "doi": "10.5281/zenodo.10685648",
+   "form": "power law",
+   "params": [
+    -1.7528352824281603,
+    1.8522192638806287
+   ],
+   "seed": 978833481,
+   "x": "gamma_eff",
+   "y": "Sc"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Dataset for \"Development of an automated reliable method to compute transport properties f' (Zenodo, doi 10.5281/zenodo.10685648): 'Sc' follows a power law in 'gamma_eff' (R\u00b2 = 0.996 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10685648",
+   "held_out_r2": 0.9416,
+   "held_out_rows": 30,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-ec2183af08d1",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "14ff7cfa09298ca7.csv",
+   "doi": "10.5281/zenodo.10685648",
+   "form": "power law",
+   "params": [
+    -3.514845987207603,
+    -1.2251453420855936
+   ],
+   "seed": 978833481,
+   "x": "eta",
+   "y": "D"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Dataset for \"Development of an automated reliable method to compute transport properties f' (Zenodo, doi 10.5281/zenodo.10685648): 'D' follows a power law in 'eta' (R\u00b2 = 0.987 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10685648",
+   "held_out_r2": 0.9806,
+   "held_out_rows": 30,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-20c33ef5955c",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "14ff7cfa09298ca7.csv",
+   "doi": "10.5281/zenodo.10685648",
+   "form": "power law",
+   "params": [
+    2.4162337024910787,
+    2.2251453353083326
+   ],
+   "seed": 978833481,
+   "x": "eta",
+   "y": "Sc"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Dataset for \"Development of an automated reliable method to compute transport properties f' (Zenodo, doi 10.5281/zenodo.10685648): 'Sc' follows a power law in 'eta' (R\u00b2 = 0.996 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10685648",
+   "held_out_r2": 0.9877,
+   "held_out_rows": 30,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-18749bf0ed44",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "14ff7cfa09298ca7.csv",
+   "doi": "10.5281/zenodo.10685648",
+   "form": "power law",
+   "params": [
+    -3.9149574008564967,
+    -1.8054818901577887
+   ],
+   "seed": 978833481,
+   "x": "D",
+   "y": "Sc"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Dataset for \"Development of an automated reliable method to compute transport properties f' (Zenodo, doi 10.5281/zenodo.10685648): 'Sc' follows a power law in 'D' (R\u00b2 = 0.997 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.14552454",
+   "held_out_r2": 0.9154,
+   "held_out_rows": 300,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-f296a7c557b4",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "4ab1fd7d42792df2.csv",
+   "doi": "10.5281/zenodo.14552454",
+   "form": "power law",
+   "params": [
+    4.232027653320102,
+    3.2909753725385467
+   ],
+   "seed": 2868833622,
+   "x": "long_9_add_location_autom",
+   "y": "UTM_Easting_9_add_location_autom"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Photography-based Citizen-Science Observations of Arthropods in the Circum-Sicilian Island' (Zenodo, doi 10.5281/zenodo.14552454): 'UTM_Easting_9_add_location_autom' follows a power law in 'long_9_add_location_autom' (R\u00b2 = 0.911 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
