@@ -6975,3 +6975,4 @@
 - 2026-11-29 17:23 FINDING (confirmed on held-out rows): In 'From Single Compounds to Ambient Aerosols: A Machine-Learning-Based Estimation of Organic ' (Zenodo, doi 10.5281/zenodo.24504637): 'Kmea100' is linear in 'GF_measured' (R² = 0.955 on the discovery half); held-out R² = 0.967 [emp-f04a346773b2]
 - 2026-11-29 17:25 FINDING (confirmed on held-out rows): In 'Photography-based Citizen-Science Observations of Arthropods in the Circum-Sicilian Island' (Zenodo, doi 10.5281/zenodo.14552454): 'UTM_Easting_9_add_location_autom' follows a power law in 'long_9_add_location_autom' (R² = 0.911 on the discovery half); held-out R² = 0.915 [emp-f296a7c557b4]
 - 2026-11-29 17:25 data feeds: 41038 datasets analysed so far, 6064 confirmed findings
+- 2026-11-29 18:29 data feeds: online
