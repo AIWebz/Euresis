@@ -6885,3 +6885,4 @@
 - 2026-11-29 09:46 FINDING (confirmed on held-out rows): In 'Pulse Wave Database (PWDB): A database of arterial pulse waves representative of healthy a' (Zenodo, doi 10.5281/zenodo.3275625): ' AbdAorta_P' follows a power law in ' Radial_A' (R² = 0.985 on the discovery half); held-out R² = 0.986 [emp-8716c2e085fc]
 - 2026-11-29 09:46 FINDING (confirmed on held-out rows): In 'Pulse Wave Database (PWDB): A database of arterial pulse waves representative of healthy a' (Zenodo, doi 10.5281/zenodo.3275625): ' AbdAorta_U' follows a power law in ' Radial_A' (R² = 0.985 on the discovery half); held-out R² = 0.986 [emp-e979e671b91a]
 - 2026-11-29 09:57 data feeds: 40712 datasets analysed so far, 5990 confirmed findings
+- 2026-11-29 11:00 data feeds: online
