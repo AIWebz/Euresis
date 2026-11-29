@@ -4633781,5 +4633781,167 @@
   "statement": "Octal game 0.1144134 is completely solved: its Grundy values are periodic with pre-period 5 and period 17 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.h40d8",
+   "held_out_r2": 0.8693,
+   "held_out_rows": 49,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-e0cb08cecdf8",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "a50cc58e2f929b50.csv",
+   "doi": "10.5061/dryad.h40d8",
+   "form": "linear",
+   "params": [
+    0.00021702697445218715,
+    0.07909923808753255
+   ],
+   "seed": 401365899,
+   "x": "N0.hmgcs1",
+   "y": "N0.nsdhl"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: The adaptive potential of subtropical rainbowfish in the face of climate change' (Zenodo, doi 10.5061/dryad.h40d8): 'N0.nsdhl' is linear in 'N0.hmgcs1' (R\u00b2 = 0.905 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.15dv41nx3",
+   "held_out_r2": 0.9564,
+   "held_out_rows": 475,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-532d1b71394f",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "775be38bef1f5901.csv",
+   "doi": "10.5061/dryad.15dv41nx3",
+   "form": "linear",
+   "params": [
+    2.692394570548641,
+    0.6802155818175765
+   ],
+   "seed": 787451251,
+   "x": "weight",
+   "y": "w_non"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Limited potential for bird migration to disperse plants to cooler latitudes' (Zenodo, doi 10.5061/dryad.15dv41nx3): 'w_non' is linear in 'weight' (R\u00b2 = 0.948 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.2601979",
+   "held_out_r2": 0.8911,
+   "held_out_rows": 48,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-8194d899f13b",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "22ad3a67171589ea.csv",
+   "doi": "10.5281/zenodo.2601979",
+   "form": "logarithmic",
+   "params": [
+    0.8439626093970285,
+    0.7710169336880978
+   ],
+   "seed": 2842568520,
+   "x": "thermalSensitivity",
+   "y": "sensitivity.std.error.min"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Supporting model output for 'Empirical stream thermal sensitivities may underestimate stre' (Zenodo, doi 10.5281/zenodo.2601979): 'sensitivity.std.error.min' grows logarithmically in 'thermalSensitivity' (R\u00b2 = 0.939 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.2601979",
+   "held_out_r2": 0.8666,
+   "held_out_rows": 48,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-5738c4ea99fe",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "22ad3a67171589ea.csv",
+   "doi": "10.5281/zenodo.2601979",
+   "form": "exponential",
+   "params": [
+    -0.9114531831409451,
+    1.0342345208397608
+   ],
+   "seed": 2842568520,
+   "x": "thermalSensitivity",
+   "y": "sensitivity.std.error.max"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Supporting model output for 'Empirical stream thermal sensitivities may underestimate stre' (Zenodo, doi 10.5281/zenodo.2601979): 'sensitivity.std.error.max' grows exponentially in 'thermalSensitivity' (R\u00b2 = 0.911 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.2601979",
+   "held_out_r2": 0.962,
+   "held_out_rows": 48,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-00de0feb1533",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "22ad3a67171589ea.csv",
+   "doi": "10.5281/zenodo.2601979",
+   "form": "logarithmic",
+   "params": [
+    0.9726584151946899,
+    1.0794741272867272
+   ],
+   "seed": 2842568520,
+   "x": "modelledResponse",
+   "y": "response.error.min"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Supporting model output for 'Empirical stream thermal sensitivities may underestimate stre' (Zenodo, doi 10.5281/zenodo.2601979): 'response.error.min' grows logarithmically in 'modelledResponse' (R\u00b2 = 0.985 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.2601979",
+   "held_out_r2": 0.9536,
+   "held_out_rows": 48,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-aa67bbdb3c22",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "22ad3a67171589ea.csv",
+   "doi": "10.5281/zenodo.2601979",
+   "form": "exponential",
+   "params": [
+    -0.8649837209908171,
+    0.8923712689324645
+   ],
+   "seed": 2842568520,
+   "x": "modelledResponse",
+   "y": "response.error.max"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Supporting model output for 'Empirical stream thermal sensitivities may underestimate stre' (Zenodo, doi 10.5281/zenodo.2601979): 'response.error.max' grows exponentially in 'modelledResponse' (R\u00b2 = 0.984 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]

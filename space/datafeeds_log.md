@@ -7024,3 +7024,7 @@
 - 2026-11-29 21:14 FINDING (confirmed on held-out rows): In 'Stepwise evolution of conserved motifs accompanies functional specialization of the intrin' (Zenodo, doi 10.5281/zenodo.22032912): 'Motif overlap fraction' is linear in 'Overlap residues' (R² = 0.903 on the discovery half); held-out R² = 0.925 [emp-f3cdb2c68c71]
 - 2026-11-29 21:14 FINDING (confirmed on held-out rows): In 'Stepwise evolution of conserved motifs accompanies functional specialization of the intrin' (Zenodo, doi 10.5281/zenodo.22032912): 'morf_end' is linear in 'morf_start' (R² = 0.972 on the discovery half); held-out R² = 0.974 [emp-c8c43d30eb0d]
 - 2026-11-29 21:15 data feeds: 41298 datasets analysed so far, 6105 confirmed findings
+- 2026-11-29 22:16 data feeds: online
+- 2026-11-29 22:16 FINDING (confirmed on held-out rows): In 'Data from: The adaptive potential of subtropical rainbowfish in the face of climate change' (Zenodo, doi 10.5061/dryad.h40d8): 'N0.nsdhl' is linear in 'N0.hmgcs1' (R² = 0.905 on the discovery half); held-out R² = 0.869 [emp-e0cb08cecdf8]
+- 2026-11-29 22:16 FINDING (confirmed on held-out rows): In 'Limited potential for bird migration to disperse plants to cooler latitudes' (Zenodo, doi 10.5061/dryad.15dv41nx3): 'w_non' is linear in 'weight' (R² = 0.948 on the discovery half); held-out R² = 0.956 [emp-532d1b71394f]
+- 2026-11-29 22:21 data feeds: 41495 datasets analysed so far, 6107 confirmed findings
