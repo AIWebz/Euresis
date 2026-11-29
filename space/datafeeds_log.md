@@ -6995,3 +6995,4 @@
 - 2026-11-29 19:17 FINDING (confirmed on held-out rows): In 'Data from: Re-growing a tropical dry forest: functional plant trait composition and commun' (Zenodo, doi 10.5061/dryad.s8f38): 'basal.area' follows a power law in 'biomass' (R² = 0.997 on the discovery half); held-out R² = 0.997 [emp-619e119dab29]
 - 2026-11-29 19:17 FINDING (confirmed on held-out rows): In 'Data from: Re-growing a tropical dry forest: functional plant trait composition and commun' (Zenodo, doi 10.5061/dryad.s8f38): 'total plot basal area' follows a power law in 'total plot biomass' (R² = 0.982 on the discovery half); held-out R² = 0.983 [emp-3a5feacf6e3f]
 - 2026-11-29 19:17 data feeds: 41209 datasets analysed so far, 6080 confirmed findings
+- 2026-11-29 20:21 data feeds: online
