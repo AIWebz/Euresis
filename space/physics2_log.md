@@ -9819,3 +9819,5 @@
 - 2026-11-29 07:29 round 8907: driven oscillator
 - 2026-11-29 07:30 round 8908: velocity addition
 - 2026-11-29 07:31 round 8909: Compton scattering
+- 2026-11-29 09:58 segment start (budget 30 min; model: Qwen3-8B; 5 discoveries so far)
+- 2026-11-29 09:58 round 8909: Compton scattering
