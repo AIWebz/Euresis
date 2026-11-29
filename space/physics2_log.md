@@ -9792,3 +9792,5 @@
 - 2026-11-29 06:06 round 8884: velocity addition
 - 2026-11-29 06:08 round 8885: Compton scattering
 - 2026-11-29 06:08 round 8886: Cournot duopoly
+- 2026-11-29 06:10 round 8887: insurance and risk
+- 2026-11-29 06:12 segment end: 8887 rounds, 5 discoveries, 2 known laws rediscovered
