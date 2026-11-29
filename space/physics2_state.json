@@ -154,7 +154,8 @@
    "Relativistic Energy-Momentum Invariant [model-proposed; physical meaning unverified]": "sqrt(1 - u**2)*sqrt(1 - v**2) + (u + v)*sqrt(-(u + v)**2/(u*v + 1)**2 + 1)/(u*v + 1)",
    "Relativistic Beta Addition [model-proposed; physical meaning unverified]": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)",
    "Total Relativistic Energy Ratio [model-proposed; physical meaning unverified]": "sqrt(1 - u**2) + sqrt(1 - v**2) + (u*v + 1)/(sqrt(1 - u**2)*sqrt(1 - v**2)*(-2 + 1/sqrt(1 - v**2) + 1/sqrt(1 - u**2)))",
-   "Relativistic Momentum Ratio [model-proposed; physical meaning unverified]": "u/sqrt(1 - u**2) + v/(sqrt(1 - v**2)*sqrt(u + 1)*sqrt(v + 1)*sqrt(1/(1 - u))*sqrt(1/(1 - v)))"
+   "Relativistic Momentum Ratio [model-proposed; physical meaning unverified]": "u/sqrt(1 - u**2) + v/(sqrt(1 - v**2)*sqrt(u + 1)*sqrt(v + 1)*sqrt(1/(1 - u))*sqrt(1/(1 - v)))",
+   "Relativistic Velocity Addition [model-proposed; physical meaning unverified]": "-sqrt(1 - u**2)*sqrt(1 - v**2)*(u + v)/(u*v + 1) + (u + v)/(u*v + 1)"
   },
   "Compton scattering": {
    "scattered photon energy / initial energy": "1/(1 + x*c)",
@@ -128220,6 +128221,51 @@
    "family": "driven oscillator",
    "expr": "r**2/sqrt((1 - r**2)**2 + (2*z*r)**2)",
    "why": "affine combination of known quantities (amplitude / static deflection, acceleration amplitude / (\u03c90\u00b2 \u00d7 static deflection))"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 + u)/(1 - u)) * sqrt((1 + v)/(1 - v)) / sqrt((1 + (u + v)/(1 + u*v)) / (1 - (u + v)/(1 + u*v",
+   "why": "affine combination of known quantities (composed speed / c)"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2) / (sqrt(1 - u**2)*sqrt(1 - v**2))",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "(1 + u*v)/(sqrt(1 - u**2)*sqrt(1 - v**2)) - 1 / (1/sqrt(1 - u**2) + 1/sqrt(1 - v**2) - 2)",
+   "why": "not positive on the physical domain"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "1 - c/(c*x + 1)",
+   "why": "not positive on the physical domain"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "abs((1 - 2*c1 + c2)/3 - (1 - 2*c2 + c1)/3)/((1 - 2*c1 + c2)/3 + (1 - 2*c2 + c1)/3)",
+   "why": "only + \u2212 \u00d7 \u00f7, integer powers and square roots (so the prover can decide it)"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "1/(sqrt(1 - L) - sqrt(-L*p + 1))",
+   "why": "not positive on the physical domain"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/(-p*sqrt(1 - L) + sqrt(1 - L) + 1 - 1/(p*sqrt(1 - L) - p + 1))",
+   "why": "not positive on the physical domain"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(1 - L)/sqrt(-L*p + 1/(p*sqrt(1 - L) - p + 1))",
+   "why": "affine combination of known quantities (expected wealth, Relative Risk Aversion Index Adjusted [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/sqrt(1 - L) - 1",
+   "why": "affine combination of known quantities (expected wealth, Insurance Risk Exposure Index [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -140506,7 +140552,49 @@
   "insurance and risk|Risk Adjustment Index [model-proposed; physical meaning unverified]|Insurance Risk Sensitivity Index [model-proposed; physical meaning unverified]",
   "insurance and risk|Risk Adjustment Index [model-proposed; physical meaning unverified]|Relative Risk Sensitivity Index [model-proposed; physical meaning unverified]",
   "insurance and risk|Risk Adjustment Index [model-proposed; physical meaning unverified]|Insurance Risk Exposure Ratio [model-proposed; physical meaning unverified]",
-  "insurance and risk|Risk Adjustment Index [model-proposed; physical meaning unverified]|Risk Sensitivity Ratio [model-proposed; physical meaning unverified]"
+  "insurance and risk|Risk Adjustment Index [model-proposed; physical meaning unverified]|Risk Sensitivity Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|composed speed / c|Relativistic Velocity Addition [model-proposed; physical meaning unverified]",
+  "velocity addition|Galilean sum / c|Relativistic Velocity Addition [model-proposed; physical meaning unverified]",
+  "velocity addition|Lorentz factor of the composed motion|Relativistic Velocity Addition [model-proposed; physical meaning unverified]",
+  "velocity addition|product of the two Lorentz factors|Relativistic Velocity Addition [model-proposed; physical meaning unverified]",
+  "velocity addition|Doppler factor of the composed motion|Relativistic Velocity Addition [model-proposed; physical meaning unverified]",
+  "velocity addition|kinetic energy of the composed motion / mc\u00b2|Relativistic Velocity Addition [model-proposed; physical meaning unverified]",
+  "velocity addition|sum of the two kinetic energies / mc\u00b2|Relativistic Velocity Addition [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic momentum ratio [model-proposed; physical meaning unverified]|Relativistic Velocity Addition [model-proposed; physical meaning unverified]",
+  "velocity addition|Lorentz gamma of the composed motion [model-proposed; physical meaning unverified]|Relativistic Velocity Addition [model-proposed; physical meaning unverified]",
+  "velocity addition|Relative velocity in terms of rapidities [model-proposed; physical meaning unverified]|Relativistic Velocity Addition [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic velocity parameter [model-proposed; physical meaning unverified]|Relativistic Velocity Addition [model-proposed; physical meaning unverified]",
+  "velocity addition|Energy-momentum invariant [model-proposed; physical meaning unverified]|Relativistic Velocity Addition [model-proposed; physical meaning unverified]",
+  "velocity addition|Energy-momentum ratio [model-proposed; physical meaning unverified]|Relativistic Velocity Addition [model-proposed; physical meaning unverified]",
+  "velocity addition|Total relativistic energy / mc\u00b2 [model-proposed; physical meaning unverified]|Relativistic Velocity Addition [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic momentum magnitude ratio [model-proposed; physical meaning unverified]|Relativistic Velocity Addition [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Energy-Momentum Ratio [model-proposed; physical meaning unverified]|Relativistic Velocity Addition [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Energy-Momentum Invariant [model-proposed; physical meaning unverified]|Relativistic Velocity Addition [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Beta Addition [model-proposed; physical meaning unverified]|Relativistic Velocity Addition [model-proposed; physical meaning unverified]",
+  "velocity addition|Total Relativistic Energy Ratio [model-proposed; physical meaning unverified]|Relativistic Velocity Addition [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Momentum Ratio [model-proposed; physical meaning unverified]|Relativistic Velocity Addition [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Velocity Addition [model-proposed; physical meaning unverified]|composed speed / c",
+  "velocity addition|Relativistic Velocity Addition [model-proposed; physical meaning unverified]|Galilean sum / c",
+  "velocity addition|Relativistic Velocity Addition [model-proposed; physical meaning unverified]|Lorentz factor of the composed motion",
+  "velocity addition|Relativistic Velocity Addition [model-proposed; physical meaning unverified]|product of the two Lorentz factors",
+  "insurance and risk|Risk Adjustment Index [model-proposed; physical meaning unverified]|Relative Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Risk Adjustment Index [model-proposed; physical meaning unverified]|Insurance Risk Adjustment Ratio Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|Risk Adjustment Index [model-proposed; physical meaning unverified]|Insurance Coverage Ratio Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Risk Adjustment Index [model-proposed; physical meaning unverified]|Insurance Coverage Ratio Adjusted Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|Risk Adjustment Index [model-proposed; physical meaning unverified]|Insurance Risk Sensitivity Ratio Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Risk Adjustment Index [model-proposed; physical meaning unverified]|Insurance Risk Exposure Ratio Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Risk Adjustment Index [model-proposed; physical meaning unverified]|Relative Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Risk Adjustment Index [model-proposed; physical meaning unverified]|Insurance Coverage Sensitivity [model-proposed; physical meaning unverified]",
+  "insurance and risk|Risk Adjustment Index [model-proposed; physical meaning unverified]|Relative Risk Adjustment Index Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Risk Adjustment Index [model-proposed; physical meaning unverified]|Relative Risk Aversion Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|Risk Adjustment Index [model-proposed; physical meaning unverified]|Risk Sensitivity Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Risk Adjustment Index [model-proposed; physical meaning unverified]|Risk Adjustment Ratio Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Risk Adjustment Index [model-proposed; physical meaning unverified]|Insurance Coverage Sensitivity Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Risk Adjustment Index [model-proposed; physical meaning unverified]|Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Risk Adjustment Index [model-proposed; physical meaning unverified]|Relative Risk Aversion Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Risk Adjustment Index [model-proposed; physical meaning unverified]|Relative Risk Aversion Index Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Risk Adjustment Index [model-proposed; physical meaning unverified]|Relative Risk Aversion Index Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|Risk Adjustment Index [model-proposed; physical meaning unverified]|Insurance Risk Exposure Index Squared [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -159960,9 +160048,87 @@
    "f": "Risk Adjustment Index [model-proposed; physical meaning unverified]",
    "g": "Risk Adjustment Ratio [model-proposed; physical meaning unverified]",
    "k": "1/2"
+  },
+  {
+   "family": "velocity addition",
+   "f": "composed speed / c",
+   "g": "Relativistic Velocity Addition [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "velocity addition",
+   "f": "Relative velocity in terms of rapidities [model-proposed; physical meaning unverified]",
+   "g": "Relativistic Velocity Addition [model-proposed; physical meaning unverified]",
+   "k": "1/2"
+  },
+  {
+   "family": "velocity addition",
+   "f": "Relativistic Beta Addition [model-proposed; physical meaning unverified]",
+   "g": "Relativistic Velocity Addition [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "insurance and risk",
+   "f": "Risk Adjustment Index [model-proposed; physical meaning unverified]",
+   "g": "Relative Risk Adjustment Index [model-proposed; physical meaning unverified]",
+   "k": "1/2"
+  },
+  {
+   "family": "insurance and risk",
+   "f": "Risk Adjustment Index [model-proposed; physical meaning unverified]",
+   "g": "Insurance Coverage Ratio Adjusted Squared [model-proposed; physical meaning unverified]",
+   "k": "2"
+  },
+  {
+   "family": "insurance and risk",
+   "f": "Risk Adjustment Index [model-proposed; physical meaning unverified]",
+   "g": "Insurance Risk Sensitivity Ratio Adjusted [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "insurance and risk",
+   "f": "Risk Adjustment Index [model-proposed; physical meaning unverified]",
+   "g": "Relative Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "insurance and risk",
+   "f": "Risk Adjustment Index [model-proposed; physical meaning unverified]",
+   "g": "Insurance Coverage Sensitivity [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "insurance and risk",
+   "f": "Risk Adjustment Index [model-proposed; physical meaning unverified]",
+   "g": "Relative Risk Adjustment Index Adjusted [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "insurance and risk",
+   "f": "Risk Adjustment Index [model-proposed; physical meaning unverified]",
+   "g": "Relative Risk Aversion Ratio [model-proposed; physical meaning unverified]",
+   "k": "1/2"
+  },
+  {
+   "family": "insurance and risk",
+   "f": "Risk Adjustment Index [model-proposed; physical meaning unverified]",
+   "g": "Risk Adjustment Ratio Adjusted [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "insurance and risk",
+   "f": "Risk Adjustment Index [model-proposed; physical meaning unverified]",
+   "g": "Insurance Coverage Sensitivity Adjusted [model-proposed; physical meaning unverified]",
+   "k": "2"
+  },
+  {
+   "family": "insurance and risk",
+   "f": "Risk Adjustment Index [model-proposed; physical meaning unverified]",
+   "g": "Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]",
+   "k": "1"
   }
  ],
- "rounds": 9091,
+ "rounds": 9095,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
