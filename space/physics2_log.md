@@ -10042,3 +10042,6 @@
 - 2026-11-29 21:32 round 9104: auction with a reserve price
 - 2026-11-29 21:34 round 9105: two-body decay
 - 2026-11-29 21:35 round 9106: collision
+- 2026-11-29 21:38 round 9107: driven oscillator
+- 2026-11-29 21:40 round 9108: velocity addition
+- 2026-11-29 21:42 round 9109: Compton scattering
