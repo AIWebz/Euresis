@@ -4550789,5 +4550789,302 @@
   "statement": "In 'Steward Observatory LEO Satellite Photometric Survey' (Figshare, doi 10.25422/azu.data.21997601.v1): 'airmass' follows a power law in 'elevation_deg' (R\u00b2 = 0.990 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "x < 2",
+    "c < 2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-d23e857f5129",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "x < 2",
+    "c < 2"
+   ],
+   "claim": "1/(c*x + 1) >= 5/12*(c*x**2/(c*x + 1)**2 + c*x/(c*x + 1)**2)",
+   "symbols": [
+    "x",
+    "c"
+   ]
+  },
+  "source": "physics_discover2 round 8861",
+  "statement": "[physics: Compton scattering] scattered photon energy / initial energy \u2265 5/12 \u00d7 Electron kinetic energy to scattered photon energy ratio (alternative) [model-proposed; physical meaning unverified]   on x < 2, c < 2 (tight only at the edge of the domain, near (2, 2))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "x < 2",
+    "c < 2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-5f58f45eb011",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "x < 2",
+    "c < 2"
+   ],
+   "claim": "c*x/(c*x + 1) >= 1/3*(c*x**2/(c*x + 1)**2 + c*x/(c*x + 1)**2)",
+   "symbols": [
+    "x",
+    "c"
+   ]
+  },
+  "source": "physics_discover2 round 8861",
+  "statement": "[physics: Compton scattering] electron kinetic energy / photon energy \u2265 1/3 \u00d7 Electron kinetic energy to scattered photon energy ratio (alternative) [model-proposed; physical meaning unverified]   on x < 2, c < 2 (tight only at the edge of the domain, near (2, 1.37e-15))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "x < 2",
+    "c < 2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-91b409b0a74e",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "x < 2",
+    "c < 2"
+   ],
+   "claim": "x/(c*x + 1) >= 1/2*(c*x**2/(c*x + 1)**2 + c*x/(c*x + 1)**2)",
+   "symbols": [
+    "x",
+    "c"
+   ]
+  },
+  "source": "physics_discover2 round 8861",
+  "statement": "[physics: Compton scattering] scattered photon energy / (m_e c\u00b2) \u2265 1/2 \u00d7 Electron kinetic energy to scattered photon energy ratio (alternative) [model-proposed; physical meaning unverified]   on x < 2, c < 2 (tight only at the edge of the domain, near (1.5e-14, 2))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "x < 2",
+    "c < 2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-f167db188d66",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'electron kinetic energy / photon energy'",
+  "payload": {
+   "assumptions": [
+    "x < 2",
+    "c < 2"
+   ],
+   "claim": "c >= 1/6*(c*x**2/(c*x + 1)**2 + c*x/(c*x + 1)**2)",
+   "symbols": [
+    "x",
+    "c"
+   ]
+  },
+  "source": "physics_discover2 round 8861",
+  "statement": "[physics: Compton scattering] wavelength shift / Compton wavelength \u2265 1/6 \u00d7 Electron kinetic energy to scattered photon energy ratio (alternative) [model-proposed; physical meaning unverified]   on x < 2, c < 2 (tight only at the edge of the domain, near (2, 2.46e-15))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "x < 2",
+    "c < 2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-c51421335c13",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'scattered photon energy / (m_e c\u00b2)'",
+  "payload": {
+   "assumptions": [
+    "x < 2",
+    "c < 2"
+   ],
+   "claim": "x >= 1/2*(c*x**2/(c*x + 1)**2 + c*x/(c*x + 1)**2)",
+   "symbols": [
+    "x",
+    "c"
+   ]
+  },
+  "source": "physics_discover2 round 8861",
+  "statement": "[physics: Compton scattering] photon energy / (m_e c\u00b2) \u2265 1/2 \u00d7 Electron kinetic energy to scattered photon energy ratio (alternative) [model-proposed; physical meaning unverified]   on x < 2, c < 2 (tight only at the edge of the domain, near (1.37e-15, 2))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "x < 2",
+    "c < 2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-560af4a58de9",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'electron kinetic energy / photon energy'",
+  "payload": {
+   "assumptions": [
+    "x < 2",
+    "c < 2"
+   ],
+   "claim": "c/(c + x) >= 1/12*(c*x**2/(c*x + 1)**2 + c*x/(c*x + 1)**2)",
+   "symbols": [
+    "x",
+    "c"
+   ]
+  },
+  "source": "physics_discover2 round 8861",
+  "statement": "[physics: Compton scattering] Compton wavelength shift / (initial photon wavelength) [model-proposed; physical meaning unverified] \u2265 1/12 \u00d7 Electron kinetic energy to scattered photon energy ratio (alternative) [model-proposed; physical meaning unverified]   on x < 2, c < 2 (tight only at the edge of the domain, near (2, 1.11e-15))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "x < 2",
+    "c < 2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-d428acd50e7e",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "x < 2",
+    "c < 2"
+   ],
+   "claim": "c*x**2/(x + 1) + c*x >= 5/9*(c*x**2/(c*x + 1)**2 + c*x/(c*x + 1)**2)",
+   "symbols": [
+    "x",
+    "c"
+   ]
+  },
+  "source": "physics_discover2 round 8861",
+  "statement": "[physics: Compton scattering] Electron kinetic energy / initial photon energy [model-proposed; physical meaning unverified] \u2265 5/9 \u00d7 Electron kinetic energy to scattered photon energy ratio (alternative) [model-proposed; physical meaning unverified]   on x < 2, c < 2 (tight only at the edge of the domain, near (2, 1.76e-15))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "x < 2",
+    "c < 2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-55265fddf80c",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "x < 2",
+    "c < 2"
+   ],
+   "claim": "-c/(c*x + 1) + 1 + 1/(c*x + 1) >= 1*(c*x**2/(c*x + 1)**2 + c*x/(c*x + 1)**2)",
+   "symbols": [
+    "x",
+    "c"
+   ]
+  },
+  "source": "physics_discover2 round 8861",
+  "statement": "[physics: Compton scattering] Compton scattering factor [model-proposed; physical meaning unverified] \u2265 1 \u00d7 Electron kinetic energy to scattered photon energy ratio (alternative) [model-proposed; physical meaning unverified]   on x < 2, c < 2 (tight only at the edge of the domain, near (2.72e-08, 2))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "x < 2",
+    "c < 2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-93aee31fd83a",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'scattered photon energy / initial energy'",
+  "payload": {
+   "assumptions": [
+    "x < 2",
+    "c < 2"
+   ],
+   "claim": "1/(c*x + 1) + (c*x + 1)**(-2) >= 1/2*(c*x**2/(c*x + 1)**2 + c*x/(c*x + 1)**2)",
+   "symbols": [
+    "x",
+    "c"
+   ]
+  },
+  "source": "physics_discover2 round 8861",
+  "statement": "[physics: Compton scattering] Compton scattering cross-section factor [model-proposed; physical meaning unverified] \u2265 1/2 \u00d7 Electron kinetic energy to scattered photon energy ratio (alternative) [model-proposed; physical meaning unverified]   on x < 2, c < 2 (tight only at the edge of the domain, near (2, 2))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "x < 2",
+    "c < 2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-8357c284ee22",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "x < 2",
+    "c < 2"
+   ],
+   "claim": "c*x**2/(c*x + 1)**2 + c*x/(c*x + 1) >= 1*(c*x**2/(c*x + 1)**2 + c*x/(c*x + 1)**2)",
+   "symbols": [
+    "x",
+    "c"
+   ]
+  },
+  "source": "physics_discover2 round 8861",
+  "statement": "[physics: Compton scattering] Electron kinetic energy to scattered photon energy ratio [model-proposed; physical meaning unverified] \u2265 1 \u00d7 Electron kinetic energy to scattered photon energy ratio (alternative) [model-proposed; physical meaning unverified]   on x < 2, c < 2 (tight only at the edge of the domain, near (0.000226, 3.32e-13))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "x < 2",
+    "c < 2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-933587c63f09",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'electron kinetic energy / photon energy'",
+  "payload": {
+   "assumptions": [
+    "x < 2",
+    "c < 2"
+   ],
+   "claim": "c/(x + 1) + c/(x + 1)**2 >= 2/27*(c*x**2/(c*x + 1)**2 + c*x/(c*x + 1)**2)",
+   "symbols": [
+    "x",
+    "c"
+   ]
+  },
+  "source": "physics_discover2 round 8861",
+  "statement": "[physics: Compton scattering] Scattered photon wavelength shift factor [model-proposed; physical meaning unverified] \u2265 2/27 \u00d7 Electron kinetic energy to scattered photon energy ratio (alternative) [model-proposed; physical meaning unverified]   on x < 2, c < 2 (tight only at the edge of the domain, near (2, 1.43e-14))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
