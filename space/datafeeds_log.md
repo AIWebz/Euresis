@@ -6998,3 +6998,5 @@
 - 2026-11-29 20:21 data feeds: online
 - 2026-11-29 20:21 FINDING (confirmed on held-out rows): In 'DataSheet10_Miras as a distance indicator in the CSST, JWST, and Gaia era.CSV' (Figshare, doi 10.3389/fspas.2023.1232151.s001): 'Rpmag' is linear in 'Gmag' (R² = 0.962 on the discovery half); held-out R² = 0.965 [emp-82766e311045]
 - 2026-11-29 20:21 data feeds: 41213 datasets analysed so far, 6081 confirmed findings
+- 2026-11-29 21:10 data feeds: online
+- 2026-11-29 21:10 FINDING (confirmed on held-out rows): In 'Replication Materials for "The Grapes of Delay: The Changing Drivers of Global Food Prices' (Zenodo, doi 10.5281/zenodo.21828721): 'dairy' follows a power law in 'fpi' (R² = 0.920 on the discovery half); held-out R² = 0.888 [emp-96a684f69169]
