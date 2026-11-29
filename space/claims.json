@@ -4619972,5 +4619972,59 @@
   "statement": "In 'DataSheet10_Miras as a distance indicator in the CSST, JWST, and Gaia era.CSV' (Figshare, doi 10.3389/fspas.2023.1232151.s001): 'Rpmag' is linear in 'Gmag' (R\u00b2 = 0.962 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "p < 1",
+    "L < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-786a9f3f49c8",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "p < 1",
+    "L < 1"
+   ],
+   "claim": "sqrt(-L*p + 1)/(-p*sqrt(1 - L) - p + 2) >= 1/2*((p*sqrt(1 - L) - p + 1)/sqrt(-p*(1 - L) + 1))",
+   "symbols": [
+    "p",
+    "L"
+   ]
+  },
+  "source": "physics_discover2 round 9087",
+  "statement": "[economics: insurance and risk] Risk Adjustment Index [model-proposed; physical meaning unverified] \u2265 1/2 \u00d7 Risk-adjusted expected utility [model-proposed; physical meaning unverified]   on p < 1, L < 1 (tight only at the edge of the domain, near (5.75e-16, 0.000117))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "p < 1",
+    "L < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-d0ec7ebf457e",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "p < 1",
+    "L < 1"
+   ],
+   "claim": "sqrt(-L*p + 1)/(-p*sqrt(1 - L) - p + 2) >= 1/2*(sqrt(-L*p + 1)/(-p*sqrt(1 - L) + p + 1))",
+   "symbols": [
+    "p",
+    "L"
+   ]
+  },
+  "source": "physics_discover2 round 9087",
+  "statement": "[economics: insurance and risk] Risk Adjustment Index [model-proposed; physical meaning unverified] \u2265 1/2 \u00d7 Risk Adjustment Ratio [model-proposed; physical meaning unverified]   on p < 1, L < 1 (tight only at the edge of the domain, near (3.45e-17, 0.000117))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
