@@ -4550735,5 +4550735,59 @@
   "statement": "Octal game 0.1121043 is completely solved: its Grundy values are periodic with pre-period 116 and period 20 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.25422/azu.data.21997601.v1",
+   "held_out_r2": 0.9348,
+   "held_out_rows": 8124,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-70c80cd33d2f",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "37c8e3d17f5f9053.csv",
+   "doi": "10.25422/azu.data.21997601.v1",
+   "form": "exponential",
+   "params": [
+    14.398529080026123,
+    -0.7409453888621512
+   ],
+   "seed": 1826589438,
+   "x": "v_magnitude",
+   "y": "expected_photon_flux"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Steward Observatory LEO Satellite Photometric Survey' (Figshare, doi 10.25422/azu.data.21997601.v1): 'expected_photon_flux' grows exponentially in 'v_magnitude' (R\u00b2 = 0.933 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.25422/azu.data.21997601.v1",
+   "held_out_r2": 0.9896,
+   "held_out_rows": 8124,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-b25940ae5f84",
+  "kind": "empirical",
+  "novelty": "KNOWN: sky coordinates and observing geometry (RA/Dec, airmass = sec z, altitude, zenith distance, MJD) \u2014 not a discovery",
+  "payload": {
+   "dataset": "37c8e3d17f5f9053.csv",
+   "doi": "10.25422/azu.data.21997601.v1",
+   "form": "power law",
+   "params": [
+    3.3968303256444883,
+    -0.7929362329741986
+   ],
+   "seed": 1826589438,
+   "x": "elevation_deg",
+   "y": "airmass"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Steward Observatory LEO Satellite Photometric Survey' (Figshare, doi 10.25422/azu.data.21997601.v1): 'airmass' follows a power law in 'elevation_deg' (R\u00b2 = 0.990 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]

@@ -6790,3 +6790,5 @@
 - 2026-11-29 03:39 FINDING (confirmed on held-out rows): In 'Data and Code for Documented Polychaete Diversity Across U.S. Coastlines' (Zenodo, doi 10.5281/zenodo.22821099): 'total_observations' is linear in 'West' (R² = 0.990 on the discovery half); held-out R² = 0.981 [emp-66a9e643b28a]
 - 2026-11-29 03:40 data feeds: 40486 datasets analysed so far, 5904 confirmed findings
 - 2026-11-29 04:42 data feeds: online
+- 2026-11-29 04:42 FINDING (confirmed on held-out rows): In 'Steward Observatory LEO Satellite Photometric Survey' (Figshare, doi 10.25422/azu.data.21997601.v1): 'expected_photon_flux' grows exponentially in 'v_magnitude' (R² = 0.933 on the discovery half); held-out R² = 0.935 [emp-70c80cd33d2f]
+- 2026-11-29 04:42 data feeds: 40488 datasets analysed so far, 5905 confirmed findings
