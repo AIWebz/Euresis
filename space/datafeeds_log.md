@@ -6960,3 +6960,4 @@
 - 2026-11-29 15:31 FINDING (confirmed on held-out rows): In 'Data-set for optical fiber Bragg gratings for in-situ cure-induced strain measurements' (Zenodo, doi 10.5281/zenodo.7868314): 'Lambda0_CH2' follows a power law in 'Constraint [C]' (R² = 0.986 on the discovery half); held-out R² = 0.986 [emp-9eac583377b1]
 - 2026-11-29 15:31 FINDING (confirmed on held-out rows): In 'Data-set for optical fiber Bragg gratings for in-situ cure-induced strain measurements' (Zenodo, doi 10.5281/zenodo.7868314): 'Lambda0_CH2' grows logarithmically in 'ConstraintLambda' (R² = 0.965 on the discovery half); held-out R² = 0.964 [emp-be1db622a1ab]
 - 2026-11-29 15:31 data feeds: 40903 datasets analysed so far, 6053 confirmed findings
+- 2026-11-29 16:34 data feeds: online
