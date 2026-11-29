@@ -6782,3 +6782,4 @@
 - 2026-11-29 01:34 FINDING (confirmed on held-out rows): In 'Datasets for "Influence of Organized Turbulence on OH Reactivity at a Deciduous Forest"' (Zenodo, doi 10.5065/m4xf-a553): ' canopy top ha1' is linear in ' canopy top ga1' (R² = 0.990 on the discovery half); held-out R² = 0.986 [emp-f2479a50d23d]
 - 2026-11-29 01:35 FINDING (confirmed on held-out rows): In 'BreastDCEDL_ISPY2 - DCE MRI dataset 982 cases' (Zenodo, doi 10.5281/zenodo.17578255): 'slice_thick' follows a power law in 'n_z' (R² = 0.966 on the discovery half); held-out R² = 0.969 [emp-9c69b0f02b18]
 - 2026-11-29 01:35 data feeds: 40433 datasets analysed so far, 5899 confirmed findings
+- 2026-11-29 03:38 data feeds: online
