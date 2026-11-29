@@ -9969,3 +9969,13 @@
 - 2026-11-29 17:36 round 9039: insurance and risk
 - 2026-11-29 17:38 round 9040: auction with a reserve price
 - 2026-11-29 17:40 round 9041: two-body decay
+- 2026-11-29 17:41 round 9042: collision
+- 2026-11-29 17:44 round 9043: driven oscillator
+- 2026-11-29 17:45 round 9044: velocity addition
+- 2026-11-29 17:47 round 9045: Compton scattering
+- 2026-11-29 17:48 round 9046: Cournot duopoly
+- 2026-11-29 17:49 round 9047: insurance and risk
+- 2026-11-29 17:51 round 9048: auction with a reserve price
+- 2026-11-29 17:53 round 9049: two-body decay
+- 2026-11-29 17:55 round 9050: collision
+- 2026-11-29 17:58 segment end: 9050 rounds, 5 discoveries, 2 known laws rediscovered
