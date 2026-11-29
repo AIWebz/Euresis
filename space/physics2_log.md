@@ -9732,3 +9732,20 @@
 - 2026-11-29 01:44 round 8830: Cournot duopoly
 - 2026-11-29 03:40 segment start (budget 30 min; model: Qwen3-8B; 5 discoveries so far)
 - 2026-11-29 03:40 round 8830: Cournot duopoly
+- 2026-11-29 03:44 round 8831: insurance and risk
+- 2026-11-29 03:45 round 8832: auction with a reserve price
+- 2026-11-29 03:46 round 8833: two-body decay
+- 2026-11-29 03:48 round 8834: collision
+- 2026-11-29 03:50 round 8835: driven oscillator
+- 2026-11-29 03:52 round 8836: velocity addition
+- 2026-11-29 03:53 round 8837: Compton scattering
+- 2026-11-29 03:54 round 8838: Cournot duopoly
+- 2026-11-29 03:56 round 8839: insurance and risk
+- 2026-11-29 03:58 round 8840: auction with a reserve price
+- 2026-11-29 04:00 round 8841: two-body decay
+- 2026-11-29 04:01 round 8842: collision
+- 2026-11-29 04:03 round 8843: driven oscillator
+- 2026-11-29 04:04 round 8844: velocity addition
+- 2026-11-29 04:05 round 8845: Compton scattering
+- 2026-11-29 04:06 round 8846: Cournot duopoly
+- 2026-11-29 04:07 round 8847: insurance and risk
