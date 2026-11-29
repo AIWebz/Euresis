@@ -4604454,5 +4604454,140 @@
   "statement": "Octal game 0.1141105 is completely solved: its Grundy values are periodic with pre-period 4 and period 16 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24588453",
+   "held_out_r2": 0.9342,
+   "held_out_rows": 36,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-4719c47af25f",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "bd928f8ca493d2e0.csv",
+   "doi": "10.5281/zenodo.24588453",
+   "form": "logarithmic",
+   "params": [
+    1.8549499923541968,
+    -1.511798571166763
+   ],
+   "seed": 1583993208,
+   "x": "home_ppg",
+   "y": "away_ppg"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Is Home Advantage in Football Real? 96 Clubs, 5 Seasons (Data Settles It, Episode 14)' (Zenodo, doi 10.5281/zenodo.24588453): 'away_ppg' grows logarithmically in 'home_ppg' (R\u00b2 = 0.915 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24588453",
+   "held_out_r2": 0.9845,
+   "held_out_rows": 36,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-ac56ca809f86",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "bd928f8ca493d2e0.csv",
+   "doi": "10.5281/zenodo.24588453",
+   "form": "logarithmic",
+   "params": [
+    -0.9815180366292221,
+    3.060438605201887
+   ],
+   "seed": 1583993208,
+   "x": "home_ppg",
+   "y": "gap"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Is Home Advantage in Football Real? 96 Clubs, 5 Seasons (Data Settles It, Episode 14)' (Zenodo, doi 10.5281/zenodo.24588453): 'gap' grows logarithmically in 'home_ppg' (R\u00b2 = 0.978 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24588453",
+   "held_out_r2": 0.9815,
+   "held_out_rows": 36,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-04c9c651a848",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "bd928f8ca493d2e0.csv",
+   "doi": "10.5281/zenodo.24588453",
+   "form": "linear",
+   "params": [
+    2.6708341672488785,
+    -1.9361220989326438
+   ],
+   "seed": 1583993208,
+   "x": "away_ppg",
+   "y": "gap"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Is Home Advantage in Football Real? 96 Clubs, 5 Seasons (Data Settles It, Episode 14)' (Zenodo, doi 10.5281/zenodo.24588453): 'gap' is linear in 'away_ppg' (R\u00b2 = 0.978 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24588453",
+   "held_out_r2": 0.9803,
+   "held_out_rows": 218,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-4f62789625f2",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "fe86e3e4d15a3540.csv",
+   "doi": "10.5281/zenodo.24588453",
+   "form": "power law",
+   "params": [
+    -2.825930914952019,
+    0.9744279935345116
+   ],
+   "seed": 3935417497,
+   "x": "home_pts",
+   "y": "home_ppg"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Is Home Advantage in Football Real? 96 Clubs, 5 Seasons (Data Settles It, Episode 14)' (Zenodo, doi 10.5281/zenodo.24588453): 'home_ppg' follows a power law in 'home_pts' (R\u00b2 = 0.978 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24588453",
+   "held_out_r2": 0.986,
+   "held_out_rows": 218,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-e0e5cdc3a4d9",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "fe86e3e4d15a3540.csv",
+   "doi": "10.5281/zenodo.24588453",
+   "form": "power law",
+   "params": [
+    -2.862501071290619,
+    0.9840373450058931
+   ],
+   "seed": 3935417497,
+   "x": "away_pts",
+   "y": "away_ppg"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Is Home Advantage in Football Real? 96 Clubs, 5 Seasons (Data Settles It, Episode 14)' (Zenodo, doi 10.5281/zenodo.24588453): 'away_ppg' follows a power law in 'away_pts' (R\u00b2 = 0.983 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
