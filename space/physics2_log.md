@@ -9770,3 +9770,6 @@
 - 2026-11-29 05:06 round 8864: auction with a reserve price
 - 2026-11-29 05:07 round 8865: two-body decay
 - 2026-11-29 05:08 round 8866: collision
+- 2026-11-29 05:11 round 8867: driven oscillator
+- 2026-11-29 05:12 round 8868: velocity addition
+- 2026-11-29 05:13 segment end: 8868 rounds, 5 discoveries, 2 known laws rediscovered
