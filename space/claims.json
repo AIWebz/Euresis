@@ -4563837,5 +4563837,599 @@
   "statement": "Octal game 0.1130524 is completely solved: its Grundy values are periodic with pre-period 596 and period 30 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.jdfn2z3g9",
+   "held_out_r2": 0.9789,
+   "held_out_rows": 32,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-bd6f9f2fa602",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "86a3726d357dd8a9.csv",
+   "doi": "10.5061/dryad.jdfn2z3g9",
+   "form": "exponential",
+   "params": [
+    6.162069232419578,
+    0.0007517734099680238
+   ],
+   "seed": 2620802846,
+   "x": "NE_above",
+   "y": "NW_above"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'When the neighborhood matters: contextual selection on seedling traits in native and non-n' (Zenodo, doi 10.5061/dryad.jdfn2z3g9): 'NW_above' grows exponentially in 'NE_above' (R\u00b2 = 0.989 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.60800",
+   "held_out_r2": 0.5696,
+   "held_out_rows": 63,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-59cacd4b7d24",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "b25e0c2395027bef.csv",
+   "doi": "10.5281/zenodo.60800",
+   "form": "linear",
+   "params": [
+    -1438.1835206567475,
+    0.476497880150307
+   ],
+   "seed": 3805927477,
+   "x": "Superficie_total_PN_(km2)",
+   "y": "Superficie_total_RF_(km2)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Sinopsis bioclim\u00e1tica y vegetacional de Chile / Bioclimatic and vegetational synopsis of C' (Zenodo, doi 10.5281/zenodo.60800): 'Superficie_total_RF_(km2)' is linear in 'Superficie_total_PN_(km2)' (R\u00b2 = 0.953 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.60800",
+   "held_out_r2": 0.5697,
+   "held_out_rows": 63,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-559c3c4483e1",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "b25e0c2395027bef.csv",
+   "doi": "10.5281/zenodo.60800",
+   "form": "linear",
+   "params": [
+    -1484.0769149768876,
+    0.4765197141287138
+   ],
+   "seed": 3805927477,
+   "x": "Superficie_total_PN_(km2)",
+   "y": "Superficie_remanente_RF_(km2)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Sinopsis bioclim\u00e1tica y vegetacional de Chile / Bioclimatic and vegetational synopsis of C' (Zenodo, doi 10.5281/zenodo.60800): 'Superficie_remanente_RF_(km2)' is linear in 'Superficie_total_PN_(km2)' (R\u00b2 = 0.954 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.60800",
+   "held_out_r2": 0.5697,
+   "held_out_rows": 63,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-d9b8bffc973b",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "b25e0c2395027bef.csv",
+   "doi": "10.5281/zenodo.60800",
+   "form": "linear",
+   "params": [
+    -1427.5199191869917,
+    0.47650860020326163
+   ],
+   "seed": 3805927477,
+   "x": "Superficie_remanente_PN_(km2)",
+   "y": "Superficie_total_RF_(km2)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Sinopsis bioclim\u00e1tica y vegetacional de Chile / Bioclimatic and vegetational synopsis of C' (Zenodo, doi 10.5281/zenodo.60800): 'Superficie_total_RF_(km2)' is linear in 'Superficie_remanente_PN_(km2)' (R\u00b2 = 0.953 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.60800",
+   "held_out_r2": 0.5698,
+   "held_out_rows": 63,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-4a84ef4c780e",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "b25e0c2395027bef.csv",
+   "doi": "10.5281/zenodo.60800",
+   "form": "linear",
+   "params": [
+    -1473.4343807147511,
+    0.47653121574384705
+   ],
+   "seed": 3805927477,
+   "x": "Superficie_remanente_PN_(km2)",
+   "y": "Superficie_remanente_RF_(km2)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Sinopsis bioclim\u00e1tica y vegetacional de Chile / Bioclimatic and vegetational synopsis of C' (Zenodo, doi 10.5281/zenodo.60800): 'Superficie_remanente_RF_(km2)' is linear in 'Superficie_remanente_PN_(km2)' (R\u00b2 = 0.954 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.n5tb2rbwf",
+   "held_out_r2": 0.952,
+   "held_out_rows": 90,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-3aec1e445ad7",
+  "kind": "empirical",
+  "novelty": "KNOWN: standard atmosphere / hydrostatics (temperature, pressure and altitude, T \u221d P^(R\u00b7\u0393/g)) \u2014 not a discovery",
+  "payload": {
+   "dataset": "0e21c0161c5f6ea9.csv",
+   "doi": "10.5061/dryad.n5tb2rbwf",
+   "form": "power law",
+   "params": [
+    -0.651031607342679,
+    1.1519450263999376
+   ],
+   "seed": 4054522220,
+   "x": "ctemp_ann",
+   "y": "ctemp_gs"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Introduced annuals mediate climate-driven community change in Mediterranean prairies of th' (Zenodo, doi 10.5061/dryad.n5tb2rbwf): 'ctemp_gs' follows a power law in 'ctemp_ann' (R\u00b2 = 0.950 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.n5tb2rbwf",
+   "held_out_r2": 0.9487,
+   "held_out_rows": 90,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-86fd95dc2086",
+  "kind": "empirical",
+  "novelty": "KNOWN: standard atmosphere / hydrostatics (temperature, pressure and altitude, T \u221d P^(R\u00b7\u0393/g)) \u2014 not a discovery",
+  "payload": {
+   "dataset": "0e21c0161c5f6ea9.csv",
+   "doi": "10.5061/dryad.n5tb2rbwf",
+   "form": "power law",
+   "params": [
+    0.5872238400679416,
+    0.8187788684821381
+   ],
+   "seed": 4054522220,
+   "x": "ctemp_gs",
+   "y": "ctemp_spr"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Introduced annuals mediate climate-driven community change in Mediterranean prairies of th' (Zenodo, doi 10.5061/dryad.n5tb2rbwf): 'ctemp_spr' follows a power law in 'ctemp_gs' (R\u00b2 = 0.946 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.n5tb2rbwf",
+   "held_out_r2": 0.9118,
+   "held_out_rows": 90,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-b24c1ccdb625",
+  "kind": "empirical",
+  "novelty": "KNOWN: standard atmosphere / hydrostatics (temperature, pressure and altitude, T \u221d P^(R\u00b7\u0393/g)) \u2014 not a discovery",
+  "payload": {
+   "dataset": "0e21c0161c5f6ea9.csv",
+   "doi": "10.5061/dryad.n5tb2rbwf",
+   "form": "power law",
+   "params": [
+    -0.03452690128331313,
+    0.9243615444788581
+   ],
+   "seed": 4054522220,
+   "x": "stemp_ann",
+   "y": "stemp_gs"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Introduced annuals mediate climate-driven community change in Mediterranean prairies of th' (Zenodo, doi 10.5061/dryad.n5tb2rbwf): 'stemp_gs' follows a power law in 'stemp_ann' (R\u00b2 = 0.926 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.n5tb2rbwf",
+   "held_out_r2": 0.923,
+   "held_out_rows": 90,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-7b8d3036ff74",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "0e21c0161c5f6ea9.csv",
+   "doi": "10.5061/dryad.n5tb2rbwf",
+   "form": "exponential",
+   "params": [
+    -2.2954140083529935,
+    4.297812511126944
+   ],
+   "seed": 4054522220,
+   "x": "vwc_ann",
+   "y": "vwc_gs"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Introduced annuals mediate climate-driven community change in Mediterranean prairies of th' (Zenodo, doi 10.5061/dryad.n5tb2rbwf): 'vwc_gs' grows exponentially in 'vwc_ann' (R\u00b2 = 0.948 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.n5tb2rbwf",
+   "held_out_r2": 0.9202,
+   "held_out_rows": 563,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-7fe7e861485e",
+  "kind": "empirical",
+  "novelty": "KNOWN: standard atmosphere / hydrostatics (temperature, pressure and altitude, T \u221d P^(R\u00b7\u0393/g)) \u2014 not a discovery",
+  "payload": {
+   "dataset": "2436761b40d69b1c.csv",
+   "doi": "10.5061/dryad.n5tb2rbwf",
+   "form": "linear",
+   "params": [
+    1.089064562864476,
+    0.8815087451788761
+   ],
+   "seed": 16709519,
+   "x": "Southern_PRISMtemp",
+   "y": "Central_PRISMtemp"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Introduced annuals mediate climate-driven community change in Mediterranean prairies of th' (Zenodo, doi 10.5061/dryad.n5tb2rbwf): 'Central_PRISMtemp' is linear in 'Southern_PRISMtemp' (R\u00b2 = 0.928 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.n5tb2rbwf",
+   "held_out_r2": 0.946,
+   "held_out_rows": 563,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-9395f702356f",
+  "kind": "empirical",
+  "novelty": "KNOWN: standard atmosphere / hydrostatics (temperature, pressure and altitude, T \u221d P^(R\u00b7\u0393/g)) \u2014 not a discovery",
+  "payload": {
+   "dataset": "2436761b40d69b1c.csv",
+   "doi": "10.5061/dryad.n5tb2rbwf",
+   "form": "linear",
+   "params": [
+    -0.2839549838568832,
+    0.9416349842363919
+   ],
+   "seed": 16709519,
+   "x": "Central_PRISMtemp",
+   "y": "Northern_PRISMtemp"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Introduced annuals mediate climate-driven community change in Mediterranean prairies of th' (Zenodo, doi 10.5061/dryad.n5tb2rbwf): 'Northern_PRISMtemp' is linear in 'Central_PRISMtemp' (R\u00b2 = 0.943 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.n5tb2rbwf",
+   "held_out_r2": -Infinity,
+   "held_out_rows": 90,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-b69c37a901b9",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "c530f74bf0bfa208.csv",
+   "doi": "10.5061/dryad.n5tb2rbwf",
+   "form": "power law",
+   "params": [
+    -0.1505370475729084,
+    0.9662620569692957
+   ],
+   "seed": 935426785,
+   "x": "covNative",
+   "y": "covNatPer"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Introduced annuals mediate climate-driven community change in Mediterranean prairies of th' (Zenodo, doi 10.5061/dryad.n5tb2rbwf): 'covNatPer' follows a power law in 'covNative' (R\u00b2 = 0.928 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.n5tb2rbwf",
+   "held_out_r2": 0.9818,
+   "held_out_rows": 90,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-536ecb807a46",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "c530f74bf0bfa208.csv",
+   "doi": "10.5061/dryad.n5tb2rbwf",
+   "form": "linear",
+   "params": [
+    -56.114600380157256,
+    1.0460438758415453
+   ],
+   "seed": 935426785,
+   "x": "covAnnual",
+   "y": "covIntAnn"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Introduced annuals mediate climate-driven community change in Mediterranean prairies of th' (Zenodo, doi 10.5061/dryad.n5tb2rbwf): 'covIntAnn' is linear in 'covAnnual' (R\u00b2 = 0.974 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34969942.v1",
+   "held_out_r2": 0.9339,
+   "held_out_rows": 5976,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-6ba25b4bbf32",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "2625330473004d35.csv",
+   "doi": "10.6084/m9.figshare.34969942.v1",
+   "form": "linear",
+   "params": [
+    0.007029878346622284,
+    -0.9805100283407819
+   ],
+   "seed": 3759177428,
+   "x": "expected_global",
+   "y": "residual"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Environmental niche similarity and local co-occurrence of marine benthic species: Data and' (Figshare, doi 10.6084/m9.figshare.34969942.v1): 'residual' is linear in 'expected_global' (R\u00b2 = 0.928 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34969942.v1",
+   "held_out_r2": 0.9851,
+   "held_out_rows": 5293,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-93a2b413cec7",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "75ff4980e5e3e883.csv",
+   "doi": "10.6084/m9.figshare.34969942.v1",
+   "form": "linear",
+   "params": [
+    0.0205473166726779,
+    1.4334094672437208
+   ],
+   "seed": 3026635599,
+   "x": "jaccard",
+   "y": "sorensen"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Environmental niche similarity and local co-occurrence of marine benthic species: Data and' (Figshare, doi 10.6084/m9.figshare.34969942.v1): 'sorensen' is linear in 'jaccard' (R\u00b2 = 0.984 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34969942.v1",
+   "held_out_r2": 0.9986,
+   "held_out_rows": 10000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-0e9e226d6096",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "bacbd475a77eece5.csv",
+   "doi": "10.6084/m9.figshare.34969942.v1",
+   "form": "power law",
+   "params": [
+    -1.8072365262725976,
+    2.6143448958880673
+   ],
+   "seed": 2845641158,
+   "x": "n_species",
+   "y": "n_pairs"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Environmental niche similarity and local co-occurrence of marine benthic species: Data and' (Figshare, doi 10.6084/m9.figshare.34969942.v1): 'n_pairs' follows a power law in 'n_species' (R\u00b2 = 0.999 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34969942.v1",
+   "held_out_r2": -Infinity,
+   "held_out_rows": 39,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-8d97bba3ce32",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "deee098477ff2ccb.csv",
+   "doi": "10.6084/m9.figshare.34969942.v1",
+   "form": "logarithmic",
+   "params": [
+    1.0010551065718285,
+    0.8052959297602782
+   ],
+   "seed": 2064270173,
+   "x": "Ceramaster granularis",
+   "y": "Parastichopus tremulus"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Environmental niche similarity and local co-occurrence of marine benthic species: Data and' (Figshare, doi 10.6084/m9.figshare.34969942.v1): 'Parastichopus tremulus' grows logarithmically in 'Ceramaster granularis' (R\u00b2 = 0.939 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34969942.v1",
+   "held_out_r2": -Infinity,
+   "held_out_rows": 39,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-48b373f19ee7",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "deee098477ff2ccb.csv",
+   "doi": "10.6084/m9.figshare.34969942.v1",
+   "form": "exponential",
+   "params": [
+    -0.9312276062894479,
+    0.9285789620886179
+   ],
+   "seed": 2064270173,
+   "x": "Ceramaster granularis",
+   "y": "Antho dichotoma"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Environmental niche similarity and local co-occurrence of marine benthic species: Data and' (Figshare, doi 10.6084/m9.figshare.34969942.v1): 'Antho dichotoma' grows exponentially in 'Ceramaster granularis' (R\u00b2 = 0.930 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34969942.v1",
+   "held_out_r2": -Infinity,
+   "held_out_rows": 39,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-79f070bb0233",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "deee098477ff2ccb.csv",
+   "doi": "10.6084/m9.figshare.34969942.v1",
+   "form": "logarithmic",
+   "params": [
+    0.9912792392320839,
+    0.9540079558575847
+   ],
+   "seed": 2064270173,
+   "x": "Ceramaster granularis",
+   "y": "Mycale lingua"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Environmental niche similarity and local co-occurrence of marine benthic species: Data and' (Figshare, doi 10.6084/m9.figshare.34969942.v1): 'Mycale lingua' grows logarithmically in 'Ceramaster granularis' (R\u00b2 = 0.931 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34969942.v1",
+   "held_out_r2": -Infinity,
+   "held_out_rows": 39,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-1cb350a22216",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "deee098477ff2ccb.csv",
+   "doi": "10.6084/m9.figshare.34969942.v1",
+   "form": "power law",
+   "params": [
+    -0.011364459215700244,
+    1.21406660006508
+   ],
+   "seed": 2064270173,
+   "x": "Parastichopus tremulus",
+   "y": "Mycale lingua"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Environmental niche similarity and local co-occurrence of marine benthic species: Data and' (Figshare, doi 10.6084/m9.figshare.34969942.v1): 'Mycale lingua' follows a power law in 'Parastichopus tremulus' (R\u00b2 = 0.912 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34969942.v1",
+   "held_out_r2": -Infinity,
+   "held_out_rows": 39,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-476f105efc4a",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "deee098477ff2ccb.csv",
+   "doi": "10.6084/m9.figshare.34969942.v1",
+   "form": "exponential",
+   "params": [
+    -1.2013731453823322,
+    1.2013671730675706
+   ],
+   "seed": 2064270173,
+   "x": "Antho dichotoma",
+   "y": "Geodia barretti"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Environmental niche similarity and local co-occurrence of marine benthic species: Data and' (Figshare, doi 10.6084/m9.figshare.34969942.v1): 'Geodia barretti' grows exponentially in 'Antho dichotoma' (R\u00b2 = 0.927 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34969942.v1",
+   "held_out_r2": -Infinity,
+   "held_out_rows": 39,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-577dcc510109",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "deee098477ff2ccb.csv",
+   "doi": "10.6084/m9.figshare.34969942.v1",
+   "form": "logarithmic",
+   "params": [
+    0.997327242629512,
+    1.205999072640364
+   ],
+   "seed": 2064270173,
+   "x": "Antho dichotoma",
+   "y": "Mycale lingua"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Environmental niche similarity and local co-occurrence of marine benthic species: Data and' (Figshare, doi 10.6084/m9.figshare.34969942.v1): 'Mycale lingua' grows logarithmically in 'Antho dichotoma' (R\u00b2 = 0.951 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
  }
 ]
