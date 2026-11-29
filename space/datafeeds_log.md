@@ -6988,3 +6988,4 @@
 - 2026-11-29 18:31 FINDING (confirmed on held-out rows): In 'X-ray absorption data and microscopic images of "Atomically dispersed iron(3+) sites catal' (Zenodo, doi 10.5281/zenodo.2671703): ' -0.1 V ' is linear in 'Dry' (R² = 0.959 on the discovery half); held-out R² = 0.978 [emp-898ec1ffd85e]
 - 2026-11-29 18:31 FINDING (confirmed on held-out rows): In 'X-ray absorption data and microscopic images of "Atomically dispersed iron(3+) sites catal' (Zenodo, doi 10.5281/zenodo.2671703): ' -0.1 V ' is linear in 'OCP' (R² = 0.907 on the discovery half); held-out R² = 0.935 [emp-2284d8cbe76a]
 - 2026-11-29 18:33 data feeds: 41156 datasets analysed so far, 6075 confirmed findings
+- 2026-11-29 19:15 data feeds: online
