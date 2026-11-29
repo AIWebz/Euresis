@@ -6783,3 +6783,6 @@
 - 2026-11-29 01:35 FINDING (confirmed on held-out rows): In 'BreastDCEDL_ISPY2 - DCE MRI dataset 982 cases' (Zenodo, doi 10.5281/zenodo.17578255): 'slice_thick' follows a power law in 'n_z' (R² = 0.966 on the discovery half); held-out R² = 0.969 [emp-9c69b0f02b18]
 - 2026-11-29 01:35 data feeds: 40433 datasets analysed so far, 5899 confirmed findings
 - 2026-11-29 03:38 data feeds: online
+- 2026-11-29 03:39 FINDING (confirmed on held-out rows): In 'Data from: How to best threshold and validate stacked species assemblages? Community optim' (Zenodo, doi 10.5061/dryad.nf925ps): 'ddeg' is linear in 'summertemp' (R² = 0.977 on the discovery half); held-out R² = 0.972 [emp-f66b18860a0e]
+- 2026-11-29 03:39 FINDING (confirmed on held-out rows): In 'Data from: Strong positive effects of termites on savanna bird abundance and diversity are' (Zenodo, doi 10.5061/dryad.3f158): 'JulianDate' grows exponentially in 'ObsPeriodNo' (R² = 0.933 on the discovery half); held-out R² = 0.920 [emp-a7e9e552d562]
+- 2026-11-29 03:39 FINDING (confirmed on held-out rows): In 'Data from: Strong positive effects of termites on savanna bird abundance and diversity are' (Zenodo, doi 10.5061/dryad.3f158): 'N4_Simpson' is linear in 'H' (R² = 0.980 on the discovery half); held-out R² = 0.942 [emp-f4d1dfc5321b]

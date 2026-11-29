@@ -4544115,7 +4544115,7 @@
   },
   "id": "emp-f66b18860a0e",
   "kind": "empirical",
-  "novelty": "not checked",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
   "payload": {
    "dataset": "0d2eee5d0e8f20b4.csv",
    "doi": "10.5061/dryad.nf925ps",
@@ -4544132,5 +4544132,81 @@
   "statement": "In 'Data from: How to best threshold and validate stacked species assemblages? Community optim' (Zenodo, doi 10.5061/dryad.nf925ps): 'ddeg' is linear in 'summertemp' (R\u00b2 = 0.977 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.3f158",
+   "held_out_r2": 0.9198,
+   "held_out_rows": 144,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-a7e9e552d562",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "23a51144cab46bf2.csv",
+   "doi": "10.5061/dryad.3f158",
+   "form": "exponential",
+   "params": [
+    3.936927415182623,
+    0.0018944999333917912
+   ],
+   "seed": 2968818381,
+   "x": "ObsPeriodNo",
+   "y": "JulianDate"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Strong positive effects of termites on savanna bird abundance and diversity are' (Zenodo, doi 10.5061/dryad.3f158): 'JulianDate' grows exponentially in 'ObsPeriodNo' (R\u00b2 = 0.933 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.3f158",
+   "held_out_r2": 0.9421,
+   "held_out_rows": 144,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-f4d1dfc5321b",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "23a51144cab46bf2.csv",
+   "doi": "10.5061/dryad.3f158",
+   "form": "linear",
+   "params": [
+    0.004354856695544947,
+    0.5908769910925621
+   ],
+   "seed": 2968818381,
+   "x": "H",
+   "y": "N4_Simpson"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Strong positive effects of termites on savanna bird abundance and diversity are' (Zenodo, doi 10.5061/dryad.3f158): 'N4_Simpson' is linear in 'H' (R\u00b2 = 0.980 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": null,
+  "id": "emp-9851223ffe64",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "23a51144cab46bf2.csv",
+   "doi": "10.5061/dryad.3f158",
+   "form": "linear",
+   "params": [
+    0.004354856695544947,
+    0.5908769910925621
+   ],
+   "seed": 2968818381,
+   "x": "N3",
+   "y": "N4_Simpson"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Strong positive effects of termites on savanna bird abundance and diversity are' (Zenodo, doi 10.5061/dryad.3f158): 'N4_Simpson' is linear in 'N3' (R\u00b2 = 0.980 on the discovery half)",
+  "status": "candidate",
+  "verifier": null
  }
 ]
