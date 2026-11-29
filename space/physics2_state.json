@@ -128020,6 +128020,71 @@
    "family": "Cournot duopoly",
    "expr": "((1 - 2*c1 + c2)/3)/((1 - 2*c2 + c1)/3)",
    "why": "a power or product of known quantities"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/(p*sqrt(1 - L) - p + 1)",
+   "why": "affine combination of known quantities (expected wealth, Expected Utility Adjustment Factor [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "(-L*p + 1)**2/(-p*sqrt(1 - L) + p + sqrt(1 - L) - 1)**2",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "L*p/(sqrt(1 - L) - sqrt(-L*p + 1) + 1)",
+   "why": "affine combination of known quantities (expected wealth, Risk Sensitivity Index [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/(-p*sqrt(1 - L) + sqrt(1 - L) + 1)",
+   "why": "affine combination of known quantities (expected wealth, Insurance Risk Exposure Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(-2*r**3/3 + r**2*v + 2/3)/(4*r**3/3 + r**2*v - r**2 + 1/3)",
+   "why": "affine combination of known quantities (expected revenue, Welfare Reserve Efficiency with Seller Value [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(2*r**3/3 + r**2*v - r**2 + 1/3)/(8*r**3/3 - 3*r**2 + 1)",
+   "why": "affine combination of known quantities (expected revenue, Bidder Surplus Reserve Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(-2*r**3/3 + r**2*v + 2/3)/(2*r**3/3 + r**2*v + r**2 + 2/3)",
+   "why": "affine combination of known quantities (expected revenue, Welfare Reserve Elasticity Ratio with Seller Value [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(2*r**3/3 + r**2*v - r**2 + 1/3)/(2*r**3/3 - r**2*v - r**2 + 4/3)",
+   "why": "affine combination of known quantities (expected revenue, Bidder Surplus Reserve Elasticity with Seller Value [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "two-body decay",
+   "expr": "sqrt((1 - (a - b)**2)*(1 - (a + b)**2))/sqrt((-a**2 + b**2 + 1)**2 + (a**2 - b**2 + 1)**2)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "collision",
+   "expr": "e*(m + 1)/(m**2 + 1) + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, Coefficient of Restitution Adjusted by Mass Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "e**2*m**2/(m**2 + 1) + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, Kinetic Energy Ratio of Target to Projectile [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "m/(sqrt(e) + 1) + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, Mass Ratio Adjusted by Square Root of Coefficient of Restitution [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "(-e**2*m**2/(m + 1)**2 - e**2*m/(m + 1) - (1 - e**2)/(m + 1) + 2)/(-e**2*m**2/(m + 1)**2 - (1 - e**2",
+   "why": "a power or product of known quantities"
   }
  ],
  "tried": [
@@ -140258,7 +140323,31 @@
   "insurance and risk|Insurance Risk Exposure Index [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
   "insurance and risk|Risk Adjustment Ratio [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
   "insurance and risk|Expected Utility Adjustment Factor [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
-  "insurance and risk|Insurance Risk Sensitivity Index [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]"
+  "insurance and risk|Insurance Risk Sensitivity Index [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Relative Risk Sensitivity Index [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Exposure Ratio [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Risk Sensitivity Ratio [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Relative Risk Adjustment Index [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Coverage Ratio Adjusted [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Coverage Ratio Adjusted Squared [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Sensitivity Ratio Adjusted [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Exposure Ratio Adjusted [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Relative Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Coverage Sensitivity [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Relative Risk Adjustment Index Adjusted [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Relative Risk Aversion Ratio [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Risk Sensitivity Index [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Risk Adjustment Ratio Adjusted [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Coverage Sensitivity Adjusted [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Relative Risk Aversion Index [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Relative Risk Aversion Index Adjusted [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Relative Risk Aversion Index Squared [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Exposure Index Squared [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Risk Adjustment Index [model-proposed; physical meaning unverified]|expected wealth",
+  "insurance and risk|Risk Adjustment Index [model-proposed; physical meaning unverified]|expected utility",
+  "insurance and risk|Risk Adjustment Index [model-proposed; physical meaning unverified]|certainty equivalent"
  ],
  "edges": [
   {
@@ -159676,9 +159765,33 @@
    "f": "Insurance Risk Adjustment Ratio [model-proposed; physical meaning unverified]",
    "g": "Risk Adjustment Index [model-proposed; physical meaning unverified]",
    "k": "1/2"
+  },
+  {
+   "family": "insurance and risk",
+   "f": "Relative Risk Adjustment Index [model-proposed; physical meaning unverified]",
+   "g": "Risk Adjustment Index [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "insurance and risk",
+   "f": "Risk Adjustment Index [model-proposed; physical meaning unverified]",
+   "g": "expected wealth",
+   "k": "1/2"
+  },
+  {
+   "family": "insurance and risk",
+   "f": "Risk Adjustment Index [model-proposed; physical meaning unverified]",
+   "g": "expected utility",
+   "k": "1/2"
+  },
+  {
+   "family": "insurance and risk",
+   "f": "Risk Adjustment Index [model-proposed; physical meaning unverified]",
+   "g": "certainty equivalent",
+   "k": "1/2"
   }
  ],
- "rounds": 9078,
+ "rounds": 9082,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",

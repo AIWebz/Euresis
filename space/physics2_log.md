@@ -10011,3 +10011,7 @@
 - 2026-11-29 19:37 round 9077: Compton scattering
 - 2026-11-29 19:39 round 9078: Cournot duopoly
 - 2026-11-29 19:40 round 9079: insurance and risk
+- 2026-11-29 19:43 round 9080: auction with a reserve price
+- 2026-11-29 19:45 round 9081: two-body decay
+- 2026-11-29 19:47 round 9082: collision
+- 2026-11-29 19:50 segment end: 9082 rounds, 5 discoveries, 2 known laws rediscovered
