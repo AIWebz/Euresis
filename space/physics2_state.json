@@ -181,7 +181,8 @@
    "Scattered photon wavelength shift factor [model-proposed; physical meaning unverified]": "c/(x + 1) + c/(x + 1)**2",
    "Recoil electron momentum to initial photon momentum ratio [model-proposed; physical meaning unverified]": "c**2*x**2/(c*x + 1)**2 + c*x**2/(c*x + 1) + sqrt(c**2*x**2/(c*x + 1)**2 + c*x**2/(c*x + 1))",
    "Scattered photon wavelength shift factor (alternative) [model-proposed; physical meaning unverified]": "c/(x + 1) + 1/(x + 1)",
-   "Electron kinetic energy to scattered photon energy ratio (alternative) [model-proposed; physical meaning unverified]": "c*x**2/(c*x + 1)**2 + c*x/(c*x + 1)**2"
+   "Electron kinetic energy to scattered photon energy ratio (alternative) [model-proposed; physical meaning unverified]": "c*x**2/(c*x + 1)**2 + c*x/(c*x + 1)**2",
+   "Compton scattering factor squared [model-proposed; physical meaning unverified]": "(-c/(c*x + 1) + 1)**2"
   },
   "Cournot duopoly": {
    "output of firm 1": "(1 - 2*c1 + c2)/3",
@@ -128266,6 +128267,146 @@
    "family": "insurance and risk",
    "expr": "sqrt(-L*p + 1)/sqrt(1 - L) - 1",
    "why": "affine combination of known quantities (expected wealth, Insurance Risk Exposure Index [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(2*r**3/3 + r**2*v - r**2 + 1/3)/(2*r**3/3 + r**2*v - 2*r**2 + 4/3)",
+   "why": "affine combination of known quantities (expected revenue, Bidder Surplus Reserve Ratio with Seller Value [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(-2*r**3/3 + r**2*v + 2/3)/(4*r**3/3 + r**2*v - r**2 + 1/3)",
+   "why": "affine combination of known quantities (expected revenue, Welfare Reserve Efficiency with Seller Value [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(2*r**3/3 + r**2*v - r**2 + 1/3)/(4*r**3/3 + r**2*v - 2*r**2 + 4/3)",
+   "why": "affine combination of known quantities (expected revenue, Bidder Surplus Reserve Efficiency with Seller Value [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(-2*r**3/3 + r**2*v + 2/3)/(4*r**3/3 + r**2*v - r**2 + 1/3)",
+   "why": "affine combination of known quantities (expected revenue, Welfare Reserve Efficiency with Seller Value [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "two-body decay",
+   "expr": "sqrt((1 - (a - b)**2)*(1 - (a + b)**2))/sqrt((-a**2 + b**2 + 1)**2 + (a**2 - b**2 + 1)**2)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "collision",
+   "expr": "e**2*m**2/(m**2 + 1) + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, Kinetic Energy Ratio of Target to Projectile [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "e**2*m**2/(e**2*m**2/(m + 1)**2 + m**2 + 1)",
+   "why": "affine combination of known quantities (target speed / initial speed, Normalized Kinetic Energy Transfer Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt((1 - r**2)**2 + (2*z*r)**2)/sqrt(4*z**2 + 1)",
+   "why": "affine combination of known quantities (amplitude / static deflection, Mechanical Impedance Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt((1 - r**2)**2 + (2*z*r)**2)/sqrt(4*z**2 + 1)",
+   "why": "affine combination of known quantities (amplitude / static deflection, Mechanical Impedance Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt((1 + (2*z*r)**2)/((1 - r**2)**2 + (2*z*r)**2))",
+   "why": "affine combination of known quantities (amplitude / static deflection, transmissibility)"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt((1 - r**2)**2 + (2*z*r)**2)/sqrt(4*z**2 + 1)",
+   "why": "affine combination of known quantities (amplitude / static deflection, Mechanical Impedance Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 + u)/(1 - u)) * sqrt((1 + v)/(1 - v)) / sqrt((1 + (u + v)/(1 + u*v)) / (1 - (u + v)/(1 + u*v",
+   "why": "affine combination of known quantities (composed speed / c)"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "(1 + u*v)/(sqrt(1 - u**2)*sqrt(1 - v**2))",
+   "why": "affine combination of known quantities (composed speed / c, Lorentz factor of the composed motion)"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "u/sqrt(1 - u**2) + v/sqrt(1 - v**2) - (u + v)/(sqrt(1 - u**2)*sqrt(1 - v**2))",
+   "why": "not positive on the physical domain"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt(1 - u**2)*sqrt(1 - v**2) + (u + v)*sqrt(1 - ((u + v)/(1 + u*v))**2)/(u*v + 1)",
+   "why": "affine combination of known quantities (composed speed / c, Relativistic Energy-Momentum Invariant [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "1/(x**2*c) - 1/(x**2*c + 1)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "sqrt(c**2*x**2/(c*x + 1)**2 + c*x**2/(c*x + 1))/(c*x + 1)",
+   "why": "affine combination of known quantities (scattered photon energy / initial energy, Electron momentum fraction [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "(c/(x + 1) + 1/(x + 1))**2",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "abs((1 - 2*c1 + c2)/3 - (1 - 2*c2 + c1)/3)/((1 - 2*c1 + c2)/3 + (1 - 2*c2 + c1)/3)",
+   "why": "only + \u2212 \u00d7 \u00f7, integer powers and square roots (so the prover can decide it)"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "abs((1 - 2*c1 + c2)**2/9 - (1 - 2*c2 + c1)**2/9)/((1 - 2*c1 + c2)**2/9 + (1 - 2*c2 + c1)**2/9)",
+   "why": "only + \u2212 \u00d7 \u00f7, integer powers and square roots (so the prover can decide it)"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "abs((1 + c1 + c2)/3 - (1 - c1)**2/4)/((1 + c1 + c2)/3 + (1 - c1)**2/4)",
+   "why": "only + \u2212 \u00d7 \u00f7, integer powers and square roots (so the prover can decide it)"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "((2 - c1 - c2)**2/18)/((1 - c1)**2/4 + (1 - c2)**2/4 - (2 - c1 - c2)**2/18)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/(-p*sqrt(1 - L) + p + 1)",
+   "why": "affine combination of known quantities (expected wealth, Risk Adjustment Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/(-p*sqrt(1 - L) + 1)",
+   "why": "affine combination of known quantities (expected wealth, Relative Risk Adjustment Index [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "-1 + sqrt(-L*p + 1)/sqrt(1 - L)",
+   "why": "affine combination of known quantities (expected wealth, Insurance Risk Exposure Index [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/(-p*sqrt(1 - L) + sqrt(1 - L) + 1)",
+   "why": "affine combination of known quantities (expected wealth, Insurance Risk Exposure Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(-2*r**3/3 + r**2*v + 2/3)/(4*r**3/3 + r**2*v - r**2 + 1/3)",
+   "why": "affine combination of known quantities (expected revenue, Welfare Reserve Efficiency with Seller Value [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "two-body decay",
+   "expr": "((-b**2 + (1 - a)**2)/2)/(-a**2 - b**2 + (1 - a)**2 + 1)",
+   "why": "affine combination of known quantities (momentum of each product / (Mc), Ratio of kinetic energy of product 1 to total kinetic energy [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -140594,7 +140735,47 @@
   "insurance and risk|Risk Adjustment Index [model-proposed; physical meaning unverified]|Relative Risk Aversion Index [model-proposed; physical meaning unverified]",
   "insurance and risk|Risk Adjustment Index [model-proposed; physical meaning unverified]|Relative Risk Aversion Index Adjusted [model-proposed; physical meaning unverified]",
   "insurance and risk|Risk Adjustment Index [model-proposed; physical meaning unverified]|Relative Risk Aversion Index Squared [model-proposed; physical meaning unverified]",
-  "insurance and risk|Risk Adjustment Index [model-proposed; physical meaning unverified]|Insurance Risk Exposure Index Squared [model-proposed; physical meaning unverified]"
+  "insurance and risk|Risk Adjustment Index [model-proposed; physical meaning unverified]|Insurance Risk Exposure Index Squared [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Velocity Addition [model-proposed; physical meaning unverified]|Doppler factor of the composed motion",
+  "velocity addition|Relativistic Velocity Addition [model-proposed; physical meaning unverified]|kinetic energy of the composed motion / mc\u00b2",
+  "velocity addition|Relativistic Velocity Addition [model-proposed; physical meaning unverified]|sum of the two kinetic energies / mc\u00b2",
+  "velocity addition|Relativistic Velocity Addition [model-proposed; physical meaning unverified]|Relativistic momentum ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Velocity Addition [model-proposed; physical meaning unverified]|Lorentz gamma of the composed motion [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Velocity Addition [model-proposed; physical meaning unverified]|Relative velocity in terms of rapidities [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Velocity Addition [model-proposed; physical meaning unverified]|Relativistic velocity parameter [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Velocity Addition [model-proposed; physical meaning unverified]|Energy-momentum invariant [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Velocity Addition [model-proposed; physical meaning unverified]|Energy-momentum ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Velocity Addition [model-proposed; physical meaning unverified]|Total relativistic energy / mc\u00b2 [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Velocity Addition [model-proposed; physical meaning unverified]|Relativistic momentum magnitude ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Velocity Addition [model-proposed; physical meaning unverified]|Relativistic Energy-Momentum Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Velocity Addition [model-proposed; physical meaning unverified]|Relativistic Energy-Momentum Invariant [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Velocity Addition [model-proposed; physical meaning unverified]|Relativistic Beta Addition [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Velocity Addition [model-proposed; physical meaning unverified]|Total Relativistic Energy Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Velocity Addition [model-proposed; physical meaning unverified]|Relativistic Momentum Ratio [model-proposed; physical meaning unverified]",
+  "Compton scattering|scattered photon energy / initial energy|Compton scattering factor squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|electron kinetic energy / photon energy|Compton scattering factor squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|scattered photon energy / (m_e c\u00b2)|Compton scattering factor squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|electron kinetic energy / (m_e c\u00b2)|Compton scattering factor squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|wavelength shift / Compton wavelength|Compton scattering factor squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|photon energy / (m_e c\u00b2)|Compton scattering factor squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Recoil electron momentum / (m_e c) [model-proposed; physical meaning unverified]|Compton scattering factor squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron recoil angle (cosine) [model-proposed; physical meaning unverified]|Compton scattering factor squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton wavelength shift / (initial photon wavelength) [model-proposed; physical meaning unverified]|Compton scattering factor squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering formula (recoil angle cosine) [model-proposed; physical meaning unverified]|Compton scattering factor squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Scattered photon wavelength / initial photon wavelength [model-proposed; physical meaning unverified]|Compton scattering factor squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Scattered photon momentum / initial photon momentum [model-proposed; physical meaning unverified]|Compton scattering factor squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Scattered photon wavelength / Compton wavelength [model-proposed; physical meaning unverified]|Compton scattering factor squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron recoil angle (sine squared) [model-proposed; physical meaning unverified]|Compton scattering factor squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron momentum fraction [model-proposed; physical meaning unverified]|Compton scattering factor squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy fraction [model-proposed; physical meaning unverified]|Compton scattering factor squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy / initial photon energy [model-proposed; physical meaning unverified]|Compton scattering factor squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering factor [model-proposed; physical meaning unverified]|Compton scattering factor squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering cross-section factor [model-proposed; physical meaning unverified]|Compton scattering factor squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy to scattered photon energy ratio [model-proposed; physical meaning unverified]|Compton scattering factor squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Scattered photon wavelength shift factor [model-proposed; physical meaning unverified]|Compton scattering factor squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Recoil electron momentum to initial photon momentum ratio [model-proposed; physical meaning unverified]|Compton scattering factor squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Scattered photon wavelength shift factor (alternative) [model-proposed; physical meaning unverified]|Compton scattering factor squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy to scattered photon energy ratio (alternative) [model-proposed; physical meaning unverified]|Compton scattering factor squared [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -160126,9 +160307,51 @@
    "f": "Risk Adjustment Index [model-proposed; physical meaning unverified]",
    "g": "Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]",
    "k": "1"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "scattered photon energy / initial energy",
+   "g": "Compton scattering factor squared [model-proposed; physical meaning unverified]",
+   "k": "5/9"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Scattered photon wavelength / initial photon wavelength [model-proposed; physical meaning unverified]",
+   "g": "Compton scattering factor squared [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Scattered photon momentum / initial photon momentum [model-proposed; physical meaning unverified]",
+   "g": "Compton scattering factor squared [model-proposed; physical meaning unverified]",
+   "k": "1/2"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Scattered photon wavelength / Compton wavelength [model-proposed; physical meaning unverified]",
+   "g": "Compton scattering factor squared [model-proposed; physical meaning unverified]",
+   "k": "1/2"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Electron momentum fraction [model-proposed; physical meaning unverified]",
+   "g": "Compton scattering factor squared [model-proposed; physical meaning unverified]",
+   "k": "2"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Compton scattering cross-section factor [model-proposed; physical meaning unverified]",
+   "g": "Compton scattering factor squared [model-proposed; physical meaning unverified]",
+   "k": "2/3"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Scattered photon wavelength shift factor (alternative) [model-proposed; physical meaning unverified]",
+   "g": "Compton scattering factor squared [model-proposed; physical meaning unverified]",
+   "k": "1/3"
   }
  ],
- "rounds": 9095,
+ "rounds": 9105,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
