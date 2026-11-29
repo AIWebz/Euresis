@@ -6845,3 +6845,4 @@
 - 2026-11-29 07:27 data feeds: online
 - 2026-11-29 07:28 FINDING (confirmed on held-out rows): In 'No evidence for the consistent effect of supplementary feeding on home range size in terre' (Zenodo, doi 10.5061/dryad.qjq2bvqp5): 'HR_Control' follows a power law in 'HR_Feeding' (R² = 0.946 on the discovery half); held-out R² = 0.939 [emp-5105d02a4cfa]
 - 2026-11-29 07:28 data feeds: 40669 datasets analysed so far, 5952 confirmed findings
+- 2026-11-29 09:39 data feeds: online
