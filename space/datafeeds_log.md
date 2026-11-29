@@ -6935,3 +6935,4 @@
 - 2026-11-29 14:46 FINDING (confirmed on held-out rows): In 'CocciEnv qPCR data and accompanying metadata from soil and settled dust in the San Joaquin' (Zenodo, doi 10.5061/dryad.p8cz8w9vx): 'tmin' is linear in 'tmax' (R² = 0.946 on the discovery half); held-out R² = 0.946 [emp-c34f5e163bc3]
 - 2026-11-29 14:46 FINDING (confirmed on held-out rows): In 'CocciEnv qPCR data and accompanying metadata from soil and settled dust in the San Joaquin' (Zenodo, doi 10.5061/dryad.p8cz8w9vx): 'evi' is linear in 'ndvi' (R² = 0.959 on the discovery half); held-out R² = 0.950 [emp-f5b1f2751933]
 - 2026-11-29 14:46 data feeds: 40864 datasets analysed so far, 6030 confirmed findings
+- 2026-11-29 15:25 data feeds: online
