@@ -9926,3 +9926,4 @@
 - 2026-11-29 15:32 round 9000: auction with a reserve price
 - 2026-11-29 15:34 round 9001: two-body decay
 - 2026-11-29 15:36 round 9002: collision
+- 2026-11-29 15:39 round 9003: driven oscillator
