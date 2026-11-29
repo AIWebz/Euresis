@@ -6967,3 +6967,4 @@
 - 2026-11-29 16:35 FINDING (confirmed on held-out rows): In 'Is Home Advantage in Football Real? 96 Clubs, 5 Seasons (Data Settles It, Episode 14)' (Zenodo, doi 10.5281/zenodo.24588453): 'home_ppg' follows a power law in 'home_pts' (R² = 0.978 on the discovery half); held-out R² = 0.980 [emp-4f62789625f2]
 - 2026-11-29 16:35 FINDING (confirmed on held-out rows): In 'Is Home Advantage in Football Real? 96 Clubs, 5 Seasons (Data Settles It, Episode 14)' (Zenodo, doi 10.5281/zenodo.24588453): 'away_ppg' follows a power law in 'away_pts' (R² = 0.983 on the discovery half); held-out R² = 0.986 [emp-e0e5cdc3a4d9]
 - 2026-11-29 16:35 data feeds: 40919 datasets analysed so far, 6058 confirmed findings
+- 2026-11-29 17:20 data feeds: online
