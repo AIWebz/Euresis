@@ -267,7 +267,8 @@
    "Relative Risk Aversion Index [model-proposed; physical meaning unverified]": "-1/(sqrt(-L*p + 1) - 1 + 1/(p*sqrt(1 - L) - p + 1)) + 1/sqrt(1 - L)",
    "Relative Risk Aversion Index Adjusted [model-proposed; physical meaning unverified]": "sqrt(1 - L)/sqrt(-L*p + 1/(p*sqrt(1 - L) - p + 1))",
    "Relative Risk Aversion Index Squared [model-proposed; physical meaning unverified]": "1/(1 - L) + (1 - L)**(-2) - 2/sqrt(1 - L)",
-   "Insurance Risk Exposure Index Squared [model-proposed; physical meaning unverified]": "(-L*p + 1)**2/(-p*sqrt(1 - L) + sqrt(1 - L) - 1)**2"
+   "Insurance Risk Exposure Index Squared [model-proposed; physical meaning unverified]": "(-L*p + 1)**2/(-p*sqrt(1 - L) + sqrt(1 - L) - 1)**2",
+   "Risk Adjustment Index [model-proposed; physical meaning unverified]": "sqrt(-L*p + 1)/(-p*sqrt(1 - L) - p + 2)"
   },
   "auction with a reserve price": {
    "expected revenue": "1/3 + r**2 - 4*r**3/3",
@@ -127844,6 +127845,181 @@
    "family": "collision",
    "expr": "e**2*m**2/((1 - e**2)*(m + 1)**2 + 1) + 1",
    "why": "affine combination of known quantities (target speed / initial speed, Normalized Kinetic Energy Ratio of Target to System [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt((1 - r**2)**2 + (2*z*r)**2)/sqrt(4*z**2 + 1)",
+   "why": "affine combination of known quantities (amplitude / static deflection, Mechanical Impedance Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt((1 - r**2)**2 + (2*z*r)**2)/sqrt(4*z**2 + 1)",
+   "why": "affine combination of known quantities (amplitude / static deflection, Mechanical Impedance Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt(1 + (2*z*r)**2)/sqrt((1 - r**2)**2 + (2*z*r)**2)",
+   "why": "affine combination of known quantities (amplitude / static deflection, transmissibility)"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 + u)/(1 - u)) * sqrt((1 + v)/(1 - v)) / sqrt((1 + (u + v)/(1 + u*v)) / (1 - (u + v)/(1 + u*v",
+   "why": "affine combination of known quantities (composed speed / c)"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2) / (sqrt(1 - u**2)*sqrt(1 - v**2))",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt(1 - u**2) + sqrt(1 - v**2) / sqrt(-(u + v)**2/(u*v + 1)**2 + 1)",
+   "why": "affine combination of known quantities (composed speed / c, Relativistic Energy-Momentum Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "1 / (sqrt(1 - u**2)*sqrt(1 - v**2))",
+   "why": "affine combination of known quantities (composed speed / c, product of the two Lorentz factors)"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "1 - c/(c*x + 1) - 1/(c*x + 1) + 1/(c*x + 1)**2",
+   "why": "not positive on the physical domain"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "sqrt(c**2*x**2/(c*x + 1)**2 + c*x**2/(c*x + 1))/(c*x + 1) + 1/(c*x + 1) + 1",
+   "why": "affine combination of known quantities (scattered photon energy / initial energy, Electron momentum fraction [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "c*x**2/(x + 1) + c*x",
+   "why": "affine combination of known quantities (scattered photon energy / initial energy, Electron kinetic energy / initial photon energy [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "(-2*c1 + c2 + 1)/(c1 - 2*c2 + 1)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "abs((1 - 2*c1 + c2) - (1 - 2*c2 + c1)) / ((1 - 2*c1 + c2) + (1 - 2*c2 + c1))",
+   "why": "only + \u2212 \u00d7 \u00f7, integer powers and square roots (so the prover can decide it)"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "abs((1 - 2*c1 + c2)**2 - (1 - 2*c2 + c1)**2) / ((1 - 2*c1 + c2)**2 + (1 - 2*c2 + c1)**2)",
+   "why": "only + \u2212 \u00d7 \u00f7, integer powers and square roots (so the prover can decide it)"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "(-c1 - c2 + 2)**2 / (18*((-2*c1 + c2 + 1)**2/9 + (-c1 - c2 + 2)**2/18 + (c1 - 2*c2 + 1)**2/9))",
+   "why": "affine combination of known quantities (output of firm 1, Consumer Surplus to Total Welfare Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/(-p*sqrt(1 - L) + sqrt(1 - L) - 1 + 1)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "L*p/(-2*sqrt(1 - L) + sqrt(-L*p + 1) + 1)",
+   "why": "affine combination of known quantities (expected wealth, Relative Risk Sensitivity Index [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "1 - (p*sqrt(1 - L) - p + 1)**2/(-L*p + 1)",
+   "why": "affine combination of known quantities (expected wealth, Insurance Coverage Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "two-body decay",
+   "expr": "sqrt((1 - (a - b)**2)*(1 - (a + b)**2))/sqrt((-a**2 + b**2 + 1)**2 + (a**2 - b**2 + 1)**2)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "collision",
+   "expr": "e**2*m**2/((m + 1)**2*(-e**2*m**2/(m + 1)**2 - e**2*m/(m + 1) - (1 - e**2)/(m + 1) + 1))",
+   "why": "affine combination of known quantities (target speed / initial speed, Fraction of Kinetic Energy Retained by the Target Relative to the System [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "e**2*m**2/(m**2 + 1) + e**2*m/(m + 1) - m*(1 - e**2)/(m + 1) - (1 - e**2)/(m + 1) + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, Relative Kinetic Energy Ratio of Target to Projectile [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "e**2*m**2/(e**2*m**2 + (1 - e**2)*(m + 1)**2) + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, Normalized Kinetic Energy Retention Ratio of Target [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "e**2*m**2/(e**2*m**2/(m + 1)**2 + m**2 + 1)",
+   "why": "affine combination of known quantities (target speed / initial speed, Normalized Kinetic Energy Transfer Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt((1 - r**2)**2 + (2*z*r)**2)/sqrt(4*z**2 + 1)",
+   "why": "affine combination of known quantities (amplitude / static deflection, Mechanical Impedance Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt((1 - r**2)**2 + (2*z*r)**2)/sqrt(4*z**2 + 1)",
+   "why": "affine combination of known quantities (amplitude / static deflection, Mechanical Impedance Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt(4*r**2*z**2 + 1)/sqrt(4*z**2 + 1)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "2*z*r**2/((1 - r**2)**2 + (2*z*r)**2)",
+   "why": "affine combination of known quantities (amplitude / static deflection, mean absorbed power (normalised))"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 + u)/(1 - u)) * sqrt((1 + v)/(1 - v)) / sqrt((1 + (u + v)/(1 + u*v)) / (1 - (u + v)/(1 + u*v",
+   "why": "affine combination of known quantities (composed speed / c)"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2) / (sqrt(1 - u**2)*sqrt(1 - v**2))",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "1 / (sqrt(1 - u**2)*sqrt(1 - v**2))",
+   "why": "affine combination of known quantities (composed speed / c, product of the two Lorentz factors)"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt(1 - u**2)*sqrt(1 - v**2) + (u + v)*sqrt(1 - ((u + v)/(1 + u*v))**2) / (u*v + 1)",
+   "why": "affine combination of known quantities (composed speed / c, Relativistic Energy-Momentum Invariant [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "1 - c/(c*x + 1)",
+   "why": "not positive on the physical domain"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "1/(1 + x*c) / (x**2*c/(1 + x*c))",
+   "why": "affine combination of known quantities (wavelength shift / Compton wavelength, 1/(Electron kinetic energy fraction [model-proposed; physical meaning unverified]))"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "c*x**2/(c*x + 1)**2 + c*x/(c*x + 1)**2",
+   "why": "affine combination of known quantities (scattered photon energy / initial energy, Electron kinetic energy to scattered photon energy ratio (alternative) [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "c/(x + 1) + 1/(x + 1)",
+   "why": "affine combination of known quantities (scattered photon energy / initial energy, Scattered photon wavelength shift factor (alternative) [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "((1 - 2*c1 + c2)/3)/((1 - 2*c2 + c1)/3)",
+   "why": "a power or product of known quantities"
   }
  ],
  "tried": [
@@ -140058,7 +140234,31 @@
   "Cournot duopoly|Consumer Surplus Efficiency Index [model-proposed; physical meaning unverified]|Welfare Deviation Index [model-proposed; physical meaning unverified]",
   "Cournot duopoly|Consumer Surplus Efficiency Index [model-proposed; physical meaning unverified]|Market Price Deviation from Monopoly [model-proposed; physical meaning unverified]",
   "Cournot duopoly|Consumer Surplus Efficiency Index [model-proposed; physical meaning unverified]|Lerner Index for Firm 1 (Standard) [model-proposed; physical meaning unverified]",
-  "Cournot duopoly|Consumer Surplus Efficiency Index [model-proposed; physical meaning unverified]|Price Markup Ratio for Firm 2 [model-proposed; physical meaning unverified]"
+  "Cournot duopoly|Consumer Surplus Efficiency Index [model-proposed; physical meaning unverified]|Price Markup Ratio for Firm 2 [model-proposed; physical meaning unverified]",
+  "insurance and risk|expected wealth|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|expected utility|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|certainty equivalent|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|risk premium|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|actuarially fair insurance premium|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|maximum premium the person would pay for full insurance|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|variance of wealth|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Risk-adjusted expected utility [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance risk sensitivity [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Coefficient of Risk Aversion [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Relative Risk Aversion [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Expected Utility Deviation [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Coverage Ratio [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Factor [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Index [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Sensitivity Ratio [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Relative Risk Sensitivity [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Factor Squared [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Relative Risk Aversion Squared [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Exposure Index [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Risk Adjustment Ratio [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Expected Utility Adjustment Factor [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Sensitivity Index [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -159464,9 +159664,21 @@
    "f": "Consumer Surplus Efficiency Index [model-proposed; physical meaning unverified]",
    "g": "Consumer Surplus Efficiency Ratio [model-proposed; physical meaning unverified]",
    "k": "9/2"
+  },
+  {
+   "family": "insurance and risk",
+   "f": "Coefficient of Risk Aversion [model-proposed; physical meaning unverified]",
+   "g": "Risk Adjustment Index [model-proposed; physical meaning unverified]",
+   "k": "1/2"
+  },
+  {
+   "family": "insurance and risk",
+   "f": "Insurance Risk Adjustment Ratio [model-proposed; physical meaning unverified]",
+   "g": "Risk Adjustment Index [model-proposed; physical meaning unverified]",
+   "k": "1/2"
   }
  ],
- "rounds": 9066,
+ "rounds": 9078,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
