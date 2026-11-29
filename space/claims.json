@@ -4619945,5 +4619945,32 @@
   "statement": "Octal game 0.1143205 is completely solved: its Grundy values are periodic with pre-period 1253 and period 68 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.3389/fspas.2023.1232151.s001",
+   "held_out_r2": 0.9652,
+   "held_out_rows": 172,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-82766e311045",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "4d576f4e88dff94e.csv",
+   "doi": "10.3389/fspas.2023.1232151.s001",
+   "form": "linear",
+   "params": [
+    -1.7230079905869866,
+    1.015569503479657
+   ],
+   "seed": 508517562,
+   "x": "Gmag",
+   "y": "Rpmag"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'DataSheet10_Miras as a distance indicator in the CSST, JWST, and Gaia era.CSV' (Figshare, doi 10.3389/fspas.2023.1232151.s001): 'Rpmag' is linear in 'Gmag' (R\u00b2 = 0.962 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]

@@ -6996,3 +6996,5 @@
 - 2026-11-29 19:17 FINDING (confirmed on held-out rows): In 'Data from: Re-growing a tropical dry forest: functional plant trait composition and commun' (Zenodo, doi 10.5061/dryad.s8f38): 'total plot basal area' follows a power law in 'total plot biomass' (R² = 0.982 on the discovery half); held-out R² = 0.983 [emp-3a5feacf6e3f]
 - 2026-11-29 19:17 data feeds: 41209 datasets analysed so far, 6080 confirmed findings
 - 2026-11-29 20:21 data feeds: online
+- 2026-11-29 20:21 FINDING (confirmed on held-out rows): In 'DataSheet10_Miras as a distance indicator in the CSST, JWST, and Gaia era.CSV' (Figshare, doi 10.3389/fspas.2023.1232151.s001): 'Rpmag' is linear in 'Gmag' (R² = 0.962 on the discovery half); held-out R² = 0.965 [emp-82766e311045]
+- 2026-11-29 20:21 data feeds: 41213 datasets analysed so far, 6081 confirmed findings
