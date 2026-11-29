@@ -6789,3 +6789,4 @@
 - 2026-11-29 03:39 FINDING (confirmed on held-out rows): In 'Data from: Strong positive effects of termites on savanna bird abundance and diversity are' (Zenodo, doi 10.5061/dryad.3f158): 'N4_Simpson' is linear in 'N3' (R² = 0.980 on the discovery half); held-out R² = 0.977 [emp-9851223ffe64]
 - 2026-11-29 03:39 FINDING (confirmed on held-out rows): In 'Data and Code for Documented Polychaete Diversity Across U.S. Coastlines' (Zenodo, doi 10.5281/zenodo.22821099): 'total_observations' is linear in 'West' (R² = 0.990 on the discovery half); held-out R² = 0.981 [emp-66a9e643b28a]
 - 2026-11-29 03:40 data feeds: 40486 datasets analysed so far, 5904 confirmed findings
+- 2026-11-29 04:42 data feeds: online
