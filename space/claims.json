@@ -4538882,7 +4538882,7 @@
   },
   "id": "emp-4a4f2edf0b9e",
   "kind": "empirical",
-  "novelty": "not checked",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
   "payload": {
    "dataset": "7676475f024f3ba5.csv",
    "doi": "10.5281/zenodo.17608701",
@@ -4538897,6 +4538897,33 @@
   },
   "source": "datafeeds.py",
   "statement": "In 'Alps-wide high-resolution 3D modelling reconstruction of glacier geometry and climatic con' (Zenodo, doi 10.5281/zenodo.17608701): 'AABR_alps' is linear in 'AAR' (R\u00b2 = 0.982 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.17608701",
+   "held_out_r2": 0.988,
+   "held_out_rows": 2001,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-0096c1afca1d",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "7676475f024f3ba5.csv",
+   "doi": "10.5281/zenodo.17608701",
+   "form": "linear",
+   "params": [
+    102.83078057687894,
+    0.9744397533460023
+   ],
+   "seed": 2570483871,
+   "x": "AAR",
+   "y": "AABR_wrld"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Alps-wide high-resolution 3D modelling reconstruction of glacier geometry and climatic con' (Zenodo, doi 10.5281/zenodo.17608701): 'AABR_wrld' is linear in 'AAR' (R\u00b2 = 0.987 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
  }
