@@ -9984,3 +9984,4 @@
 - 2026-11-29 18:34 round 9052: velocity addition
 - 2026-11-29 18:36 round 9053: Compton scattering
 - 2026-11-29 18:37 round 9054: Cournot duopoly
+- 2026-11-29 18:39 round 9055: insurance and risk
