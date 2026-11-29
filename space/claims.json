@@ -4599265,5 +4599265,32 @@
   "statement": "In 'Data-set for optical fiber Bragg gratings for in-situ cure-induced strain measurements' (Zenodo, doi 10.5281/zenodo.7868314): 'Lambda0_CH2' grows logarithmically in 'ConstraintLambda' (R\u00b2 = 0.965 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-031e50cc94d1",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "claim": "(-c1 - c2 + 1)**2/((1 - c1)**2 + (1 - c2)**2 - (-c1 - c2 + 1)**2) >= 9/2*((-c1 - c2 + 1)**2/(9*(1 - c1)**2/2 + 9*(1 - c2)**2/2 - (-c1 - c2 + 1)**2))",
+   "symbols": [
+    "c1",
+    "c2"
+   ]
+  },
+  "source": "physics_discover2 round 9006",
+  "statement": "[economics: Cournot duopoly] Consumer Surplus Efficiency Index [model-proposed; physical meaning unverified] \u2265 9/2 \u00d7 Consumer Surplus Efficiency Ratio [model-proposed; physical meaning unverified]   on c1 < 1/2, c2 < 1/2 (tight only at the edge of the domain, near (0.5, 0.5))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]

@@ -9927,3 +9927,16 @@
 - 2026-11-29 15:34 round 9001: two-body decay
 - 2026-11-29 15:36 round 9002: collision
 - 2026-11-29 15:39 round 9003: driven oscillator
+- 2026-11-29 15:40 round 9004: velocity addition
+- 2026-11-29 15:42 round 9005: Compton scattering
+- 2026-11-29 15:43 round 9006: Cournot duopoly
+- 2026-11-29 15:45 round 9007: insurance and risk
+- 2026-11-29 15:48 round 9008: auction with a reserve price
+- 2026-11-29 15:50 round 9009: two-body decay
+- 2026-11-29 15:52 round 9010: collision
+- 2026-11-29 15:55 round 9011: driven oscillator
+- 2026-11-29 15:56 round 9012: velocity addition
+- 2026-11-29 15:58 round 9013: Compton scattering
+- 2026-11-29 15:59 round 9014: Cournot duopoly
+- 2026-11-29 16:01 round 9015: insurance and risk
+- 2026-11-29 16:03 segment end: 9015 rounds, 5 discoveries, 2 known laws rediscovered
