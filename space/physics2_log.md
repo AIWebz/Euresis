@@ -10098,3 +10098,6 @@
 - 2026-11-30 00:33 round 9154: collision
 - 2026-11-30 00:37 round 9155: driven oscillator
 - 2026-11-30 00:38 round 9156: velocity addition
+- 2026-11-30 00:40 round 9157: Compton scattering
+- 2026-11-30 00:40 round 9158: Cournot duopoly
+- 2026-11-30 00:42 round 9159: insurance and risk
