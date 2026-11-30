@@ -7058,3 +7058,4 @@
 - 2026-11-30 01:02 FINDING (confirmed on held-out rows): In 'Replication Data for: Low-Frequency Embeddedness, Not Transmission: How BRICS Agricultural' (Zenodo, doi 10.5281/zenodo.24300924): 'soybean_garch_cond_var_monthly_mean' follows a power law in 'soybean_garch_cond_vol_monthly_mean' (R² = 1.000 on the discovery half); held-out R² = 0.999 [emp-13c6b372c629]
 - 2026-11-30 01:02 FINDING (confirmed on held-out rows): In 'BSE — Multi-Scalar Forecasting Protocol (2024–2282)' (Zenodo, doi 10.5281/zenodo.19009763): 'Man Signal (Z)' is linear in 'GDP Efficiency' (R² = 0.990 on the discovery half); held-out R² = 0.989 [emp-21031778dbd0]
 - 2026-11-30 01:02 data feeds: 41726 datasets analysed so far, 6131 confirmed findings
+- 2026-11-30 02:05 data feeds: online
