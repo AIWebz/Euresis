@@ -10109,3 +10109,15 @@
 - 2026-11-30 01:10 round 9163: driven oscillator
 - 2026-11-30 01:12 round 9164: velocity addition
 - 2026-11-30 01:13 round 9165: Compton scattering
+- 2026-11-30 01:14 round 9166: Cournot duopoly
+- 2026-11-30 01:17 round 9167: insurance and risk
+- 2026-11-30 01:19 round 9168: auction with a reserve price
+- 2026-11-30 01:21 round 9169: two-body decay
+- 2026-11-30 01:22 round 9170: collision
+- 2026-11-30 01:25 round 9171: driven oscillator
+- 2026-11-30 01:26 round 9172: velocity addition
+- 2026-11-30 01:27 round 9173: Compton scattering
+- 2026-11-30 01:29 round 9174: Cournot duopoly
+- 2026-11-30 01:31 round 9175: insurance and risk
+- 2026-11-30 01:32 round 9176: auction with a reserve price
+- 2026-11-30 01:35 segment end: 9176 rounds, 5 discoveries, 2 known laws rediscovered
