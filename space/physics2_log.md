@@ -10154,3 +10154,10 @@
 - 2026-11-30 03:11 round 9204: velocity addition
 - 2026-11-30 03:12 round 9205: Compton scattering
 - 2026-11-30 03:13 round 9206: Cournot duopoly
+- 2026-11-30 03:14 round 9207: insurance and risk
+- 2026-11-30 03:16 round 9208: auction with a reserve price
+- 2026-11-30 03:18 round 9209: two-body decay
+- 2026-11-30 03:20 round 9210: collision
+- 2026-11-30 03:24 round 9211: driven oscillator
+- 2026-11-30 03:25 round 9212: velocity addition
+- 2026-11-30 03:27 segment end: 9212 rounds, 5 discoveries, 2 known laws rediscovered
