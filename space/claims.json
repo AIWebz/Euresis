@@ -4644141,5 +4644141,221 @@
   "statement": "Octal game 0.1144771 is completely solved: its Grundy values are periodic with pre-period 5 and period 15 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22674949",
+   "held_out_r2": 0.8405,
+   "held_out_rows": 2418,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-196ea68bd902",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "d12f2d6bc6da1152.csv",
+   "doi": "10.5281/zenodo.22674949",
+   "form": "linear",
+   "params": [
+    308288.84425326134,
+    22.154962528894668
+   ],
+   "seed": 3003351708,
+   "x": "cropland_area_m2",
+   "y": "potential_tax_amount_cny"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Potential Farmland Occupation Tax Amounts from PV-Related Cropland Conversion in Mainland ' (Zenodo, doi 10.5281/zenodo.22674949): 'potential_tax_amount_cny' is linear in 'cropland_area_m2' (R\u00b2 = 0.937 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23665677",
+   "held_out_r2": 0.977,
+   "held_out_rows": 180,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-eaf94e9006f4",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "26e0aa4ea6614d53.csv",
+   "doi": "10.5281/zenodo.23665677",
+   "form": "power law",
+   "params": [
+    -0.07080058475216147,
+    1.0167409951182345
+   ],
+   "seed": 2122590871,
+   "x": "n_points",
+   "y": "n_lrr"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Annual dry-season riverbank positions (2000\u20132024), erosion labels and a reviewed public er' (Zenodo, doi 10.5281/zenodo.23665677): 'n_lrr' follows a power law in 'n_points' (R\u00b2 = 0.965 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23665677",
+   "held_out_r2": 0.9219,
+   "held_out_rows": 180,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-00cbf7c2b70a",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "26e0aa4ea6614d53.csv",
+   "doi": "10.5281/zenodo.23665677",
+   "form": "linear",
+   "params": [
+    -0.1396772482437135,
+    0.9933047554564628
+   ],
+   "seed": 2122590871,
+   "x": "n_lrr",
+   "y": "n_win"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Annual dry-season riverbank positions (2000\u20132024), erosion labels and a reviewed public er' (Zenodo, doi 10.5281/zenodo.23665677): 'n_win' is linear in 'n_lrr' (R\u00b2 = 0.922 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24300924",
+   "held_out_r2": 0.9069,
+   "held_out_rows": 153,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-9f92982914c2",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "5faaa8285462abb1.csv",
+   "doi": "10.5281/zenodo.24300924",
+   "form": "power law",
+   "params": [
+    0.2288952757139671,
+    0.9750027962967074
+   ],
+   "seed": 122670039,
+   "x": "Wheat, US SRW",
+   "y": "Wheat, US HRW"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Replication Data for: Low-Frequency Embeddedness, Not Transmission: How BRICS Agricultural' (Zenodo, doi 10.5281/zenodo.24300924): 'Wheat, US HRW' follows a power law in 'Wheat, US SRW' (R\u00b2 = 0.918 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24300924",
+   "held_out_r2": 0.9999,
+   "held_out_rows": 152,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-6142080f77c1",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "de593f414ee3fcc3.csv",
+   "doi": "10.5281/zenodo.24300924",
+   "form": "power law",
+   "params": [
+    0.0010644654895865246,
+    2.0040148508080606
+   ],
+   "seed": 924938280,
+   "x": "wheat_garch_cond_vol_monthly_mean",
+   "y": "wheat_garch_cond_var_monthly_mean"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Replication Data for: Low-Frequency Embeddedness, Not Transmission: How BRICS Agricultural' (Zenodo, doi 10.5281/zenodo.24300924): 'wheat_garch_cond_var_monthly_mean' follows a power law in 'wheat_garch_cond_vol_monthly_mean' (R\u00b2 = 1.000 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24300924",
+   "held_out_r2": 0.9994,
+   "held_out_rows": 152,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-dd9e7a53bc81",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "de593f414ee3fcc3.csv",
+   "doi": "10.5281/zenodo.24300924",
+   "form": "power law",
+   "params": [
+    -0.00942322320662078,
+    2.0388560637025614
+   ],
+   "seed": 924938280,
+   "x": "corn_garch_cond_vol_monthly_mean",
+   "y": "corn_garch_cond_var_monthly_mean"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Replication Data for: Low-Frequency Embeddedness, Not Transmission: How BRICS Agricultural' (Zenodo, doi 10.5281/zenodo.24300924): 'corn_garch_cond_var_monthly_mean' follows a power law in 'corn_garch_cond_vol_monthly_mean' (R\u00b2 = 0.999 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24300924",
+   "held_out_r2": 0.9991,
+   "held_out_rows": 152,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-13c6b372c629",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "de593f414ee3fcc3.csv",
+   "doi": "10.5281/zenodo.24300924",
+   "form": "power law",
+   "params": [
+    0.0017393211263958344,
+    2.0156533040667695
+   ],
+   "seed": 924938280,
+   "x": "soybean_garch_cond_vol_monthly_mean",
+   "y": "soybean_garch_cond_var_monthly_mean"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Replication Data for: Low-Frequency Embeddedness, Not Transmission: How BRICS Agricultural' (Zenodo, doi 10.5281/zenodo.24300924): 'soybean_garch_cond_var_monthly_mean' follows a power law in 'soybean_garch_cond_vol_monthly_mean' (R\u00b2 = 1.000 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.19009763",
+   "held_out_r2": 0.9888,
+   "held_out_rows": 130,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-21031778dbd0",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "b08d46aa70b9f796.csv",
+   "doi": "10.5281/zenodo.19009763",
+   "form": "linear",
+   "params": [
+    -3.3441997377753223,
+    3.3443067095677184
+   ],
+   "seed": 1319689623,
+   "x": "GDP Efficiency",
+   "y": "Man Signal (Z)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'BSE \u2014 Multi-Scalar Forecasting Protocol (2024\u20132282)' (Zenodo, doi 10.5281/zenodo.19009763): 'Man Signal (Z)' is linear in 'GDP Efficiency' (R\u00b2 = 0.990 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
