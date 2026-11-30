@@ -7045,3 +7045,4 @@
 - 2026-11-29 23:08 FINDING (confirmed on held-out rows): In 'eWHT Data' (Figshare, doi 10.6084/m9.figshare.32869433.v4): 'fluB_repc' follows a power law in 'fluB_repa' (R² = 0.953 on the discovery half); held-out R² = 0.957 [emp-834ef52839b4]
 - 2026-11-29 23:08 FINDING (confirmed on held-out rows): In 'eWHT Data' (Figshare, doi 10.6084/m9.figshare.32869433.v4): 'fluB_repc' grows logarithmically in 'fluB_repb' (R² = 0.942 on the discovery half); held-out R² = 0.927 [emp-6b17d4487459]
 - 2026-11-29 23:09 data feeds: 41586 datasets analysed so far, 6122 confirmed findings
+- 2026-11-30 00:11 data feeds: online
