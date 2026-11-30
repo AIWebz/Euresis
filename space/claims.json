@@ -4651241,5 +4651241,113 @@
   "statement": "Octal game 0.1145405 is completely solved: its Grundy values are periodic with pre-period 4 and period 16 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.30047524.v1",
+   "held_out_r2": 0.9046,
+   "held_out_rows": 10000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-34fc0ad5cc37",
+  "kind": "empirical",
+  "novelty": "KNOWN: equation of state of a simulated fluid (pressure, density, temperature, chemical potential, kinetic energy) \u2014 not a discovery",
+  "payload": {
+   "dataset": "9b1ebc689a506fa2.csv",
+   "doi": "10.6084/m9.figshare.30047524.v1",
+   "form": "linear",
+   "params": [
+    1025.2605186222445,
+    0.007344328837168712
+   ],
+   "seed": 3374772879,
+   "x": "Pressure",
+   "y": "Density_1"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data files for \"Seasonal Enhancement of the Viral Shunt Catalyzes a Subsurface Oxygen Maxi' (Figshare, doi 10.6084/m9.figshare.30047524.v1): 'Density_1' is linear in 'Pressure' (R\u00b2 = 0.909 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.30047524.v1",
+   "held_out_r2": 0.9633,
+   "held_out_rows": 10000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-012b16f3a8db",
+  "kind": "empirical",
+  "novelty": "KNOWN: equation of state of a simulated fluid (pressure, density, temperature, chemical potential, kinetic energy) \u2014 not a discovery",
+  "payload": {
+   "dataset": "9b1ebc689a506fa2.csv",
+   "doi": "10.6084/m9.figshare.30047524.v1",
+   "form": "linear",
+   "params": [
+    1035.7291799887435,
+    -0.4370629674224312
+   ],
+   "seed": 3374772879,
+   "x": "Temperature_ITS_1",
+   "y": "Density_1"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data files for \"Seasonal Enhancement of the Viral Shunt Catalyzes a Subsurface Oxygen Maxi' (Figshare, doi 10.6084/m9.figshare.30047524.v1): 'Density_1' is linear in 'Temperature_ITS_1' (R\u00b2 = 0.963 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.30047524.v1",
+   "held_out_r2": 0.9643,
+   "held_out_rows": 10000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-80b597a08e3c",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "9b1ebc689a506fa2.csv",
+   "doi": "10.6084/m9.figshare.30047524.v1",
+   "form": "linear",
+   "params": [
+    1046.938315524435,
+    -3.990473615250332
+   ],
+   "seed": 3374772879,
+   "x": "Conductivity_0",
+   "y": "Density_1"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data files for \"Seasonal Enhancement of the Viral Shunt Catalyzes a Subsurface Oxygen Maxi' (Figshare, doi 10.6084/m9.figshare.30047524.v1): 'Density_1' is linear in 'Conductivity_0' (R\u00b2 = 0.964 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.30047524.v1",
+   "held_out_r2": 0.9647,
+   "held_out_rows": 10000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-f5259c625b09",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "9b1ebc689a506fa2.csv",
+   "doi": "10.6084/m9.figshare.30047524.v1",
+   "form": "linear",
+   "params": [
+    2295.0395757198094,
+    -2.2153792001748065
+   ],
+   "seed": 3374772879,
+   "x": "Density_1",
+   "y": "ct"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data files for \"Seasonal Enhancement of the Viral Shunt Catalyzes a Subsurface Oxygen Maxi' (Figshare, doi 10.6084/m9.figshare.30047524.v1): 'ct' is linear in 'Density_1' (R\u00b2 = 0.965 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]

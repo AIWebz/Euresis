@@ -7061,3 +7061,6 @@
 - 2026-11-30 02:05 data feeds: online
 - 2026-11-30 02:07 data feeds: 41726 datasets analysed so far, 6131 confirmed findings
 - 2026-11-30 02:54 data feeds: online
+- 2026-11-30 02:55 FINDING (confirmed on held-out rows): In 'Data files for "Seasonal Enhancement of the Viral Shunt Catalyzes a Subsurface Oxygen Maxi' (Figshare, doi 10.6084/m9.figshare.30047524.v1): 'Density_1' is linear in 'Conductivity_0' (R² = 0.964 on the discovery half); held-out R² = 0.964 [emp-80b597a08e3c]
+- 2026-11-30 02:55 FINDING (confirmed on held-out rows): In 'Data files for "Seasonal Enhancement of the Viral Shunt Catalyzes a Subsurface Oxygen Maxi' (Figshare, doi 10.6084/m9.figshare.30047524.v1): 'ct' is linear in 'Density_1' (R² = 0.965 on the discovery half); held-out R² = 0.965 [emp-f5259c625b09]
+- 2026-11-30 02:55 data feeds: 41751 datasets analysed so far, 6133 confirmed findings
