@@ -7046,3 +7046,6 @@
 - 2026-11-29 23:08 FINDING (confirmed on held-out rows): In 'eWHT Data' (Figshare, doi 10.6084/m9.figshare.32869433.v4): 'fluB_repc' grows logarithmically in 'fluB_repb' (R² = 0.942 on the discovery half); held-out R² = 0.927 [emp-6b17d4487459]
 - 2026-11-29 23:09 data feeds: 41586 datasets analysed so far, 6122 confirmed findings
 - 2026-11-30 00:11 data feeds: online
+- 2026-11-30 00:12 FINDING (confirmed on held-out rows): In 'Predicting Marathon Time Using Wearable and Physiological Data' (Zenodo, doi 10.5281/zenodo.19394056): 'Total Descent' is linear in 'Total Ascent' (R² = 0.990 on the discovery half); held-out R² = 0.973 [emp-2bd527b92353]
+- 2026-11-30 00:12 FINDING (confirmed on held-out rows): In 'Predicting Marathon Time Using Wearable and Physiological Data' (Zenodo, doi 10.5281/zenodo.19394056): 'Elapsed Time' is linear in 'Moving Time' (R² = 0.995 on the discovery half); held-out R² = 0.969 [emp-ed7108525a9a]
+- 2026-11-30 00:12 data feeds: 41621 datasets analysed so far, 6124 confirmed findings

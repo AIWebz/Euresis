@@ -4641679,5 +4641679,113 @@
   "statement": "Octal game 0.1144614 is completely solved: its Grundy values are periodic with pre-period 1049 and period 16 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23840716",
+   "held_out_r2": 0.9494,
+   "held_out_rows": 5403,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-dc2575fc4fdc",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "1da68ae19d94e250.csv",
+   "doi": "10.5281/zenodo.23840716",
+   "form": "linear",
+   "params": [
+    -0.7269280438785546,
+    0.9932556731707639
+   ],
+   "seed": 2330009626,
+   "x": "HighTide",
+   "y": "LowTide"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Reconstructing the Historical Evolution of a River System through Hydro-Morphodynamic Simu' (Zenodo, doi 10.5281/zenodo.23840716): 'LowTide' is linear in 'HighTide' (R\u00b2 = 0.947 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.19394056",
+   "held_out_r2": 0.9726,
+   "held_out_rows": 50,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-2bd527b92353",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "d8f09020facd2ddc.csv",
+   "doi": "10.5281/zenodo.19394056",
+   "form": "linear",
+   "params": [
+    477.32557842626085,
+    0.9270146524964734
+   ],
+   "seed": 1179837795,
+   "x": "Total Ascent",
+   "y": "Total Descent"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Predicting Marathon Time Using Wearable and Physiological Data' (Zenodo, doi 10.5281/zenodo.19394056): 'Total Descent' is linear in 'Total Ascent' (R\u00b2 = 0.990 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.19394056",
+   "held_out_r2": 0.9693,
+   "held_out_rows": 50,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-ed7108525a9a",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "d8f09020facd2ddc.csv",
+   "doi": "10.5281/zenodo.19394056",
+   "form": "linear",
+   "params": [
+    24379.460015826142,
+    0.95922984798929
+   ],
+   "seed": 1179837795,
+   "x": "Moving Time",
+   "y": "Elapsed Time"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Predicting Marathon Time Using Wearable and Physiological Data' (Zenodo, doi 10.5281/zenodo.19394056): 'Elapsed Time' is linear in 'Moving Time' (R\u00b2 = 0.995 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.19394056",
+   "held_out_r2": 0.785,
+   "held_out_rows": 50,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-2be1d813044e",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "d8f09020facd2ddc.csv",
+   "doi": "10.5281/zenodo.19394056",
+   "form": "linear",
+   "params": [
+    -494.9109335318552,
+    0.004409520318762872
+   ],
+   "seed": 1179837795,
+   "x": "Moving Time",
+   "y": "Distance"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Predicting Marathon Time Using Wearable and Physiological Data' (Zenodo, doi 10.5281/zenodo.19394056): 'Distance' is linear in 'Moving Time' (R\u00b2 = 0.932 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
  }
 ]
