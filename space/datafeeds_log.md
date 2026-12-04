@@ -7264,3 +7264,5 @@ gradient
 - 2026-12-04 23:10 data feeds: online
 - 2026-12-04 23:10 FINDING (confirmed on held-out rows): In 'Seasonal dynamics of the wild rodent faecal virome' (Zenodo, doi 10.5061/dryad.612jm645s): 'WTCHG_714232_71955171_AF_5' is linear in 'WTCHG_714232_71935169_AS_4' (R² = 0.939 on the discovery half); held-out R² = 0.870 [emp-f11e9c21a34f]
 - 2026-12-04 23:11 data feeds: 42594 datasets analysed so far, 6285 confirmed findings
+- 2026-12-04 23:53 data feeds: online
+- 2026-12-04 23:53 data feeds: 42594 datasets analysed so far, 6285 confirmed findings
