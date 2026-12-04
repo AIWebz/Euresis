@@ -7227,3 +7227,4 @@ gradient
 - 2026-12-04 19:13 FINDING (confirmed on held-out rows): In 'AIR4LIFE Dual-Node Air Quality Monitoring Dataset' (Zenodo, doi 10.5281/zenodo.17916455): 'scd_humidity_node2' is linear in 'bme_humidity_node2' (R² = 0.981 on the discovery half); held-out R² = 0.981 [emp-7eabf2b9bbe9]
 - 2026-12-04 19:15 FINDING (confirmed on held-out rows): In 'Snowpack, precipitation, and temperature measurements at the Central Sierra Snow Laborator' (Zenodo, doi 10.6078/D1941T): 'Season Total Snow (cm)' is linear in 'Season Total Precip (mm)' (R² = 0.991 on the discovery half); held-out R² = 0.987 [emp-269d90edee7c]
 - 2026-12-04 19:16 data feeds: 42419 datasets analysed so far, 6256 confirmed findings
+- 2026-12-04 20:04 data feeds: online
