@@ -7134,3 +7134,10 @@
 - 2026-12-04 09:37 data feeds: online
 - 2026-12-04 09:38 data feeds: 41981 datasets analysed so far, 6186 confirmed findings
 - 2026-12-04 10:30 data feeds: online
+- 2026-12-04 10:31 FINDING (confirmed on held-out rows): In 'Cycloolefin Copolymers: Calculation Codes and Data' (Zenodo, doi 10.5281/zenodo.22851627): 'Gradient
+Cold to Hot
+(GK/m)' grows exponentially in 'Temperature
+gradient
+(GK/m)' (R² = 0.925 on the discovery half); held-out R² = 0.932 [emp-aa197681a8c3]
+- 2026-12-04 10:31 FINDING (confirmed on held-out rows): In 'Cycloolefin Copolymers: Calculation Codes and Data' (Zenodo, doi 10.5281/zenodo.22851627): 'COC_pure' is linear in 'COC_PP_13' (R² = 0.988 on the discovery half); held-out R² = 0.981 [emp-2d7bca145af5]
+- 2026-12-04 10:31 data feeds: 42014 datasets analysed so far, 6188 confirmed findings
