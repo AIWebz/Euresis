@@ -4750647,5 +4750647,140 @@
   "statement": "Octal game 0.1155621 is completely solved: its Grundy values are periodic with pre-period 1 and period 11 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.19664023",
+   "held_out_r2": 0.9433,
+   "held_out_rows": 1034,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-4b4d1b8adb91",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "c66d5d4e97b20478.csv",
+   "doi": "10.5281/zenodo.19664023",
+   "form": "power law",
+   "params": [
+    4.538453277034036,
+    0.566672482560182
+   ],
+   "seed": 687455469,
+   "x": "rBN_ 5.77 eV ",
+   "y": "hBN_5.77 eV "
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data for: Optical Nonlinearity Induced UV Luminescence in sp2-Bonded Boron Nitride Films' (Zenodo, doi 10.5281/zenodo.19664023): 'hBN_5.77 eV ' follows a power law in 'rBN_ 5.77 eV ' (R\u00b2 = 0.946 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.5816123",
+   "held_out_r2": 0.7989,
+   "held_out_rows": 37,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-d7e41a4cffb3",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "0e33d59946f5693e.csv",
+   "doi": "10.5281/zenodo.5816123",
+   "form": "exponential",
+   "params": [
+    -1.2181503256885517,
+    0.2063072828596552
+   ],
+   "seed": 2194910648,
+   "x": "TDNuM",
+   "y": "Si_umol_L"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Diel vertical migration promotes prokaryotic diversity in the Red Sea mesopelagic' (Zenodo, doi 10.5281/zenodo.5816123): 'Si_umol_L' grows exponentially in 'TDNuM' (R\u00b2 = 0.910 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.5816123",
+   "held_out_r2": 0.9234,
+   "held_out_rows": 37,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-b18fdff2ce78",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "0e33d59946f5693e.csv",
+   "doi": "10.5281/zenodo.5816123",
+   "form": "logarithmic",
+   "params": [
+    0.1462503603482113,
+    0.3451841532739869
+   ],
+   "seed": 2194910648,
+   "x": "Si_umol_L",
+   "y": "PO4_umol_L"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Diel vertical migration promotes prokaryotic diversity in the Red Sea mesopelagic' (Zenodo, doi 10.5281/zenodo.5816123): 'PO4_umol_L' grows logarithmically in 'Si_umol_L' (R\u00b2 = 0.963 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.5816123",
+   "held_out_r2": 0.9508,
+   "held_out_rows": 37,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-8c3923608d52",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "0e33d59946f5693e.csv",
+   "doi": "10.5281/zenodo.5816123",
+   "form": "linear",
+   "params": [
+    -0.5800629261571826,
+    2.039289209626331
+   ],
+   "seed": 2194910648,
+   "x": "Si_umol_L",
+   "y": "NO3_umol_L"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Diel vertical migration promotes prokaryotic diversity in the Red Sea mesopelagic' (Zenodo, doi 10.5281/zenodo.5816123): 'NO3_umol_L' is linear in 'Si_umol_L' (R\u00b2 = 0.962 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.5816123",
+   "held_out_r2": 0.9438,
+   "held_out_rows": 37,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-307e0033b670",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "0e33d59946f5693e.csv",
+   "doi": "10.5281/zenodo.5816123",
+   "form": "linear",
+   "params": [
+    -1.2346770628547035,
+    22.77547035966058
+   ],
+   "seed": 2194910648,
+   "x": "PO4_umol_L",
+   "y": "NO3_umol_L"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Diel vertical migration promotes prokaryotic diversity in the Red Sea mesopelagic' (Zenodo, doi 10.5281/zenodo.5816123): 'NO3_umol_L' is linear in 'PO4_umol_L' (R\u00b2 = 0.987 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]

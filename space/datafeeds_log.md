@@ -7256,3 +7256,8 @@ gradient
 - 2026-12-04 21:16 FINDING (confirmed on held-out rows): In 'Super high frequency events: a new class of events recorded by the InSight seismometers on' (Zenodo, doi 10.5281/zenodo.4049795): '0.849' is linear in '0.845.1' (R² = 0.921 on the discovery half); held-out R² = 0.939 [emp-6189b28dbb8b]
 - 2026-12-04 21:16 data feeds: 42537 datasets analysed so far, 6280 confirmed findings
 - 2026-12-04 21:58 data feeds: online
+- 2026-12-04 21:59 FINDING (confirmed on held-out rows): In 'Data for: Optical Nonlinearity Induced UV Luminescence in sp2-Bonded Boron Nitride Films' (Zenodo, doi 10.5281/zenodo.19664023): 'hBN_5.77 eV ' follows a power law in 'rBN_ 5.77 eV ' (R² = 0.946 on the discovery half); held-out R² = 0.943 [emp-4b4d1b8adb91]
+- 2026-12-04 22:00 FINDING (confirmed on held-out rows): In 'Diel vertical migration promotes prokaryotic diversity in the Red Sea mesopelagic' (Zenodo, doi 10.5281/zenodo.5816123): 'PO4_umol_L' grows logarithmically in 'Si_umol_L' (R² = 0.963 on the discovery half); held-out R² = 0.923 [emp-b18fdff2ce78]
+- 2026-12-04 22:00 FINDING (confirmed on held-out rows): In 'Diel vertical migration promotes prokaryotic diversity in the Red Sea mesopelagic' (Zenodo, doi 10.5281/zenodo.5816123): 'NO3_umol_L' is linear in 'Si_umol_L' (R² = 0.962 on the discovery half); held-out R² = 0.951 [emp-8c3923608d52]
+- 2026-12-04 22:00 FINDING (confirmed on held-out rows): In 'Diel vertical migration promotes prokaryotic diversity in the Red Sea mesopelagic' (Zenodo, doi 10.5281/zenodo.5816123): 'NO3_umol_L' is linear in 'PO4_umol_L' (R² = 0.987 on the discovery half); held-out R² = 0.944 [emp-307e0033b670]
+- 2026-12-04 22:00 data feeds: 42587 datasets analysed so far, 6284 confirmed findings
