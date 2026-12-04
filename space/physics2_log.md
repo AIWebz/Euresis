@@ -10383,3 +10383,4 @@
 - 2026-12-04 15:34 round 9407: insurance and risk
 - 2026-12-04 15:35 round 9408: auction with a reserve price
 - 2026-12-04 15:37 round 9409: two-body decay
+- 2026-12-04 15:39 round 9410: collision
