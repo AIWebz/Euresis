@@ -4739211,5 +4739211,32 @@
   "statement": "Octal game 0.1155055 is completely solved: its Grundy values are periodic with pre-period 1 and period 1 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.13645524",
+   "held_out_r2": 0.971,
+   "held_out_rows": 51,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-7479a960b0d6",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "c48fc49a244a5928.csv",
+   "doi": "10.5281/zenodo.13645524",
+   "form": "power law",
+   "params": [
+    -19.22776417428253,
+    0.1963707670287278
+   ],
+   "seed": 4037386129,
+   "x": "Mixing_time_Sucrose_(h)",
+   "y": "Mixing_time_NH4NO3_(h)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data for: Klein et al., Viscosity of aqueous ammonium nitrate--organic particles: Equilibr' (Zenodo, doi 10.5281/zenodo.13645524): 'Mixing_time_NH4NO3_(h)' follows a power law in 'Mixing_time_Sucrose_(h)' (R\u00b2 = 0.956 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]

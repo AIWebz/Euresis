@@ -7219,3 +7219,5 @@ gradient
 - 2026-12-04 17:16 data feeds: 42290 datasets analysed so far, 6250 confirmed findings
 - 2026-12-04 18:09 data feeds: online
 - 2026-12-04 18:10 data feeds: 42336 datasets analysed so far, 6250 confirmed findings
+- 2026-12-04 19:12 data feeds: online
+- 2026-12-04 19:12 FINDING (confirmed on held-out rows): In 'Data for: Klein et al., Viscosity of aqueous ammonium nitrate--organic particles: Equilibr' (Zenodo, doi 10.5281/zenodo.13645524): 'Mixing_time_NH4NO3_(h)' follows a power law in 'Mixing_time_Sucrose_(h)' (R² = 0.956 on the discovery half); held-out R² = 0.971 [emp-7479a960b0d6]
