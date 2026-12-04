@@ -10427,3 +10427,5 @@
 - 2026-12-04 17:39 round 9447: insurance and risk
 - 2026-12-04 17:40 round 9448: auction with a reserve price
 - 2026-12-04 17:41 round 9449: two-body decay
+- 2026-12-04 17:44 round 9450: collision
+- 2026-12-04 17:47 segment end: 9450 rounds, 5 discoveries, 2 known laws rediscovered
