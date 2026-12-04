@@ -4747371,5 +4747371,896 @@
   "statement": "Octal game 0.1155515 is completely solved: its Grundy values are periodic with pre-period 1 and period 1 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10211443",
+   "held_out_r2": 0.9237,
+   "held_out_rows": 4537,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-04d129a2d2f6",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "b795ecc8b0fb3cfb.csv",
+   "doi": "10.5281/zenodo.10211443",
+   "form": "linear",
+   "params": [
+    2698.9126720702675,
+    -0.9710434184320479
+   ],
+   "seed": 3206600572,
+   "x": "depth_raw_mm",
+   "y": "dist_mm"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'FloodNet flood sensor data - October 2020 to October 2023' (Zenodo, doi 10.5281/zenodo.10211443): 'dist_mm' is linear in 'depth_raw_mm' (R\u00b2 = 0.918 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10211443",
+   "held_out_r2": 0.9942,
+   "held_out_rows": 4865,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-a3a2f3417eb9",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "357bbb820319b1a6.csv",
+   "doi": "10.5281/zenodo.10211443",
+   "form": "linear",
+   "params": [
+    0.1772496729386808,
+    0.9785253242198271
+   ],
+   "seed": 3802456341,
+   "x": "depth_filt_mm",
+   "y": "depth_proc_mm"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'FloodNet flood sensor data - October 2020 to October 2023' (Zenodo, doi 10.5281/zenodo.10211443): 'depth_proc_mm' is linear in 'depth_filt_mm' (R\u00b2 = 0.977 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22730333",
+   "held_out_r2": 0.9812,
+   "held_out_rows": 844,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-74de5644f49f",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "9f41195bd6a187cb.csv",
+   "doi": "10.5281/zenodo.22730333",
+   "form": "linear",
+   "params": [
+    15.17482013811951,
+    0.5507891649907931
+   ],
+   "seed": 971072338,
+   "x": "mean",
+   "y": "lo"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Onset timing of geomagnetically induced currents during the 2024 storms' (Zenodo, doi 10.5281/zenodo.22730333): 'lo' is linear in 'mean' (R\u00b2 = 0.981 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22730333",
+   "held_out_r2": 0.9631,
+   "held_out_rows": 844,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-131989aa29fe",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "9f41195bd6a187cb.csv",
+   "doi": "10.5281/zenodo.22730333",
+   "form": "linear",
+   "params": [
+    41.914264395984155,
+    2.5792839813281527
+   ],
+   "seed": 971072338,
+   "x": "lo",
+   "y": "hi"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Onset timing of geomagnetically induced currents during the 2024 storms' (Zenodo, doi 10.5281/zenodo.22730333): 'hi' is linear in 'lo' (R\u00b2 = 0.961 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22730333",
+   "held_out_r2": 0.9552,
+   "held_out_rows": 482,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-c03e3bb541a6",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "07db99b34be2e9c7.csv",
+   "doi": "10.5281/zenodo.22730333",
+   "form": "linear",
+   "params": [
+    6.942481659139953,
+    0.8734648431404022
+   ],
+   "seed": 2668305395,
+   "x": "onset_mean",
+   "y": "ref_mean"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Onset timing of geomagnetically induced currents during the 2024 storms' (Zenodo, doi 10.5281/zenodo.22730333): 'ref_mean' is linear in 'onset_mean' (R\u00b2 = 0.954 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22730333",
+   "held_out_r2": 0.9536,
+   "held_out_rows": 482,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-2ace429197a7",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "07db99b34be2e9c7.csv",
+   "doi": "10.5281/zenodo.22730333",
+   "form": "linear",
+   "params": [
+    -17.5769454786877,
+    0.8581255234862443
+   ],
+   "seed": 2668305395,
+   "x": "onset_mean",
+   "y": "ref_lo"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Onset timing of geomagnetically induced currents during the 2024 storms' (Zenodo, doi 10.5281/zenodo.22730333): 'ref_lo' is linear in 'onset_mean' (R\u00b2 = 0.953 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22730333",
+   "held_out_r2": 0.9525,
+   "held_out_rows": 482,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-ea60062181e8",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "07db99b34be2e9c7.csv",
+   "doi": "10.5281/zenodo.22730333",
+   "form": "linear",
+   "params": [
+    31.436807515193703,
+    0.8891016114946609
+   ],
+   "seed": 2668305395,
+   "x": "onset_mean",
+   "y": "ref_hi"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Onset timing of geomagnetically induced currents during the 2024 storms' (Zenodo, doi 10.5281/zenodo.22730333): 'ref_hi' is linear in 'onset_mean' (R\u00b2 = 0.952 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22730333",
+   "held_out_r2": 0.9232,
+   "held_out_rows": 4338,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-5a2b1e4c0a68",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "21d332f15c9d6070.csv",
+   "doi": "10.5281/zenodo.22730333",
+   "form": "linear",
+   "params": [
+    387.6139333501897,
+    1.5474769323958841
+   ],
+   "seed": 2584464318,
+   "x": "mean",
+   "y": "hi"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Onset timing of geomagnetically induced currents during the 2024 storms' (Zenodo, doi 10.5281/zenodo.22730333): 'hi' is linear in 'mean' (R\u00b2 = 0.924 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22230770",
+   "held_out_r2": 0.9617,
+   "held_out_rows": 256,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-bda88ef1d4fa",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "b09cedb05f55cb12.csv",
+   "doi": "10.5281/zenodo.22230770",
+   "form": "linear",
+   "params": [
+    -27.727130533537203,
+    0.04748791304834149
+   ],
+   "seed": 2335616852,
+   "x": "Ba [G]",
+   "y": "phi [V]"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Numerical data from: Fully-implicit Particle-in-Cell model of a Magnetic Nozzle with elect' (Zenodo, doi 10.5281/zenodo.22230770): 'phi [V]' is linear in 'Ba [G]' (R\u00b2 = 0.966 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22230770",
+   "held_out_r2": 0.9593,
+   "held_out_rows": 256,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-8bc103852493",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "b09cedb05f55cb12.csv",
+   "doi": "10.5281/zenodo.22230770",
+   "form": "power law",
+   "params": [
+    -1.1748372745594582,
+    0.3052225915429833
+   ],
+   "seed": 2335616852,
+   "x": "Ba [G]",
+   "y": "phi_std [V]"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Numerical data from: Fully-implicit Particle-in-Cell model of a Magnetic Nozzle with elect' (Zenodo, doi 10.5281/zenodo.22230770): 'phi_std [V]' follows a power law in 'Ba [G]' (R\u00b2 = 0.950 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22230770",
+   "held_out_r2": 0.9455,
+   "held_out_rows": 256,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-cd878937f5c4",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "b09cedb05f55cb12.csv",
+   "doi": "10.5281/zenodo.22230770",
+   "form": "linear",
+   "params": [
+    -42.62383711782738,
+    0.06738296017478615
+   ],
+   "seed": 2335616852,
+   "x": "Ba [G]",
+   "y": "alpha [deg]"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Numerical data from: Fully-implicit Particle-in-Cell model of a Magnetic Nozzle with elect' (Zenodo, doi 10.5281/zenodo.22230770): 'alpha [deg]' is linear in 'Ba [G]' (R\u00b2 = 0.906 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22230770",
+   "held_out_r2": 0.9068,
+   "held_out_rows": 256,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-89b649f660e3",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "b09cedb05f55cb12.csv",
+   "doi": "10.5281/zenodo.22230770",
+   "form": "linear",
+   "params": [
+    393977.39814687823,
+    -464.0107054519842
+   ],
+   "seed": 2335616852,
+   "x": "Ba [G]",
+   "y": "uze [m/s]"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Numerical data from: Fully-implicit Particle-in-Cell model of a Magnetic Nozzle with elect' (Zenodo, doi 10.5281/zenodo.22230770): 'uze [m/s]' is linear in 'Ba [G]' (R\u00b2 = 0.923 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22230770",
+   "held_out_r2": 0.9065,
+   "held_out_rows": 256,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-f5840bc0cdb1",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "b09cedb05f55cb12.csv",
+   "doi": "10.5281/zenodo.22230770",
+   "form": "exponential",
+   "params": [
+    -3.174120386959271,
+    -0.2612075581739012
+   ],
+   "seed": 2335616852,
+   "x": "z [cm]",
+   "y": "A_std [Gcm]"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Numerical data from: Fully-implicit Particle-in-Cell model of a Magnetic Nozzle with elect' (Zenodo, doi 10.5281/zenodo.22230770): 'A_std [Gcm]' grows exponentially in 'z [cm]' (R\u00b2 = 0.920 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22230770",
+   "held_out_r2": 0.968,
+   "held_out_rows": 256,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-b93f8e588605",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "b09cedb05f55cb12.csv",
+   "doi": "10.5281/zenodo.22230770",
+   "form": "linear",
+   "params": [
+    9.562928311776218,
+    -1.8315226344762525
+   ],
+   "seed": 2335616852,
+   "x": "f",
+   "y": "phi [V]"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Numerical data from: Fully-implicit Particle-in-Cell model of a Magnetic Nozzle with elect' (Zenodo, doi 10.5281/zenodo.22230770): 'phi [V]' is linear in 'f' (R\u00b2 = 0.957 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22230770",
+   "held_out_r2": 0.916,
+   "held_out_rows": 256,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-08f7c87c95a2",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "b09cedb05f55cb12.csv",
+   "doi": "10.5281/zenodo.22230770",
+   "form": "linear",
+   "params": [
+    1.677121472947356,
+    -0.07999758627519307
+   ],
+   "seed": 2335616852,
+   "x": "f",
+   "y": "A [Gcm]"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Numerical data from: Fully-implicit Particle-in-Cell model of a Magnetic Nozzle with elect' (Zenodo, doi 10.5281/zenodo.22230770): 'A [Gcm]' is linear in 'f' (R\u00b2 = 0.924 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22230770",
+   "held_out_r2": 0.9405,
+   "held_out_rows": 256,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-f000c86aa04e",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "b09cedb05f55cb12.csv",
+   "doi": "10.5281/zenodo.22230770",
+   "form": "logarithmic",
+   "params": [
+    -1.690097387525779e+18,
+    5.631347910617826e+17
+   ],
+   "seed": 2335616852,
+   "x": "f",
+   "y": "ne [m\u207b\u00b3]"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Numerical data from: Fully-implicit Particle-in-Cell model of a Magnetic Nozzle with elect' (Zenodo, doi 10.5281/zenodo.22230770): 'ne [m\u207b\u00b3]' grows logarithmically in 'f' (R\u00b2 = 0.920 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22230770",
+   "held_out_r2": 0.9718,
+   "held_out_rows": 256,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-0ac0db605e5c",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "b09cedb05f55cb12.csv",
+   "doi": "10.5281/zenodo.22230770",
+   "form": "linear",
+   "params": [
+    1.2011698486405554e+16,
+    -584613937571857.4
+   ],
+   "seed": 2335616852,
+   "x": "f",
+   "y": "ne_std [m\u207b\u00b3]"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Numerical data from: Fully-implicit Particle-in-Cell model of a Magnetic Nozzle with elect' (Zenodo, doi 10.5281/zenodo.22230770): 'ne_std [m\u207b\u00b3]' is linear in 'f' (R\u00b2 = 0.956 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22230770",
+   "held_out_r2": 0.9404,
+   "held_out_rows": 256,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-c981bdf6e855",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "b09cedb05f55cb12.csv",
+   "doi": "10.5281/zenodo.22230770",
+   "form": "logarithmic",
+   "params": [
+    1.6898640273017987e+18,
+    -5.6305611479839264e+17
+   ],
+   "seed": 2335616852,
+   "x": "f",
+   "y": "ni [m\u207b\u00b3]"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Numerical data from: Fully-implicit Particle-in-Cell model of a Magnetic Nozzle with elect' (Zenodo, doi 10.5281/zenodo.22230770): 'ni [m\u207b\u00b3]' grows logarithmically in 'f' (R\u00b2 = 0.920 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22230770",
+   "held_out_r2": 0.9629,
+   "held_out_rows": 256,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-6e5338519a56",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "b09cedb05f55cb12.csv",
+   "doi": "10.5281/zenodo.22230770",
+   "form": "linear",
+   "params": [
+    1.1987616905684868e+16,
+    -581175760231651.8
+   ],
+   "seed": 2335616852,
+   "x": "f",
+   "y": "ni_std [m\u207b\u00b3]"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Numerical data from: Fully-implicit Particle-in-Cell model of a Magnetic Nozzle with elect' (Zenodo, doi 10.5281/zenodo.22230770): 'ni_std [m\u207b\u00b3]' is linear in 'f' (R\u00b2 = 0.944 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22230770",
+   "held_out_r2": 0.9677,
+   "held_out_rows": 256,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-122eb763cbfb",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "b09cedb05f55cb12.csv",
+   "doi": "10.5281/zenodo.22230770",
+   "form": "logarithmic",
+   "params": [
+    -330784.83279109915,
+    240135.54983061284
+   ],
+   "seed": 2335616852,
+   "x": "f",
+   "y": "uze [m/s]"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Numerical data from: Fully-implicit Particle-in-Cell model of a Magnetic Nozzle with elect' (Zenodo, doi 10.5281/zenodo.22230770): 'uze [m/s]' grows logarithmically in 'f' (R\u00b2 = 0.956 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22230770",
+   "held_out_r2": 0.9593,
+   "held_out_rows": 256,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-8fa20014cd75",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "b09cedb05f55cb12.csv",
+   "doi": "10.5281/zenodo.22230770",
+   "form": "power law",
+   "params": [
+    0.6607778757254528,
+    -0.6104451830859672
+   ],
+   "seed": 2335616852,
+   "x": "h",
+   "y": "phi_std [V]"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Numerical data from: Fully-implicit Particle-in-Cell model of a Magnetic Nozzle with elect' (Zenodo, doi 10.5281/zenodo.22230770): 'phi_std [V]' follows a power law in 'h' (R\u00b2 = 0.950 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22230770",
+   "held_out_r2": 0.9215,
+   "held_out_rows": 256,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-5f054530c66e",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "b09cedb05f55cb12.csv",
+   "doi": "10.5281/zenodo.22230770",
+   "form": "exponential",
+   "params": [
+    -3.6108119206937217,
+    -0.08696508076372612
+   ],
+   "seed": 2335616852,
+   "x": "h",
+   "y": "A_std [Gcm]"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Numerical data from: Fully-implicit Particle-in-Cell model of a Magnetic Nozzle with elect' (Zenodo, doi 10.5281/zenodo.22230770): 'A_std [Gcm]' grows exponentially in 'h' (R\u00b2 = 0.926 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22230770",
+   "held_out_r2": 0.9377,
+   "held_out_rows": 256,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-bb6e9b50a181",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "b09cedb05f55cb12.csv",
+   "doi": "10.5281/zenodo.22230770",
+   "form": "linear",
+   "params": [
+    1.2456203112672268,
+    0.04311446217788668
+   ],
+   "seed": 2335616852,
+   "x": "phi [V]",
+   "y": "A [Gcm]"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Numerical data from: Fully-implicit Particle-in-Cell model of a Magnetic Nozzle with elect' (Zenodo, doi 10.5281/zenodo.22230770): 'A [Gcm]' is linear in 'phi [V]' (R\u00b2 = 0.941 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22230770",
+   "held_out_r2": 0.9908,
+   "held_out_rows": 256,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-4cdcd56fe8ff",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "b09cedb05f55cb12.csv",
+   "doi": "10.5281/zenodo.22230770",
+   "form": "linear",
+   "params": [
+    -3.2578375552192838,
+    1.4198720812846801
+   ],
+   "seed": 2335616852,
+   "x": "phi [V]",
+   "y": "alpha [deg]"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Numerical data from: Fully-implicit Particle-in-Cell model of a Magnetic Nozzle with elect' (Zenodo, doi 10.5281/zenodo.22230770): 'alpha [deg]' is linear in 'phi [V]' (R\u00b2 = 0.939 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22230770",
+   "held_out_r2": 0.9057,
+   "held_out_rows": 256,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-3de618dfaa9b",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "b09cedb05f55cb12.csv",
+   "doi": "10.5281/zenodo.22230770",
+   "form": "linear",
+   "params": [
+    -6.201762321712157e+17,
+    -2.268368670516524e+16
+   ],
+   "seed": 2335616852,
+   "x": "phi [V]",
+   "y": "ne [m\u207b\u00b3]"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Numerical data from: Fully-implicit Particle-in-Cell model of a Magnetic Nozzle with elect' (Zenodo, doi 10.5281/zenodo.22230770): 'ne [m\u207b\u00b3]' is linear in 'phi [V]' (R\u00b2 = 0.901 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22230770",
+   "held_out_r2": 0.9831,
+   "held_out_rows": 256,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-f91039726417",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "b09cedb05f55cb12.csv",
+   "doi": "10.5281/zenodo.22230770",
+   "form": "linear",
+   "params": [
+    8893946557126316.0,
+    316529697981980.25
+   ],
+   "seed": 2335616852,
+   "x": "phi [V]",
+   "y": "ne_std [m\u207b\u00b3]"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Numerical data from: Fully-implicit Particle-in-Cell model of a Magnetic Nozzle with elect' (Zenodo, doi 10.5281/zenodo.22230770): 'ne_std [m\u207b\u00b3]' is linear in 'phi [V]' (R\u00b2 = 0.983 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22230770",
+   "held_out_r2": 0.9056,
+   "held_out_rows": 256,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-4319fbb1ebab",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "b09cedb05f55cb12.csv",
+   "doi": "10.5281/zenodo.22230770",
+   "form": "linear",
+   "params": [
+    6.201040586740812e+17,
+    2.268099541347364e+16
+   ],
+   "seed": 2335616852,
+   "x": "phi [V]",
+   "y": "ni [m\u207b\u00b3]"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Numerical data from: Fully-implicit Particle-in-Cell model of a Magnetic Nozzle with elect' (Zenodo, doi 10.5281/zenodo.22230770): 'ni [m\u207b\u00b3]' is linear in 'phi [V]' (R\u00b2 = 0.901 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22230770",
+   "held_out_r2": 0.9683,
+   "held_out_rows": 256,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-583c982b62b4",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "b09cedb05f55cb12.csv",
+   "doi": "10.5281/zenodo.22230770",
+   "form": "linear",
+   "params": [
+    8871145061414481.0,
+    313971927580327.06
+   ],
+   "seed": 2335616852,
+   "x": "phi [V]",
+   "y": "ni_std [m\u207b\u00b3]"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Numerical data from: Fully-implicit Particle-in-Cell model of a Magnetic Nozzle with elect' (Zenodo, doi 10.5281/zenodo.22230770): 'ni_std [m\u207b\u00b3]' is linear in 'phi [V]' (R\u00b2 = 0.966 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22230770",
+   "held_out_r2": 0.9703,
+   "held_out_rows": 256,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-42bf30e7f758",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "b09cedb05f55cb12.csv",
+   "doi": "10.5281/zenodo.22230770",
+   "form": "linear",
+   "params": [
+    121351.00373466207,
+    -9840.56530121207
+   ],
+   "seed": 2335616852,
+   "x": "phi [V]",
+   "y": "uze [m/s]"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Numerical data from: Fully-implicit Particle-in-Cell model of a Magnetic Nozzle with elect' (Zenodo, doi 10.5281/zenodo.22230770): 'uze [m/s]' is linear in 'phi [V]' (R\u00b2 = 0.969 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22230770",
+   "held_out_r2": 0.9491,
+   "held_out_rows": 256,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-8be387bccee9",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "b09cedb05f55cb12.csv",
+   "doi": "10.5281/zenodo.22230770",
+   "form": "power law",
+   "params": [
+    34.22001829790285,
+    3.425258927734727
+   ],
+   "seed": 2335616852,
+   "x": "phi_std [V]",
+   "y": "ne_std [m\u207b\u00b3]"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Numerical data from: Fully-implicit Particle-in-Cell model of a Magnetic Nozzle with elect' (Zenodo, doi 10.5281/zenodo.22230770): 'ne_std [m\u207b\u00b3]' follows a power law in 'phi_std [V]' (R\u00b2 = 0.944 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22230770",
+   "held_out_r2": 0.9345,
+   "held_out_rows": 256,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-8801f3e51984",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "b09cedb05f55cb12.csv",
+   "doi": "10.5281/zenodo.22230770",
+   "form": "power law",
+   "params": [
+    37.58896149601261,
+    3.3327989016596544
+   ],
+   "seed": 2335616852,
+   "x": "phi_std [V]",
+   "y": "ni [m\u207b\u00b3]"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Numerical data from: Fully-implicit Particle-in-Cell model of a Magnetic Nozzle with elect' (Zenodo, doi 10.5281/zenodo.22230770): 'ni [m\u207b\u00b3]' follows a power law in 'phi_std [V]' (R\u00b2 = 0.927 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22230770",
+   "held_out_r2": 0.9496,
+   "held_out_rows": 256,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-a44ef8fd3734",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "b09cedb05f55cb12.csv",
+   "doi": "10.5281/zenodo.22230770",
+   "form": "power law",
+   "params": [
+    34.3943273110844,
+    3.2354315813572505
+   ],
+   "seed": 2335616852,
+   "x": "phi_std [V]",
+   "y": "ni_std [m\u207b\u00b3]"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Numerical data from: Fully-implicit Particle-in-Cell model of a Magnetic Nozzle with elect' (Zenodo, doi 10.5281/zenodo.22230770): 'ni_std [m\u207b\u00b3]' follows a power law in 'phi_std [V]' (R\u00b2 = 0.945 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22230770",
+   "held_out_r2": 0.9735,
+   "held_out_rows": 256,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-cdaafceff641",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "b09cedb05f55cb12.csv",
+   "doi": "10.5281/zenodo.22230770",
+   "form": "linear",
+   "params": [
+    9087022073989022.0,
+    208912194912542.16
+   ],
+   "seed": 2335616852,
+   "x": "alpha [deg]",
+   "y": "ne_std [m\u207b\u00b3]"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Numerical data from: Fully-implicit Particle-in-Cell model of a Magnetic Nozzle with elect' (Zenodo, doi 10.5281/zenodo.22230770): 'ne_std [m\u207b\u00b3]' is linear in 'alpha [deg]' (R\u00b2 = 0.919 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
