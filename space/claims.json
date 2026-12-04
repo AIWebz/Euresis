@@ -4741988,5 +4741988,86 @@
   "statement": "Octal game 0.1155211 is completely solved: its Grundy values are periodic with pre-period 1 and period 10 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23898941",
+   "held_out_r2": 0.9711,
+   "held_out_rows": 51,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-4f3ea2416a93",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "97f2584d79bd306e.csv",
+   "doi": "10.5281/zenodo.23898941",
+   "form": "logarithmic",
+   "params": [
+    17.144937380218185,
+    -3.593686758944361
+   ],
+   "seed": 3572119487,
+   "x": "trophy_rank",
+   "y": "points_per_start"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Great Driver, or Just a Great Car? 101-driver Formula One teammate ranking (Data Settles I' (Zenodo, doi 10.5281/zenodo.23898941): 'points_per_start' grows logarithmically in 'trophy_rank' (R\u00b2 = 0.991 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23898941",
+   "held_out_r2": 0.9588,
+   "held_out_rows": 51,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-506841d1f88e",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "97f2584d79bd306e.csv",
+   "doi": "10.5281/zenodo.23898941",
+   "form": "linear",
+   "params": [
+    -35.35720671564145,
+    1.7081474581363225
+   ],
+   "seed": 3572119487,
+   "x": "starts",
+   "y": "h2h_comparisons"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Great Driver, or Just a Great Car? 101-driver Formula One teammate ranking (Data Settles I' (Zenodo, doi 10.5281/zenodo.23898941): 'h2h_comparisons' is linear in 'starts' (R\u00b2 = 0.956 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23898941",
+   "held_out_r2": 0.8436,
+   "held_out_rows": 51,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-3ba2335f080a",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "97f2584d79bd306e.csv",
+   "doi": "10.5281/zenodo.23898941",
+   "form": "linear",
+   "params": [
+    7.071791077530809,
+    2.0084208546258266
+   ],
+   "seed": 3572119487,
+   "x": "wins",
+   "y": "podiums"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Great Driver, or Just a Great Car? 101-driver Formula One teammate ranking (Data Settles I' (Zenodo, doi 10.5281/zenodo.23898941): 'podiums' is linear in 'wins' (R\u00b2 = 0.921 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
  }
 ]

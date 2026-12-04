@@ -7228,3 +7228,6 @@ gradient
 - 2026-12-04 19:15 FINDING (confirmed on held-out rows): In 'Snowpack, precipitation, and temperature measurements at the Central Sierra Snow Laborator' (Zenodo, doi 10.6078/D1941T): 'Season Total Snow (cm)' is linear in 'Season Total Precip (mm)' (R² = 0.991 on the discovery half); held-out R² = 0.987 [emp-269d90edee7c]
 - 2026-12-04 19:16 data feeds: 42419 datasets analysed so far, 6256 confirmed findings
 - 2026-12-04 20:04 data feeds: online
+- 2026-12-04 20:05 FINDING (confirmed on held-out rows): In 'Great Driver, or Just a Great Car? 101-driver Formula One teammate ranking (Data Settles I' (Zenodo, doi 10.5281/zenodo.23898941): 'points_per_start' grows logarithmically in 'trophy_rank' (R² = 0.991 on the discovery half); held-out R² = 0.971 [emp-4f3ea2416a93]
+- 2026-12-04 20:05 FINDING (confirmed on held-out rows): In 'Great Driver, or Just a Great Car? 101-driver Formula One teammate ranking (Data Settles I' (Zenodo, doi 10.5281/zenodo.23898941): 'h2h_comparisons' is linear in 'starts' (R² = 0.956 on the discovery half); held-out R² = 0.959 [emp-506841d1f88e]
+- 2026-12-04 20:05 data feeds: 42469 datasets analysed so far, 6258 confirmed findings
