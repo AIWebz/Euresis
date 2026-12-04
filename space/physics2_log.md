@@ -10511,3 +10511,7 @@
 - 2026-12-04 21:35 round 9523: driven oscillator
 - 2026-12-04 21:36 round 9524: velocity addition
 - 2026-12-04 21:37 round 9525: Compton scattering
+- 2026-12-04 21:38 round 9526: Cournot duopoly
+- 2026-12-04 21:40 round 9527: insurance and risk
+- 2026-12-04 21:41 round 9528: auction with a reserve price
+- 2026-12-04 21:42 round 9529: two-body decay
