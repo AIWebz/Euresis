@@ -52845,3 +52845,5 @@
 - 2026-12-04 10:24 SOLVED (proved): 0.1151201 — pre-period 25, period 22  [gam-1fb76c6b7ae6]
 - 2026-12-04 10:26 SOLVED (proved): 0.1151211 — pre-period 25, period 22  [gam-f85dd87b88fb]
 - 2026-12-04 10:29 games: 99623 octal games solved, 439076 unresolved up to n = 3000
+- 2026-12-04 11:08 SOLVED (proved): 0.1151301 — pre-period 25, period 22  [gam-5f832ee91577]
+- 2026-12-04 11:10 SOLVED (proved): 0.1151311 — pre-period 25, period 22  [gam-f5b2efb03a35]
