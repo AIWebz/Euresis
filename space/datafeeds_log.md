@@ -7165,3 +7165,4 @@ gradient
 - 2026-12-04 11:37 FINDING (confirmed on held-out rows): In 'Replication data and code for: Social and Climatic Determinants of Dengue Incidence in Col' (Zenodo, doi 10.5281/zenodo.24702620): 'TOTAL_Mujeres con dengue' is linear in 'TOTAL_30_39' (R² = 0.926 on the discovery half); held-out R² = 0.969 [emp-b21a6babb6bf]
 - 2026-12-04 11:37 FINDING (confirmed on held-out rows): In 'Data and code: Thermal imbalance drives avian performance and responses to climate warming' (Zenodo, doi 10.5281/zenodo.21497912): 'length_tair_historic' is linear in 'length_tair_modern' (R² = 0.978 on the discovery half); held-out R² = 0.967 [emp-256049918b8d]
 - 2026-12-04 11:40 data feeds: 42110 datasets analysed so far, 6210 confirmed findings
+- 2026-12-04 12:25 data feeds: online
