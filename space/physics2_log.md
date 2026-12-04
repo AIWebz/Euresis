@@ -10308,3 +10308,5 @@
 - 2026-12-04 10:59 round 9342: Cournot duopoly
 - 2026-12-04 11:01 round 9343: insurance and risk
 - 2026-12-04 11:02 segment end: 9343 rounds, 5 discoveries, 2 known laws rediscovered
+- 2026-12-04 11:40 segment start (budget 30 min; model: Qwen3-8B; 5 discoveries so far)
+- 2026-12-04 11:40 round 9344: auction with a reserve price
