@@ -4722539,5 +4722539,63 @@
   "statement": "Octal game 0.1153571 is completely solved: its Grundy values are periodic with pre-period 1 and period 10 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "a < 1",
+    "b < 1",
+    "a + b < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-de582011102b",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "a < 1",
+    "b < 1",
+    "a + b < 1"
+   ],
+   "claim": "sqrt((1 - (a + b)**2)**2 + (-a**2 + b**2 + 1)**2)/sqrt((1 - (a + b)**2)**2 + (1 - (a + b)**2)*((a - b)**2 - 1)/4 + (-a**2 + b**2 + 1)**2) >= 1*(-a**2/2 + b**2/2 + 1/2)",
+   "symbols": [
+    "a",
+    "b"
+   ]
+  },
+  "source": "physics_discover2 round 9433",
+  "statement": "[physics: two-body decay] Invariant Mass Ratio of Product 2 to System [model-proposed; physical meaning unverified] \u2265 1 \u00d7 energy of product 2 / (Mc\u00b2)   on a < 1, b < 1, a + b < 1 (tight only at the edge of the domain, near (2.28e-15, 1))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "a < 1",
+    "b < 1",
+    "a + b < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-924642f3f1db",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "a < 1",
+    "b < 1",
+    "a + b < 1"
+   ],
+   "claim": "sqrt((1 - (a + b)**2)**2 + (-a**2 + b**2 + 1)**2)/sqrt((1 - (a + b)**2)**2 + (1 - (a + b)**2)*((a - b)**2 - 1)/4 + (-a**2 + b**2 + 1)**2) >= 1*(sqrt((1 - (a - b)**2)*(1 - (a + b)**2))/(a**2 - b**2 + 1))",
+   "symbols": [
+    "a",
+    "b"
+   ]
+  },
+  "source": "physics_discover2 round 9433",
+  "statement": "[physics: two-body decay] Invariant Mass Ratio of Product 2 to System [model-proposed; physical meaning unverified] \u2265 1 \u00d7 speed of product 1 / c   on a < 1, b < 1, a + b < 1 (tight only at the edge of the domain, near (3.08e-12, 1))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
