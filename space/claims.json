@@ -4714147,5 +4714147,464 @@
   "statement": "Octal game 0.1153117 is completely solved: its Grundy values are periodic with pre-period 1 and period 11 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22668559",
+   "held_out_r2": 0.9719,
+   "held_out_rows": 44,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-71bc3948ed38",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "3f9437476aa348a0.csv",
+   "doi": "10.5281/zenodo.22668559",
+   "form": "linear",
+   "params": [
+    37.29715503462505,
+    1.1457419668164497
+   ],
+   "seed": 2024967465,
+   "x": "low",
+   "y": "high"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Macroeconomic Profit Efficiency Index (MPEI): Australia national reproducibility package (' (Zenodo, doi 10.5281/zenodo.22668559): 'high' is linear in 'low' (R\u00b2 = 0.977 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18774339",
+   "held_out_r2": -Infinity,
+   "held_out_rows": 3381,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-13e83f6cb650",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "14e37ef27974f4ca.csv",
+   "doi": "10.5281/zenodo.18774339",
+   "form": "power law",
+   "params": [
+    2.8381272984478683,
+    0.5112246655512284
+   ],
+   "seed": 2206033805,
+   "x": "RV",
+   "y": "BVol"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Gold Spot Price (XAU/USD) Minute-Level OHLCV Dataset with Realized Volatility and Regime I' (Zenodo, doi 10.5281/zenodo.18774339): 'BVol' follows a power law in 'RV' (R\u00b2 = 0.995 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18774339",
+   "held_out_r2": -Infinity,
+   "held_out_rows": 3381,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-ac260f6d5389",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "14e37ef27974f4ca.csv",
+   "doi": "10.5281/zenodo.18774339",
+   "form": "power law",
+   "params": [
+    2.636404933073102,
+    0.48346758429599973
+   ],
+   "seed": 2206033805,
+   "x": "BV",
+   "y": "RVol"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Gold Spot Price (XAU/USD) Minute-Level OHLCV Dataset with Realized Volatility and Regime I' (Zenodo, doi 10.5281/zenodo.18774339): 'RVol' follows a power law in 'BV' (R\u00b2 = 0.995 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18774339",
+   "held_out_r2": -Infinity,
+   "held_out_rows": 3381,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-18725bb148f8",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "14e37ef27974f4ca.csv",
+   "doi": "10.5281/zenodo.18774339",
+   "form": "logarithmic",
+   "params": [
+    -0.2198347664848782,
+    0.9704501193211847
+   ],
+   "seed": 2206033805,
+   "x": "BV",
+   "y": "log_RV"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Gold Spot Price (XAU/USD) Minute-Level OHLCV Dataset with Realized Volatility and Regime I' (Zenodo, doi 10.5281/zenodo.18774339): 'log_RV' grows logarithmically in 'BV' (R\u00b2 = 0.996 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18774339",
+   "held_out_r2": -Infinity,
+   "held_out_rows": 3381,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-9959bd118f04",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "14e37ef27974f4ca.csv",
+   "doi": "10.5281/zenodo.18774339",
+   "form": "logarithmic",
+   "params": [
+    -5.514592900291642,
+    2.0059223410865523
+   ],
+   "seed": 2206033805,
+   "x": "RVol",
+   "y": "log_RV"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Gold Spot Price (XAU/USD) Minute-Level OHLCV Dataset with Realized Volatility and Regime I' (Zenodo, doi 10.5281/zenodo.18774339): 'log_RV' grows logarithmically in 'RVol' (R\u00b2 = 0.999 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18774339",
+   "held_out_r2": -Infinity,
+   "held_out_rows": 3381,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-6a07e3984d62",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "14e37ef27974f4ca.csv",
+   "doi": "10.5281/zenodo.18774339",
+   "form": "logarithmic",
+   "params": [
+    -5.57289766348645,
+    1.9459407390363486
+   ],
+   "seed": 2206033805,
+   "x": "BVol",
+   "y": "log_RV"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Gold Spot Price (XAU/USD) Minute-Level OHLCV Dataset with Realized Volatility and Regime I' (Zenodo, doi 10.5281/zenodo.18774339): 'log_RV' grows logarithmically in 'BVol' (R\u00b2 = 0.995 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18774339",
+   "held_out_r2": 0.9703,
+   "held_out_rows": 3382,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-bdaf04728e8f",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "0162c0f86d35fbe7.csv",
+   "doi": "10.5281/zenodo.18774339",
+   "form": "power law",
+   "params": [
+    -0.3693247538928382,
+    0.956661332410839
+   ],
+   "seed": 133522849,
+   "x": "parkinson_vol",
+   "y": "gk_vol"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Gold Spot Price (XAU/USD) Minute-Level OHLCV Dataset with Realized Volatility and Regime I' (Zenodo, doi 10.5281/zenodo.18774339): 'gk_vol' follows a power law in 'parkinson_vol' (R\u00b2 = 0.968 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18774339",
+   "held_out_r2": 0.9507,
+   "held_out_rows": 3382,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-339d78843112",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "0162c0f86d35fbe7.csv",
+   "doi": "10.5281/zenodo.18774339",
+   "form": "power law",
+   "params": [
+    -0.9067409864712855,
+    0.9009117832896212
+   ],
+   "seed": 133522849,
+   "x": "parkinson_vol",
+   "y": "yz_vol"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Gold Spot Price (XAU/USD) Minute-Level OHLCV Dataset with Realized Volatility and Regime I' (Zenodo, doi 10.5281/zenodo.18774339): 'yz_vol' follows a power law in 'parkinson_vol' (R\u00b2 = 0.949 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18774339",
+   "held_out_r2": 0.9703,
+   "held_out_rows": 3382,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-2cc4242c9b95",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "0162c0f86d35fbe7.csv",
+   "doi": "10.5281/zenodo.18774339",
+   "form": "power law",
+   "params": [
+    2.580053279511475,
+    0.47833102508763836
+   ],
+   "seed": 133522849,
+   "x": "parkinson_vol",
+   "y": "gk_vol_annualized"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Gold Spot Price (XAU/USD) Minute-Level OHLCV Dataset with Realized Volatility and Regime I' (Zenodo, doi 10.5281/zenodo.18774339): 'gk_vol_annualized' follows a power law in 'parkinson_vol' (R\u00b2 = 0.968 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18774339",
+   "held_out_r2": 0.9729,
+   "held_out_rows": 3382,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-2b6c8c248cd7",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "0162c0f86d35fbe7.csv",
+   "doi": "10.5281/zenodo.18774339",
+   "form": "power law",
+   "params": [
+    -0.10146503295259668,
+    0.9930534229766158
+   ],
+   "seed": 133522849,
+   "x": "gk_vol",
+   "y": "rs_vol"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Gold Spot Price (XAU/USD) Minute-Level OHLCV Dataset with Realized Volatility and Regime I' (Zenodo, doi 10.5281/zenodo.18774339): 'rs_vol' follows a power law in 'gk_vol' (R\u00b2 = 0.964 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18774339",
+   "held_out_r2": 0.9774,
+   "held_out_rows": 3382,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-996730ad6771",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "0162c0f86d35fbe7.csv",
+   "doi": "10.5281/zenodo.18774339",
+   "form": "power law",
+   "params": [
+    -0.5958303221004394,
+    0.9380656489807222
+   ],
+   "seed": 133522849,
+   "x": "gk_vol",
+   "y": "yz_vol"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Gold Spot Price (XAU/USD) Minute-Level OHLCV Dataset with Realized Volatility and Regime I' (Zenodo, doi 10.5281/zenodo.18774339): 'yz_vol' follows a power law in 'gk_vol' (R\u00b2 = 0.973 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18774339",
+   "held_out_r2": 0.9703,
+   "held_out_rows": 3382,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-cadb0320eb91",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "0162c0f86d35fbe7.csv",
+   "doi": "10.5281/zenodo.18774339",
+   "form": "power law",
+   "params": [
+    2.7868892383417303,
+    0.5057032143939472
+   ],
+   "seed": 133522849,
+   "x": "gk_vol",
+   "y": "parkinson_vol_annualized"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Gold Spot Price (XAU/USD) Minute-Level OHLCV Dataset with Realized Volatility and Regime I' (Zenodo, doi 10.5281/zenodo.18774339): 'parkinson_vol_annualized' follows a power law in 'gk_vol' (R\u00b2 = 0.968 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18774339",
+   "held_out_r2": 0.9565,
+   "held_out_rows": 3382,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-704b6324159e",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "0162c0f86d35fbe7.csv",
+   "doi": "10.5281/zenodo.18774339",
+   "form": "power law",
+   "params": [
+    -0.8331629350911596,
+    0.9116826529026134
+   ],
+   "seed": 133522849,
+   "x": "rs_vol",
+   "y": "yz_vol"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Gold Spot Price (XAU/USD) Minute-Level OHLCV Dataset with Realized Volatility and Regime I' (Zenodo, doi 10.5281/zenodo.18774339): 'yz_vol' follows a power law in 'rs_vol' (R\u00b2 = 0.940 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18774339",
+   "held_out_r2": 0.9729,
+   "held_out_rows": 3382,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-863bc38bcad6",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "0162c0f86d35fbe7.csv",
+   "doi": "10.5281/zenodo.18774339",
+   "form": "power law",
+   "params": [
+    2.63355059452811,
+    0.48547673582305123
+   ],
+   "seed": 133522849,
+   "x": "rs_vol",
+   "y": "gk_vol_annualized"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Gold Spot Price (XAU/USD) Minute-Level OHLCV Dataset with Realized Volatility and Regime I' (Zenodo, doi 10.5281/zenodo.18774339): 'gk_vol_annualized' follows a power law in 'rs_vol' (R\u00b2 = 0.964 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18774339",
+   "held_out_r2": 0.9507,
+   "held_out_rows": 3382,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-bbcf0dae21a2",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "0162c0f86d35fbe7.csv",
+   "doi": "10.5281/zenodo.18774339",
+   "form": "power law",
+   "params": [
+    2.9840573842428797,
+    0.5267532574179612
+   ],
+   "seed": 133522849,
+   "x": "yz_vol",
+   "y": "parkinson_vol_annualized"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Gold Spot Price (XAU/USD) Minute-Level OHLCV Dataset with Realized Volatility and Regime I' (Zenodo, doi 10.5281/zenodo.18774339): 'parkinson_vol_annualized' follows a power law in 'yz_vol' (R\u00b2 = 0.949 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18774339",
+   "held_out_r2": 0.9774,
+   "held_out_rows": 3382,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-26291d130d8b",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "0162c0f86d35fbe7.csv",
+   "doi": "10.5281/zenodo.18774339",
+   "form": "power law",
+   "params": [
+    2.939305677406324,
+    0.5187883305036981
+   ],
+   "seed": 133522849,
+   "x": "yz_vol",
+   "y": "gk_vol_annualized"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Gold Spot Price (XAU/USD) Minute-Level OHLCV Dataset with Realized Volatility and Regime I' (Zenodo, doi 10.5281/zenodo.18774339): 'gk_vol_annualized' follows a power law in 'yz_vol' (R\u00b2 = 0.973 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18774339",
+   "held_out_r2": 0.9703,
+   "held_out_rows": 3382,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-d2f7915dedd1",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "0162c0f86d35fbe7.csv",
+   "doi": "10.5281/zenodo.18774339",
+   "form": "power law",
+   "params": [
+    -0.06480946641083199,
+    0.956681517382546
+   ],
+   "seed": 133522849,
+   "x": "parkinson_vol_annualized",
+   "y": "gk_vol_annualized"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Gold Spot Price (XAU/USD) Minute-Level OHLCV Dataset with Realized Volatility and Regime I' (Zenodo, doi 10.5281/zenodo.18774339): 'gk_vol_annualized' follows a power law in 'parkinson_vol_annualized' (R\u00b2 = 0.968 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
