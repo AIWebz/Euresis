@@ -4688004,5 +4688004,32 @@
   "statement": "Octal game 0.1150434 is completely solved: its Grundy values are periodic with pre-period 5 and period 17 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.s1rn8pk7b",
+   "held_out_r2": 0.9087,
+   "held_out_rows": 818,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-2fb41e3f6480",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "9ef735d0aae7f3ca.csv",
+   "doi": "10.5061/dryad.s1rn8pk7b",
+   "form": "linear",
+   "params": [
+    1.46139716616988,
+    0.8632996732644522
+   ],
+   "seed": 1650761026,
+   "x": "Length_mm",
+   "y": "Height_mm"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Latitudinal influence on gametogenesis and host-parasite ecology in a marine bivalve model' (Zenodo, doi 10.5061/dryad.s1rn8pk7b): 'Height_mm' is linear in 'Length_mm' (R\u00b2 = 0.905 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]

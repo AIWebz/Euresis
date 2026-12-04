@@ -7130,3 +7130,4 @@
 - 2026-12-04 07:44 FINDING (confirmed on held-out rows): In 'Data on soil compounds, respiration and incorporation of 13C-labeled substrate' (Zenodo, doi 10.5281/zenodo.8109601): 'glucose' is linear in 'acetate' (R² = 0.904 on the discovery half); held-out R² = 0.881 [emp-a3d81d8bc812]
 - 2026-12-04 07:44 data feeds: 41957 datasets analysed so far, 6186 confirmed findings
 - 2026-12-04 08:35 data feeds: online
+- 2026-12-04 08:36 data feeds: 41981 datasets analysed so far, 6186 confirmed findings
