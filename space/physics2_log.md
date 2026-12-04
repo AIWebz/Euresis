@@ -10332,3 +10332,10 @@
 - 2026-12-04 12:33 round 9362: collision
 - 2026-12-04 12:36 round 9363: driven oscillator
 - 2026-12-04 12:38 round 9364: velocity addition
+- 2026-12-04 12:48 round 9365: Compton scattering
+- 2026-12-04 12:49 round 9366: Cournot duopoly
+- 2026-12-04 12:51 round 9367: insurance and risk
+- 2026-12-04 12:51 round 9368: auction with a reserve price
+- 2026-12-04 12:54 round 9369: two-body decay
+- 2026-12-04 13:00 round 9370: collision
+- 2026-12-04 13:04 segment end: 9370 rounds, 5 discoveries, 2 known laws rediscovered
