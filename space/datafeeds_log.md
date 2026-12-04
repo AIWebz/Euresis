@@ -7255,3 +7255,4 @@ gradient
 - 2026-12-04 21:16 FINDING (confirmed on held-out rows): In 'Super high frequency events: a new class of events recorded by the InSight seismometers on' (Zenodo, doi 10.5281/zenodo.4049795): '0.866' is linear in '0.845.1' (R² = 0.946 on the discovery half); held-out R² = 0.957 [emp-850d16422134]
 - 2026-12-04 21:16 FINDING (confirmed on held-out rows): In 'Super high frequency events: a new class of events recorded by the InSight seismometers on' (Zenodo, doi 10.5281/zenodo.4049795): '0.849' is linear in '0.845.1' (R² = 0.921 on the discovery half); held-out R² = 0.939 [emp-6189b28dbb8b]
 - 2026-12-04 21:16 data feeds: 42537 datasets analysed so far, 6280 confirmed findings
+- 2026-12-04 21:58 data feeds: online
