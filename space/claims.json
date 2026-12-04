@@ -4728466,5 +4728466,63 @@
   "statement": "Octal game 0.1154074 is completely solved: its Grundy values are periodic with pre-period 5 and period 17 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "a < 1",
+    "b < 1",
+    "a + b < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-0c385bff2b37",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'energy of product 2 / (Mc\u00b2)'",
+  "payload": {
+   "assumptions": [
+    "a < 1",
+    "b < 1",
+    "a + b < 1"
+   ],
+   "claim": "sqrt((1 - (a + b)**2)**2 + (-a**2 + b**2 + 1)**2)/sqrt((1 - (a + b)**2)**2 + (1 - (a + b)**2)*((a - b)**2 - 1)/4 + (-a**2 + b**2 + 1)**2) >= 1/2*(sqrt((1 - (a + b)**2)*((a - b)**2 - 1)/4 + (-a**2 + b**2 + 1)**2))",
+   "symbols": [
+    "a",
+    "b"
+   ]
+  },
+  "source": "physics_discover2 round 9441",
+  "statement": "[physics: two-body decay] Invariant Mass Ratio of Product 2 to System [model-proposed; physical meaning unverified] \u2265 1/2 \u00d7 Invariant mass of product 2 [model-proposed; physical meaning unverified]   on a < 1, b < 1, a + b < 1 (tight only at the edge of the domain, near (2.13e-15, 1))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "a < 1",
+    "b < 1",
+    "a + b < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-67f30fe80b4a",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "a < 1",
+    "b < 1",
+    "a + b < 1"
+   ],
+   "claim": "sqrt((1 - (a + b)**2)**2 + (-a**2 + b**2 + 1)**2)/sqrt((1 - (a + b)**2)**2 + (1 - (a + b)**2)*((a - b)**2 - 1)/4 + (-a**2 + b**2 + 1)**2) >= 3*((-b**2/2 + (1 - a)**2/2)/(-a**2/2 - 3*b**2/2 + (1 - a)**2 + 1/2))",
+   "symbols": [
+    "a",
+    "b"
+   ]
+  },
+  "source": "physics_discover2 round 9441",
+  "statement": "[physics: two-body decay] Invariant Mass Ratio of Product 2 to System [model-proposed; physical meaning unverified] \u2265 3 \u00d7 Ratio of kinetic energy of product 1 to product 2 [model-proposed; physical meaning unverified]   on a < 1, b < 1, a + b < 1 (tight only at the edge of the domain, near (8.49e-17, 1))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
