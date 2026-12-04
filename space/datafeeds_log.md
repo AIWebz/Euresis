@@ -7122,3 +7122,5 @@
 - 2026-11-30 06:47 FINDING (confirmed on held-out rows): In 'Which Countries Punch Above Their Weight at the Olympics? 191-country ranking from officia' (Zenodo, doi 10.5281/zenodo.23867768): 'exp_gdp_total' follows a power law in 'exp_gni' (R² = 0.900 on the discovery half); held-out R² = 0.882 [emp-7e0dabb0eb94]
 - 2026-11-30 06:47 FINDING (confirmed on held-out rows): In 'Which Countries Punch Above Their Weight at the Olympics? 191-country ranking from officia' (Zenodo, doi 10.5281/zenodo.23867768): 'exp_negbin' follows a power law in 'exp_gdp_total' (R² = 0.913 on the discovery half); held-out R² = 0.899 [emp-addf413553ea]
 - 2026-11-30 06:47 data feeds: 41938 datasets analysed so far, 6183 confirmed findings
+- 2026-12-04 06:41 data feeds: online
+- 2026-12-04 06:41 data feeds: 41940 datasets analysed so far, 6183 confirmed findings
