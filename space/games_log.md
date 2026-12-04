@@ -53420,3 +53420,4 @@
 - 2026-12-04 22:59 SOLVED (proved): 0.1156332 — pre-period 257, period 116  [gam-f5d42295736d]
 - 2026-12-04 23:00 SOLVED (proved): 0.1156333 — pre-period 257, period 116  [gam-ee7252ea031e]
 - 2026-12-04 23:09 games: 101243 octal games solved, 440060 unresolved up to n = 3000
+- 2026-12-04 23:52 games: 101307 octal games solved, 440060 unresolved up to n = 3000
