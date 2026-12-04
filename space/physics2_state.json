@@ -131205,6 +131205,46 @@
    "family": "driven oscillator",
    "expr": "sqrt((1 - r**2)**2 + (2*z*r)**2)/sqrt(4*z**2 + 1)",
    "why": "affine combination of known quantities (amplitude / static deflection, Mechanical Impedance Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 + u)/(1 - u)) * sqrt((1 + v)/(1 - v)) / sqrt((1 + (u + v)/(1 + u*v)) / (1 - (u + v)/(1 + u*v",
+   "why": "affine combination of known quantities (composed speed / c)"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2) / (sqrt(1 - u**2) + sqrt(1 - v**2))",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2) / (sqrt(1 - u**2)*sqrt(1 - v**2))",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "1 - c/(c*x + 1)",
+   "why": "not positive on the physical domain"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "((1 - 2*c1 + c2)**2/9)/((1 - 2*c2 + c1)**2/9)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "sqrt((-2*c1 + c2 + 1)**2 + (c1 - 2*c2 + 1)**2)/((1 - c1)**2 + (1 - c2)**2 + (-c1 - c2 + 1)**2)",
+   "why": "affine combination of known quantities (output of firm 1, Total Welfare Efficiency Index [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "(-c1 - c2 + 2)**2/(18*((-2*c1 + c2 + 1)**2/9 + (-c1 - c2 + 2)**2/18 + (c1 - 2*c2 + 1)**2/9))",
+   "why": "affine combination of known quantities (output of firm 1, Consumer Surplus to Total Welfare Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "(-1 + (-c1 - c2 + 1)**2/((-2*c1 + c2 + 1)*(c1 - 2*c2 + 1)))**2",
+   "why": "affine combination of known quantities (output of firm 1, Welfare Deviation Index [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -143735,7 +143775,27 @@
   "collision|Square Root of Coefficient of Restitution Plus Reciprocal of Mass Ratio [model-proposed; physical meaning unverified]|Relative Kinetic Energy Gain of Target [model-proposed; physical meaning unverified]",
   "collision|Ratio of Final Velocities of Target to Projectile [model-proposed; physical meaning unverified]|Relative Kinetic Energy Gain of Target [model-proposed; physical meaning unverified]",
   "collision|Normalized Kinetic Energy Ratio of Projectile to Target [model-proposed; physical meaning unverified]|Relative Kinetic Energy Gain of Target [model-proposed; physical meaning unverified]",
-  "collision|Relative Kinetic Energy Gain of Target [model-proposed; physical meaning unverified]|target speed / initial speed"
+  "collision|Relative Kinetic Energy Gain of Target [model-proposed; physical meaning unverified]|target speed / initial speed",
+  "velocity addition|Energy-Momentum Ratio [model-proposed; physical meaning unverified]|Lorentz factor of the composed motion",
+  "velocity addition|Energy-Momentum Ratio [model-proposed; physical meaning unverified]|product of the two Lorentz factors",
+  "velocity addition|Energy-Momentum Ratio [model-proposed; physical meaning unverified]|Doppler factor of the composed motion",
+  "velocity addition|Energy-Momentum Ratio [model-proposed; physical meaning unverified]|kinetic energy of the composed motion / mc\u00b2",
+  "velocity addition|Energy-Momentum Ratio [model-proposed; physical meaning unverified]|sum of the two kinetic energies / mc\u00b2",
+  "velocity addition|Energy-Momentum Ratio [model-proposed; physical meaning unverified]|Relativistic momentum ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Energy-Momentum Ratio [model-proposed; physical meaning unverified]|Lorentz gamma of the composed motion [model-proposed; physical meaning unverified]",
+  "velocity addition|Energy-Momentum Ratio [model-proposed; physical meaning unverified]|Relative velocity in terms of rapidities [model-proposed; physical meaning unverified]",
+  "velocity addition|Energy-Momentum Ratio [model-proposed; physical meaning unverified]|Relativistic velocity parameter [model-proposed; physical meaning unverified]",
+  "velocity addition|Energy-Momentum Ratio [model-proposed; physical meaning unverified]|Energy-momentum invariant [model-proposed; physical meaning unverified]",
+  "velocity addition|Energy-Momentum Ratio [model-proposed; physical meaning unverified]|Energy-momentum ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Energy-Momentum Ratio [model-proposed; physical meaning unverified]|Total relativistic energy / mc\u00b2 [model-proposed; physical meaning unverified]",
+  "velocity addition|Energy-Momentum Ratio [model-proposed; physical meaning unverified]|Relativistic momentum magnitude ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Energy-Momentum Ratio [model-proposed; physical meaning unverified]|Relativistic Energy-Momentum Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Energy-Momentum Ratio [model-proposed; physical meaning unverified]|Relativistic Energy-Momentum Invariant [model-proposed; physical meaning unverified]",
+  "velocity addition|Energy-Momentum Ratio [model-proposed; physical meaning unverified]|Relativistic Beta Addition [model-proposed; physical meaning unverified]",
+  "velocity addition|Energy-Momentum Ratio [model-proposed; physical meaning unverified]|Total Relativistic Energy Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Energy-Momentum Ratio [model-proposed; physical meaning unverified]|Relativistic Momentum Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Energy-Momentum Ratio [model-proposed; physical meaning unverified]|Relativistic Velocity Addition [model-proposed; physical meaning unverified]",
+  "velocity addition|Energy-Momentum Ratio [model-proposed; physical meaning unverified]|Relativistic Energy-Momentum Invariant Ratio [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -163449,7 +163509,7 @@
    "k": "1/2"
   }
  ],
- "rounds": 9291,
+ "rounds": 9294,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",

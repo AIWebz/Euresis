@@ -10250,3 +10250,6 @@
 - 2026-12-04 08:03 round 9290: collision
 - 2026-12-04 08:10 round 9291: driven oscillator
 - 2026-12-04 08:11 round 9292: velocity addition
+- 2026-12-04 08:13 round 9293: Compton scattering
+- 2026-12-04 08:13 round 9294: Cournot duopoly
+- 2026-12-04 08:16 segment end: 9294 rounds, 5 discoveries, 2 known laws rediscovered
