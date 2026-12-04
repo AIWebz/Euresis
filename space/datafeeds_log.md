@@ -7261,3 +7261,4 @@ gradient
 - 2026-12-04 22:00 FINDING (confirmed on held-out rows): In 'Diel vertical migration promotes prokaryotic diversity in the Red Sea mesopelagic' (Zenodo, doi 10.5281/zenodo.5816123): 'NO3_umol_L' is linear in 'Si_umol_L' (R² = 0.962 on the discovery half); held-out R² = 0.951 [emp-8c3923608d52]
 - 2026-12-04 22:00 FINDING (confirmed on held-out rows): In 'Diel vertical migration promotes prokaryotic diversity in the Red Sea mesopelagic' (Zenodo, doi 10.5281/zenodo.5816123): 'NO3_umol_L' is linear in 'PO4_umol_L' (R² = 0.987 on the discovery half); held-out R² = 0.944 [emp-307e0033b670]
 - 2026-12-04 22:00 data feeds: 42587 datasets analysed so far, 6284 confirmed findings
+- 2026-12-04 23:10 data feeds: online
