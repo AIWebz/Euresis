@@ -134848,6 +134848,51 @@
    "family": "auction with a reserve price",
    "expr": "(-2*r**3/3 + r**2*v + 2/3)/(4*r**3/3 + r**2*v - r**2 + 1/3)",
    "why": "affine combination of known quantities (expected revenue, Welfare Reserve Efficiency with Seller Value [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "two-body decay",
+   "expr": "((-b**2/2 + (1 - a)**2/2))/(-a**2/2 - b**2 + (1 - a)**2 + 1/2)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "collision",
+   "expr": "e*(m + 1)/(m**2 + 1)",
+   "why": "affine combination of known quantities (target speed / initial speed, Coefficient of Restitution Adjusted by Mass Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "e**2*m**2/((m + 1)**2*(e**2*m**2/(m + 1)**2 + e**2*m/(m + 1) + (1 - e**2)/(m + 1) + 1))",
+   "why": "affine combination of known quantities (target speed / initial speed, Relative Kinetic Energy Ratio of Target to System [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "e**2*m**2/(-e**2 + (m + 1)**2 + 1)",
+   "why": "affine combination of known quantities (target speed / initial speed, Normalized Kinetic Energy Transfer to Target [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "m/(e + 1) + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, Mass Ratio Adjusted by Restitution [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt((1 - r**2)**2 + (2*z*r)**2)/sqrt(4*z**2 - 1)",
+   "why": "not finite on the whole physical domain"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt((1 - z**2)/(z**2 + 1))",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "1/(2*z)",
+   "why": "affine combination of known quantities (amplitude / static deflection, quality factor)"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt(4*r**2*z**2 + 1)/sqrt(4*z**2 + 1)",
+   "why": "a power or product of known quantities"
   }
  ],
  "tried": [
@@ -167568,7 +167613,7 @@
    "k": "3"
   }
  ],
- "rounds": 9528,
+ "rounds": 9531,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",

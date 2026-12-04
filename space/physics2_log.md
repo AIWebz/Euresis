@@ -10515,3 +10515,6 @@
 - 2026-12-04 21:40 round 9527: insurance and risk
 - 2026-12-04 21:41 round 9528: auction with a reserve price
 - 2026-12-04 21:42 round 9529: two-body decay
+- 2026-12-04 21:44 round 9530: collision
+- 2026-12-04 21:46 round 9531: driven oscillator
+- 2026-12-04 21:47 segment end: 9531 rounds, 5 discoveries, 2 known laws rediscovered
