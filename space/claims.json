@@ -4681067,5 +4681067,86 @@
   "statement": "Octal game 0.1150224 is completely solved: its Grundy values are periodic with pre-period 733 and period 74 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.64d74",
+   "held_out_r2": 0.93,
+   "held_out_rows": 50,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-ae0bc04613b6",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "9ee4f3a64684507a.csv",
+   "doi": "10.5061/dryad.64d74",
+   "form": "linear",
+   "params": [
+    19.33736550881639,
+    0.8751755387197169
+   ],
+   "seed": 2308294471,
+   "x": "total_p_a",
+   "y": "total_p_b"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Habitat patterns in tropical rain forests: a comparison of 105 plots in northwe' (Zenodo, doi 10.5061/dryad.64d74): 'total_p_b' is linear in 'total_p_a' (R\u00b2 = 0.927 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.8109601",
+   "held_out_r2": 0.8818,
+   "held_out_rows": 93,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-62d67d050c4c",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ed5c4843698eea66.csv",
+   "doi": "10.5281/zenodo.8109601",
+   "form": "linear",
+   "params": [
+    -1.3347565276139999,
+    0.4554300072528161
+   ],
+   "seed": 496546920,
+   "x": "acetate",
+   "y": "fructose"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data on soil compounds, respiration and incorporation of 13C-labeled substrate' (Zenodo, doi 10.5281/zenodo.8109601): 'fructose' is linear in 'acetate' (R\u00b2 = 0.904 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.8109601",
+   "held_out_r2": 0.8813,
+   "held_out_rows": 93,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-a3d81d8bc812",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ed5c4843698eea66.csv",
+   "doi": "10.5281/zenodo.8109601",
+   "form": "linear",
+   "params": [
+    -1.2926017144672648,
+    0.44070754495559844
+   ],
+   "seed": 496546920,
+   "x": "acetate",
+   "y": "glucose"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data on soil compounds, respiration and incorporation of 13C-labeled substrate' (Zenodo, doi 10.5281/zenodo.8109601): 'glucose' is linear in 'acetate' (R\u00b2 = 0.904 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]

@@ -7124,3 +7124,8 @@
 - 2026-11-30 06:47 data feeds: 41938 datasets analysed so far, 6183 confirmed findings
 - 2026-12-04 06:41 data feeds: online
 - 2026-12-04 06:41 data feeds: 41940 datasets analysed so far, 6183 confirmed findings
+- 2026-12-04 07:43 data feeds: online
+- 2026-12-04 07:43 FINDING (confirmed on held-out rows): In 'Data from: Habitat patterns in tropical rain forests: a comparison of 105 plots in northwe' (Zenodo, doi 10.5061/dryad.64d74): 'total_p_b' is linear in 'total_p_a' (R² = 0.927 on the discovery half); held-out R² = 0.930 [emp-ae0bc04613b6]
+- 2026-12-04 07:44 FINDING (confirmed on held-out rows): In 'Data on soil compounds, respiration and incorporation of 13C-labeled substrate' (Zenodo, doi 10.5281/zenodo.8109601): 'fructose' is linear in 'acetate' (R² = 0.904 on the discovery half); held-out R² = 0.882 [emp-62d67d050c4c]
+- 2026-12-04 07:44 FINDING (confirmed on held-out rows): In 'Data on soil compounds, respiration and incorporation of 13C-labeled substrate' (Zenodo, doi 10.5281/zenodo.8109601): 'glucose' is linear in 'acetate' (R² = 0.904 on the discovery half); held-out R² = 0.881 [emp-a3d81d8bc812]
+- 2026-12-04 07:44 data feeds: 41957 datasets analysed so far, 6186 confirmed findings
