@@ -4712633,5 +4712633,59 @@
   "statement": "Octal game 0.1153035 is completely solved: its Grundy values are periodic with pre-period 1 and period 10 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.3951355",
+   "held_out_r2": 0.9186,
+   "held_out_rows": 2629,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-458036ec5568",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "1c6a64dd1db90da6.csv",
+   "doi": "10.5281/zenodo.3951355",
+   "form": "linear",
+   "params": [
+    9.073104317090827,
+    0.08615319916156441
+   ],
+   "seed": 1440859946,
+   "x": "inpatient",
+   "y": "ICU"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'COVID-19@Semantics' (Zenodo, doi 10.5281/zenodo.3951355): 'ICU' is linear in 'inpatient' (R\u00b2 = 0.910 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.3951355",
+   "held_out_r2": 0.9174,
+   "held_out_rows": 2629,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-5935d7242902",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "1c6a64dd1db90da6.csv",
+   "doi": "10.5281/zenodo.3951355",
+   "form": "linear",
+   "params": [
+    -13.220926589997259,
+    0.1885903304861507
+   ],
+   "seed": 1440859946,
+   "x": "inpatient",
+   "y": "deaths"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'COVID-19@Semantics' (Zenodo, doi 10.5281/zenodo.3951355): 'deaths' is linear in 'inpatient' (R\u00b2 = 0.903 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]

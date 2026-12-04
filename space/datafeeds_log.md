@@ -7193,3 +7193,7 @@ gradient
 - 2026-12-04 12:29 FINDING (confirmed on held-out rows): In 'Data from: Allometric scaling laws linking biomass and rooting depth vary across ontogeny ' (Zenodo, doi 10.5061/dryad.6djh9w0x4): 'StemSumDimBase_mm' follows a power law in 'TotalBiomass_g' (R² = 0.921 on the discovery half); held-out R² = 0.915 [emp-225cfb09e5f1]
 - 2026-12-04 12:30 FINDING (confirmed on held-out rows): In 'Data from: Allometric scaling laws linking biomass and rooting depth vary across ontogeny ' (Zenodo, doi 10.5061/dryad.6djh9w0x4): 'TotalCanopyArea_cm2' follows a power law in 'TotalBiomass_g' (R² = 0.927 on the discovery half); held-out R² = 0.920 [emp-1b8ca7a0ca28]
 - 2026-12-04 12:30 data feeds: 42199 datasets analysed so far, 6236 confirmed findings
+- 2026-12-04 13:35 data feeds: online
+- 2026-12-04 13:35 FINDING (confirmed on held-out rows): In 'COVID-19@Semantics' (Zenodo, doi 10.5281/zenodo.3951355): 'ICU' is linear in 'inpatient' (R² = 0.910 on the discovery half); held-out R² = 0.919 [emp-458036ec5568]
+- 2026-12-04 13:35 FINDING (confirmed on held-out rows): In 'COVID-19@Semantics' (Zenodo, doi 10.5281/zenodo.3951355): 'deaths' is linear in 'inpatient' (R² = 0.903 on the discovery half); held-out R² = 0.917 [emp-5935d7242902]
+- 2026-12-04 13:37 data feeds: 42271 datasets analysed so far, 6238 confirmed findings
