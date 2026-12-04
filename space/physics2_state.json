@@ -135139,6 +135139,26 @@
    "family": "velocity addition",
    "expr": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)",
    "why": "affine combination of known quantities (composed speed / c, Relativistic Beta Addition [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "1/(c*x + 1) + 1/(c*x + 1)**2",
+   "why": "affine combination of known quantities (scattered photon energy / initial energy, Compton scattering cross-section factor [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "c/(x + 1) + 1/(x + 1)**2",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "c*x**2/(c*x + 1) + c*x",
+   "why": "affine combination of known quantities (electron kinetic energy / (m_e c\u00b2), 1/(scattered photon energy / initial energy))"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "1 - c/(c*x + 1)",
+   "why": "not positive on the physical domain"
   }
  ],
  "tried": [
@@ -167907,7 +167927,7 @@
    "k": "3"
   }
  ],
- "rounds": 9548,
+ "rounds": 9549,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",

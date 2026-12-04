@@ -10537,3 +10537,6 @@
 - 2026-12-04 22:26 round 9547: driven oscillator
 - 2026-12-04 22:27 round 9548: velocity addition
 - 2026-12-04 22:39 segment end: 9548 rounds, 5 discoveries, 2 known laws rediscovered
+- 2026-12-04 23:11 segment start (budget 30 min; model: Qwen3-8B; 5 discoveries so far)
+- 2026-12-04 23:11 round 9549: Compton scattering
+- 2026-12-04 23:12 round 9550: Cournot duopoly
