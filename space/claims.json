@@ -4714606,5 +4714606,34 @@
   "statement": "In 'Gold Spot Price (XAU/USD) Minute-Level OHLCV Dataset with Realized Volatility and Regime I' (Zenodo, doi 10.5281/zenodo.18774339): 'gk_vol_annualized' follows a power law in 'parkinson_vol_annualized' (R\u00b2 = 0.968 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "a < 1",
+    "b < 1",
+    "a + b < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-c05e9dfdc650",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'speed of product 2 / c'",
+  "payload": {
+   "assumptions": [
+    "a < 1",
+    "b < 1",
+    "a + b < 1"
+   ],
+   "claim": "sqrt((1 - (a + b)**2)*((a - b)**2 - 1)/4 + (a**2 - b**2 + 1)**2)/sqrt((1 - (a + b)**2)**2 + (-a**2 + b**2 + 1)**2 + (a**2 - b**2 + 1)**2) >= 1/2*(sqrt((1 - (a - b)**2)*(1 - (a + b)**2))/sqrt((-a**2 + b**2 + 1)**2 + (b**2 - (1 - a)**2 + 1)**2))",
+   "symbols": [
+    "a",
+    "b"
+   ]
+  },
+  "source": "physics_discover2 round 9385",
+  "statement": "[physics: two-body decay] Invariant Mass Ratio of Product 1 to System [model-proposed; physical meaning unverified] \u2265 1/2 \u00d7 Relative Velocity Magnitude [model-proposed; physical meaning unverified]   on a < 1, b < 1, a + b < 1 (tight only at the edge of the domain, near (2.72e-09, 4.31e-09))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
