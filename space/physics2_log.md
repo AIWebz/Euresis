@@ -10528,3 +10528,12 @@
 - 2026-12-04 22:09 round 9538: collision
 - 2026-12-04 22:11 round 9539: driven oscillator
 - 2026-12-04 22:12 round 9540: velocity addition
+- 2026-12-04 22:15 round 9541: Compton scattering
+- 2026-12-04 22:16 round 9542: Cournot duopoly
+- 2026-12-04 22:18 round 9543: insurance and risk
+- 2026-12-04 22:20 round 9544: auction with a reserve price
+- 2026-12-04 22:22 round 9545: two-body decay
+- 2026-12-04 22:23 round 9546: collision
+- 2026-12-04 22:26 round 9547: driven oscillator
+- 2026-12-04 22:27 round 9548: velocity addition
+- 2026-12-04 22:39 segment end: 9548 rounds, 5 discoveries, 2 known laws rediscovered
