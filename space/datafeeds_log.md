@@ -7211,3 +7211,5 @@ gradient
 - 2026-12-04 14:22 FINDING (confirmed on held-out rows): In 'Gold Spot Price (XAU/USD) Minute-Level OHLCV Dataset with Realized Volatility and Regime I' (Zenodo, doi 10.5281/zenodo.18774339): 'gk_vol_annualized' follows a power law in 'yz_vol' (R² = 0.973 on the discovery half); held-out R² = 0.977 [emp-26291d130d8b]
 - 2026-12-04 14:22 FINDING (confirmed on held-out rows): In 'Gold Spot Price (XAU/USD) Minute-Level OHLCV Dataset with Realized Volatility and Regime I' (Zenodo, doi 10.5281/zenodo.18774339): 'gk_vol_annualized' follows a power law in 'parkinson_vol_annualized' (R² = 0.968 on the discovery half); held-out R² = 0.970 [emp-d2f7915dedd1]
 - 2026-12-04 14:22 data feeds: 42290 datasets analysed so far, 6250 confirmed findings
+- 2026-12-04 15:23 data feeds: online
+- 2026-12-04 15:24 data feeds: 42290 datasets analysed so far, 6250 confirmed findings
