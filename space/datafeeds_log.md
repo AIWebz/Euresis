@@ -7197,3 +7197,4 @@ gradient
 - 2026-12-04 13:35 FINDING (confirmed on held-out rows): In 'COVID-19@Semantics' (Zenodo, doi 10.5281/zenodo.3951355): 'ICU' is linear in 'inpatient' (R² = 0.910 on the discovery half); held-out R² = 0.919 [emp-458036ec5568]
 - 2026-12-04 13:35 FINDING (confirmed on held-out rows): In 'COVID-19@Semantics' (Zenodo, doi 10.5281/zenodo.3951355): 'deaths' is linear in 'inpatient' (R² = 0.903 on the discovery half); held-out R² = 0.917 [emp-5935d7242902]
 - 2026-12-04 13:37 data feeds: 42271 datasets analysed so far, 6238 confirmed findings
+- 2026-12-04 14:20 data feeds: online
