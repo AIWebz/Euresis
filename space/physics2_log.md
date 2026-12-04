@@ -10286,3 +10286,10 @@
 - 2026-12-04 10:04 round 9322: collision
 - 2026-12-04 10:07 round 9323: driven oscillator
 - 2026-12-04 10:08 segment end: 9323 rounds, 5 discoveries, 2 known laws rediscovered
+- 2026-12-04 10:31 segment start (budget 30 min; model: Qwen3-8B; 5 discoveries so far)
+- 2026-12-04 10:31 round 9324: velocity addition
+- 2026-12-04 10:33 round 9325: Compton scattering
+- 2026-12-04 10:34 round 9326: Cournot duopoly
+- 2026-12-04 10:36 round 9327: insurance and risk
+- 2026-12-04 10:37 round 9328: auction with a reserve price
+- 2026-12-04 10:39 round 9329: two-body decay
