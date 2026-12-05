@@ -4814036,5 +4814036,545 @@
   "statement": "Octal game 0.1200221 is completely solved: its Grundy values are periodic with pre-period 1 and period 11 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.16917852",
+   "held_out_r2": 0.7931,
+   "held_out_rows": 98,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-a95dbefd5272",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "0031a73acb0ff704.csv",
+   "doi": "10.5281/zenodo.16917852",
+   "form": "linear",
+   "params": [
+    0.03828647298906211,
+    64.06026379408122
+   ],
+   "seed": 946107042,
+   "x": "H2S_FLUX [mol/mq/day]",
+   "y": "WS2006:1 H2S avg"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Soil flux and concentrations, Lazaresti, Harghita, Romania July 2022' (Zenodo, doi 10.5281/zenodo.16917852): 'WS2006:1 H2S avg' is linear in 'H2S_FLUX [mol/mq/day]' (R\u00b2 = 0.993 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.16917852",
+   "held_out_r2": -0.3581,
+   "held_out_rows": 98,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-0733ddf4cfe7",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "0031a73acb0ff704.csv",
+   "doi": "10.5281/zenodo.16917852",
+   "form": "linear",
+   "params": [
+    233.9491084111437,
+    247361.6012160995
+   ],
+   "seed": 946107042,
+   "x": "H2S_FLUX [mol/mq/day]",
+   "y": "WS2006:3 CO2 avg"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Soil flux and concentrations, Lazaresti, Harghita, Romania July 2022' (Zenodo, doi 10.5281/zenodo.16917852): 'WS2006:3 CO2 avg' is linear in 'H2S_FLUX [mol/mq/day]' (R\u00b2 = 0.928 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.16917852",
+   "held_out_r2": -2.1412,
+   "held_out_rows": 98,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-c6dc9a906c31",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "0031a73acb0ff704.csv",
+   "doi": "10.5281/zenodo.16917852",
+   "form": "linear",
+   "params": [
+    0.19489738008035684,
+    0.013813592164326552
+   ],
+   "seed": 946107042,
+   "x": "CO2_FLUX [mol/mq/day]",
+   "y": "WS2006:1 H2S avg"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Soil flux and concentrations, Lazaresti, Harghita, Romania July 2022' (Zenodo, doi 10.5281/zenodo.16917852): 'WS2006:1 H2S avg' is linear in 'CO2_FLUX [mol/mq/day]' (R\u00b2 = 0.969 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.16917852",
+   "held_out_r2": 0.9051,
+   "held_out_rows": 98,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-ae9f828a2051",
+  "kind": "empirical",
+  "novelty": "KNOWN: seawater carbonate chemistry (CO2SYS-type calculations) \u2014 not a discovery",
+  "payload": {
+   "dataset": "0031a73acb0ff704.csv",
+   "doi": "10.5281/zenodo.16917852",
+   "form": "linear",
+   "params": [
+    783.6612165444079,
+    55.704469906284594
+   ],
+   "seed": 946107042,
+   "x": "CO2_FLUX [mol/mq/day]",
+   "y": "WS2006:3 CO2 avg"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Soil flux and concentrations, Lazaresti, Harghita, Romania July 2022' (Zenodo, doi 10.5281/zenodo.16917852): 'WS2006:3 CO2 avg' is linear in 'CO2_FLUX [mol/mq/day]' (R\u00b2 = 0.987 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.16917971",
+   "held_out_r2": 0.081,
+   "held_out_rows": 122,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-e34db44f3a44",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "b0ad3d0a49066b28.csv",
+   "doi": "10.5281/zenodo.16917971",
+   "form": "linear",
+   "params": [
+    -0.0043169869804863745,
+    0.02257084250841247
+   ],
+   "seed": 4190525251,
+   "x": " H2S avg concentration (ppm)",
+   "y": "H2S_FLUX [mol/mq/day]"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Soil flux and concentration data in Lazaresti, Harghita, Romania, October 2020' (Zenodo, doi 10.5281/zenodo.16917971): 'H2S_FLUX [mol/mq/day]' is linear in ' H2S avg concentration (ppm)' (R\u00b2 = 0.907 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.16917971",
+   "held_out_r2": 0.9782,
+   "held_out_rows": 122,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-95a65e238b25",
+  "kind": "empirical",
+  "novelty": "KNOWN: seawater carbonate chemistry (CO2SYS-type calculations) \u2014 not a discovery",
+  "payload": {
+   "dataset": "b0ad3d0a49066b28.csv",
+   "doi": "10.5281/zenodo.16917971",
+   "form": "linear",
+   "params": [
+    -5.60649703872904,
+    0.012497154734040023
+   ],
+   "seed": 4190525251,
+   "x": " CO2 avg concentration (ppm)",
+   "y": "CO2_FLUX [mol/mq/day]"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Soil flux and concentration data in Lazaresti, Harghita, Romania, October 2020' (Zenodo, doi 10.5281/zenodo.16917971): 'CO2_FLUX [mol/mq/day]' is linear in ' CO2 avg concentration (ppm)' (R\u00b2 = 0.962 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.1b433",
+   "held_out_r2": 0.9389,
+   "held_out_rows": 77,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-d90a81b57864",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "2fbf22f4c3c08e40.csv",
+   "doi": "10.5061/dryad.1b433",
+   "form": "linear",
+   "params": [
+    -4.635928287720699,
+    0.898625314931344
+   ],
+   "seed": 697081064,
+   "x": "TotalN",
+   "y": "NO3_N"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Foliar damage beyond species distributions is partly explained by distance depe' (Zenodo, doi 10.5061/dryad.1b433): 'NO3_N' is linear in 'TotalN' (R\u00b2 = 0.929 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.1b433",
+   "held_out_r2": 0.866,
+   "held_out_rows": 77,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-f73c6b08e1b1",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "2fbf22f4c3c08e40.csv",
+   "doi": "10.5061/dryad.1b433",
+   "form": "linear",
+   "params": [
+    1.3465148975200667,
+    0.19775345605719902
+   ],
+   "seed": 697081064,
+   "x": "Ca",
+   "y": "Mg"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Foliar damage beyond species distributions is partly explained by distance depe' (Zenodo, doi 10.5061/dryad.1b433): 'Mg' is linear in 'Ca' (R\u00b2 = 0.931 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.5639644",
+   "held_out_r2": 0.9727,
+   "held_out_rows": 4800,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-dcd22c637a66",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "3cb2a6d7b8edf4d4.csv",
+   "doi": "10.5281/zenodo.5639644",
+   "form": "linear",
+   "params": [
+    0.31692744180278054,
+    0.8565689670113742
+   ],
+   "seed": 3003876399,
+   "x": "PRECIP_ppt_Mean",
+   "y": "SOILINFILT_soil_inf_Mean"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Simulated responses of big sagebrush ecosystems to increased precipitation intensity in th' (Zenodo, doi 10.5281/zenodo.5639644): 'SOILINFILT_soil_inf_Mean' is linear in 'PRECIP_ppt_Mean' (R\u00b2 = 0.975 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.5639644",
+   "held_out_r2": 0.982,
+   "held_out_rows": 4800,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-161ada121992",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "3cb2a6d7b8edf4d4.csv",
+   "doi": "10.5281/zenodo.5639644",
+   "form": "linear",
+   "params": [
+    -0.7101451007510219,
+    0.745340176245507
+   ],
+   "seed": 3003876399,
+   "x": "PRECIP_snow_fall_Mean",
+   "y": "PRECIP_snowmelt_Mean"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Simulated responses of big sagebrush ecosystems to increased precipitation intensity in th' (Zenodo, doi 10.5281/zenodo.5639644): 'PRECIP_snowmelt_Mean' is linear in 'PRECIP_snow_fall_Mean' (R\u00b2 = 0.984 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.5639644",
+   "held_out_r2": 0.9082,
+   "held_out_rows": 4800,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-d6f88818e5c7",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "3cb2a6d7b8edf4d4.csv",
+   "doi": "10.5281/zenodo.5639644",
+   "form": "power law",
+   "params": [
+    -1.060361495412748,
+    0.9819831569171897
+   ],
+   "seed": 3003876399,
+   "x": "PRECIP_snow_fall_Mean",
+   "y": "PRECIP_snowloss_Mean"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Simulated responses of big sagebrush ecosystems to increased precipitation intensity in th' (Zenodo, doi 10.5281/zenodo.5639644): 'PRECIP_snowloss_Mean' follows a power law in 'PRECIP_snow_fall_Mean' (R\u00b2 = 0.906 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.20766427",
+   "held_out_r2": 0.9793,
+   "held_out_rows": 156,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-d5ed0c0651e6",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "365779980deeb882.csv",
+   "doi": "10.5281/zenodo.20766427",
+   "form": "power law",
+   "params": [
+    -4.7133917638952365,
+    1.1051093999701769
+   ],
+   "seed": 335460561,
+   "x": "Pass_No200",
+   "y": "Fines_Coarse_ratio"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Interpreting non-linear compaction mechanics of expansive soils using reliability calibrat' (Zenodo, doi 10.5281/zenodo.20766427): 'Fines_Coarse_ratio' follows a power law in 'Pass_No200' (R\u00b2 = 0.994 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.20766427",
+   "held_out_r2": 0.9272,
+   "held_out_rows": 156,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-93a30b681349",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "365779980deeb882.csv",
+   "doi": "10.5281/zenodo.20766427",
+   "form": "linear",
+   "params": [
+    0.2044280291326826,
+    7.398470819805815
+   ],
+   "seed": 335460561,
+   "x": "PI_LL_ratio",
+   "y": "PI_log"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Interpreting non-linear compaction mechanics of expansive soils using reliability calibrat' (Zenodo, doi 10.5281/zenodo.20766427): 'PI_log' is linear in 'PI_LL_ratio' (R\u00b2 = 0.903 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.20766427",
+   "held_out_r2": 0.9896,
+   "held_out_rows": 156,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-9a653f89f6ac",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "365779980deeb882.csv",
+   "doi": "10.5281/zenodo.20766427",
+   "form": "logarithmic",
+   "params": [
+    4.06556925394794,
+    0.7603601231826149
+   ],
+   "seed": 335460561,
+   "x": "Fines_Coarse_ratio",
+   "y": "Pass_No200_log"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Interpreting non-linear compaction mechanics of expansive soils using reliability calibrat' (Zenodo, doi 10.5281/zenodo.20766427): 'Pass_No200_log' grows logarithmically in 'Fines_Coarse_ratio' (R\u00b2 = 0.997 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.13465721",
+   "held_out_r2": 0.9514,
+   "held_out_rows": 10000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-a2e08c3a1ade",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "9af68854f33f89a4.csv",
+   "doi": "10.5281/zenodo.13465721",
+   "form": "linear",
+   "params": [
+    1.6970094111644176,
+    2.030006600932353
+   ],
+   "seed": 49676657,
+   "x": "PRPHQP",
+   "y": "PRP1QP"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data set. Quantitative soil characterization using frequency domain electromagnetic induct' (Zenodo, doi 10.5281/zenodo.13465721): 'PRP1QP' is linear in 'PRPHQP' (R\u00b2 = 0.947 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.13465721",
+   "held_out_r2": 0.9836,
+   "held_out_rows": 10000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-87d1311aa9a9",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "9af68854f33f89a4.csv",
+   "doi": "10.5281/zenodo.13465721",
+   "form": "linear",
+   "params": [
+    -2.425279059780801,
+    0.9626211824929732
+   ],
+   "seed": 49676657,
+   "x": "HCP1QP",
+   "y": "PRP2QP"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data set. Quantitative soil characterization using frequency domain electromagnetic induct' (Zenodo, doi 10.5281/zenodo.13465721): 'PRP2QP' is linear in 'HCP1QP' (R\u00b2 = 0.982 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.13465721",
+   "held_out_r2": 0.9204,
+   "held_out_rows": 10000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-57470fb0467d",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "9af68854f33f89a4.csv",
+   "doi": "10.5281/zenodo.13465721",
+   "form": "exponential",
+   "params": [
+    -0.011389923181697716,
+    0.004985138845151969
+   ],
+   "seed": 49676657,
+   "x": "HCP2QP",
+   "y": "HCP2IP"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data set. Quantitative soil characterization using frequency domain electromagnetic induct' (Zenodo, doi 10.5281/zenodo.13465721): 'HCP2IP' grows exponentially in 'HCP2QP' (R\u00b2 = 0.919 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.13465721",
+   "held_out_r2": 0.9665,
+   "held_out_rows": 497,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-f11a939e9fa9",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "c584a440673b6730.csv",
+   "doi": "10.5281/zenodo.13465721",
+   "form": "power law",
+   "params": [
+    -0.18311570736801042,
+    1.0473207446077661
+   ],
+   "seed": 1573213160,
+   "x": "IAB (mA)",
+   "y": "Vab (V)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data set. Quantitative soil characterization using frequency domain electromagnetic induct' (Zenodo, doi 10.5281/zenodo.13465721): 'Vab (V)' follows a power law in 'IAB (mA)' (R\u00b2 = 0.971 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.13465721",
+   "held_out_r2": 0.9741,
+   "held_out_rows": 10000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-475c6cfe2fc3",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "fb5bcb628bd95f05.csv",
+   "doi": "10.5281/zenodo.13465721",
+   "form": "linear",
+   "params": [
+    -17.997792500080692,
+    1.0812995635894944
+   ],
+   "seed": 2738899934,
+   "x": "HCP2QP",
+   "y": "PRP4QP"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data set. Quantitative soil characterization using frequency domain electromagnetic induct' (Zenodo, doi 10.5281/zenodo.13465721): 'PRP4QP' is linear in 'HCP2QP' (R\u00b2 = 0.977 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.13465721",
+   "held_out_r2": 0.9158,
+   "held_out_rows": 10000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-b152eef1dd2d",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "fb5bcb628bd95f05.csv",
+   "doi": "10.5281/zenodo.13465721",
+   "form": "linear",
+   "params": [
+    -8.691876834756219,
+    0.22391809924422307
+   ],
+   "seed": 2738899934,
+   "x": "HCP4QP",
+   "y": "HCP4IP"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data set. Quantitative soil characterization using frequency domain electromagnetic induct' (Zenodo, doi 10.5281/zenodo.13465721): 'HCP4IP' is linear in 'HCP4QP' (R\u00b2 = 0.917 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
