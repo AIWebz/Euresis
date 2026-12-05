@@ -10890,3 +10890,5 @@
 - 2026-12-05 14:46 round 9866: collision
 - 2026-12-05 14:49 round 9867: driven oscillator
 - 2026-12-05 14:49 segment end: 9867 rounds, 5 discoveries, 2 known laws rediscovered
+- 2026-12-05 15:15 segment start (budget 30 min; model: Qwen3-8B; 5 discoveries so far)
+- 2026-12-05 15:15 round 9868: velocity addition
