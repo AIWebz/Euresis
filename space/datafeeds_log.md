@@ -7320,3 +7320,4 @@ gradient
 - 2026-12-05 02:57 FINDING (confirmed on held-out rows): In 'Testing for adaptive radiation: a new approach applied to Madagascar frogs' (Zenodo, doi 10.5061/dryad.z08kprr9s): 'FOOT' is linear in 'TIBL' (R² = 0.914 on the discovery half); held-out R² = 0.897 [emp-8377c0a343b7]
 - 2026-12-05 02:57 FINDING (confirmed on held-out rows): In 'Testing for adaptive radiation: a new approach applied to Madagascar frogs' (Zenodo, doi 10.5061/dryad.z08kprr9s): 'lg.mus.mass' follows a power law in 'FOOT' (R² = 0.923 on the discovery half); held-out R² = 0.923 [emp-e770a4eb323e]
 - 2026-12-05 02:57 data feeds: 42910 datasets analysed so far, 6333 confirmed findings
+- 2026-12-05 03:42 data feeds: online
