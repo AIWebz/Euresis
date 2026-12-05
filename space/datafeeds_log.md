@@ -7347,3 +7347,4 @@ gradient
 - 2026-12-05 08:37 FINDING (confirmed on held-out rows): In 'Data set. Quantitative soil characterization using frequency domain electromagnetic induct' (Zenodo, doi 10.5281/zenodo.13465721): 'PRP4QP' is linear in 'HCP2QP' (R² = 0.977 on the discovery half); held-out R² = 0.974 [emp-475c6cfe2fc3]
 - 2026-12-05 08:37 FINDING (confirmed on held-out rows): In 'Data set. Quantitative soil characterization using frequency domain electromagnetic induct' (Zenodo, doi 10.5281/zenodo.13465721): 'HCP4IP' is linear in 'HCP4QP' (R² = 0.917 on the discovery half); held-out R² = 0.916 [emp-b152eef1dd2d]
 - 2026-12-05 08:37 data feeds: 43080 datasets analysed so far, 6348 confirmed findings
+- 2026-12-05 09:26 data feeds: online
