@@ -7290,3 +7290,4 @@ gradient
 - 2026-12-05 01:51 FINDING (confirmed on held-out rows): In 'Long-term experimental drought alters floral scent and pollinator visits in a Mediterranea' (Zenodo, doi 10.5061/dryad.h70rxwdmz): 'MeanMass' is linear in 'Nseeds' (R² = 0.966 on the discovery half); held-out R² = 0.946 [emp-08af1317a4ea]
 - 2026-12-05 01:51 FINDING (confirmed on held-out rows): In 'Long-term experimental drought alters floral scent and pollinator visits in a Mediterranea' (Zenodo, doi 10.5061/dryad.h70rxwdmz): 'EG1' is linear in 'EB1' (R² = 0.949 on the discovery half); held-out R² = 0.942 [emp-5b94ca44f891]
 - 2026-12-05 01:52 data feeds: 42864 datasets analysed so far, 6305 confirmed findings
+- 2026-12-05 02:53 data feeds: online
