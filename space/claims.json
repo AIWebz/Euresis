@@ -4850471,5 +4850471,977 @@
   "statement": "Octal game 0.1231213 is completely solved: its Grundy values are periodic with pre-period 27 and period 4 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.17659530",
+   "held_out_r2": 0.8238,
+   "held_out_rows": 90,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-e1171e50fb3c",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "dc43f5cffc286ad6.csv",
+   "doi": "10.5281/zenodo.17659530",
+   "form": "power law",
+   "params": [
+    0.1444064101461539,
+    1.6828362339994587
+   ],
+   "seed": 3639355083,
+   "x": "q",
+   "y": "L"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Supplementary materials for \"Robust variational optimization of trajectories for informati' (Zenodo, doi 10.5281/zenodo.17659530): 'L' follows a power law in 'q' (R\u00b2 = 0.965 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.17659530",
+   "held_out_r2": 0.9837,
+   "held_out_rows": 90,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-b82abf484d68",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "dc43f5cffc286ad6.csv",
+   "doi": "10.5281/zenodo.17659530",
+   "form": "linear",
+   "params": [
+    -0.7204762599146354,
+    0.7200391571446012
+   ],
+   "seed": 3639355083,
+   "x": "L",
+   "y": "Psi"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Supplementary materials for \"Robust variational optimization of trajectories for informati' (Zenodo, doi 10.5281/zenodo.17659530): 'Psi' is linear in 'L' (R\u00b2 = 0.983 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.17659530",
+   "held_out_r2": 0.9845,
+   "held_out_rows": 90,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-521ff38be2b7",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "dc43f5cffc286ad6.csv",
+   "doi": "10.5281/zenodo.17659530",
+   "form": "linear",
+   "params": [
+    -36.023812995731774,
+    37.00195785723005
+   ],
+   "seed": 3639355083,
+   "x": "L",
+   "y": "J_step"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Supplementary materials for \"Robust variational optimization of trajectories for informati' (Zenodo, doi 10.5281/zenodo.17659530): 'J_step' is linear in 'L' (R\u00b2 = 0.984 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.17469754",
+   "held_out_r2": 0.964,
+   "held_out_rows": 3000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-8ce76fe3429d",
+  "kind": "empirical",
+  "novelty": "KNOWN: seawater carbonate chemistry (CO2SYS-type calculations) \u2014 not a discovery",
+  "payload": {
+   "dataset": "a7bfd985356b98dc.csv",
+   "doi": "10.5281/zenodo.17469754",
+   "form": "linear",
+   "params": [
+    0.16646487012940225,
+    1.3000720268770938
+   ],
+   "seed": 469284760,
+   "x": "harvested_mtco2pa",
+   "y": "annual_growth_mtco2pa"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Prospective climate change impacts of Swiss forest management and wood utilization strateg' (Zenodo, doi 10.5281/zenodo.17469754): 'annual_growth_mtco2pa' is linear in 'harvested_mtco2pa' (R\u00b2 = 0.962 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.17469754",
+   "held_out_r2": 0.9297,
+   "held_out_rows": 3000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-714c89759757",
+  "kind": "empirical",
+  "novelty": "KNOWN: seawater carbonate chemistry (CO2SYS-type calculations) \u2014 not a discovery",
+  "payload": {
+   "dataset": "a7bfd985356b98dc.csv",
+   "doi": "10.5281/zenodo.17469754",
+   "form": "linear",
+   "params": [
+    12.308556196064604,
+    60.31423939343775
+   ],
+   "seed": 469284760,
+   "x": "harvested_mtco2pa",
+   "y": "above_ground_biomass_mtco2"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Prospective climate change impacts of Swiss forest management and wood utilization strateg' (Zenodo, doi 10.5281/zenodo.17469754): 'above_ground_biomass_mtco2' is linear in 'harvested_mtco2pa' (R\u00b2 = 0.924 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.17469754",
+   "held_out_r2": 0.9717,
+   "held_out_rows": 3000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-bde8d40f111d",
+  "kind": "empirical",
+  "novelty": "KNOWN: seawater carbonate chemistry (CO2SYS-type calculations) \u2014 not a discovery",
+  "payload": {
+   "dataset": "a7bfd985356b98dc.csv",
+   "doi": "10.5281/zenodo.17469754",
+   "form": "power law",
+   "params": [
+    -3.1688999936676936,
+    1.0340108428240367
+   ],
+   "seed": 469284760,
+   "x": "harvested_mtco2pa",
+   "y": "co2_material_wood_mtco2"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Prospective climate change impacts of Swiss forest management and wood utilization strateg' (Zenodo, doi 10.5281/zenodo.17469754): 'co2_material_wood_mtco2' follows a power law in 'harvested_mtco2pa' (R\u00b2 = 0.972 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.17469754",
+   "held_out_r2": 0.9643,
+   "held_out_rows": 3000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-60eae0549ea8",
+  "kind": "empirical",
+  "novelty": "KNOWN: seawater carbonate chemistry (CO2SYS-type calculations) \u2014 not a discovery",
+  "payload": {
+   "dataset": "a7bfd985356b98dc.csv",
+   "doi": "10.5281/zenodo.17469754",
+   "form": "linear",
+   "params": [
+    -0.09361155573801638,
+    -0.9824247062750662
+   ],
+   "seed": 469284760,
+   "x": "harvested_mtco2pa",
+   "y": "nep_above_mtco2pa"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Prospective climate change impacts of Swiss forest management and wood utilization strateg' (Zenodo, doi 10.5281/zenodo.17469754): 'nep_above_mtco2pa' is linear in 'harvested_mtco2pa' (R\u00b2 = 0.964 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.17469754",
+   "held_out_r2": 0.9618,
+   "held_out_rows": 3000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-7fe11eccec35",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "a7bfd985356b98dc.csv",
+   "doi": "10.5281/zenodo.17469754",
+   "form": "linear",
+   "params": [
+    0.17725134879992768,
+    1.4888612581591651
+   ],
+   "seed": 469284760,
+   "x": "harvested_all_mm3pa",
+   "y": "annual_growth_mtco2pa"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Prospective climate change impacts of Swiss forest management and wood utilization strateg' (Zenodo, doi 10.5281/zenodo.17469754): 'annual_growth_mtco2pa' is linear in 'harvested_all_mm3pa' (R\u00b2 = 0.960 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.17469754",
+   "held_out_r2": 0.9272,
+   "held_out_rows": 3000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-acc61f6ab54b",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "a7bfd985356b98dc.csv",
+   "doi": "10.5281/zenodo.17469754",
+   "form": "linear",
+   "params": [
+    12.85987580143136,
+    69.05119477107144
+   ],
+   "seed": 469284760,
+   "x": "harvested_all_mm3pa",
+   "y": "above_ground_biomass_mtco2"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Prospective climate change impacts of Swiss forest management and wood utilization strateg' (Zenodo, doi 10.5281/zenodo.17469754): 'above_ground_biomass_mtco2' is linear in 'harvested_all_mm3pa' (R\u00b2 = 0.921 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.17469754",
+   "held_out_r2": 0.9624,
+   "held_out_rows": 3000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-4b291cf4a64b",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "a7bfd985356b98dc.csv",
+   "doi": "10.5281/zenodo.17469754",
+   "form": "linear",
+   "params": [
+    -0.10121889840197724,
+    -1.125317053313028
+   ],
+   "seed": 469284760,
+   "x": "harvested_all_mm3pa",
+   "y": "nep_above_mtco2pa"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Prospective climate change impacts of Swiss forest management and wood utilization strateg' (Zenodo, doi 10.5281/zenodo.17469754): 'nep_above_mtco2pa' is linear in 'harvested_all_mm3pa' (R\u00b2 = 0.962 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.17469754",
+   "held_out_r2": 0.9748,
+   "held_out_rows": 3000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-d1021125d36f",
+  "kind": "empirical",
+  "novelty": "KNOWN: seawater carbonate chemistry (CO2SYS-type calculations) \u2014 not a discovery",
+  "payload": {
+   "dataset": "a7bfd985356b98dc.csv",
+   "doi": "10.5281/zenodo.17469754",
+   "form": "linear",
+   "params": [
+    3.4921382162374774,
+    46.68895646017496
+   ],
+   "seed": 469284760,
+   "x": "annual_growth_mtco2pa",
+   "y": "above_ground_biomass_mtco2"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Prospective climate change impacts of Swiss forest management and wood utilization strateg' (Zenodo, doi 10.5281/zenodo.17469754): 'above_ground_biomass_mtco2' is linear in 'annual_growth_mtco2pa' (R\u00b2 = 0.973 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.17469754",
+   "held_out_r2": 0.9114,
+   "held_out_rows": 3000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-c35ffc7de298",
+  "kind": "empirical",
+  "novelty": "KNOWN: seawater carbonate chemistry (CO2SYS-type calculations) \u2014 not a discovery",
+  "payload": {
+   "dataset": "a7bfd985356b98dc.csv",
+   "doi": "10.5281/zenodo.17469754",
+   "form": "linear",
+   "params": [
+    -0.0025246991904874115,
+    0.03326667727052815
+   ],
+   "seed": 469284760,
+   "x": "annual_growth_mtco2pa",
+   "y": "co2_material_wood_mtco2"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Prospective climate change impacts of Swiss forest management and wood utilization strateg' (Zenodo, doi 10.5281/zenodo.17469754): 'co2_material_wood_mtco2' is linear in 'annual_growth_mtco2pa' (R\u00b2 = 0.907 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.17469754",
+   "held_out_r2": 0.9506,
+   "held_out_rows": 3000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-762d7fda0308",
+  "kind": "empirical",
+  "novelty": "KNOWN: seawater carbonate chemistry (CO2SYS-type calculations) \u2014 not a discovery",
+  "payload": {
+   "dataset": "a7bfd985356b98dc.csv",
+   "doi": "10.5281/zenodo.17469754",
+   "form": "linear",
+   "params": [
+    -0.029398880767215654,
+    -0.015514218504191105
+   ],
+   "seed": 469284760,
+   "x": "above_ground_biomass_mtco2",
+   "y": "nep_above_mtco2pa"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Prospective climate change impacts of Swiss forest management and wood utilization strateg' (Zenodo, doi 10.5281/zenodo.17469754): 'nep_above_mtco2pa' is linear in 'above_ground_biomass_mtco2' (R\u00b2 = 0.946 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.17469754",
+   "held_out_r2": 0.9567,
+   "held_out_rows": 3000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-d6747276056f",
+  "kind": "empirical",
+  "novelty": "KNOWN: seawater carbonate chemistry (CO2SYS-type calculations) \u2014 not a discovery",
+  "payload": {
+   "dataset": "a7bfd985356b98dc.csv",
+   "doi": "10.5281/zenodo.17469754",
+   "form": "linear",
+   "params": [
+    0.024900182093194122,
+    0.8855594105255611
+   ],
+   "seed": 469284760,
+   "x": "co2_ethylene_bio_mtco2",
+   "y": "co2_heat_fossil_mtco2"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Prospective climate change impacts of Swiss forest management and wood utilization strateg' (Zenodo, doi 10.5281/zenodo.17469754): 'co2_heat_fossil_mtco2' is linear in 'co2_ethylene_bio_mtco2' (R\u00b2 = 0.954 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.17469754",
+   "held_out_r2": 0.9507,
+   "held_out_rows": 3000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-c81cc946727c",
+  "kind": "empirical",
+  "novelty": "KNOWN: seawater carbonate chemistry (CO2SYS-type calculations) \u2014 not a discovery",
+  "payload": {
+   "dataset": "a7bfd985356b98dc.csv",
+   "doi": "10.5281/zenodo.17469754",
+   "form": "linear",
+   "params": [
+    0.026185264952457397,
+    -3.839571214119476
+   ],
+   "seed": 469284760,
+   "x": "co2_ethylene_fossil_mtco2",
+   "y": "co2_heat_fossil_mtco2"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Prospective climate change impacts of Swiss forest management and wood utilization strateg' (Zenodo, doi 10.5281/zenodo.17469754): 'co2_heat_fossil_mtco2' is linear in 'co2_ethylene_fossil_mtco2' (R\u00b2 = 0.947 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.17469754",
+   "held_out_r2": 0.9161,
+   "held_out_rows": 3000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-3c45c7f46275",
+  "kind": "empirical",
+  "novelty": "KNOWN: seawater carbonate chemistry (CO2SYS-type calculations) \u2014 not a discovery",
+  "payload": {
+   "dataset": "a7bfd985356b98dc.csv",
+   "doi": "10.5281/zenodo.17469754",
+   "form": "linear",
+   "params": [
+    -0.27476547153884856,
+    -20.642465404867195
+   ],
+   "seed": 469284760,
+   "x": "co2_material_wood_mtco2",
+   "y": "nep_above_mtco2pa"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Prospective climate change impacts of Swiss forest management and wood utilization strateg' (Zenodo, doi 10.5281/zenodo.17469754): 'nep_above_mtco2pa' is linear in 'co2_material_wood_mtco2' (R\u00b2 = 0.912 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22395348",
+   "held_out_r2": 0.9809,
+   "held_out_rows": 102,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-ba19ab701186",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ea047613ef01c9f0.csv",
+   "doi": "10.5281/zenodo.22395348",
+   "form": "linear",
+   "params": [
+    -0.016730177154910163,
+    0.43522803617339983
+   ],
+   "seed": 1810282097,
+   "x": "yld_pct_change",
+   "y": "yld_abs_change"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data and analysis code for \"Persistent childhood otitis media disability across 204 countr' (Zenodo, doi 10.5281/zenodo.22395348): 'yld_abs_change' is linear in 'yld_pct_change' (R\u00b2 = 0.979 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22395348",
+   "held_out_r2": 0.8908,
+   "held_out_rows": 102,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-5f8b1179b09c",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "0f3be6c497cbc543.csv",
+   "doi": "10.5281/zenodo.22395348",
+   "form": "linear",
+   "params": [
+    -0.2273762852183946,
+    0.7202299191912314
+   ],
+   "seed": 4285028927,
+   "x": "yld_pct_change",
+   "y": "prevalence_pct_change"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data and analysis code for \"Persistent childhood otitis media disability across 204 countr' (Zenodo, doi 10.5281/zenodo.22395348): 'prevalence_pct_change' is linear in 'yld_pct_change' (R\u00b2 = 0.947 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10450921",
+   "held_out_r2": 0.9671,
+   "held_out_rows": 2078,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-6d58e84694d1",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "feedc9d35ffc5b76.csv",
+   "doi": "10.5281/zenodo.10450921",
+   "form": "linear",
+   "params": [
+    -129.9411583305992,
+    0.15943646830615346
+   ],
+   "seed": 3933108125,
+   "x": "Green weight production (Q_tlw)",
+   "y": "Byproduct (Q_tlw), landed-gutted(Q-R)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Organic Matter Database (OMD)' (Zenodo, doi 10.5281/zenodo.10450921): 'Byproduct (Q_tlw), landed-gutted(Q-R)' is linear in 'Green weight production (Q_tlw)' (R\u00b2 = 0.962 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10450921",
+   "held_out_r2": 0.9683,
+   "held_out_rows": 2078,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-4d72b465c1c7",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "feedc9d35ffc5b76.csv",
+   "doi": "10.5281/zenodo.10450921",
+   "form": "linear",
+   "params": [
+    -128.48334283193847,
+    0.1758163370548488
+   ],
+   "seed": 3933108125,
+   "x": "Landed weight (Q_tlw)",
+   "y": "Byproduct (Q_tlw), landed-gutted(Q-R)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Organic Matter Database (OMD)' (Zenodo, doi 10.5281/zenodo.10450921): 'Byproduct (Q_tlw), landed-gutted(Q-R)' is linear in 'Landed weight (Q_tlw)' (R\u00b2 = 0.963 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10450921",
+   "held_out_r2": 0.9532,
+   "held_out_rows": 2078,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-25c4c6715b88",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "feedc9d35ffc5b76.csv",
+   "doi": "10.5281/zenodo.10450921",
+   "form": "linear",
+   "params": [
+    -145.74007904660638,
+    0.21122954538655722
+   ],
+   "seed": 3933108125,
+   "x": "Gutted and head-off weight (Q_tlw)",
+   "y": "Byproduct (Q_tlw), landed-gutted(Q-R)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Organic Matter Database (OMD)' (Zenodo, doi 10.5281/zenodo.10450921): 'Byproduct (Q_tlw), landed-gutted(Q-R)' is linear in 'Gutted and head-off weight (Q_tlw)' (R\u00b2 = 0.946 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10450921",
+   "held_out_r2": 0.9816,
+   "held_out_rows": 2078,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-4ba7009f24ea",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "feedc9d35ffc5b76.csv",
+   "doi": "10.5281/zenodo.10450921",
+   "form": "linear",
+   "params": [
+    -117.49910705902022,
+    0.31570041751293
+   ],
+   "seed": 3933108125,
+   "x": "Fillets weight (Q_tlw)",
+   "y": "Byproduct (Q_tlw), landed-gutted(Q-R)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Organic Matter Database (OMD)' (Zenodo, doi 10.5281/zenodo.10450921): 'Byproduct (Q_tlw), landed-gutted(Q-R)' is linear in 'Fillets weight (Q_tlw)' (R\u00b2 = 0.978 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10450921",
+   "held_out_r2": 0.9883,
+   "held_out_rows": 2078,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-0104ba7c0e4f",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "feedc9d35ffc5b76.csv",
+   "doi": "10.5281/zenodo.10450921",
+   "form": "linear",
+   "params": [
+    111.79244114782402,
+    0.7800043923125325
+   ],
+   "seed": 3933108125,
+   "x": "Fillets weight (Q_tlw)",
+   "y": "Byproduct (Q_tlw), landed-fillet (Q-S)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Organic Matter Database (OMD)' (Zenodo, doi 10.5281/zenodo.10450921): 'Byproduct (Q_tlw), landed-fillet (Q-S)' is linear in 'Fillets weight (Q_tlw)' (R\u00b2 = 0.987 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10450921",
+   "held_out_r2": 0.9883,
+   "held_out_rows": 2078,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-130d9e4121ff",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "feedc9d35ffc5b76.csv",
+   "doi": "10.5281/zenodo.10450921",
+   "form": "linear",
+   "params": [
+    27.946945417189035,
+    0.1950011240843842
+   ],
+   "seed": 3933108125,
+   "x": "Fillets weight (Q_tlw)",
+   "y": "By-product production (tons DM/year)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Organic Matter Database (OMD)' (Zenodo, doi 10.5281/zenodo.10450921): 'By-product production (tons DM/year)' is linear in 'Fillets weight (Q_tlw)' (R\u00b2 = 0.987 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10450921",
+   "held_out_r2": 0.9453,
+   "held_out_rows": 2078,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-4e5214817a9d",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "feedc9d35ffc5b76.csv",
+   "doi": "10.5281/zenodo.10450921",
+   "form": "linear",
+   "params": [
+    480.05871151141037,
+    2.382031141620223
+   ],
+   "seed": 3933108125,
+   "x": "Byproduct (Q_tlw), landed-gutted(Q-R)",
+   "y": "Byproduct (Q_tlw), landed-fillet (Q-S)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Organic Matter Database (OMD)' (Zenodo, doi 10.5281/zenodo.10450921): 'Byproduct (Q_tlw), landed-fillet (Q-S)' is linear in 'Byproduct (Q_tlw), landed-gutted(Q-R)' (R\u00b2 = 0.938 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10450921",
+   "held_out_r2": 0.9453,
+   "held_out_rows": 2078,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-66d166db97d5",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "feedc9d35ffc5b76.csv",
+   "doi": "10.5281/zenodo.10450921",
+   "form": "linear",
+   "params": [
+    120.01352050021326,
+    0.5955078702691532
+   ],
+   "seed": 3933108125,
+   "x": "Byproduct (Q_tlw), landed-gutted(Q-R)",
+   "y": "By-product production (tons DM/year)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Organic Matter Database (OMD)' (Zenodo, doi 10.5281/zenodo.10450921): 'By-product production (tons DM/year)' is linear in 'Byproduct (Q_tlw), landed-gutted(Q-R)' (R\u00b2 = 0.938 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10450921",
+   "held_out_r2": 0.9581,
+   "held_out_rows": 3834,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-5b96cff01b2f",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "01b4b1a2223746f7.csv",
+   "doi": "10.5281/zenodo.10450921",
+   "form": "power law",
+   "params": [
+    0.962411891400746,
+    1.017120481465792
+   ],
+   "seed": 1368767111,
+   "x": "Area.1",
+   "y": "Resid production (tonnes/year)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Organic Matter Database (OMD)' (Zenodo, doi 10.5281/zenodo.10450921): 'Resid production (tonnes/year)' follows a power law in 'Area.1' (R\u00b2 = 0.958 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10450921",
+   "held_out_r2": 0.9793,
+   "held_out_rows": 1062,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-621e0140d498",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "47d4ec4900087953.csv",
+   "doi": "10.5281/zenodo.10450921",
+   "form": "linear",
+   "params": [
+    -3.1566856003856993,
+    0.4564717969985142
+   ],
+   "seed": 2150661840,
+   "x": "Average live weight (kg/animal)",
+   "y": "Residue (kg) per animal sloughtered discounting hide"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Organic Matter Database (OMD)' (Zenodo, doi 10.5281/zenodo.10450921): 'Residue (kg) per animal sloughtered discounting hide' is linear in 'Average live weight (kg/animal)' (R\u00b2 = 0.978 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22033730",
+   "held_out_r2": 0.9758,
+   "held_out_rows": 458,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-87358ca47858",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "b7790c4d60298c5b.csv",
+   "doi": "10.5281/zenodo.22033730",
+   "form": "power law",
+   "params": [
+    -0.31305514110875243,
+    0.9187184916493271
+   ],
+   "seed": 3035258101,
+   "x": "B",
+   "y": "C"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Dataset for Differential Learning for Robust Prediction of Thermal Stability with Applicat' (Zenodo, doi 10.5281/zenodo.22033730): 'C' follows a power law in 'B' (R\u00b2 = 0.975 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22033730",
+   "held_out_r2": 0.9785,
+   "held_out_rows": 458,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-8bede9f8bc5e",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "b7790c4d60298c5b.csv",
+   "doi": "10.5281/zenodo.22033730",
+   "form": "power law",
+   "params": [
+    7.314042987744183,
+    -0.8752800836610669
+   ],
+   "seed": 3035258101,
+   "x": "B",
+   "y": "r2"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Dataset for Differential Learning for Robust Prediction of Thermal Stability with Applicat' (Zenodo, doi 10.5281/zenodo.22033730): 'r2' follows a power law in 'B' (R\u00b2 = 0.978 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22033730",
+   "held_out_r2": 0.9937,
+   "held_out_rows": 458,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-17cdaf4246bb",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "b7790c4d60298c5b.csv",
+   "doi": "10.5281/zenodo.22033730",
+   "form": "power law",
+   "params": [
+    7.0203400582818665,
+    -0.9490277162266757
+   ],
+   "seed": 3035258101,
+   "x": "C",
+   "y": "r2"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Dataset for Differential Learning for Robust Prediction of Thermal Stability with Applicat' (Zenodo, doi 10.5281/zenodo.22033730): 'r2' follows a power law in 'C' (R\u00b2 = 0.994 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22033730",
+   "held_out_r2": 0.9003,
+   "held_out_rows": 458,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-986197143ebc",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "b7790c4d60298c5b.csv",
+   "doi": "10.5281/zenodo.22033730",
+   "form": "power law",
+   "params": [
+    0.28132468201527727,
+    0.43602818880432515
+   ],
+   "seed": 3035258101,
+   "x": "r2",
+   "y": "Cv"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Dataset for Differential Learning for Robust Prediction of Thermal Stability with Applicat' (Zenodo, doi 10.5281/zenodo.22033730): 'Cv' follows a power law in 'r2' (R\u00b2 = 0.907 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22033730",
+   "held_out_r2": 0.8977,
+   "held_out_rows": 458,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-74932cbc9578",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "b7790c4d60298c5b.csv",
+   "doi": "10.5281/zenodo.22033730",
+   "form": "linear",
+   "params": [
+    7.180223930677275,
+    -0.0017432775044251604
+   ],
+   "seed": 3035258101,
+   "x": "U0",
+   "y": "Cv"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Dataset for Differential Learning for Robust Prediction of Thermal Stability with Applicat' (Zenodo, doi 10.5281/zenodo.22033730): 'Cv' is linear in 'U0' (R\u00b2 = 0.920 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22033730",
+   "held_out_r2": 0.8977,
+   "held_out_rows": 458,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-72978d91ed53",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "b7790c4d60298c5b.csv",
+   "doi": "10.5281/zenodo.22033730",
+   "form": "linear",
+   "params": [
+    7.180336902591264,
+    -0.001743299539571709
+   ],
+   "seed": 3035258101,
+   "x": "U",
+   "y": "Cv"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Dataset for Differential Learning for Robust Prediction of Thermal Stability with Applicat' (Zenodo, doi 10.5281/zenodo.22033730): 'Cv' is linear in 'U' (R\u00b2 = 0.920 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22033730",
+   "held_out_r2": 0.8977,
+   "held_out_rows": 458,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-a62b814358e8",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "b7790c4d60298c5b.csv",
+   "doi": "10.5281/zenodo.22033730",
+   "form": "linear",
+   "params": [
+    7.180381692614293,
+    -0.0017432995394614298
+   ],
+   "seed": 3035258101,
+   "x": "H (kcal/mol)",
+   "y": "Cv"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Dataset for Differential Learning for Robust Prediction of Thermal Stability with Applicat' (Zenodo, doi 10.5281/zenodo.22033730): 'Cv' is linear in 'H (kcal/mol)' (R\u00b2 = 0.920 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22033730",
+   "held_out_r2": 0.8977,
+   "held_out_rows": 458,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-41bf64a0eb1b",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "b7790c4d60298c5b.csv",
+   "doi": "10.5281/zenodo.22033730",
+   "form": "linear",
+   "params": [
+    7.179077356804839,
+    -0.0017432419548098228
+   ],
+   "seed": 3035258101,
+   "x": "G",
+   "y": "Cv"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Dataset for Differential Learning for Robust Prediction of Thermal Stability with Applicat' (Zenodo, doi 10.5281/zenodo.22033730): 'Cv' is linear in 'G' (R\u00b2 = 0.920 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
