@@ -7389,3 +7389,5 @@ gradient
 - 2026-12-05 09:31 FINDING (confirmed on held-out rows): In 'A Comparative Study of Non-Invasive Fibre Bragg Grating for Spatially and Temporally Resol' (Zenodo, doi 10.5281/zenodo.13671300): 'Fiber intensity' is linear in 'Insulated thermocouple intensity' (R² = 0.946 on the discovery half); held-out R² = 0.965 [emp-f4b7f5e45ee1]
 - 2026-12-05 09:32 FINDING (confirmed on held-out rows): In 'A Comparative Study of Non-Invasive Fibre Bragg Grating for Spatially and Temporally Resol' (Zenodo, doi 10.5281/zenodo.13671300): 'No interaction intensity' is linear in 'Fiber intensity' (R² = 0.970 on the discovery half); held-out R² = 0.977 [emp-d45036f1eb5c]
 - 2026-12-05 09:32 data feeds: 43132 datasets analysed so far, 6388 confirmed findings
+- 2026-12-05 10:34 data feeds: online
+- 2026-12-05 10:35 data feeds: 43154 datasets analysed so far, 6388 confirmed findings
