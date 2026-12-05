@@ -7444,3 +7444,5 @@ gradient
 - 2026-12-05 13:16 FINDING (confirmed on held-out rows): In 'Data from: Lower bumblebee colony reproductive success in agricultural compared to urban e' (Zenodo, doi 10.5061/dryad.c68cj62): 'Countave' is linear in 'Count2' (R² = 0.994 on the discovery half); held-out R² = 0.981 [emp-6f531bc50f91]
 - 2026-12-05 13:16 FINDING (confirmed on held-out rows): In 'Data from: Lower bumblebee colony reproductive success in agricultural compared to urban e' (Zenodo, doi 10.5061/dryad.c68cj62): 'Countave' is linear in 'Count3' (R² = 0.995 on the discovery half); held-out R² = 0.953 [emp-2245056b022a]
 - 2026-12-05 13:16 data feeds: 43736 datasets analysed so far, 6435 confirmed findings
+- 2026-12-05 14:18 data feeds: online
+- 2026-12-05 14:19 data feeds: 43736 datasets analysed so far, 6435 confirmed findings
