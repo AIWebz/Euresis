@@ -10584,3 +10584,13 @@
 - 2026-12-05 00:21 round 9590: Cournot duopoly
 - 2026-12-05 00:23 round 9591: insurance and risk
 - 2026-12-05 00:25 segment end: 9591 rounds, 5 discoveries, 2 known laws rediscovered
+- 2026-12-05 01:00 segment start (budget 30 min; model: Qwen3-8B; 5 discoveries so far)
+- 2026-12-05 01:00 round 9592: auction with a reserve price
+- 2026-12-05 01:02 round 9593: two-body decay
+- 2026-12-05 01:03 round 9594: collision
+- 2026-12-05 01:06 round 9595: driven oscillator
+- 2026-12-05 01:07 round 9596: velocity addition
+- 2026-12-05 01:08 round 9597: Compton scattering
+- 2026-12-05 01:08 round 9598: Cournot duopoly
+- 2026-12-05 01:10 round 9599: insurance and risk
+- 2026-12-05 01:12 round 9600: auction with a reserve price
