@@ -11018,3 +11018,7 @@
 - 2026-12-05 20:43 round 9982: Cournot duopoly
 - 2026-12-05 20:44 round 9983: insurance and risk
 - 2026-12-05 20:46 round 9984: auction with a reserve price
+- 2026-12-05 20:48 round 9985: two-body decay
+- 2026-12-05 20:50 round 9986: collision
+- 2026-12-05 20:53 round 9987: driven oscillator
+- 2026-12-05 20:53 segment end: 9987 rounds, 5 discoveries, 2 known laws rediscovered
