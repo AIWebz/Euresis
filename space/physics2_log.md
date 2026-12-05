@@ -10971,3 +10971,9 @@
 - 2026-12-05 18:35 round 9939: driven oscillator
 - 2026-12-05 18:35 round 9940: velocity addition
 - 2026-12-05 18:36 round 9941: Compton scattering
+- 2026-12-05 18:38 round 9942: Cournot duopoly
+- 2026-12-05 18:40 round 9943: insurance and risk
+- 2026-12-05 18:41 round 9944: auction with a reserve price
+- 2026-12-05 18:42 round 9945: two-body decay
+- 2026-12-05 18:43 round 9946: collision
+- 2026-12-05 18:46 round 9947: driven oscillator
