@@ -7271,3 +7271,4 @@ gradient
 - 2026-12-05 00:59 FINDING (confirmed on held-out rows): In 'Sampling-frame sensitivity of upper geochemical reference values in urban topsoils of Alca' (Figshare, doi 10.6084/m9.figshare.35150374.v1): 'use_P95' follows a power law in 'global_P95' (R² = 0.981 on the discovery half); held-out R² = 0.981 [emp-9120555c5a00]
 - 2026-12-05 00:59 FINDING (confirmed on held-out rows): In 'Sampling-frame sensitivity of upper geochemical reference values in urban topsoils of Alca' (Figshare, doi 10.6084/m9.figshare.35150374.v1): 'use_P95' follows a power law in 'global_LOPO_P95' (R² = 0.977 on the discovery half); held-out R² = 0.978 [emp-934fb3a438fa]
 - 2026-12-05 00:59 data feeds: 42767 datasets analysed so far, 6288 confirmed findings
+- 2026-12-05 01:48 data feeds: online
