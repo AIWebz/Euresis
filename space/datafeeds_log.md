@@ -7440,3 +7440,7 @@ gradient
 - 2026-12-05 12:38 FINDING (confirmed on held-out rows): In 'Data from: Multiple stressors and the cause of amphibian abnormalities' (Zenodo, doi 10.5061/dryad.sq72d): 'Conductivity' follows a power law in 'SpC' (R² = 0.994 on the discovery half); held-out R² = 0.995 [emp-c8d1930ed992]
 - 2026-12-05 12:40 data feeds: 43699 datasets analysed so far, 6432 confirmed findings
 - 2026-12-05 13:15 data feeds: online
+- 2026-12-05 13:16 FINDING (confirmed on held-out rows): In 'Data from: Lower bumblebee colony reproductive success in agricultural compared to urban e' (Zenodo, doi 10.5061/dryad.c68cj62): 'Countave' is linear in 'Count1' (R² = 0.991 on the discovery half); held-out R² = 0.978 [emp-80b9177319a6]
+- 2026-12-05 13:16 FINDING (confirmed on held-out rows): In 'Data from: Lower bumblebee colony reproductive success in agricultural compared to urban e' (Zenodo, doi 10.5061/dryad.c68cj62): 'Countave' is linear in 'Count2' (R² = 0.994 on the discovery half); held-out R² = 0.981 [emp-6f531bc50f91]
+- 2026-12-05 13:16 FINDING (confirmed on held-out rows): In 'Data from: Lower bumblebee colony reproductive success in agricultural compared to urban e' (Zenodo, doi 10.5061/dryad.c68cj62): 'Countave' is linear in 'Count3' (R² = 0.995 on the discovery half); held-out R² = 0.953 [emp-2245056b022a]
+- 2026-12-05 13:16 data feeds: 43736 datasets analysed so far, 6435 confirmed findings
