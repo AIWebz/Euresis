@@ -7544,3 +7544,5 @@ gradient
 - 2026-12-05 19:01 FINDING (confirmed on held-out rows): In 'GL-Agent: Security Investment under Capability Tax, Adaptive Defence, and Control Displace' (Zenodo, doi 10.5281/zenodo.22656510): 'Wp' is linear in 'RG' (R² = 0.946 on the discovery half); held-out R² = 0.950 [emp-2181fa8451ec]
 - 2026-12-05 19:01 FINDING (confirmed on held-out rows): In 'GL-Agent: Security Investment under Capability Tax, Adaptive Defence, and Control Displace' (Zenodo, doi 10.5281/zenodo.22656510): 'K' is linear in 'W' (R² = 0.922 on the discovery half); held-out R² = 0.910 [emp-e4e767ae9575]
 - 2026-12-05 19:21 data feeds: 44223 datasets analysed so far, 6523 confirmed findings
+- 2026-12-05 20:22 data feeds: online
+- 2026-12-05 20:22 data feeds: 44223 datasets analysed so far, 6523 confirmed findings
