@@ -10623,3 +10623,10 @@
 - 2026-12-05 02:08 round 9625: two-body decay
 - 2026-12-05 02:11 round 9626: collision
 - 2026-12-05 02:13 round 9627: driven oscillator
+- 2026-12-05 02:14 round 9628: velocity addition
+- 2026-12-05 02:15 round 9629: Compton scattering
+- 2026-12-05 02:16 round 9630: Cournot duopoly
+- 2026-12-05 02:18 round 9631: insurance and risk
+- 2026-12-05 02:20 round 9632: auction with a reserve price
+- 2026-12-05 02:21 round 9633: two-body decay
+- 2026-12-05 02:22 segment end: 9633 rounds, 5 discoveries, 2 known laws rediscovered
