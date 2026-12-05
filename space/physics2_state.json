@@ -139178,6 +139178,16 @@
    "family": "velocity addition",
    "expr": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2) / (u*v + 1)",
    "why": "a power or product of known quantities"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "1 - c/(c*x + 1)",
+   "why": "not positive on the physical domain"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "((1 - 2*c1 + c2)/3 + (1 - 2*c2 + c1)/3 - sqrt(((1 - 2*c1 + c2)/3 - ((1 - 2*c2 + c1)/3))**2))/((1 - 2",
+   "why": "only + \u2212 \u00d7 \u00f7, integer powers and square roots (so the prover can decide it)"
   }
  ],
  "tried": [
@@ -152382,7 +152392,11 @@
   "collision|Coefficient of Restitution Adjusted by Mass Ratio Squared [model-proposed; physical meaning unverified]|Ratio of Kinetic Energy of Projectile to Kinetic Energy of System After Collisio [model-proposed; physical meaning unverified]",
   "collision|Coefficient of Restitution Adjusted by Mass Ratio Squared [model-proposed; physical meaning unverified]|Square Root of Mass Ratio Plus Reciprocal of Coefficient of Restitution [model-proposed; physical meaning unverified]",
   "collision|Coefficient of Restitution Adjusted by Mass Ratio Squared [model-proposed; physical meaning unverified]|Kinetic Energy Ratio of Projectile to Target After Collision [model-proposed; physical meaning unverified]",
-  "collision|Coefficient of Restitution Adjusted by Mass Ratio Squared [model-proposed; physical meaning unverified]|Mass Ratio Adjusted by Restitution [model-proposed; physical meaning unverified]"
+  "collision|Coefficient of Restitution Adjusted by Mass Ratio Squared [model-proposed; physical meaning unverified]|Mass Ratio Adjusted by Restitution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Competition Ratio [model-proposed; physical meaning unverified]|Market Price Deviation from Monopoly [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Competition Ratio [model-proposed; physical meaning unverified]|Lerner Index for Firm 1 (Standard) [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Competition Ratio [model-proposed; physical meaning unverified]|Price Markup Ratio for Firm 2 [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Competition Ratio [model-proposed; physical meaning unverified]|Consumer Surplus Efficiency Index [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -173126,9 +173140,15 @@
    "f": "Coefficient of Restitution Adjusted by Mass Ratio Squared [model-proposed; physical meaning unverified]",
    "g": "Mass Ratio Adjusted by Restitution [model-proposed; physical meaning unverified]",
    "k": "1/2"
+  },
+  {
+   "family": "Cournot duopoly",
+   "f": "Price Competition Ratio [model-proposed; physical meaning unverified]",
+   "g": "Consumer Surplus Efficiency Index [model-proposed; physical meaning unverified]",
+   "k": "1"
   }
  ],
- "rounds": 9852,
+ "rounds": 9854,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
