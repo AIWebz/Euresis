@@ -10977,3 +10977,5 @@
 - 2026-12-05 18:42 round 9945: two-body decay
 - 2026-12-05 18:43 round 9946: collision
 - 2026-12-05 18:46 round 9947: driven oscillator
+- 2026-12-05 18:47 round 9948: velocity addition
+- 2026-12-05 18:49 segment end: 9948 rounds, 5 discoveries, 2 known laws rediscovered
