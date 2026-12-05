@@ -4781997,5 +4781997,32 @@
   "statement": "Octal game 0.1171166 is completely solved: its Grundy values are periodic with pre-period 1140 and period 9 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22308403",
+   "held_out_r2": 0.9048,
+   "held_out_rows": 48,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-fed07cbeb147",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "dd36455ec3523893.csv",
+   "doi": "10.5281/zenodo.22308403",
+   "form": "linear",
+   "params": [
+    -3.1015495201403485,
+    0.14488070906578804
+   ],
+   "seed": 234753053,
+   "x": "direct_normal_irradiance_W_m2",
+   "y": "diffuse_horizontal_irradiance_W_m2"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Building, HVAC and battery models and case-study data for risk-averse mFRR flexibility ass' (Zenodo, doi 10.5281/zenodo.22308403): 'diffuse_horizontal_irradiance_W_m2' is linear in 'direct_normal_irradiance_W_m2' (R\u00b2 = 0.915 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
