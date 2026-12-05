@@ -7493,3 +7493,4 @@ gradient
 - 2026-12-05 16:20 FINDING (confirmed on held-out rows): In 'Range-wide life-history diversity and climate exposure in adult Chinook salmon' (Zenodo, doi 10.5281/zenodo.15428147): 'sd_low_corrected' is linear in 'sd_up_corrected' (R² = 0.934 on the discovery half); held-out R² = 0.895 [emp-4132f125ee58]
 - 2026-12-05 16:20 FINDING (confirmed on held-out rows): In 'R script and data sets for the manuscript "Climate and site productivity mediate boreal fo' (Zenodo, doi 10.5281/zenodo.23686137): 'sp' grows logarithmically in 'mp' (R² = 0.915 on the discovery half); held-out R² = 0.856 [emp-6e526d4dffc5]
 - 2026-12-05 16:21 data feeds: 43855 datasets analysed so far, 6478 confirmed findings
+- 2026-12-05 17:05 data feeds: online
