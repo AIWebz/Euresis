@@ -10805,3 +10805,17 @@
 - 2026-12-05 10:42 round 9789: Compton scattering
 - 2026-12-05 10:43 round 9790: Cournot duopoly
 - 2026-12-05 10:44 round 9791: insurance and risk
+- 2026-12-05 10:46 round 9792: auction with a reserve price
+- 2026-12-05 10:48 round 9793: two-body decay
+- 2026-12-05 10:50 round 9794: collision
+- 2026-12-05 10:52 round 9795: driven oscillator
+- 2026-12-05 10:53 round 9796: velocity addition
+- 2026-12-05 10:55 round 9797: Compton scattering
+- 2026-12-05 10:56 round 9798: Cournot duopoly
+- 2026-12-05 10:57 round 9799: insurance and risk
+- 2026-12-05 10:58 round 9800: auction with a reserve price
+- 2026-12-05 11:00 round 9801: two-body decay
+- 2026-12-05 11:01 round 9802: collision
+- 2026-12-05 11:03 round 9803: driven oscillator
+- 2026-12-05 11:04 round 9804: velocity addition
+- 2026-12-05 11:05 segment end: 9804 rounds, 5 discoveries, 2 known laws rediscovered
