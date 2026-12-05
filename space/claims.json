@@ -4817827,5 +4817827,1166 @@
   "statement": "Octal game 0.1202121 is completely solved: its Grundy values are periodic with pre-period 1 and period 8 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18222697",
+   "held_out_r2": 0.9588,
+   "held_out_rows": 4200,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-6be3d6705eef",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "fe5be7f37146a4a4.csv",
+   "doi": "10.5281/zenodo.18222697",
+   "form": "linear",
+   "params": [
+    -0.527104417236999,
+    0.9078411680661169
+   ],
+   "seed": 3358841570,
+   "x": "DRY",
+   "y": "WET"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Weather Station records, Imperial College London, Silwood Park, UK' (Zenodo, doi 10.5281/zenodo.18222697): 'WET' is linear in 'DRY' (R\u00b2 = 0.957 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18222697",
+   "held_out_r2": 0.9748,
+   "held_out_rows": 4200,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-7b88dce0a082",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "fe5be7f37146a4a4.csv",
+   "doi": "10.5281/zenodo.18222697",
+   "form": "linear",
+   "params": [
+    0.8796541991714532,
+    0.9102874216194439
+   ],
+   "seed": 3358841570,
+   "x": "TWO_INCH",
+   "y": "FOUR_INCH"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Weather Station records, Imperial College London, Silwood Park, UK' (Zenodo, doi 10.5281/zenodo.18222697): 'FOUR_INCH' is linear in 'TWO_INCH' (R\u00b2 = 0.975 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18222697",
+   "held_out_r2": 0.9862,
+   "held_out_rows": 10000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-f26b6923906e",
+  "kind": "empirical",
+  "novelty": "KNOWN: standard atmosphere / hydrostatics (temperature, pressure and altitude, T \u221d P^(R\u00b7\u0393/g)) \u2014 not a discovery",
+  "payload": {
+   "dataset": "1342b1d9be459944.csv",
+   "doi": "10.5281/zenodo.18222697",
+   "form": "linear",
+   "params": [
+    -0.5537998558135532,
+    0.9247564698691456
+   ],
+   "seed": 1825445976,
+   "x": "PTemp_C_Avg (Deg C) [Avg]",
+   "y": "Air_Temp_Avg "
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Weather Station records, Imperial College London, Silwood Park, UK' (Zenodo, doi 10.5281/zenodo.18222697): 'Air_Temp_Avg ' is linear in 'PTemp_C_Avg (Deg C) [Avg]' (R\u00b2 = 0.987 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "held_out_r2": 0.9903,
+   "held_out_rows": 117,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-a2df232ae4f7",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ff0db569808d8564.csv",
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "form": "power law",
+   "params": [
+    -12.291078935668587,
+    3.0945240791425532
+   ],
+   "seed": 279527349,
+   "x": "l",
+   "y": "w"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Morphometric trait measurements of Arctic char in foothill lakes of arctic Alaska' (Zenodo, doi 10.5061/dryad.80gb5mkqc): 'w' follows a power law in 'l' (R\u00b2 = 0.990 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "held_out_r2": 0.9767,
+   "held_out_rows": 117,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-1a80dd1dc7b6",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ff0db569808d8564.csv",
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "form": "power law",
+   "params": [
+    -2.4236722638725032,
+    0.994071924576142
+   ],
+   "seed": 279527349,
+   "x": "l",
+   "y": "cp"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Morphometric trait measurements of Arctic char in foothill lakes of arctic Alaska' (Zenodo, doi 10.5061/dryad.80gb5mkqc): 'cp' follows a power law in 'l' (R\u00b2 = 0.980 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "held_out_r2": 0.9844,
+   "held_out_rows": 117,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-f53a06f51b8f",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ff0db569808d8564.csv",
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "form": "power law",
+   "params": [
+    -2.148986840025142,
+    1.0614325163239782
+   ],
+   "seed": 279527349,
+   "x": "l",
+   "y": "bdp"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Morphometric trait measurements of Arctic char in foothill lakes of arctic Alaska' (Zenodo, doi 10.5061/dryad.80gb5mkqc): 'bdp' follows a power law in 'l' (R\u00b2 = 0.985 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "held_out_r2": 0.9804,
+   "held_out_rows": 117,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-f5852b892c83",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ff0db569808d8564.csv",
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "form": "power law",
+   "params": [
+    -2.148799455523523,
+    1.1350319642451785
+   ],
+   "seed": 279527349,
+   "x": "l",
+   "y": "bda"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Morphometric trait measurements of Arctic char in foothill lakes of arctic Alaska' (Zenodo, doi 10.5061/dryad.80gb5mkqc): 'bda' follows a power law in 'l' (R\u00b2 = 0.981 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "held_out_r2": 0.986,
+   "held_out_rows": 117,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-7a6b0e72edef",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ff0db569808d8564.csv",
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "form": "power law",
+   "params": [
+    -0.6803680884154374,
+    0.9798384405010285
+   ],
+   "seed": 279527349,
+   "x": "l",
+   "y": "ppf"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Morphometric trait measurements of Arctic char in foothill lakes of arctic Alaska' (Zenodo, doi 10.5061/dryad.80gb5mkqc): 'ppf' follows a power law in 'l' (R\u00b2 = 0.989 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "held_out_r2": 0.9569,
+   "held_out_rows": 117,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-6c49a7729ecc",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ff0db569808d8564.csv",
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "form": "exponential",
+   "params": [
+    3.0092615917340573,
+    0.0031294570369733692
+   ],
+   "seed": 279527349,
+   "x": "l",
+   "y": "hd"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Morphometric trait measurements of Arctic char in foothill lakes of arctic Alaska' (Zenodo, doi 10.5061/dryad.80gb5mkqc): 'hd' grows exponentially in 'l' (R\u00b2 = 0.957 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "held_out_r2": 0.9374,
+   "held_out_rows": 117,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-0f3bbd05ac67",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ff0db569808d8564.csv",
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "form": "exponential",
+   "params": [
+    2.992332229392745,
+    0.0027478574696227854
+   ],
+   "seed": 279527349,
+   "x": "l",
+   "y": "hl"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Morphometric trait measurements of Arctic char in foothill lakes of arctic Alaska' (Zenodo, doi 10.5061/dryad.80gb5mkqc): 'hl' grows exponentially in 'l' (R\u00b2 = 0.940 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "held_out_r2": 0.9248,
+   "held_out_rows": 117,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-83d9ef9e0dcd",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ff0db569808d8564.csv",
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "form": "exponential",
+   "params": [
+    2.062075475891182,
+    0.0034858770806231944
+   ],
+   "seed": 279527349,
+   "x": "l",
+   "y": "ml"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Morphometric trait measurements of Arctic char in foothill lakes of arctic Alaska' (Zenodo, doi 10.5061/dryad.80gb5mkqc): 'ml' grows exponentially in 'l' (R\u00b2 = 0.927 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "held_out_r2": 0.9747,
+   "held_out_rows": 117,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-0e0a3068f966",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ff0db569808d8564.csv",
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "form": "power law",
+   "params": [
+    1.5340396445515685,
+    0.31958936349048056
+   ],
+   "seed": 279527349,
+   "x": "w",
+   "y": "cp"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Morphometric trait measurements of Arctic char in foothill lakes of arctic Alaska' (Zenodo, doi 10.5061/dryad.80gb5mkqc): 'cp' follows a power law in 'w' (R\u00b2 = 0.979 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "held_out_r2": 0.9891,
+   "held_out_rows": 117,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-5a9cf5238b0c",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ff0db569808d8564.csv",
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "form": "power law",
+   "params": [
+    2.07343031522169,
+    0.34185619466105976
+   ],
+   "seed": 279527349,
+   "x": "w",
+   "y": "bdp"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Morphometric trait measurements of Arctic char in foothill lakes of arctic Alaska' (Zenodo, doi 10.5061/dryad.80gb5mkqc): 'bdp' follows a power law in 'w' (R\u00b2 = 0.989 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "held_out_r2": 0.9929,
+   "held_out_rows": 117,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-bee483bd3080",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ff0db569808d8564.csv",
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "form": "power law",
+   "params": [
+    2.357763415636357,
+    0.3670766176979855
+   ],
+   "seed": 279527349,
+   "x": "w",
+   "y": "bda"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Morphometric trait measurements of Arctic char in foothill lakes of arctic Alaska' (Zenodo, doi 10.5061/dryad.80gb5mkqc): 'bda' follows a power law in 'w' (R\u00b2 = 0.992 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "held_out_r2": 0.9851,
+   "held_out_rows": 117,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-394eb33d8373",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ff0db569808d8564.csv",
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "form": "power law",
+   "params": [
+    3.224297731730228,
+    0.31437744932377454
+   ],
+   "seed": 279527349,
+   "x": "w",
+   "y": "ppf"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Morphometric trait measurements of Arctic char in foothill lakes of arctic Alaska' (Zenodo, doi 10.5061/dryad.80gb5mkqc): 'ppf' follows a power law in 'w' (R\u00b2 = 0.985 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "held_out_r2": 0.9565,
+   "held_out_rows": 117,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-193a9505b9ce",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ff0db569808d8564.csv",
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "form": "power law",
+   "params": [
+    2.3961031022332255,
+    0.30488923072317897
+   ],
+   "seed": 279527349,
+   "x": "w",
+   "y": "hd"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Morphometric trait measurements of Arctic char in foothill lakes of arctic Alaska' (Zenodo, doi 10.5061/dryad.80gb5mkqc): 'hd' follows a power law in 'w' (R\u00b2 = 0.944 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "held_out_r2": 0.9863,
+   "held_out_rows": 117,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-2ad66c80e9f3",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ff0db569808d8564.csv",
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "form": "power law",
+   "params": [
+    0.4699321679173273,
+    1.0585164020391216
+   ],
+   "seed": 279527349,
+   "x": "cp",
+   "y": "bdp"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Morphometric trait measurements of Arctic char in foothill lakes of arctic Alaska' (Zenodo, doi 10.5061/dryad.80gb5mkqc): 'bdp' follows a power law in 'cp' (R\u00b2 = 0.989 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "held_out_r2": 0.9763,
+   "held_out_rows": 117,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-6ffd00aae164",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ff0db569808d8564.csv",
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "form": "power law",
+   "params": [
+    0.6618426894267331,
+    1.1288942100360713
+   ],
+   "seed": 279527349,
+   "x": "cp",
+   "y": "bda"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Morphometric trait measurements of Arctic char in foothill lakes of arctic Alaska' (Zenodo, doi 10.5061/dryad.80gb5mkqc): 'bda' follows a power law in 'cp' (R\u00b2 = 0.979 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "held_out_r2": 0.9753,
+   "held_out_rows": 117,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-9ebe17b52b53",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ff0db569808d8564.csv",
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "form": "power law",
+   "params": [
+    1.7618696569197398,
+    0.9698008043600314
+   ],
+   "seed": 279527349,
+   "x": "cp",
+   "y": "ppf"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Morphometric trait measurements of Arctic char in foothill lakes of arctic Alaska' (Zenodo, doi 10.5061/dryad.80gb5mkqc): 'ppf' follows a power law in 'cp' (R\u00b2 = 0.978 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "held_out_r2": 0.9592,
+   "held_out_rows": 117,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-584bee527098",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ff0db569808d8564.csv",
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "form": "power law",
+   "params": [
+    0.9508554243744439,
+    0.9485679374583798
+   ],
+   "seed": 279527349,
+   "x": "cp",
+   "y": "hd"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Morphometric trait measurements of Arctic char in foothill lakes of arctic Alaska' (Zenodo, doi 10.5061/dryad.80gb5mkqc): 'hd' follows a power law in 'cp' (R\u00b2 = 0.953 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "held_out_r2": 0.8952,
+   "held_out_rows": 117,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-9956a9776d58",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ff0db569808d8564.csv",
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "form": "exponential",
+   "params": [
+    3.028737847405221,
+    0.03087251313195862
+   ],
+   "seed": 279527349,
+   "x": "cp",
+   "y": "hl"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Morphometric trait measurements of Arctic char in foothill lakes of arctic Alaska' (Zenodo, doi 10.5061/dryad.80gb5mkqc): 'hl' grows exponentially in 'cp' (R\u00b2 = 0.914 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "held_out_r2": 0.895,
+   "held_out_rows": 117,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-61fde27a04d7",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ff0db569808d8564.csv",
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "form": "exponential",
+   "params": [
+    2.1074525069208896,
+    0.03919046062268235
+   ],
+   "seed": 279527349,
+   "x": "cp",
+   "y": "ml"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Morphometric trait measurements of Arctic char in foothill lakes of arctic Alaska' (Zenodo, doi 10.5061/dryad.80gb5mkqc): 'ml' grows exponentially in 'cp' (R\u00b2 = 0.903 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "held_out_r2": 0.9881,
+   "held_out_rows": 117,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-cbdaec6d0fb8",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ff0db569808d8564.csv",
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "form": "power law",
+   "params": [
+    0.16737753337206462,
+    1.0648178873301766
+   ],
+   "seed": 279527349,
+   "x": "bdp",
+   "y": "bda"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Morphometric trait measurements of Arctic char in foothill lakes of arctic Alaska' (Zenodo, doi 10.5061/dryad.80gb5mkqc): 'bda' follows a power law in 'bdp' (R\u00b2 = 0.987 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "held_out_r2": 0.9859,
+   "held_out_rows": 117,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-e25e8d49a2bc",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ff0db569808d8564.csv",
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "form": "power law",
+   "params": [
+    1.3369104222748376,
+    0.9147990187982993
+   ],
+   "seed": 279527349,
+   "x": "bdp",
+   "y": "ppf"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Morphometric trait measurements of Arctic char in foothill lakes of arctic Alaska' (Zenodo, doi 10.5061/dryad.80gb5mkqc): 'ppf' follows a power law in 'bdp' (R\u00b2 = 0.986 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "held_out_r2": 0.9613,
+   "held_out_rows": 117,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-ebc11656fe92",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ff0db569808d8564.csv",
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "form": "power law",
+   "params": [
+    0.5607903088088346,
+    0.8884054354575573
+   ],
+   "seed": 279527349,
+   "x": "bdp",
+   "y": "hd"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Morphometric trait measurements of Arctic char in foothill lakes of arctic Alaska' (Zenodo, doi 10.5061/dryad.80gb5mkqc): 'hd' follows a power law in 'bdp' (R\u00b2 = 0.947 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "held_out_r2": 0.8962,
+   "held_out_rows": 117,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-82ae5f5e72be",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ff0db569808d8564.csv",
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "form": "exponential",
+   "params": [
+    3.054970279678801,
+    0.015302127502654625
+   ],
+   "seed": 279527349,
+   "x": "bdp",
+   "y": "hl"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Morphometric trait measurements of Arctic char in foothill lakes of arctic Alaska' (Zenodo, doi 10.5061/dryad.80gb5mkqc): 'hl' grows exponentially in 'bdp' (R\u00b2 = 0.913 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "held_out_r2": 0.8856,
+   "held_out_rows": 117,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-b3412711d470",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ff0db569808d8564.csv",
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "form": "exponential",
+   "params": [
+    2.1402834087833216,
+    0.019432737368130587
+   ],
+   "seed": 279527349,
+   "x": "bdp",
+   "y": "ml"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Morphometric trait measurements of Arctic char in foothill lakes of arctic Alaska' (Zenodo, doi 10.5061/dryad.80gb5mkqc): 'ml' grows exponentially in 'bdp' (R\u00b2 = 0.903 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "held_out_r2": 0.98,
+   "held_out_rows": 117,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-4e42058be9db",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ff0db569808d8564.csv",
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "form": "power law",
+   "params": [
+    1.224846670785821,
+    0.8519797449045289
+   ],
+   "seed": 279527349,
+   "x": "bda",
+   "y": "ppf"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Morphometric trait measurements of Arctic char in foothill lakes of arctic Alaska' (Zenodo, doi 10.5061/dryad.80gb5mkqc): 'ppf' follows a power law in 'bda' (R\u00b2 = 0.983 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "held_out_r2": 0.9518,
+   "held_out_rows": 117,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-8366ea7dc013",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ff0db569808d8564.csv",
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "form": "power law",
+   "params": [
+    0.4314255449473229,
+    0.8320146537888967
+   ],
+   "seed": 279527349,
+   "x": "bda",
+   "y": "hd"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Morphometric trait measurements of Arctic char in foothill lakes of arctic Alaska' (Zenodo, doi 10.5061/dryad.80gb5mkqc): 'hd' follows a power law in 'bda' (R\u00b2 = 0.954 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "held_out_r2": 0.8849,
+   "held_out_rows": 117,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-c71c3ef3d81d",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ff0db569808d8564.csv",
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "form": "exponential",
+   "params": [
+    3.111464848844594,
+    0.009258395938933557
+   ],
+   "seed": 279527349,
+   "x": "bda",
+   "y": "hl"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Morphometric trait measurements of Arctic char in foothill lakes of arctic Alaska' (Zenodo, doi 10.5061/dryad.80gb5mkqc): 'hl' grows exponentially in 'bda' (R\u00b2 = 0.914 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "held_out_r2": 0.8773,
+   "held_out_rows": 117,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-540387dd84c7",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ff0db569808d8564.csv",
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "form": "exponential",
+   "params": [
+    2.208400578202152,
+    0.011796304403238301
+   ],
+   "seed": 279527349,
+   "x": "bda",
+   "y": "ml"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Morphometric trait measurements of Arctic char in foothill lakes of arctic Alaska' (Zenodo, doi 10.5061/dryad.80gb5mkqc): 'ml' grows exponentially in 'bda' (R\u00b2 = 0.910 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "held_out_r2": 0.9486,
+   "held_out_rows": 117,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-641ec64fb59a",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ff0db569808d8564.csv",
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "form": "exponential",
+   "params": [
+    2.972175497824473,
+    0.007196773438476206
+   ],
+   "seed": 279527349,
+   "x": "ppf",
+   "y": "hd"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Morphometric trait measurements of Arctic char in foothill lakes of arctic Alaska' (Zenodo, doi 10.5061/dryad.80gb5mkqc): 'hd' grows exponentially in 'ppf' (R\u00b2 = 0.962 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "held_out_r2": 0.9143,
+   "held_out_rows": 117,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-979b81655cb7",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ff0db569808d8564.csv",
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "form": "exponential",
+   "params": [
+    2.9630641984116592,
+    0.0062987732904685135
+   ],
+   "seed": 279527349,
+   "x": "ppf",
+   "y": "hl"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Morphometric trait measurements of Arctic char in foothill lakes of arctic Alaska' (Zenodo, doi 10.5061/dryad.80gb5mkqc): 'hl' grows exponentially in 'ppf' (R\u00b2 = 0.939 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "held_out_r2": 0.8949,
+   "held_out_rows": 117,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-8bfa4a42facf",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ff0db569808d8564.csv",
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "form": "exponential",
+   "params": [
+    2.0287658713536456,
+    0.00796681169563883
+   ],
+   "seed": 279527349,
+   "x": "ppf",
+   "y": "ml"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Morphometric trait measurements of Arctic char in foothill lakes of arctic Alaska' (Zenodo, doi 10.5061/dryad.80gb5mkqc): 'ml' grows exponentially in 'ppf' (R\u00b2 = 0.921 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "held_out_r2": 0.9635,
+   "held_out_rows": 117,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-3ac91982e85f",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ff0db569808d8564.csv",
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "form": "power law",
+   "params": [
+    0.39201298301384113,
+    0.8678991687472519
+   ],
+   "seed": 279527349,
+   "x": "hd",
+   "y": "hl"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Morphometric trait measurements of Arctic char in foothill lakes of arctic Alaska' (Zenodo, doi 10.5061/dryad.80gb5mkqc): 'hl' follows a power law in 'hd' (R\u00b2 = 0.959 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "held_out_r2": 0.9395,
+   "held_out_rows": 117,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-aac990d6a280",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ff0db569808d8564.csv",
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "form": "power law",
+   "params": [
+    -1.2198955383525594,
+    1.0969483381997833
+   ],
+   "seed": 279527349,
+   "x": "hd",
+   "y": "ml"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Morphometric trait measurements of Arctic char in foothill lakes of arctic Alaska' (Zenodo, doi 10.5061/dryad.80gb5mkqc): 'ml' follows a power law in 'hd' (R\u00b2 = 0.939 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "held_out_r2": 0.97,
+   "held_out_rows": 117,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-1823f523e98f",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ff0db569808d8564.csv",
+   "doi": "10.5061/dryad.80gb5mkqc",
+   "form": "power law",
+   "params": [
+    -1.6819791382345006,
+    1.2555208993156175
+   ],
+   "seed": 279527349,
+   "x": "hl",
+   "y": "ml"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Morphometric trait measurements of Arctic char in foothill lakes of arctic Alaska' (Zenodo, doi 10.5061/dryad.80gb5mkqc): 'ml' follows a power law in 'hl' (R\u00b2 = 0.967 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.6q573n60x",
+   "held_out_r2": 0.8581,
+   "held_out_rows": 150,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-3d047c5d6bf6",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "67f31a0424c2dc1a.csv",
+   "doi": "10.5061/dryad.6q573n60x",
+   "form": "power law",
+   "params": [
+    4.886759691685138,
+    0.5995687265216452
+   ],
+   "seed": 3756894765,
+   "x": "LapNum",
+   "y": "T_Start_s"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Dynamic body acceleration as a proxy to predict the cost of locomotion in bottl' (Zenodo, doi 10.5061/dryad.6q573n60x): 'T_Start_s' follows a power law in 'LapNum' (R\u00b2 = 0.903 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.13671300",
+   "held_out_r2": 0.9566,
+   "held_out_rows": 4401,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-17759a9607e7",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "9f954152311fa1f2.csv",
+   "doi": "10.5281/zenodo.13671300",
+   "form": "linear",
+   "params": [
+    1288.99706454632,
+    0.3911894816879613
+   ],
+   "seed": 281994594,
+   "x": "Non insulated thermocouple intensity",
+   "y": "No interaction intensity"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'A Comparative Study of Non-Invasive Fibre Bragg Grating for Spatially and Temporally Resol' (Zenodo, doi 10.5281/zenodo.13671300): 'No interaction intensity' is linear in 'Non insulated thermocouple intensity' (R\u00b2 = 0.934 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.13671300",
+   "held_out_r2": 0.9648,
+   "held_out_rows": 4401,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-f4b7f5e45ee1",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "9f954152311fa1f2.csv",
+   "doi": "10.5281/zenodo.13671300",
+   "form": "linear",
+   "params": [
+    1166.568623751181,
+    0.5036010862900925
+   ],
+   "seed": 281994594,
+   "x": "Insulated thermocouple intensity",
+   "y": "Fiber intensity"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'A Comparative Study of Non-Invasive Fibre Bragg Grating for Spatially and Temporally Resol' (Zenodo, doi 10.5281/zenodo.13671300): 'Fiber intensity' is linear in 'Insulated thermocouple intensity' (R\u00b2 = 0.946 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.13671300",
+   "held_out_r2": -Infinity,
+   "held_out_rows": 4401,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-3131da4e2729",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "9f954152311fa1f2.csv",
+   "doi": "10.5281/zenodo.13671300",
+   "form": "power law",
+   "params": [
+    1.581627847230656,
+    0.7921144064076859
+   ],
+   "seed": 281994594,
+   "x": "Insulated thermocouple intensity",
+   "y": "No interaction intensity"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'A Comparative Study of Non-Invasive Fibre Bragg Grating for Spatially and Temporally Resol' (Zenodo, doi 10.5281/zenodo.13671300): 'No interaction intensity' follows a power law in 'Insulated thermocouple intensity' (R\u00b2 = 0.930 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.13671300",
+   "held_out_r2": 0.977,
+   "held_out_rows": 4401,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-d45036f1eb5c",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "9f954152311fa1f2.csv",
+   "doi": "10.5281/zenodo.13671300",
+   "form": "linear",
+   "params": [
+    167.37751852027847,
+    0.9139918016162187
+   ],
+   "seed": 281994594,
+   "x": "Fiber intensity",
+   "y": "No interaction intensity"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'A Comparative Study of Non-Invasive Fibre Bragg Grating for Spatially and Temporally Resol' (Zenodo, doi 10.5281/zenodo.13671300): 'No interaction intensity' is linear in 'Fiber intensity' (R\u00b2 = 0.970 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.15015079",
+   "held_out_r2": 0.8981,
+   "held_out_rows": 674,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-055dbe4b1311",
+  "kind": "empirical",
+  "novelty": "KNOWN: equation of state of a simulated fluid (pressure, density, temperature, chemical potential, kinetic energy) \u2014 not a discovery",
+  "payload": {
+   "dataset": "720def8e057aeb30.csv",
+   "doi": "10.5281/zenodo.15015079",
+   "form": "linear",
+   "params": [
+    6884.507812132332,
+    -181.28787092415362
+   ],
+   "seed": 3740525522,
+   "x": "LakeMidpointLatitude",
+   "y": "LakeID"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '1990-2015 lake volume changes on the Tibetan Plateau based on area and surface elevation t' (Zenodo, doi 10.5281/zenodo.15015079): 'LakeID' is linear in 'LakeMidpointLatitude' (R\u00b2 = 0.921 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
