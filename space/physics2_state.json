@@ -139313,6 +139313,21 @@
    "family": "auction with a reserve price",
    "expr": "(2*r**3/3 + r**2*v - r**2 + 1/3)/(2*r**3/3 - r**2 + 1)",
    "why": "affine combination of known quantities (expected revenue, Bidder Surplus Reserve Efficiency with Seller Value and Reserve Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "two-body decay",
+   "expr": "sqrt((1 - (a + b)**2)*(1 - (a - b)**2))/sqrt((-a**2 + b**2 + 1)**2 + (a**2 - b**2 + 1)**2)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "collision",
+   "expr": "e*(m + 1)/(m**2 + 1) + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, Coefficient of Restitution Adjusted by Mass Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "e**2*m**2/(e**2*m**2/(m + 1)**2 + m**2 + 1)",
+   "why": "affine combination of known quantities (target speed / initial speed, Normalized Kinetic Energy Transfer Ratio [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -152593,7 +152608,9 @@
   "auction with a reserve price|Welfare Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]|Welfare Reserve Efficiency with Seller Value and Reserve Ratio [model-proposed; physical meaning unverified]",
   "auction with a reserve price|Welfare Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]|Welfare Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified]",
   "auction with a reserve price|Welfare Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]|Bidder Surplus Reserve Elasticity with Seller Value [model-proposed; physical meaning unverified]",
-  "auction with a reserve price|Welfare Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]|Bidder Surplus Efficiency with Seller Value [model-proposed; physical meaning unverified]"
+  "auction with a reserve price|Welfare Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]|Bidder Surplus Efficiency with Seller Value [model-proposed; physical meaning unverified]",
+  "collision|Coefficient of Restitution Adjusted by Mass Ratio Squared [model-proposed; physical meaning unverified]|Relative Kinetic Energy Gain of Target [model-proposed; physical meaning unverified]",
+  "collision|Coefficient of Restitution Adjusted by Mass Ratio Squared [model-proposed; physical meaning unverified]|Normalized Kinetic Energy Gain Ratio of Target [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -173541,9 +173558,21 @@
    "f": "Welfare Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
    "g": "Welfare Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified]",
    "k": "1"
+  },
+  {
+   "family": "collision",
+   "f": "Coefficient of Restitution Adjusted by Mass Ratio Squared [model-proposed; physical meaning unverified]",
+   "g": "Relative Kinetic Energy Gain of Target [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "collision",
+   "f": "Coefficient of Restitution Adjusted by Mass Ratio Squared [model-proposed; physical meaning unverified]",
+   "g": "Normalized Kinetic Energy Gain Ratio of Target [model-proposed; physical meaning unverified]",
+   "k": "2/5"
   }
  ],
- "rounds": 9864,
+ "rounds": 9867,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",

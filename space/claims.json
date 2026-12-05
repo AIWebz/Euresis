@@ -4845888,5 +4845888,59 @@
   "statement": "[economics: auction with a reserve price] Welfare Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified] \u2265 1 \u00d7 Welfare Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified]   on r < 1, v < 1 (tight only at the edge of the domain, near (9.12e-05, 1))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "m < 1",
+    "e < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-302ccf1fda31",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'Square Root of Mass Ratio Plus Coefficient of Restitution [model-proposed; physical meaning unverified]'",
+  "payload": {
+   "assumptions": [
+    "m < 1",
+    "e < 1"
+   ],
+   "claim": "e*(m**2 + 1)/(m + 1) + 1 >= 1*(e**2*m**2/(m**2 + 1) + e**2*m/(m + 1) - (1 - e**2)/(m + 1) + 1)",
+   "symbols": [
+    "m",
+    "e"
+   ]
+  },
+  "source": "physics_discover2 round 9866",
+  "statement": "[physics: collision] Coefficient of Restitution Adjusted by Mass Ratio Squared [model-proposed; physical meaning unverified] \u2265 1 \u00d7 Relative Kinetic Energy Gain of Target [model-proposed; physical meaning unverified]   on m < 1, e < 1 (tight only at the edge of the domain, near (1, 1))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "m < 1",
+    "e < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-92fe2995977b",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "m < 1",
+    "e < 1"
+   ],
+   "claim": "e*(m**2 + 1)/(m + 1) + 1 >= 2/5*(e**2*m**2/(e**2*m**2/(m + 1)**2 + (1 - e**2)*(m + 1)**2) + 1)",
+   "symbols": [
+    "m",
+    "e"
+   ]
+  },
+  "source": "physics_discover2 round 9866",
+  "statement": "[physics: collision] Coefficient of Restitution Adjusted by Mass Ratio Squared [model-proposed; physical meaning unverified] \u2265 2/5 \u00d7 Normalized Kinetic Energy Gain Ratio of Target [model-proposed; physical meaning unverified]   on m < 1, e < 1 (tight only at the edge of the domain, near (1, 1))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
