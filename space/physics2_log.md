@@ -10906,3 +10906,9 @@
 - 2026-12-05 15:34 round 9880: auction with a reserve price
 - 2026-12-05 15:36 round 9881: two-body decay
 - 2026-12-05 15:37 round 9882: collision
+- 2026-12-05 15:39 round 9883: driven oscillator
+- 2026-12-05 15:40 round 9884: velocity addition
+- 2026-12-05 15:41 round 9885: Compton scattering
+- 2026-12-05 15:42 round 9886: Cournot duopoly
+- 2026-12-05 15:44 round 9887: insurance and risk
+- 2026-12-05 15:45 segment end: 9887 rounds, 5 discoveries, 2 known laws rediscovered
