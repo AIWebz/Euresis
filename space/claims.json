@@ -4900471,5 +4900471,248 @@
   "statement": "Octal game 0.1301251 is completely solved: its Grundy values are periodic with pre-period 32 and period 80 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.16918758",
+   "held_out_r2": -1.9996,
+   "held_out_rows": 130,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-b6dc75db62ee",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "0eddd3dd93735384.csv",
+   "doi": "10.5281/zenodo.16918758",
+   "form": "linear",
+   "params": [
+    7.875769260035174,
+    5.2780134854784375
+   ],
+   "seed": 890894541,
+   "x": "CH4_FLUX [mol/mq/day]",
+   "y": "CH4 avg concentration (ppm)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Soil flux data for Lazaresti, Harghita, Romania, October 2022' (Zenodo, doi 10.5281/zenodo.16918758): 'CH4 avg concentration (ppm)' is linear in 'CH4_FLUX [mol/mq/day]' (R\u00b2 = 1.000 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.16918758",
+   "held_out_r2": 0.7983,
+   "held_out_rows": 130,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-f6e6646ede23",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "0eddd3dd93735384.csv",
+   "doi": "10.5281/zenodo.16918758",
+   "form": "linear",
+   "params": [
+    0.1573041164013018,
+    64.71289829023483
+   ],
+   "seed": 890894541,
+   "x": "H2S_FLUX [mol/mq/day]",
+   "y": "H2S avg concentration (ppm)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Soil flux data for Lazaresti, Harghita, Romania, October 2022' (Zenodo, doi 10.5281/zenodo.16918758): 'H2S avg concentration (ppm)' is linear in 'H2S_FLUX [mol/mq/day]' (R\u00b2 = 0.963 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.16918758",
+   "held_out_r2": 0.9826,
+   "held_out_rows": 130,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-0abdee6199da",
+  "kind": "empirical",
+  "novelty": "KNOWN: seawater carbonate chemistry (CO2SYS-type calculations) \u2014 not a discovery",
+  "payload": {
+   "dataset": "0eddd3dd93735384.csv",
+   "doi": "10.5281/zenodo.16918758",
+   "form": "linear",
+   "params": [
+    749.247607876828,
+    71.88978482062466
+   ],
+   "seed": 890894541,
+   "x": "CO2_FLUX [mol/mq/day]",
+   "y": "CO2 avg concentration (ppm)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Soil flux data for Lazaresti, Harghita, Romania, October 2022' (Zenodo, doi 10.5281/zenodo.16918758): 'CO2 avg concentration (ppm)' is linear in 'CO2_FLUX [mol/mq/day]' (R\u00b2 = 0.979 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.qbzkh18dr",
+   "held_out_r2": 0.9566,
+   "held_out_rows": 1367,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-3effc1559f25",
+  "kind": "empirical",
+  "novelty": "KNOWN: seawater carbonate chemistry (CO2SYS-type calculations) \u2014 not a discovery",
+  "payload": {
+   "dataset": "ef0b8c116efde3ea.csv",
+   "doi": "10.5061/dryad.qbzkh18dr",
+   "form": "linear",
+   "params": [
+    406.67063453150234,
+    156.2423292981409
+   ],
+   "seed": 3456626592,
+   "x": "CO2_flux",
+   "y": "dry_12CO2"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Macro-detritivores assist resolving the dryland decomposition conundrum by engi' (Zenodo, doi 10.5061/dryad.qbzkh18dr): 'dry_12CO2' is linear in 'CO2_flux' (R\u00b2 = 0.963 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.qbzkh18dr",
+   "held_out_r2": 0.9567,
+   "held_out_rows": 1367,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-d08c9ec41446",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ef0b8c116efde3ea.csv",
+   "doi": "10.5061/dryad.qbzkh18dr",
+   "form": "linear",
+   "params": [
+    411.2019586894955,
+    158.20111191621328
+   ],
+   "seed": 3456626592,
+   "x": "CO2_flux",
+   "y": "C_sam"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Macro-detritivores assist resolving the dryland decomposition conundrum by engi' (Zenodo, doi 10.5061/dryad.qbzkh18dr): 'C_sam' is linear in 'CO2_flux' (R\u00b2 = 0.963 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.qbzkh18dr",
+   "held_out_r2": 0.9831,
+   "held_out_rows": 1367,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-5d697590a9b6",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ef0b8c116efde3ea.csv",
+   "doi": "10.5061/dryad.qbzkh18dr",
+   "form": "power law",
+   "params": [
+    4.659854186844305,
+    0.8996772609272765
+   ],
+   "seed": 3456626592,
+   "x": "13CO2",
+   "y": "C_sam"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Macro-detritivores assist resolving the dryland decomposition conundrum by engi' (Zenodo, doi 10.5061/dryad.qbzkh18dr): 'C_sam' follows a power law in '13CO2' (R\u00b2 = 0.983 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.16410884",
+   "held_out_r2": 0.8426,
+   "held_out_rows": 134,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-78d52a197dcf",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "0d8609ffd3e9e83e.csv",
+   "doi": "10.5281/zenodo.16410884",
+   "form": "linear",
+   "params": [
+    0.009895066999519139,
+    0.00047980990145914554
+   ],
+   "seed": 150056515,
+   "x": "CO2 flux (mol/m2/day)",
+   "y": "CH4 flux (mol/m2/day)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'CO2, CH4, H2S Soil Flux data from Lazaresti, Harghita County, Romania, April 2025' (Zenodo, doi 10.5281/zenodo.16410884): 'CH4 flux (mol/m2/day)' is linear in 'CO2 flux (mol/m2/day)' (R\u00b2 = 0.922 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.16410884",
+   "held_out_r2": 0.8571,
+   "held_out_rows": 134,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-39f639835014",
+  "kind": "empirical",
+  "novelty": "KNOWN: telescope photometry pipeline quantities (flux, background, centroids \u2014 instrument systematics) \u2014 not a discovery",
+  "payload": {
+   "dataset": "0d8609ffd3e9e83e.csv",
+   "doi": "10.5281/zenodo.16410884",
+   "form": "linear",
+   "params": [
+    -0.038624028085260956,
+    0.01868562555524345
+   ],
+   "seed": 150056515,
+   "x": "CH4 average concentration (ppm)",
+   "y": "CH4 flux (mol/m2/day)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'CO2, CH4, H2S Soil Flux data from Lazaresti, Harghita County, Romania, April 2025' (Zenodo, doi 10.5281/zenodo.16410884): 'CH4 flux (mol/m2/day)' is linear in 'CH4 average concentration (ppm)' (R\u00b2 = 0.946 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.c2p74",
+   "held_out_r2": -4.1361,
+   "held_out_rows": 68,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-cc60101434e0",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "ba1d4f8a3a892f01.csv",
+   "doi": "10.5061/dryad.c2p74",
+   "form": "linear",
+   "params": [
+    -0.8632974233227493,
+    0.7815414338545644
+   ],
+   "seed": 3411808481,
+   "x": "A . Fungi  .  p__Glomeromycota  .  c__Glomeromycetes  .  o__Diversisporales  .  f__Acaulosporaceae  .  g__Entrophospora  . s__Entrophospora infrequens",
+   "y": "A . Fungi  .  p__Glomeromycota  .  c__Glomeromycetes  .  o__Glomerales  .  f__Glomeraceae  .  g__Glomus  . s__Glomus macrocarpum"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Ectomycorrhizal fungal richness declines towards the host species' range edge' (Zenodo, doi 10.5061/dryad.c2p74): 'A . Fungi  .  p__Glomeromycota  .  c__Glomeromycetes  .  o__Glomerales  .  f__Glomeraceae  .  g__Glomus  . s__Glomus macrocarpum' is linear in 'A . Fungi  .  p__Glomeromycota  .  c__Glomeromycetes  .  o__Diversisporales  .  f__Acaulosporaceae  .  g__Entrophospora  . s__Entrophospora infrequens' (R\u00b2 = 0.954 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
  }
 ]

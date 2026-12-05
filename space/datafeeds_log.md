@@ -7551,3 +7551,6 @@ gradient
 - 2026-12-05 21:56 data feeds: online
 - 2026-12-05 21:56 data feeds: 44223 datasets analysed so far, 6523 confirmed findings
 - 2026-12-05 22:48 data feeds: online
+- 2026-12-05 22:49 FINDING (confirmed on held-out rows): In 'Data from: Macro-detritivores assist resolving the dryland decomposition conundrum by engi' (Zenodo, doi 10.5061/dryad.qbzkh18dr): 'C_sam' is linear in 'CO2_flux' (R² = 0.963 on the discovery half); held-out R² = 0.957 [emp-d08c9ec41446]
+- 2026-12-05 22:49 FINDING (confirmed on held-out rows): In 'Data from: Macro-detritivores assist resolving the dryland decomposition conundrum by engi' (Zenodo, doi 10.5061/dryad.qbzkh18dr): 'C_sam' follows a power law in '13CO2' (R² = 0.983 on the discovery half); held-out R² = 0.983 [emp-5d697590a9b6]
+- 2026-12-05 22:50 data feeds: 44260 datasets analysed so far, 6525 confirmed findings
