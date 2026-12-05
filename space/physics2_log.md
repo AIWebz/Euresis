@@ -10779,3 +10779,8 @@
 - 2026-12-05 09:34 round 9765: Compton scattering
 - 2026-12-05 09:35 round 9766: Cournot duopoly
 - 2026-12-05 09:36 round 9767: insurance and risk
+- 2026-12-05 09:38 round 9768: auction with a reserve price
+- 2026-12-05 09:40 round 9769: two-body decay
+- 2026-12-05 09:42 round 9770: collision
+- 2026-12-05 09:44 round 9771: driven oscillator
+- 2026-12-05 09:45 round 9772: velocity addition
