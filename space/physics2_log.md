@@ -10683,3 +10683,6 @@
 - 2026-12-05 05:11 round 9679: insurance and risk
 - 2026-12-05 05:12 round 9680: auction with a reserve price
 - 2026-12-05 05:14 round 9681: two-body decay
+- 2026-12-05 05:16 round 9682: collision
+- 2026-12-05 05:18 round 9683: driven oscillator
+- 2026-12-05 05:19 segment end: 9683 rounds, 5 discoveries, 2 known laws rediscovered
