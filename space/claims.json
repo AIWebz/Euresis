@@ -4870181,5 +4870181,302 @@
   "statement": "Octal game 0.1252324 is completely solved: its Grundy values are periodic with pre-period 271 and period 194 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.7716871",
+   "held_out_r2": 0.942,
+   "held_out_rows": 32,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-c88a5e39e0b1",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "953d22e7acbee0e0.csv",
+   "doi": "10.5281/zenodo.7716871",
+   "form": "linear",
+   "params": [
+    54.953397886990736,
+    -0.8361491486706203
+   ],
+   "seed": 1112755738,
+   "x": "AE",
+   "y": "AL"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Joule Heating calculation during St Patrick's day storm of March 2015' (Zenodo, doi 10.5281/zenodo.7716871): 'AL' is linear in 'AE' (R\u00b2 = 0.966 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.7716871",
+   "held_out_r2": 0.9337,
+   "held_out_rows": 32,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-15e33af0a813",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "953d22e7acbee0e0.csv",
+   "doi": "10.5281/zenodo.7716871",
+   "form": "linear",
+   "params": [
+    40.99012825355411,
+    0.4225073266983593
+   ],
+   "seed": 1112755738,
+   "x": "AL",
+   "y": "AO"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Joule Heating calculation during St Patrick's day storm of March 2015' (Zenodo, doi 10.5281/zenodo.7716871): 'AO' is linear in 'AL' (R\u00b2 = 0.938 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.7716871",
+   "held_out_r2": 0.8496,
+   "held_out_rows": 32,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-7f7bd5bd2e6b",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "5616163fb75239cc.csv",
+   "doi": "10.5281/zenodo.7716871",
+   "form": "power law",
+   "params": [
+    -0.20203154192068074,
+    0.879589524183773
+   ],
+   "seed": 2032018863,
+   "x": "SWDEN",
+   "y": "Pressure"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Joule Heating calculation during St Patrick's day storm of March 2015' (Zenodo, doi 10.5281/zenodo.7716871): 'Pressure' follows a power law in 'SWDEN' (R\u00b2 = 0.905 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.7716871",
+   "held_out_r2": 0.9912,
+   "held_out_rows": 32,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-aac3f7bb18e0",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "5616163fb75239cc.csv",
+   "doi": "10.5281/zenodo.7716871",
+   "form": "exponential",
+   "params": [
+    1.0500267593737422,
+    0.05509437206161242
+   ],
+   "seed": 2032018863,
+   "x": "Kp",
+   "y": "ap"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Joule Heating calculation during St Patrick's day storm of March 2015' (Zenodo, doi 10.5281/zenodo.7716871): 'ap' grows exponentially in 'Kp' (R\u00b2 = 0.993 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.7716871",
+   "held_out_r2": 0.96,
+   "held_out_rows": 1891,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-e03ab6fad02f",
+  "kind": "empirical",
+  "novelty": "KNOWN: coordinate transformations (geographic / geomagnetic / apex latitudes and longitudes) \u2014 not a discovery",
+  "payload": {
+   "dataset": "290c09fb60993fa9.csv",
+   "doi": "10.5281/zenodo.7716871",
+   "form": "linear",
+   "params": [
+    5255.786430023141,
+    0.9815897331253222
+   ],
+   "seed": 2089528638,
+   "x": "GSE_Bx",
+   "y": "CLOCK_ANGLE_GSE"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Joule Heating calculation during St Patrick's day storm of March 2015' (Zenodo, doi 10.5281/zenodo.7716871): 'CLOCK_ANGLE_GSE' is linear in 'GSE_Bx' (R\u00b2 = 0.954 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.7716871",
+   "held_out_r2": 0.96,
+   "held_out_rows": 1891,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-411fce645564",
+  "kind": "empirical",
+  "novelty": "KNOWN: coordinate transformations (geographic / geomagnetic / apex latitudes and longitudes) \u2014 not a discovery",
+  "payload": {
+   "dataset": "290c09fb60993fa9.csv",
+   "doi": "10.5281/zenodo.7716871",
+   "form": "linear",
+   "params": [
+    5260.6590411397465,
+    0.9815844370220369
+   ],
+   "seed": 2089528638,
+   "x": "GSE_By",
+   "y": "CLOCK_ANGLE_GSE"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Joule Heating calculation during St Patrick's day storm of March 2015' (Zenodo, doi 10.5281/zenodo.7716871): 'CLOCK_ANGLE_GSE' is linear in 'GSE_By' (R\u00b2 = 0.954 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.7716871",
+   "held_out_r2": 0.96,
+   "held_out_rows": 1891,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-cb61631aed89",
+  "kind": "empirical",
+  "novelty": "KNOWN: coordinate transformations (geographic / geomagnetic / apex latitudes and longitudes) \u2014 not a discovery",
+  "payload": {
+   "dataset": "290c09fb60993fa9.csv",
+   "doi": "10.5281/zenodo.7716871",
+   "form": "linear",
+   "params": [
+    5258.935280969256,
+    0.9815863094574397
+   ],
+   "seed": 2089528638,
+   "x": "GSE_Bz",
+   "y": "CLOCK_ANGLE_GSE"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Joule Heating calculation during St Patrick's day storm of March 2015' (Zenodo, doi 10.5281/zenodo.7716871): 'CLOCK_ANGLE_GSE' is linear in 'GSE_Bz' (R\u00b2 = 0.954 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.7716871",
+   "held_out_r2": 0.96,
+   "held_out_rows": 1891,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-99bb3c63590b",
+  "kind": "empirical",
+  "novelty": "KNOWN: coordinate transformations (geographic / geomagnetic / apex latitudes and longitudes) \u2014 not a discovery",
+  "payload": {
+   "dataset": "290c09fb60993fa9.csv",
+   "doi": "10.5281/zenodo.7716871",
+   "form": "linear",
+   "params": [
+    5255.786430023141,
+    0.9815897331253222
+   ],
+   "seed": 2089528638,
+   "x": "GSM_Bx",
+   "y": "CLOCK_ANGLE_GSE"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Joule Heating calculation during St Patrick's day storm of March 2015' (Zenodo, doi 10.5281/zenodo.7716871): 'CLOCK_ANGLE_GSE' is linear in 'GSM_Bx' (R\u00b2 = 0.954 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.7716871",
+   "held_out_r2": 0.96,
+   "held_out_rows": 1891,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-278916095b96",
+  "kind": "empirical",
+  "novelty": "KNOWN: coordinate transformations (geographic / geomagnetic / apex latitudes and longitudes) \u2014 not a discovery",
+  "payload": {
+   "dataset": "290c09fb60993fa9.csv",
+   "doi": "10.5281/zenodo.7716871",
+   "form": "linear",
+   "params": [
+    5259.729928846686,
+    0.9815853596378169
+   ],
+   "seed": 2089528638,
+   "x": "GSM_By",
+   "y": "CLOCK_ANGLE_GSE"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Joule Heating calculation during St Patrick's day storm of March 2015' (Zenodo, doi 10.5281/zenodo.7716871): 'CLOCK_ANGLE_GSE' is linear in 'GSM_By' (R\u00b2 = 0.954 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.7716871",
+   "held_out_r2": 0.96,
+   "held_out_rows": 1891,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-b70decce1768",
+  "kind": "empirical",
+  "novelty": "KNOWN: coordinate transformations (geographic / geomagnetic / apex latitudes and longitudes) \u2014 not a discovery",
+  "payload": {
+   "dataset": "290c09fb60993fa9.csv",
+   "doi": "10.5281/zenodo.7716871",
+   "form": "linear",
+   "params": [
+    5260.08280513339,
+    0.981585141175482
+   ],
+   "seed": 2089528638,
+   "x": "GSM_Bz",
+   "y": "CLOCK_ANGLE_GSE"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Joule Heating calculation during St Patrick's day storm of March 2015' (Zenodo, doi 10.5281/zenodo.7716871): 'CLOCK_ANGLE_GSE' is linear in 'GSM_Bz' (R\u00b2 = 0.954 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23915910",
+   "held_out_r2": 0.9595,
+   "held_out_rows": 10000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-3dc74acdebf8",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "fd17f989f83eab78.csv",
+   "doi": "10.5281/zenodo.23915910",
+   "form": "logarithmic",
+   "params": [
+    0.04416464057505352,
+    -0.9834899246503752
+   ],
+   "seed": 969245821,
+   "x": "duan_quantity",
+   "y": "log_negativity"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data and code for Fig. 4 of \"Non-diagonal Lindblad master equations in quantum reservoir e' (Zenodo, doi 10.5281/zenodo.23915910): 'log_negativity' grows logarithmically in 'duan_quantity' (R\u00b2 = 0.972 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
