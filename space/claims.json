@@ -4878426,7 +4878426,7 @@
   },
   "id": "emp-0e1aa1bc46e5",
   "kind": "empirical",
-  "novelty": "not checked",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
   "payload": {
    "dataset": "8a6e0e2b62bb889f.csv",
    "doi": "10.6084/m9.figshare.34617696.v4",
@@ -4878441,6 +4878441,1167 @@
   },
   "source": "datafeeds.py",
   "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'sustainable_rate_p50' follows a power law in 'horizon_years' (R\u00b2 = 0.947 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9811,
+   "held_out_rows": 677,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-1e4e14ae39b1",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "8a6e0e2b62bb889f.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "power law",
+   "params": [
+    -0.6132287677496107,
+    -0.834853980617802
+   ],
+   "seed": 1918410377,
+   "x": "horizon_years",
+   "y": "legacy_corrected_rate"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'legacy_corrected_rate' follows a power law in 'horizon_years' (R\u00b2 = 0.984 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9366,
+   "held_out_rows": 677,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-bdcd1933047d",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "8a6e0e2b62bb889f.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "exponential",
+   "params": [
+    -1.3559485054079454,
+    -0.042368500292214194
+   ],
+   "seed": 1918410377,
+   "x": "slp_outliving_pct",
+   "y": "rate_10ifr"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'rate_10ifr' grows exponentially in 'slp_outliving_pct' (R\u00b2 = 0.934 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9366,
+   "held_out_rows": 677,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-d9e980ccbebc",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "8a6e0e2b62bb889f.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "exponential",
+   "params": [
+    -1.3559485054079454,
+    -0.042368500292214194
+   ],
+   "seed": 1918410377,
+   "x": "slp_outliving_pct",
+   "y": "sustainable_rate_p10"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'sustainable_rate_p10' grows exponentially in 'slp_outliving_pct' (R\u00b2 = 0.934 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9344,
+   "held_out_rows": 677,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-33e8e30ea14e",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "8a6e0e2b62bb889f.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "exponential",
+   "params": [
+    -1.6191032418727738,
+    -0.036801383824288776
+   ],
+   "seed": 1918410377,
+   "x": "slp_outliving_pct",
+   "y": "legacy_corrected_rate"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'legacy_corrected_rate' grows exponentially in 'slp_outliving_pct' (R\u00b2 = 0.933 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9618,
+   "held_out_rows": 677,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-1b52ec72a5cf",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "8a6e0e2b62bb889f.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "linear",
+   "params": [
+    0.021444532378007714,
+    1.114474555040405
+   ],
+   "seed": 1918410377,
+   "x": "rate_10ifr",
+   "y": "sustainable_rate_p50"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'sustainable_rate_p50' is linear in 'rate_10ifr' (R\u00b2 = 0.960 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9565,
+   "held_out_rows": 677,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-403c6008adbd",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "8a6e0e2b62bb889f.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "linear",
+   "params": [
+    0.0028188140062445515,
+    0.6247494238797181
+   ],
+   "seed": 1918410377,
+   "x": "sustainable_rate_p50",
+   "y": "legacy_corrected_rate"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'legacy_corrected_rate' is linear in 'sustainable_rate_p50' (R\u00b2 = 0.954 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9283,
+   "held_out_rows": 253,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-eff14c2fbb80",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "05de70f77df6d624.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "linear",
+   "params": [
+    3.168253878032609,
+    -0.029881528956459753
+   ],
+   "seed": 934158941,
+   "x": "age",
+   "y": "alive_fraction_from_65"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'alive_fraction_from_65' is linear in 'age' (R\u00b2 = 0.928 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9759,
+   "held_out_rows": 253,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-25a075fee0b4",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "05de70f77df6d624.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "exponential",
+   "params": [
+    -6.0260992371274975,
+    0.040433481731024415
+   ],
+   "seed": 934158941,
+   "x": "age",
+   "y": "engine_default_raw_rate"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'engine_default_raw_rate' grows exponentially in 'age' (R\u00b2 = 0.975 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9722,
+   "held_out_rows": 253,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-5d52e3c39cdf",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "05de70f77df6d624.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "exponential",
+   "params": [
+    -5.721068220605529,
+    0.03564533064978542
+   ],
+   "seed": 934158941,
+   "x": "age",
+   "y": "engine_default_corrected_rate"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'engine_default_corrected_rate' grows exponentially in 'age' (R\u00b2 = 0.971 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9776,
+   "held_out_rows": 253,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-c2719e220d34",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "05de70f77df6d624.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "exponential",
+   "params": [
+    -6.007775005080471,
+    0.04021520712676061
+   ],
+   "seed": 934158941,
+   "x": "age",
+   "y": "calibrated_raw_rate_24_seed_mean"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'calibrated_raw_rate_24_seed_mean' grows exponentially in 'age' (R\u00b2 = 0.977 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9746,
+   "held_out_rows": 253,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-db4256710e88",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "05de70f77df6d624.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "exponential",
+   "params": [
+    -5.702743988558501,
+    0.035427056045521585
+   ],
+   "seed": 934158941,
+   "x": "age",
+   "y": "calibrated_corrected_rate_24_seed_mean"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'calibrated_corrected_rate_24_seed_mean' grows exponentially in 'age' (R\u00b2 = 0.975 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9787,
+   "held_out_rows": 253,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-b04d9aea14ac",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "05de70f77df6d624.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "exponential",
+   "params": [
+    8.308164872024513,
+    0.03529175235418308
+   ],
+   "seed": 934158941,
+   "x": "age",
+   "y": "standardized_target"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'standardized_target' grows exponentially in 'age' (R\u00b2 = 0.976 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9913,
+   "held_out_rows": 253,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-8e2513fee049",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "05de70f77df6d624.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "logarithmic",
+   "params": [
+    -33.40176349667413,
+    23.375780875672735
+   ],
+   "seed": 934158941,
+   "x": "horizon",
+   "y": "survival_target_pct"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'survival_target_pct' grows logarithmically in 'horizon' (R\u00b2 = 0.990 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9512,
+   "held_out_rows": 253,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-5a9d2364294a",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "05de70f77df6d624.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "logarithmic",
+   "params": [
+    -1.1528097905573684,
+    0.7133131531028435
+   ],
+   "seed": 934158941,
+   "x": "horizon",
+   "y": "alive_fraction_from_65"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'alive_fraction_from_65' grows logarithmically in 'horizon' (R\u00b2 = 0.953 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9855,
+   "held_out_rows": 253,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-5c320f7c9049",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "05de70f77df6d624.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "power law",
+   "params": [
+    -0.19276315010946796,
+    -0.9594922028347609
+   ],
+   "seed": 934158941,
+   "x": "horizon",
+   "y": "engine_default_raw_rate"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'engine_default_raw_rate' follows a power law in 'horizon' (R\u00b2 = 0.989 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9819,
+   "held_out_rows": 253,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-f58f00e032d5",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "05de70f77df6d624.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "power law",
+   "params": [
+    -0.5774666237346725,
+    -0.8463100647882777
+   ],
+   "seed": 934158941,
+   "x": "horizon",
+   "y": "engine_default_corrected_rate"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'engine_default_corrected_rate' follows a power law in 'horizon' (R\u00b2 = 0.987 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.986,
+   "held_out_rows": 253,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-e22d0a15ea53",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "05de70f77df6d624.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "power law",
+   "params": [
+    -0.2081056452828984,
+    -0.9533992975525062
+   ],
+   "seed": 934158941,
+   "x": "horizon",
+   "y": "calibrated_raw_rate_24_seed_mean"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'calibrated_raw_rate_24_seed_mean' follows a power law in 'horizon' (R\u00b2 = 0.989 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9829,
+   "held_out_rows": 253,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-9913acd20cdb",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "05de70f77df6d624.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "power law",
+   "params": [
+    -0.5928091189081037,
+    -0.8402171595060225
+   ],
+   "seed": 934158941,
+   "x": "horizon",
+   "y": "calibrated_corrected_rate_24_seed_mean"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'calibrated_corrected_rate_24_seed_mean' follows a power law in 'horizon' (R\u00b2 = 0.988 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9889,
+   "held_out_rows": 253,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-3d27d17e56ac",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "05de70f77df6d624.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "power law",
+   "params": [
+    13.398755480703052,
+    -0.8370802360477708
+   ],
+   "seed": 934158941,
+   "x": "horizon",
+   "y": "standardized_target"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'standardized_target' follows a power law in 'horizon' (R\u00b2 = 0.989 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9631,
+   "held_out_rows": 253,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-91c735bf8d18",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "05de70f77df6d624.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "power law",
+   "params": [
+    -9.265055049452982,
+    2.668068324786594
+   ],
+   "seed": 934158941,
+   "x": "survival_target_pct",
+   "y": "alive_fraction_from_65"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'alive_fraction_from_65' follows a power law in 'survival_target_pct' (R\u00b2 = 0.967 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9766,
+   "held_out_rows": 253,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-7f35ae96af2f",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "05de70f77df6d624.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "exponential",
+   "params": [
+    -1.574248494914933,
+    -0.0405773485243937
+   ],
+   "seed": 934158941,
+   "x": "survival_target_pct",
+   "y": "engine_default_raw_rate"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'engine_default_raw_rate' grows exponentially in 'survival_target_pct' (R\u00b2 = 0.976 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9731,
+   "held_out_rows": 253,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-9fd3cdae91e8",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "05de70f77df6d624.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "exponential",
+   "params": [
+    -1.796345705638563,
+    -0.035774937653013324
+   ],
+   "seed": 934158941,
+   "x": "survival_target_pct",
+   "y": "engine_default_corrected_rate"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'engine_default_corrected_rate' grows exponentially in 'survival_target_pct' (R\u00b2 = 0.973 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9782,
+   "held_out_rows": 253,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-ff7f9fb2116e",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "05de70f77df6d624.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "exponential",
+   "params": [
+    -1.5799918009570606,
+    -0.040356735580192205
+   ],
+   "seed": 934158941,
+   "x": "survival_target_pct",
+   "y": "calibrated_raw_rate_24_seed_mean"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'calibrated_raw_rate_24_seed_mean' grows exponentially in 'survival_target_pct' (R\u00b2 = 0.978 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9754,
+   "held_out_rows": 253,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-85ea4882ea4d",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "05de70f77df6d624.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "exponential",
+   "params": [
+    -1.8020890116806907,
+    -0.03555432470881185
+   ],
+   "seed": 934158941,
+   "x": "survival_target_pct",
+   "y": "calibrated_corrected_rate_24_seed_mean"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'calibrated_corrected_rate_24_seed_mean' grows exponentially in 'survival_target_pct' (R\u00b2 = 0.976 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9794,
+   "held_out_rows": 253,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-30988a951bcc",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "05de70f77df6d624.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "exponential",
+   "params": [
+    12.193918398468377,
+    -0.0354183558734558
+   ],
+   "seed": 934158941,
+   "x": "survival_target_pct",
+   "y": "standardized_target"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'standardized_target' grows exponentially in 'survival_target_pct' (R\u00b2 = 0.977 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9447,
+   "held_out_rows": 253,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-90fab05e1240",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "05de70f77df6d624.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "exponential",
+   "params": [
+    -1.775001490645623,
+    -1.2874123336693428
+   ],
+   "seed": 934158941,
+   "x": "alive_fraction_from_65",
+   "y": "engine_default_raw_rate"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'engine_default_raw_rate' grows exponentially in 'alive_fraction_from_65' (R\u00b2 = 0.951 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9601,
+   "held_out_rows": 253,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-80d0aa52c456",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "05de70f77df6d624.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "linear",
+   "params": [
+    0.13295916069512134,
+    -0.09111448030158471
+   ],
+   "seed": 934158941,
+   "x": "alive_fraction_from_65",
+   "y": "engine_default_corrected_rate"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'engine_default_corrected_rate' is linear in 'alive_fraction_from_65' (R\u00b2 = 0.958 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9459,
+   "held_out_rows": 253,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-6b6587e840c9",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "05de70f77df6d624.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "exponential",
+   "params": [
+    -1.7796570095817394,
+    -1.2804061454679727
+   ],
+   "seed": 934158941,
+   "x": "alive_fraction_from_65",
+   "y": "calibrated_raw_rate_24_seed_mean"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'calibrated_raw_rate_24_seed_mean' grows exponentially in 'alive_fraction_from_65' (R\u00b2 = 0.953 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9579,
+   "held_out_rows": 253,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-3733d4bddf08",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "05de70f77df6d624.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "linear",
+   "params": [
+    0.13252087576548385,
+    -0.09063559500819376
+   ],
+   "seed": 934158941,
+   "x": "alive_fraction_from_65",
+   "y": "calibrated_corrected_rate_24_seed_mean"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'calibrated_corrected_rate_24_seed_mean' is linear in 'alive_fraction_from_65' (R\u00b2 = 0.958 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9598,
+   "held_out_rows": 253,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-007879deae72",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "05de70f77df6d624.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "linear",
+   "params": [
+    159000.0018447611,
+    -108628.7254870394
+   ],
+   "seed": 934158941,
+   "x": "alive_fraction_from_65",
+   "y": "standardized_target"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'standardized_target' is linear in 'alive_fraction_from_65' (R\u00b2 = 0.958 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9663,
+   "held_out_rows": 2079,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-51de09496630",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "63e5609cd903b9af.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "linear",
+   "params": [
+    564.036842971737,
+    0.7528952475178818
+   ],
+   "seed": 3519901660,
+   "x": "income_loss_real",
+   "y": "weighted_income_loss"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'weighted_income_loss' is linear in 'income_loss_real' (R\u00b2 = 0.963 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9534,
+   "held_out_rows": 120,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-98c7ad989b20",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "452a513a662eb742.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "linear",
+   "params": [
+    -0.0023268868188063402,
+    1.0314416485556996
+   ],
+   "seed": 2890954887,
+   "x": "bond_nominal",
+   "y": "mix_0_real"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'mix_0_real' is linear in 'bond_nominal' (R\u00b2 = 0.953 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9063,
+   "held_out_rows": 120,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-a7315965e2bc",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "452a513a662eb742.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "linear",
+   "params": [
+    0.0007336671049544939,
+    0.9518325187954085
+   ],
+   "seed": 2890954887,
+   "x": "bond_nominal",
+   "y": "mix_10_nominal"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'mix_10_nominal' is linear in 'bond_nominal' (R\u00b2 = 0.927 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9534,
+   "held_out_rows": 120,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-4cd02d62f76e",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "452a513a662eb742.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "linear",
+   "params": [
+    -0.0023268868188063402,
+    1.0314416485556996
+   ],
+   "seed": 2890954887,
+   "x": "mix_0_nominal",
+   "y": "mix_0_real"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'mix_0_real' is linear in 'mix_0_nominal' (R\u00b2 = 0.953 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9449,
+   "held_out_rows": 120,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-655da1a71870",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "452a513a662eb742.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "linear",
+   "params": [
+    -0.002348864911191405,
+    1.030904307316488
+   ],
+   "seed": 2890954887,
+   "x": "mix_10_nominal",
+   "y": "mix_10_real"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'mix_10_real' is linear in 'mix_10_nominal' (R\u00b2 = 0.952 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.8708,
+   "held_out_rows": 120,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-57bf9cea681b",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "452a513a662eb742.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "linear",
+   "params": [
+    -0.0017539098182013442,
+    1.0580258446056343
+   ],
+   "seed": 2890954887,
+   "x": "mix_10_nominal",
+   "y": "mix_20_real"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'mix_20_real' is linear in 'mix_10_nominal' (R\u00b2 = 0.901 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9439,
+   "held_out_rows": 120,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-0a04c54bf566",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "452a513a662eb742.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "linear",
+   "params": [
+    -0.0023574843288364715,
+    1.0257843090013852
+   ],
+   "seed": 2890954887,
+   "x": "mix_20_nominal",
+   "y": "mix_20_real"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'mix_20_real' is linear in 'mix_20_nominal' (R\u00b2 = 0.957 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9014,
+   "held_out_rows": 120,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-0e61ae3480d7",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "452a513a662eb742.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "linear",
+   "params": [
+    -0.001971618290247042,
+    1.118470246219291
+   ],
+   "seed": 2890954887,
+   "x": "mix_20_nominal",
+   "y": "mix_30_real"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'mix_30_real' is linear in 'mix_20_nominal' (R\u00b2 = 0.927 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.8374,
+   "held_out_rows": 120,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-e3b9429fb7e9",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "452a513a662eb742.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "linear",
+   "params": [
+    0.0029166388471510785,
+    1.015224125198924
+   ],
+   "seed": 2890954887,
+   "x": "mix_20_real",
+   "y": "mix_30_nominal"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'mix_30_nominal' is linear in 'mix_20_real' (R\u00b2 = 0.904 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9906,
+   "held_out_rows": 2376,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-bc262b599bb2",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "bc6b96144806c1c4.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "power law",
+   "params": [
+    -0.01901013756124665,
+    0.999809061811415
+   ],
+   "seed": 2884723608,
+   "x": "stay_income_real",
+   "y": "policy_income_real"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'policy_income_real' follows a power law in 'stay_income_real' (R\u00b2 = 0.990 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.984,
+   "held_out_rows": 2376,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-2609a2763d0e",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "bc6b96144806c1c4.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "power law",
+   "params": [
+    1.035690774527541,
+    0.9056159298631135
+   ],
+   "seed": 2884723608,
+   "x": "stay_income_real",
+   "y": "policy_mortality_weighted_income_real"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'policy_mortality_weighted_income_real' follows a power law in 'stay_income_real' (R\u00b2 = 0.985 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9785,
+   "held_out_rows": 2376,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-5fd085c5a8ea",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "bc6b96144806c1c4.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "power law",
+   "params": [
+    -1.0597073381673927,
+    1.0935768829573356
+   ],
+   "seed": 2884723608,
+   "x": "stay_mortality_weighted_income_real",
+   "y": "policy_income_real"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'policy_income_real' follows a power law in 'stay_mortality_weighted_income_real' (R\u00b2 = 0.978 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "held_out_r2": 0.9893,
+   "held_out_rows": 2376,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-ba728dda193f",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "bc6b96144806c1c4.csv",
+   "doi": "10.6084/m9.figshare.34617696.v4",
+   "form": "power law",
+   "params": [
+    -0.003178951103762952,
+    0.9985689823311859
+   ],
+   "seed": 2884723608,
+   "x": "stay_mortality_weighted_income_real",
+   "y": "policy_mortality_weighted_income_real"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>How Attained-Age Recalibration Alters Retirement Portfolio Outcomes:</b><b>Evaluating D' (Figshare, doi 10.6084/m9.figshare.34617696.v4): 'policy_mortality_weighted_income_real' follows a power law in 'stay_mortality_weighted_income_real' (R\u00b2 = 0.989 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
  }
