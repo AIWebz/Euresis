@@ -4901821,5 +4901821,32 @@
   "statement": "[physics: collision] Fraction of Kinetic Energy Retained by the Projectile [model-proposed; physical meaning unverified] \u2265 3/8 \u00d7 Kinetic Energy Ratio of Projectile to Target After Collision [model-proposed; physical meaning unverified]   on m < 1, e < 1 (tight only at the edge of the domain, near (1, 9.12e-05))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "checked_up_to": 31,
+   "method": "Grundy values recomputed; Guy\u2013Smith periodicity theorem condition checked",
+   "values_of_one_period": [
+    1,
+    0,
+    2,
+    1,
+    0,
+    0,
+    1
+   ]
+  },
+  "id": "gam-e6a6b285a236",
+  "kind": "game",
+  "novelty": "not checked",
+  "payload": {
+   "code": "1301301",
+   "period": 7,
+   "preperiod": 5
+  },
+  "source": "games.py",
+  "statement": "Octal game 0.1301301 is completely solved: its Grundy values are periodic with pre-period 5 and period 7 (Guy\u2013Smith periodicity theorem)",
+  "status": "proved",
+  "verifier": "guy-smith-periodicity"
  }
 ]
