@@ -7473,3 +7473,4 @@ gradient
 - 2026-12-05 15:15 FINDING (confirmed on held-out rows): In 'Dataset for Differential Learning for Robust Prediction of Thermal Stability with Applicat' (Zenodo, doi 10.5281/zenodo.22033730): 'Cv' is linear in 'H (kcal/mol)' (R² = 0.920 on the discovery half); held-out R² = 0.898 [emp-a62b814358e8]
 - 2026-12-05 15:15 FINDING (confirmed on held-out rows): In 'Dataset for Differential Learning for Robust Prediction of Thermal Stability with Applicat' (Zenodo, doi 10.5281/zenodo.22033730): 'Cv' is linear in 'G' (R² = 0.920 on the discovery half); held-out R² = 0.898 [emp-41bf64a0eb1b]
 - 2026-12-05 15:15 data feeds: 43807 datasets analysed so far, 6460 confirmed findings
+- 2026-12-05 16:16 data feeds: online
