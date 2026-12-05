@@ -7439,3 +7439,4 @@ gradient
 - 2026-12-05 12:38 FINDING (confirmed on held-out rows): In 'Data from: Multiple stressors and the cause of amphibian abnormalities' (Zenodo, doi 10.5061/dryad.sq72d): 'Salinity_ppt' is linear in 'Conductivity' (R² = 0.972 on the discovery half); held-out R² = 0.973 [emp-1f54ae0d0303]
 - 2026-12-05 12:38 FINDING (confirmed on held-out rows): In 'Data from: Multiple stressors and the cause of amphibian abnormalities' (Zenodo, doi 10.5061/dryad.sq72d): 'Conductivity' follows a power law in 'SpC' (R² = 0.994 on the discovery half); held-out R² = 0.995 [emp-c8d1930ed992]
 - 2026-12-05 12:40 data feeds: 43699 datasets analysed so far, 6432 confirmed findings
+- 2026-12-05 13:15 data feeds: online
