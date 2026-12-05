@@ -4851443,5 +4851443,32 @@
   "statement": "In 'Dataset for Differential Learning for Robust Prediction of Thermal Stability with Applicat' (Zenodo, doi 10.5281/zenodo.22033730): 'Cv' is linear in 'G' (R\u00b2 = 0.920 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "r < 1",
+    "v < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-517e02e812c3",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "r < 1",
+    "v < 1"
+   ],
+   "claim": "(-2*r**3/3 + r**2*v + 2/3)/(2*r**3/3 + 2*r**2*v + r**2 + 2/3) >= 10/13*((-2*r**3/3 + r**2*v + 2/3)/(2*r**3/3 + r**2*v + r**2 + 2/3))",
+   "symbols": [
+    "r",
+    "v"
+   ]
+  },
+  "source": "physics_discover2 round 9872",
+  "statement": "[economics: auction with a reserve price] Welfare Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified] \u2265 10/13 \u00d7 Welfare Reserve Elasticity Ratio with Seller Value [model-proposed; physical meaning unverified]   on r < 1, v < 1 (tight only at the edge of the domain, near (1, 1))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
