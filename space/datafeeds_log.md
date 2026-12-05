@@ -7532,3 +7532,4 @@ gradient
 - 2026-12-05 18:17 FINDING (confirmed on held-out rows): In 'Repeated k-fold cross-validation partitions and per-resample accuracy of machine learning ' (Figshare, doi 10.6084/m9.figshare.35104861.v1): 'S2_B8A' follows a power law in 'S2_B7' (R² = 0.980 on the discovery half); held-out R² = 0.977 [emp-a6cbabcbab92]
 - 2026-12-05 18:17 FINDING (confirmed on held-out rows): In 'Repeated k-fold cross-validation partitions and per-resample accuracy of machine learning ' (Figshare, doi 10.6084/m9.figshare.35104861.v1): 'S2_B9' follows a power law in 'S2_B8A' (R² = 0.920 on the discovery half); held-out R² = 0.917 [emp-d6b40eb146d8]
 - 2026-12-05 18:18 data feeds: 44052 datasets analysed so far, 6513 confirmed findings
+- 2026-12-05 18:59 data feeds: online
