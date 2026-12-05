@@ -10640,3 +10640,12 @@
 - 2026-12-05 03:07 round 9640: auction with a reserve price
 - 2026-12-05 03:09 round 9641: two-body decay
 - 2026-12-05 03:10 round 9642: collision
+- 2026-12-05 03:15 round 9643: driven oscillator
+- 2026-12-05 03:16 round 9644: velocity addition
+- 2026-12-05 03:17 round 9645: Compton scattering
+- 2026-12-05 03:18 round 9646: Cournot duopoly
+- 2026-12-05 03:19 round 9647: insurance and risk
+- 2026-12-05 03:21 round 9648: auction with a reserve price
+- 2026-12-05 03:23 round 9649: two-body decay
+- 2026-12-05 03:24 round 9650: collision
+- 2026-12-05 03:30 segment end: 9650 rounds, 5 discoveries, 2 known laws rediscovered
