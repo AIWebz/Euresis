@@ -10929,3 +10929,7 @@
 - 2026-12-05 16:42 round 9901: Compton scattering
 - 2026-12-05 16:43 round 9902: Cournot duopoly
 - 2026-12-05 16:45 round 9903: insurance and risk
+- 2026-12-05 16:47 round 9904: auction with a reserve price
+- 2026-12-05 16:49 round 9905: two-body decay
+- 2026-12-05 16:50 round 9906: collision
+- 2026-12-05 16:54 segment end: 9906 rounds, 5 discoveries, 2 known laws rediscovered
