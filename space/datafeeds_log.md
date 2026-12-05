@@ -7431,3 +7431,5 @@ gradient
 - 2026-12-05 11:31 FINDING (confirmed on held-out rows): In 'Supporting Research Data and Statistical Outputs for Teaching Self-Efficacy and Burnout Fo' (Figshare, doi 10.6084/m9.figshare.35126767.v1): 'UT_Pre' is linear in 'AD_Pre' (R² = 0.970 on the discovery half); held-out R² = 0.937 [emp-0aadacc46702]
 - 2026-12-05 11:31 FINDING (confirmed on held-out rows): In 'Supporting Research Data and Statistical Outputs for Teaching Self-Efficacy and Burnout Fo' (Figshare, doi 10.6084/m9.figshare.35126767.v1): 'UT_Pre' follows a power law in 'SN_Pre' (R² = 0.969 on the discovery half); held-out R² = 0.922 [emp-09725413c604]
 - 2026-12-05 11:31 data feeds: 43345 datasets analysed so far, 6426 confirmed findings
+- 2026-12-05 12:33 data feeds: online
+- 2026-12-05 12:34 FINDING (confirmed on held-out rows): In 'Methane and nitrous oxide concentration with isotopic observations in the land-sea continu' (Zenodo, doi 10.5281/zenodo.24834921): 'sat_n2o_per' is linear in 'n2o_nM' (R² = 0.976 on the discovery half); held-out R² = 0.902 [emp-28c62a2129ee]

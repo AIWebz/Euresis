@@ -4836555,5 +4836555,32 @@
   "statement": "Octal game 0.1221023 is completely solved: its Grundy values are periodic with pre-period 8 and period 9 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24834921",
+   "held_out_r2": 0.9023,
+   "held_out_rows": 83,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-28c62a2129ee",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "cc6f35478833afa8.csv",
+   "doi": "10.5281/zenodo.24834921",
+   "form": "linear",
+   "params": [
+    4.7092448980780865,
+    8.593792271125732
+   ],
+   "seed": 4280768071,
+   "x": "n2o_nM",
+   "y": "sat_n2o_per"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Methane and nitrous oxide concentration with isotopic observations in the land-sea continu' (Zenodo, doi 10.5281/zenodo.24834921): 'sat_n2o_per' is linear in 'n2o_nM' (R\u00b2 = 0.976 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
