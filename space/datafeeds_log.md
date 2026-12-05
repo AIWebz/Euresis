@@ -7266,3 +7266,8 @@ gradient
 - 2026-12-04 23:11 data feeds: 42594 datasets analysed so far, 6285 confirmed findings
 - 2026-12-04 23:53 data feeds: online
 - 2026-12-04 23:53 data feeds: 42594 datasets analysed so far, 6285 confirmed findings
+- 2026-12-05 00:55 data feeds: online
+- 2026-12-05 00:56 FINDING (confirmed on held-out rows): In 'Dynamic meta-analysis: a method of using global evidence for local decision making (supple' (Zenodo, doi 10.5281/zenodo.3832211): 'control_mean' is linear in 'treatment_mean' (R² = 0.991 on the discovery half); held-out R² = 0.956 [emp-25448463e216]
+- 2026-12-05 00:59 FINDING (confirmed on held-out rows): In 'Sampling-frame sensitivity of upper geochemical reference values in urban topsoils of Alca' (Figshare, doi 10.6084/m9.figshare.35150374.v1): 'use_P95' follows a power law in 'global_P95' (R² = 0.981 on the discovery half); held-out R² = 0.981 [emp-9120555c5a00]
+- 2026-12-05 00:59 FINDING (confirmed on held-out rows): In 'Sampling-frame sensitivity of upper geochemical reference values in urban topsoils of Alca' (Figshare, doi 10.6084/m9.figshare.35150374.v1): 'use_P95' follows a power law in 'global_LOPO_P95' (R² = 0.977 on the discovery half); held-out R² = 0.978 [emp-934fb3a438fa]
+- 2026-12-05 00:59 data feeds: 42767 datasets analysed so far, 6288 confirmed findings
