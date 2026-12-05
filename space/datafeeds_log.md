@@ -7433,3 +7433,9 @@ gradient
 - 2026-12-05 11:31 data feeds: 43345 datasets analysed so far, 6426 confirmed findings
 - 2026-12-05 12:33 data feeds: online
 - 2026-12-05 12:34 FINDING (confirmed on held-out rows): In 'Methane and nitrous oxide concentration with isotopic observations in the land-sea continu' (Zenodo, doi 10.5281/zenodo.24834921): 'sat_n2o_per' is linear in 'n2o_nM' (R² = 0.976 on the discovery half); held-out R² = 0.902 [emp-28c62a2129ee]
+- 2026-12-05 12:38 FINDING (confirmed on held-out rows): In 'Data from: Multiple stressors and the cause of amphibian abnormalities' (Zenodo, doi 10.5061/dryad.sq72d): 'Conductivity' is linear in 'Spc' (R² = 0.983 on the discovery half); held-out R² = 0.984 [emp-b90ed95fd862]
+- 2026-12-05 12:38 FINDING (confirmed on held-out rows): In 'Data from: Multiple stressors and the cause of amphibian abnormalities' (Zenodo, doi 10.5061/dryad.sq72d): 'Salinity_ppt' is linear in 'Spc' (R² = 0.989 on the discovery half); held-out R² = 0.990 [emp-9e7c2d430f19]
+- 2026-12-05 12:38 FINDING (confirmed on held-out rows): In 'Data from: Multiple stressors and the cause of amphibian abnormalities' (Zenodo, doi 10.5061/dryad.sq72d): 'DO_ppm' is linear in 'DO_perc' (R² = 0.957 on the discovery half); held-out R² = 0.957 [emp-5c5f8a1bef29]
+- 2026-12-05 12:38 FINDING (confirmed on held-out rows): In 'Data from: Multiple stressors and the cause of amphibian abnormalities' (Zenodo, doi 10.5061/dryad.sq72d): 'Salinity_ppt' is linear in 'Conductivity' (R² = 0.972 on the discovery half); held-out R² = 0.973 [emp-1f54ae0d0303]
+- 2026-12-05 12:38 FINDING (confirmed on held-out rows): In 'Data from: Multiple stressors and the cause of amphibian abnormalities' (Zenodo, doi 10.5061/dryad.sq72d): 'Conductivity' follows a power law in 'SpC' (R² = 0.994 on the discovery half); held-out R² = 0.995 [emp-c8d1930ed992]
+- 2026-12-05 12:40 data feeds: 43699 datasets analysed so far, 6432 confirmed findings
