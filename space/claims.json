@@ -4828183,5 +4828183,1301 @@
   "statement": "Octal game 0.1213003 is completely solved: its Grundy values are periodic with pre-period 1 and period 3 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.5721514",
+   "held_out_r2": 0.9533,
+   "held_out_rows": 71,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-f3788e534313",
+  "kind": "empirical",
+  "novelty": "KNOWN: astrometric uncertainties (Gaia-type errors all scale with source brightness) \u2014 not a discovery",
+  "payload": {
+   "dataset": "d9aff9f5626d7932.csv",
+   "doi": "10.5281/zenodo.5721514",
+   "form": "linear",
+   "params": [
+    0.017122728086244224,
+    334.388646347458
+   ],
+   "seed": 177557212,
+   "x": "Precursor_Mass_Error(Da)",
+   "y": "Precursor_Mass_Error(ppm)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'CX-MS Datasets for \"Comprehensive Structure and Functional Adaptations of the Yeast Nuclea' (Zenodo, doi 10.5281/zenodo.5721514): 'Precursor_Mass_Error(ppm)' is linear in 'Precursor_Mass_Error(Da)' (R\u00b2 = 0.928 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.15799399",
+   "held_out_r2": -Infinity,
+   "held_out_rows": 50,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-fe8195cfe0a6",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "20e356226685a099.csv",
+   "doi": "10.5281/zenodo.15799399",
+   "form": "logarithmic",
+   "params": [
+    -0.008556058443822264,
+    0.004729513360094748
+   ],
+   "seed": 838790542,
+   "x": "mb",
+   "y": "mean"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Monte Carlo Integration Data for Massive Sum-Integrals' (Zenodo, doi 10.5281/zenodo.15799399): 'mean' grows logarithmically in 'mb' (R\u00b2 = 0.951 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18094281",
+   "held_out_r2": 0.8755,
+   "held_out_rows": 2139,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-91fb05bb4c43",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "58d9a1fa251af25c.csv",
+   "doi": "10.5281/zenodo.18094281",
+   "form": "exponential",
+   "params": [
+    4.327018675395863,
+    0.00023449415105732365
+   ],
+   "seed": 1782836350,
+   "x": "RSSI_N2N5",
+   "y": "Energy Consumption_N5"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'EH-ZigBeeNet' (Zenodo, doi 10.5281/zenodo.18094281): 'Energy Consumption_N5' grows exponentially in 'RSSI_N2N5' (R\u00b2 = 0.940 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18094281",
+   "held_out_r2": 0.883,
+   "held_out_rows": 2139,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-6fd2dfe53092",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "58d9a1fa251af25c.csv",
+   "doi": "10.5281/zenodo.18094281",
+   "form": "exponential",
+   "params": [
+    4.326605208650434,
+    0.00023284161481525734
+   ],
+   "seed": 1782836350,
+   "x": "RSSI_N3N5",
+   "y": "Energy Consumption_N5"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'EH-ZigBeeNet' (Zenodo, doi 10.5281/zenodo.18094281): 'Energy Consumption_N5' grows exponentially in 'RSSI_N3N5' (R\u00b2 = 0.944 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18094281",
+   "held_out_r2": 0.8531,
+   "held_out_rows": 2139,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-2aecdcce1502",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "58d9a1fa251af25c.csv",
+   "doi": "10.5281/zenodo.18094281",
+   "form": "exponential",
+   "params": [
+    4.328027565528368,
+    0.00023826699369476433
+   ],
+   "seed": 1782836350,
+   "x": "RSSI_N4N5",
+   "y": "Energy Consumption_N5"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'EH-ZigBeeNet' (Zenodo, doi 10.5281/zenodo.18094281): 'Energy Consumption_N5' grows exponentially in 'RSSI_N4N5' (R\u00b2 = 0.933 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18094281",
+   "held_out_r2": 0.8858,
+   "held_out_rows": 2139,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-bd420adf2761",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "58d9a1fa251af25c.csv",
+   "doi": "10.5281/zenodo.18094281",
+   "form": "exponential",
+   "params": [
+    4.326108988650151,
+    0.00023098581090652404
+   ],
+   "seed": 1782836350,
+   "x": "RSSI_N7N5",
+   "y": "Energy Consumption_N5"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'EH-ZigBeeNet' (Zenodo, doi 10.5281/zenodo.18094281): 'Energy Consumption_N5' grows exponentially in 'RSSI_N7N5' (R\u00b2 = 0.947 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18094281",
+   "held_out_r2": 0.9212,
+   "held_out_rows": 2139,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-7f440f800fd2",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "055b2816578c4408.csv",
+   "doi": "10.5281/zenodo.18094281",
+   "form": "exponential",
+   "params": [
+    4.321316980675657,
+    0.00020362685355147442
+   ],
+   "seed": 2597906640,
+   "x": "RSSI_N7N6",
+   "y": "Energy Consumption_N6"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'EH-ZigBeeNet' (Zenodo, doi 10.5281/zenodo.18094281): 'Energy Consumption_N6' grows exponentially in 'RSSI_N7N6' (R\u00b2 = 0.906 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18094281",
+   "held_out_r2": 0.9269,
+   "held_out_rows": 2139,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-3ec78d27d6c0",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "055b2816578c4408.csv",
+   "doi": "10.5281/zenodo.18094281",
+   "form": "exponential",
+   "params": [
+    4.320612260439277,
+    0.0002014564218868474
+   ],
+   "seed": 2597906640,
+   "x": "RSSI_N8N6",
+   "y": "Energy Consumption_N6"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'EH-ZigBeeNet' (Zenodo, doi 10.5281/zenodo.18094281): 'Energy Consumption_N6' grows exponentially in 'RSSI_N8N6' (R\u00b2 = 0.916 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18094281",
+   "held_out_r2": 0.9265,
+   "held_out_rows": 2139,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-0da32eeccbce",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "055b2816578c4408.csv",
+   "doi": "10.5281/zenodo.18094281",
+   "form": "exponential",
+   "params": [
+    4.3210041695523795,
+    0.00020266768520440346
+   ],
+   "seed": 2597906640,
+   "x": "RSSI_N11N6",
+   "y": "Energy Consumption_N6"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'EH-ZigBeeNet' (Zenodo, doi 10.5281/zenodo.18094281): 'Energy Consumption_N6' grows exponentially in 'RSSI_N11N6' (R\u00b2 = 0.910 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23664737",
+   "held_out_r2": 0.9132,
+   "held_out_rows": 4054,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-44b54c016d01",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "3bc1e64365e8d6a5.csv",
+   "doi": "10.5281/zenodo.23664737",
+   "form": "power law",
+   "params": [
+    -0.18598592502769926,
+    0.9088484382325838
+   ],
+   "seed": 2899132027,
+   "x": "KH Library_Par_SEN5X_PM_1",
+   "y": "TP4003_Par_SEN5X_PM_1"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'TwinAIR \u2013 hourly indoor and outdoor air-quality data used for the infiltration-factor anal' (Zenodo, doi 10.5281/zenodo.23664737): 'TP4003_Par_SEN5X_PM_1' follows a power law in 'KH Library_Par_SEN5X_PM_1' (R\u00b2 = 0.909 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23664737",
+   "held_out_r2": 0.9171,
+   "held_out_rows": 4054,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-0b7f4190f778",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "3bc1e64365e8d6a5.csv",
+   "doi": "10.5281/zenodo.23664737",
+   "form": "power law",
+   "params": [
+    -0.03201832245388729,
+    0.9550053078817268
+   ],
+   "seed": 2899132027,
+   "x": "KH Library_Par_SEN5X_PM_1",
+   "y": "TP4004_Par_SEN5X_PM_1"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'TwinAIR \u2013 hourly indoor and outdoor air-quality data used for the infiltration-factor anal' (Zenodo, doi 10.5281/zenodo.23664737): 'TP4004_Par_SEN5X_PM_1' follows a power law in 'KH Library_Par_SEN5X_PM_1' (R\u00b2 = 0.913 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23664737",
+   "held_out_r2": 0.9433,
+   "held_out_rows": 3709,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-8744f00d563f",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "deac7ffd8c0074e1.csv",
+   "doi": "10.5281/zenodo.23664737",
+   "form": "linear",
+   "params": [
+    -2.76274229197187,
+    1.0510882272884814
+   ],
+   "seed": 1909755804,
+   "x": "KH Library_Par_HUM",
+   "y": "TP4003_Par_HUM"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'TwinAIR \u2013 hourly indoor and outdoor air-quality data used for the infiltration-factor anal' (Zenodo, doi 10.5281/zenodo.23664737): 'TP4003_Par_HUM' is linear in 'KH Library_Par_HUM' (R\u00b2 = 0.940 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23664737",
+   "held_out_r2": 0.9244,
+   "held_out_rows": 3709,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-540f49105577",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "deac7ffd8c0074e1.csv",
+   "doi": "10.5281/zenodo.23664737",
+   "form": "linear",
+   "params": [
+    -1.0681866429850861,
+    1.0273329893261884
+   ],
+   "seed": 1909755804,
+   "x": "KH Library_Par_HUM",
+   "y": "TP4004_Par_HUM"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'TwinAIR \u2013 hourly indoor and outdoor air-quality data used for the infiltration-factor anal' (Zenodo, doi 10.5281/zenodo.23664737): 'TP4004_Par_HUM' is linear in 'KH Library_Par_HUM' (R\u00b2 = 0.924 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23664737",
+   "held_out_r2": 0.9013,
+   "held_out_rows": 4054,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-d2a8b24d3a99",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ac7f56da5654a18b.csv",
+   "doi": "10.5281/zenodo.23664737",
+   "form": "linear",
+   "params": [
+    0.09318203536597346,
+    0.7292980674910811
+   ],
+   "seed": 417911026,
+   "x": "KH Library_Par_SEN5X_PM_25",
+   "y": "TP4003_Par_SEN5X_PM_25"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'TwinAIR \u2013 hourly indoor and outdoor air-quality data used for the infiltration-factor anal' (Zenodo, doi 10.5281/zenodo.23664737): 'TP4003_Par_SEN5X_PM_25' is linear in 'KH Library_Par_SEN5X_PM_25' (R\u00b2 = 0.911 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23664737",
+   "held_out_r2": 0.9027,
+   "held_out_rows": 4054,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-0cd26400e922",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ac7f56da5654a18b.csv",
+   "doi": "10.5281/zenodo.23664737",
+   "form": "power law",
+   "params": [
+    -0.04621229712071898,
+    0.9555819619475637
+   ],
+   "seed": 417911026,
+   "x": "KH Library_Par_SEN5X_PM_25",
+   "y": "TP4004_Par_SEN5X_PM_25"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'TwinAIR \u2013 hourly indoor and outdoor air-quality data used for the infiltration-factor anal' (Zenodo, doi 10.5281/zenodo.23664737): 'TP4004_Par_SEN5X_PM_25' follows a power law in 'KH Library_Par_SEN5X_PM_25' (R\u00b2 = 0.904 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23664737",
+   "held_out_r2": 0.8889,
+   "held_out_rows": 4054,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-bb4f59748cf3",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "a98a4f3e09d1726c.csv",
+   "doi": "10.5281/zenodo.23664737",
+   "form": "linear",
+   "params": [
+    0.09928270434197083,
+    0.7210646696648396
+   ],
+   "seed": 3611896043,
+   "x": "KH Library_Par_SEN5X_PM_40",
+   "y": "TP4003_Par_SEN5X_PM_40"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'TwinAIR \u2013 hourly indoor and outdoor air-quality data used for the infiltration-factor anal' (Zenodo, doi 10.5281/zenodo.23664737): 'TP4003_Par_SEN5X_PM_40' is linear in 'KH Library_Par_SEN5X_PM_40' (R\u00b2 = 0.904 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23664737",
+   "held_out_r2": 0.8841,
+   "held_out_rows": 4054,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-6899992d23ba",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "a98a4f3e09d1726c.csv",
+   "doi": "10.5281/zenodo.23664737",
+   "form": "linear",
+   "params": [
+    0.07203161198744602,
+    0.9008364030990768
+   ],
+   "seed": 3611896043,
+   "x": "KH Library_Par_SEN5X_PM_40",
+   "y": "TP4004_Par_SEN5X_PM_40"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'TwinAIR \u2013 hourly indoor and outdoor air-quality data used for the infiltration-factor anal' (Zenodo, doi 10.5281/zenodo.23664737): 'TP4004_Par_SEN5X_PM_40' is linear in 'KH Library_Par_SEN5X_PM_40' (R\u00b2 = 0.903 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.19498570",
+   "held_out_r2": 0.9598,
+   "held_out_rows": 1328,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-9fd8e1fa1228",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "781a52416b652774.csv",
+   "doi": "10.5281/zenodo.19498570",
+   "form": "linear",
+   "params": [
+    21.916061307235882,
+    -0.004874811514246685
+   ],
+   "seed": 3832553650,
+   "x": "elevation_m",
+   "y": "posterior_mean"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Homogenized monthly maximum temperature, minimum temperature and precipitation dataset for' (Zenodo, doi 10.5281/zenodo.19498570): 'posterior_mean' is linear in 'elevation_m' (R\u00b2 = 0.962 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24749106",
+   "held_out_r2": 0.9549,
+   "held_out_rows": 206,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-4d5ddc82d5b0",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "c77d6e749aafff17.csv",
+   "doi": "10.5281/zenodo.24749106",
+   "form": "power law",
+   "params": [
+    -0.05861760528191457,
+    0.8610610505164997
+   ],
+   "seed": 1573302086,
+   "x": "pbe_mass_me",
+   "y": "hse06_mass_me"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'PBE and HSE06 Effective Masses for 294 Semiconductors' (Zenodo, doi 10.5281/zenodo.24749106): 'hse06_mass_me' follows a power law in 'pbe_mass_me' (R\u00b2 = 0.958 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24749106",
+   "held_out_r2": 0.941,
+   "held_out_rows": 206,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-6ed2af8e6dc4",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "c77d6e749aafff17.csv",
+   "doi": "10.5281/zenodo.24749106",
+   "form": "linear",
+   "params": [
+    -0.014303362679252146,
+    0.7300665409147106
+   ],
+   "seed": 1573302086,
+   "x": "hse06_mass_me",
+   "y": "pbe_principal_mass_1_me"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'PBE and HSE06 Effective Masses for 294 Semiconductors' (Zenodo, doi 10.5281/zenodo.24749106): 'pbe_principal_mass_1_me' is linear in 'hse06_mass_me' (R\u00b2 = 0.936 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24749106",
+   "held_out_r2": 0.9767,
+   "held_out_rows": 206,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-a5651a9b8ac5",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "c77d6e749aafff17.csv",
+   "doi": "10.5281/zenodo.24749106",
+   "form": "linear",
+   "params": [
+    0.6176094346008866,
+    1.2455009612839558
+   ],
+   "seed": 1573302086,
+   "x": "pbe_gap_ev",
+   "y": "hse06_gap_ev"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'PBE and HSE06 Effective Masses for 294 Semiconductors' (Zenodo, doi 10.5281/zenodo.24749106): 'hse06_gap_ev' is linear in 'pbe_gap_ev' (R\u00b2 = 0.970 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.3389/fphys.2026.2015441.s006",
+   "held_out_r2": 0.9927,
+   "held_out_rows": 87,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-a0f8b0fac63f",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ce2c212ccb74a879.csv",
+   "doi": "10.3389/fphys.2026.2015441.s006",
+   "form": "power law",
+   "params": [
+    0.0017621993336711349,
+    1.0102925219186094
+   ],
+   "seed": 1721140553,
+   "x": "Mean_APT_Pre",
+   "y": "Mean_APT_Post"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data Sheet 1_Effects of aquatic plyometric training on physical performance: a three-level' (Figshare, doi 10.3389/fphys.2026.2015441.s006): 'Mean_APT_Post' follows a power law in 'Mean_APT_Pre' (R\u00b2 = 0.995 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.3389/fphys.2026.2015441.s006",
+   "held_out_r2": 0.9951,
+   "held_out_rows": 87,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-294665445f3b",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ce2c212ccb74a879.csv",
+   "doi": "10.3389/fphys.2026.2015441.s006",
+   "form": "power law",
+   "params": [
+    0.04572046954470776,
+    1.0030003007823225
+   ],
+   "seed": 1721140553,
+   "x": "Mean_APT_Pre",
+   "y": "Mean_CON_Post"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data Sheet 1_Effects of aquatic plyometric training on physical performance: a three-level' (Figshare, doi 10.3389/fphys.2026.2015441.s006): 'Mean_CON_Post' follows a power law in 'Mean_APT_Pre' (R\u00b2 = 0.997 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.3389/fphys.2026.2015441.s006",
+   "held_out_r2": 0.977,
+   "held_out_rows": 87,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-a9efa0f892d5",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ce2c212ccb74a879.csv",
+   "doi": "10.3389/fphys.2026.2015441.s006",
+   "form": "power law",
+   "params": [
+    -0.06662961920803623,
+    1.0105648527867372
+   ],
+   "seed": 1721140553,
+   "x": "SD_APT_Pre",
+   "y": "SD_APT_Post"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data Sheet 1_Effects of aquatic plyometric training on physical performance: a three-level' (Figshare, doi 10.3389/fphys.2026.2015441.s006): 'SD_APT_Post' follows a power law in 'SD_APT_Pre' (R\u00b2 = 0.989 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.3389/fphys.2026.2015441.s006",
+   "held_out_r2": 0.9543,
+   "held_out_rows": 87,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-724fd5e94ef9",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ce2c212ccb74a879.csv",
+   "doi": "10.3389/fphys.2026.2015441.s006",
+   "form": "power law",
+   "params": [
+    -0.04454425845201299,
+    1.0158171947544419
+   ],
+   "seed": 1721140553,
+   "x": "SD_APT_Pre",
+   "y": "SD_CON_Pre"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data Sheet 1_Effects of aquatic plyometric training on physical performance: a three-level' (Figshare, doi 10.3389/fphys.2026.2015441.s006): 'SD_CON_Pre' follows a power law in 'SD_APT_Pre' (R\u00b2 = 0.966 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.3389/fphys.2026.2015441.s006",
+   "held_out_r2": 0.9582,
+   "held_out_rows": 87,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-3522e837d06c",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ce2c212ccb74a879.csv",
+   "doi": "10.3389/fphys.2026.2015441.s006",
+   "form": "power law",
+   "params": [
+    -0.03374627007273096,
+    1.0276253948343081
+   ],
+   "seed": 1721140553,
+   "x": "SD_APT_Pre",
+   "y": "SD_CON_Post"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data Sheet 1_Effects of aquatic plyometric training on physical performance: a three-level' (Figshare, doi 10.3389/fphys.2026.2015441.s006): 'SD_CON_Post' follows a power law in 'SD_APT_Pre' (R\u00b2 = 0.964 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.3389/fphys.2026.2015441.s006",
+   "held_out_r2": 0.9906,
+   "held_out_rows": 87,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-bb4ad81f4367",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ce2c212ccb74a879.csv",
+   "doi": "10.3389/fphys.2026.2015441.s006",
+   "form": "power law",
+   "params": [
+    0.06505367047374072,
+    0.9778277933078805
+   ],
+   "seed": 1721140553,
+   "x": "Mean_APT_Post",
+   "y": "Mean_CON_Pre"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data Sheet 1_Effects of aquatic plyometric training on physical performance: a three-level' (Figshare, doi 10.3389/fphys.2026.2015441.s006): 'Mean_CON_Pre' follows a power law in 'Mean_APT_Post' (R\u00b2 = 0.990 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.3389/fphys.2026.2015441.s006",
+   "held_out_r2": 0.9433,
+   "held_out_rows": 87,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-a40c8535c3e1",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ce2c212ccb74a879.csv",
+   "doi": "10.3389/fphys.2026.2015441.s006",
+   "form": "power law",
+   "params": [
+    0.03800194922557593,
+    0.9971185039245613
+   ],
+   "seed": 1721140553,
+   "x": "SD_APT_Post",
+   "y": "SD_CON_Pre"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data Sheet 1_Effects of aquatic plyometric training on physical performance: a three-level' (Figshare, doi 10.3389/fphys.2026.2015441.s006): 'SD_CON_Pre' follows a power law in 'SD_APT_Post' (R\u00b2 = 0.961 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.3389/fphys.2026.2015441.s006",
+   "held_out_r2": 0.9577,
+   "held_out_rows": 87,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-52b86f1c983b",
+  "kind": "empirical",
+  "novelty": "KNOWN: equation of state of a simulated fluid (pressure, density, temperature, chemical potential, kinetic energy) \u2014 not a discovery",
+  "payload": {
+   "dataset": "ce2c212ccb74a879.csv",
+   "doi": "10.3389/fphys.2026.2015441.s006",
+   "form": "power law",
+   "params": [
+    0.0455424423251797,
+    1.0108974326691702
+   ],
+   "seed": 1721140553,
+   "x": "SD_APT_Post",
+   "y": "SD_CON_Post"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data Sheet 1_Effects of aquatic plyometric training on physical performance: a three-level' (Figshare, doi 10.3389/fphys.2026.2015441.s006): 'SD_CON_Post' follows a power law in 'SD_APT_Post' (R\u00b2 = 0.963 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.3389/fphys.2026.2015441.s006",
+   "held_out_r2": 0.9831,
+   "held_out_rows": 87,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-cae27772831a",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ce2c212ccb74a879.csv",
+   "doi": "10.3389/fphys.2026.2015441.s006",
+   "form": "power law",
+   "params": [
+    0.025484826085789735,
+    1.0043941998060992
+   ],
+   "seed": 1721140553,
+   "x": "SD_CON_Pre",
+   "y": "SD_CON_Post"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data Sheet 1_Effects of aquatic plyometric training on physical performance: a three-level' (Figshare, doi 10.3389/fphys.2026.2015441.s006): 'SD_CON_Post' follows a power law in 'SD_CON_Pre' (R\u00b2 = 0.984 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35126767.v1",
+   "held_out_r2": 0.8958,
+   "held_out_rows": 55,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-7a8bdf3a1d15",
+  "kind": "empirical",
+  "novelty": "KNOWN: equation of state of a simulated fluid (pressure, density, temperature, chemical potential, kinetic energy) \u2014 not a discovery",
+  "payload": {
+   "dataset": "223ff10d97fd4b28.csv",
+   "doi": "10.6084/m9.figshare.35126767.v1",
+   "form": "linear",
+   "params": [
+    3.069798581038677,
+    12.522639380192343
+   ],
+   "seed": 1070845574,
+   "x": "adjusted_difference",
+   "y": "t_stat"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Supporting Research Data and Statistical Outputs for Teaching Self-Efficacy and Burnout Fo' (Figshare, doi 10.6084/m9.figshare.35126767.v1): 't_stat' is linear in 'adjusted_difference' (R\u00b2 = 0.946 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35126767.v1",
+   "held_out_r2": 0.9841,
+   "held_out_rows": 55,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-9c60042aaf10",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "223ff10d97fd4b28.csv",
+   "doi": "10.6084/m9.figshare.35126767.v1",
+   "form": "power law",
+   "params": [
+    -1.4487690767287649,
+    0.762088756386042
+   ],
+   "seed": 1070845574,
+   "x": "p_cluster",
+   "y": "Holm_p"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Supporting Research Data and Statistical Outputs for Teaching Self-Efficacy and Burnout Fo' (Figshare, doi 10.6084/m9.figshare.35126767.v1): 'Holm_p' follows a power law in 'p_cluster' (R\u00b2 = 0.985 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35126767.v1",
+   "held_out_r2": 0.9161,
+   "held_out_rows": 43,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-5e668429d00c",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "69a6127274b0307b.csv",
+   "doi": "10.6084/m9.figshare.35126767.v1",
+   "form": "logarithmic",
+   "params": [
+    -0.6100373579015562,
+    3.275903177585231
+   ],
+   "seed": 77168385,
+   "x": "CK_Pre",
+   "y": "SK_Pre"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Supporting Research Data and Statistical Outputs for Teaching Self-Efficacy and Burnout Fo' (Figshare, doi 10.6084/m9.figshare.35126767.v1): 'SK_Pre' grows logarithmically in 'CK_Pre' (R\u00b2 = 0.974 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35126767.v1",
+   "held_out_r2": 0.9252,
+   "held_out_rows": 43,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-fc794bf44832",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "69a6127274b0307b.csv",
+   "doi": "10.6084/m9.figshare.35126767.v1",
+   "form": "power law",
+   "params": [
+    -0.09354056338965284,
+    1.0630834040448425
+   ],
+   "seed": 77168385,
+   "x": "CK_Pre",
+   "y": "AD_Pre"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Supporting Research Data and Statistical Outputs for Teaching Self-Efficacy and Burnout Fo' (Figshare, doi 10.6084/m9.figshare.35126767.v1): 'AD_Pre' follows a power law in 'CK_Pre' (R\u00b2 = 0.955 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35126767.v1",
+   "held_out_r2": 0.9612,
+   "held_out_rows": 43,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-e6cf4248c477",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "69a6127274b0307b.csv",
+   "doi": "10.6084/m9.figshare.35126767.v1",
+   "form": "power law",
+   "params": [
+    0.06319226244810004,
+    0.976368498910919
+   ],
+   "seed": 77168385,
+   "x": "CK_Pre",
+   "y": "SN_Pre"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Supporting Research Data and Statistical Outputs for Teaching Self-Efficacy and Burnout Fo' (Figshare, doi 10.6084/m9.figshare.35126767.v1): 'SN_Pre' follows a power law in 'CK_Pre' (R\u00b2 = 0.980 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35126767.v1",
+   "held_out_r2": 0.8964,
+   "held_out_rows": 43,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-bdd33a59df40",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "69a6127274b0307b.csv",
+   "doi": "10.6084/m9.figshare.35126767.v1",
+   "form": "power law",
+   "params": [
+    0.2466952230292674,
+    0.8285489249973212
+   ],
+   "seed": 77168385,
+   "x": "CK_Pre",
+   "y": "UT_Pre"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Supporting Research Data and Statistical Outputs for Teaching Self-Efficacy and Burnout Fo' (Figshare, doi 10.6084/m9.figshare.35126767.v1): 'UT_Pre' follows a power law in 'CK_Pre' (R\u00b2 = 0.951 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35126767.v1",
+   "held_out_r2": 0.9585,
+   "held_out_rows": 43,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-f4811472eb1c",
+  "kind": "empirical",
+  "novelty": "KNOWN: equation of state of a simulated fluid (pressure, density, temperature, chemical potential, kinetic energy) \u2014 not a discovery",
+  "payload": {
+   "dataset": "69a6127274b0307b.csv",
+   "doi": "10.6084/m9.figshare.35126767.v1",
+   "form": "power law",
+   "params": [
+    -0.0825803158819693,
+    1.0601523848884498
+   ],
+   "seed": 77168385,
+   "x": "CK_Post",
+   "y": "SK_Post"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Supporting Research Data and Statistical Outputs for Teaching Self-Efficacy and Burnout Fo' (Figshare, doi 10.6084/m9.figshare.35126767.v1): 'SK_Post' follows a power law in 'CK_Post' (R\u00b2 = 0.978 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35126767.v1",
+   "held_out_r2": 0.953,
+   "held_out_rows": 43,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-ded7d04e94ca",
+  "kind": "empirical",
+  "novelty": "KNOWN: equation of state of a simulated fluid (pressure, density, temperature, chemical potential, kinetic energy) \u2014 not a discovery",
+  "payload": {
+   "dataset": "69a6127274b0307b.csv",
+   "doi": "10.6084/m9.figshare.35126767.v1",
+   "form": "logarithmic",
+   "params": [
+    -1.0615873622165404,
+    3.7013010066565952
+   ],
+   "seed": 77168385,
+   "x": "CK_Post",
+   "y": "AD_Post"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Supporting Research Data and Statistical Outputs for Teaching Self-Efficacy and Burnout Fo' (Figshare, doi 10.6084/m9.figshare.35126767.v1): 'AD_Post' grows logarithmically in 'CK_Post' (R\u00b2 = 0.985 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35126767.v1",
+   "held_out_r2": 0.9414,
+   "held_out_rows": 43,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-2c7e1c580d74",
+  "kind": "empirical",
+  "novelty": "KNOWN: equation of state of a simulated fluid (pressure, density, temperature, chemical potential, kinetic energy) \u2014 not a discovery",
+  "payload": {
+   "dataset": "69a6127274b0307b.csv",
+   "doi": "10.6084/m9.figshare.35126767.v1",
+   "form": "power law",
+   "params": [
+    0.09337743994142675,
+    0.9366709114863401
+   ],
+   "seed": 77168385,
+   "x": "CK_Post",
+   "y": "SN_Post"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Supporting Research Data and Statistical Outputs for Teaching Self-Efficacy and Burnout Fo' (Figshare, doi 10.6084/m9.figshare.35126767.v1): 'SN_Post' follows a power law in 'CK_Post' (R\u00b2 = 0.971 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35126767.v1",
+   "held_out_r2": 0.9406,
+   "held_out_rows": 43,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-136f90042f4d",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "69a6127274b0307b.csv",
+   "doi": "10.6084/m9.figshare.35126767.v1",
+   "form": "linear",
+   "params": [
+    0.04710277917566716,
+    0.9903959894869134
+   ],
+   "seed": 77168385,
+   "x": "SK_Pre",
+   "y": "AD_Pre"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Supporting Research Data and Statistical Outputs for Teaching Self-Efficacy and Burnout Fo' (Figshare, doi 10.6084/m9.figshare.35126767.v1): 'AD_Pre' is linear in 'SK_Pre' (R\u00b2 = 0.963 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35126767.v1",
+   "held_out_r2": 0.939,
+   "held_out_rows": 43,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-f6755e7fbd02",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "69a6127274b0307b.csv",
+   "doi": "10.6084/m9.figshare.35126767.v1",
+   "form": "linear",
+   "params": [
+    0.31219638384769116,
+    0.9606293147550317
+   ],
+   "seed": 77168385,
+   "x": "SK_Pre",
+   "y": "SN_Pre"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Supporting Research Data and Statistical Outputs for Teaching Self-Efficacy and Burnout Fo' (Figshare, doi 10.6084/m9.figshare.35126767.v1): 'SN_Pre' is linear in 'SK_Pre' (R\u00b2 = 0.974 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35126767.v1",
+   "held_out_r2": 0.9585,
+   "held_out_rows": 43,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-83e015ef92c5",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "69a6127274b0307b.csv",
+   "doi": "10.6084/m9.figshare.35126767.v1",
+   "form": "exponential",
+   "params": [
+    0.3998060442384843,
+    0.25329669498143703
+   ],
+   "seed": 77168385,
+   "x": "SK_Pre",
+   "y": "UT_Pre"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Supporting Research Data and Statistical Outputs for Teaching Self-Efficacy and Burnout Fo' (Figshare, doi 10.6084/m9.figshare.35126767.v1): 'UT_Pre' grows exponentially in 'SK_Pre' (R\u00b2 = 0.979 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35126767.v1",
+   "held_out_r2": 0.9596,
+   "held_out_rows": 43,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-81bd8dede868",
+  "kind": "empirical",
+  "novelty": "KNOWN: equation of state of a simulated fluid (pressure, density, temperature, chemical potential, kinetic energy) \u2014 not a discovery",
+  "payload": {
+   "dataset": "69a6127274b0307b.csv",
+   "doi": "10.6084/m9.figshare.35126767.v1",
+   "form": "logarithmic",
+   "params": [
+    -0.7213099566199314,
+    3.450766229010826
+   ],
+   "seed": 77168385,
+   "x": "SK_Post",
+   "y": "AD_Post"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Supporting Research Data and Statistical Outputs for Teaching Self-Efficacy and Burnout Fo' (Figshare, doi 10.6084/m9.figshare.35126767.v1): 'AD_Post' grows logarithmically in 'SK_Post' (R\u00b2 = 0.983 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35126767.v1",
+   "held_out_r2": 0.9724,
+   "held_out_rows": 43,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-6099eb86c348",
+  "kind": "empirical",
+  "novelty": "KNOWN: equation of state of a simulated fluid (pressure, density, temperature, chemical potential, kinetic energy) \u2014 not a discovery",
+  "payload": {
+   "dataset": "69a6127274b0307b.csv",
+   "doi": "10.6084/m9.figshare.35126767.v1",
+   "form": "logarithmic",
+   "params": [
+    -0.18328799311726157,
+    3.0504104523344227
+   ],
+   "seed": 77168385,
+   "x": "SK_Post",
+   "y": "SN_Post"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Supporting Research Data and Statistical Outputs for Teaching Self-Efficacy and Burnout Fo' (Figshare, doi 10.6084/m9.figshare.35126767.v1): 'SN_Post' grows logarithmically in 'SK_Post' (R\u00b2 = 0.987 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35126767.v1",
+   "held_out_r2": 0.9743,
+   "held_out_rows": 43,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-c29a142c582d",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "69a6127274b0307b.csv",
+   "doi": "10.6084/m9.figshare.35126767.v1",
+   "form": "power law",
+   "params": [
+    0.16943496475166175,
+    0.9004097161810116
+   ],
+   "seed": 77168385,
+   "x": "AD_Pre",
+   "y": "SN_Pre"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Supporting Research Data and Statistical Outputs for Teaching Self-Efficacy and Burnout Fo' (Figshare, doi 10.6084/m9.figshare.35126767.v1): 'SN_Pre' follows a power law in 'AD_Pre' (R\u00b2 = 0.986 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35126767.v1",
+   "held_out_r2": 0.9371,
+   "held_out_rows": 43,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-0aadacc46702",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "69a6127274b0307b.csv",
+   "doi": "10.6084/m9.figshare.35126767.v1",
+   "form": "linear",
+   "params": [
+    0.7513075202474006,
+    0.825631064545174
+   ],
+   "seed": 77168385,
+   "x": "AD_Pre",
+   "y": "UT_Pre"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Supporting Research Data and Statistical Outputs for Teaching Self-Efficacy and Burnout Fo' (Figshare, doi 10.6084/m9.figshare.35126767.v1): 'UT_Pre' is linear in 'AD_Pre' (R\u00b2 = 0.970 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35126767.v1",
+   "held_out_r2": 0.9815,
+   "held_out_rows": 43,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-c029b8fb587d",
+  "kind": "empirical",
+  "novelty": "KNOWN: equation of state of a simulated fluid (pressure, density, temperature, chemical potential, kinetic energy) \u2014 not a discovery",
+  "payload": {
+   "dataset": "69a6127274b0307b.csv",
+   "doi": "10.6084/m9.figshare.35126767.v1",
+   "form": "power law",
+   "params": [
+    0.20161972495355823,
+    0.8528868823965057
+   ],
+   "seed": 77168385,
+   "x": "AD_Post",
+   "y": "SN_Post"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Supporting Research Data and Statistical Outputs for Teaching Self-Efficacy and Burnout Fo' (Figshare, doi 10.6084/m9.figshare.35126767.v1): 'SN_Post' follows a power law in 'AD_Post' (R\u00b2 = 0.988 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35126767.v1",
+   "held_out_r2": 0.9224,
+   "held_out_rows": 43,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-09725413c604",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "69a6127274b0307b.csv",
+   "doi": "10.6084/m9.figshare.35126767.v1",
+   "form": "power law",
+   "params": [
+    0.1940110890322425,
+    0.8478088098585315
+   ],
+   "seed": 77168385,
+   "x": "SN_Pre",
+   "y": "UT_Pre"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Supporting Research Data and Statistical Outputs for Teaching Self-Efficacy and Burnout Fo' (Figshare, doi 10.6084/m9.figshare.35126767.v1): 'UT_Pre' follows a power law in 'SN_Pre' (R\u00b2 = 0.969 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
