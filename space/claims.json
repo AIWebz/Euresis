@@ -4768149,5 +4768149,545 @@
   "statement": "Octal game 0.1157703 is completely solved: its Grundy values are periodic with pre-period 1 and period 11 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.tqjq2bw4f",
+   "held_out_r2": 0.9833,
+   "held_out_rows": 1480,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-a1000fba9c43",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "0498f08c0492d5a3.csv",
+   "doi": "10.5061/dryad.tqjq2bw4f",
+   "form": "power law",
+   "params": [
+    3.8699362652957525,
+    0.30769422208155
+   ],
+   "seed": 4067547391,
+   "x": "Weight",
+   "y": "Length"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Increased importance of cool-water fish at high latitudes emerges from individual level re' (Zenodo, doi 10.5061/dryad.tqjq2bw4f): 'Length' follows a power law in 'Weight' (R\u00b2 = 0.981 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.tqjq2bw4f",
+   "held_out_r2": -0.1388,
+   "held_out_rows": 48,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-e2643b7e014f",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "6fc51827b9a06661.csv",
+   "doi": "10.5061/dryad.tqjq2bw4f",
+   "form": "linear",
+   "params": [
+    0.4296593222286671,
+    1.1515264454970846
+   ],
+   "seed": 310686633,
+   "x": "P_A.charr",
+   "y": "P_Trout"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Increased importance of cool-water fish at high latitudes emerges from individual level re' (Zenodo, doi 10.5061/dryad.tqjq2bw4f): 'P_Trout' is linear in 'P_A.charr' (R\u00b2 = 0.922 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.14726514",
+   "held_out_r2": 0.9364,
+   "held_out_rows": 234,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-518807ae7167",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "4237252f2a92eff9.csv",
+   "doi": "10.5281/zenodo.14726514",
+   "form": "linear",
+   "params": [
+    -0.0010152228290115028,
+    0.908131556337527
+   ],
+   "seed": 2664768906,
+   "x": "AMOC_era5",
+   "y": "AMOC_cobe"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Causal pathway from AMOC to Southern Amazon rainforest time series data' (Zenodo, doi 10.5281/zenodo.14726514): 'AMOC_cobe' is linear in 'AMOC_era5' (R\u00b2 = 0.943 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.14726514",
+   "held_out_r2": 0.935,
+   "held_out_rows": 234,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-90aa04134d13",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "4237252f2a92eff9.csv",
+   "doi": "10.5281/zenodo.14726514",
+   "form": "linear",
+   "params": [
+    -0.0029689774781014775,
+    0.9569115645272148
+   ],
+   "seed": 2664768906,
+   "x": "AMOC_era5",
+   "y": "AMOC_ersst"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Causal pathway from AMOC to Southern Amazon rainforest time series data' (Zenodo, doi 10.5281/zenodo.14726514): 'AMOC_ersst' is linear in 'AMOC_era5' (R\u00b2 = 0.931 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.14726514",
+   "held_out_r2": 0.927,
+   "held_out_rows": 234,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-ed2c50d37cee",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "4237252f2a92eff9.csv",
+   "doi": "10.5281/zenodo.14726514",
+   "form": "linear",
+   "params": [
+    0.006221564988864727,
+    0.8786338962441403
+   ],
+   "seed": 2664768906,
+   "x": "AMOC_hadsst4",
+   "y": "AMOC_cobe"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Causal pathway from AMOC to Southern Amazon rainforest time series data' (Zenodo, doi 10.5281/zenodo.14726514): 'AMOC_cobe' is linear in 'AMOC_hadsst4' (R\u00b2 = 0.924 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.14726514",
+   "held_out_r2": 0.9298,
+   "held_out_rows": 234,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-c2041c29af77",
+  "kind": "empirical",
+  "novelty": "KNOWN: equation of state of a simulated fluid (pressure, density, temperature, chemical potential, kinetic energy) \u2014 not a discovery",
+  "payload": {
+   "dataset": "4237252f2a92eff9.csv",
+   "doi": "10.5281/zenodo.14726514",
+   "form": "linear",
+   "params": [
+    0.004526146125895796,
+    0.9310652415376526
+   ],
+   "seed": 2664768906,
+   "x": "AMOC_hadsst4",
+   "y": "AMOC_ersst"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Causal pathway from AMOC to Southern Amazon rainforest time series data' (Zenodo, doi 10.5281/zenodo.14726514): 'AMOC_ersst' is linear in 'AMOC_hadsst4' (R\u00b2 = 0.922 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.14726514",
+   "held_out_r2": 0.9588,
+   "held_out_rows": 234,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-478e4f8d039c",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "4237252f2a92eff9.csv",
+   "doi": "10.5281/zenodo.14726514",
+   "form": "linear",
+   "params": [
+    -0.001597958074638556,
+    1.0429943208472876
+   ],
+   "seed": 2664768906,
+   "x": "AMOC_cobe",
+   "y": "AMOC_ersst"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Causal pathway from AMOC to Southern Amazon rainforest time series data' (Zenodo, doi 10.5281/zenodo.14726514): 'AMOC_ersst' is linear in 'AMOC_cobe' (R\u00b2 = 0.967 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.14726514",
+   "held_out_r2": 0.9112,
+   "held_out_rows": 234,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-84e09143e7bb",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "4237252f2a92eff9.csv",
+   "doi": "10.5281/zenodo.14726514",
+   "form": "linear",
+   "params": [
+    -0.003301172032729564,
+    0.906324840511166
+   ],
+   "seed": 2664768906,
+   "x": "AMOC_dip_era5",
+   "y": "AMOC_dip_cobe"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Causal pathway from AMOC to Southern Amazon rainforest time series data' (Zenodo, doi 10.5281/zenodo.14726514): 'AMOC_dip_cobe' is linear in 'AMOC_dip_era5' (R\u00b2 = 0.913 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.14726514",
+   "held_out_r2": 0.8982,
+   "held_out_rows": 234,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-b0fa5c94aff5",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "4237252f2a92eff9.csv",
+   "doi": "10.5281/zenodo.14726514",
+   "form": "linear",
+   "params": [
+    0.01351996577316196,
+    0.9477795725446957
+   ],
+   "seed": 2664768906,
+   "x": "AMOC_dip_era5",
+   "y": "AMOC_dip_ersst"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Causal pathway from AMOC to Southern Amazon rainforest time series data' (Zenodo, doi 10.5281/zenodo.14726514): 'AMOC_dip_ersst' is linear in 'AMOC_dip_era5' (R\u00b2 = 0.904 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.14726514",
+   "held_out_r2": 0.9279,
+   "held_out_rows": 234,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-793114c995c0",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "4237252f2a92eff9.csv",
+   "doi": "10.5281/zenodo.14726514",
+   "form": "linear",
+   "params": [
+    0.017639410378419658,
+    1.0135689706646611
+   ],
+   "seed": 2664768906,
+   "x": "AMOC_dip_cobe",
+   "y": "AMOC_dip_ersst"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Causal pathway from AMOC to Southern Amazon rainforest time series data' (Zenodo, doi 10.5281/zenodo.14726514): 'AMOC_dip_ersst' is linear in 'AMOC_dip_cobe' (R\u00b2 = 0.930 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.b8gtht7f2",
+   "held_out_r2": 0.9717,
+   "held_out_rows": 79,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-315b4b101b79",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "46192a228fc819eb.csv",
+   "doi": "10.5061/dryad.b8gtht7f2",
+   "form": "linear",
+   "params": [
+    -0.6384568104478077,
+    0.8645863252691388
+   ],
+   "seed": 722924836,
+   "x": "Cond",
+   "y": "Salinity"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data for:  Human activity coupled with climate change strengthens the role of lakes as an ' (Zenodo, doi 10.5061/dryad.b8gtht7f2): 'Salinity' is linear in 'Cond' (R\u00b2 = 0.973 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.gmsbcc2s2",
+   "held_out_r2": -Infinity,
+   "held_out_rows": 3036,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-dcf2bb58c7f4",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "386b0c286ad8b247.csv",
+   "doi": "10.5061/dryad.gmsbcc2s2",
+   "form": "power law",
+   "params": [
+    -0.6388575972291323,
+    1.011939928781418
+   ],
+   "seed": 3284863616,
+   "x": "Annual evapotranspiration",
+   "y": "Alpha Presley"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Biophysic and socioeconomic drivers of burned area and carbon emissions from fires in the ' (Zenodo, doi 10.5061/dryad.gmsbcc2s2): 'Alpha Presley' follows a power law in 'Annual evapotranspiration' (R\u00b2 = 0.954 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.tqjq2bvw5",
+   "held_out_r2": 0.9036,
+   "held_out_rows": 53,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-4f8a4ee62045",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "fd38538b2904f542.csv",
+   "doi": "10.5061/dryad.tqjq2bvw5",
+   "form": "power law",
+   "params": [
+    0.9441893274917824,
+    0.3992961234327758
+   ],
+   "seed": 2269747977,
+   "x": "CA1",
+   "y": "diameter"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Adaptive genetic potential and plasticity of trait variation in the foundation ' (Zenodo, doi 10.5061/dryad.tqjq2bvw5): 'diameter' follows a power law in 'CA1' (R\u00b2 = 0.944 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.tqjq2bvw5",
+   "held_out_r2": 0.8622,
+   "held_out_rows": 53,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-0f2fb32ad7fc",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "fd38538b2904f542.csv",
+   "doi": "10.5061/dryad.tqjq2bvw5",
+   "form": "power law",
+   "params": [
+    0.5291899833144055,
+    0.8113812116208765
+   ],
+   "seed": 2269747977,
+   "x": "H2",
+   "y": "diameter"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Adaptive genetic potential and plasticity of trait variation in the foundation ' (Zenodo, doi 10.5061/dryad.tqjq2bvw5): 'diameter' follows a power law in 'H2' (R\u00b2 = 0.907 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.tqjq2bvw5",
+   "held_out_r2": 0.9627,
+   "held_out_rows": 157,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-be3c868f05b5",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "abcd0e31112c8942.csv",
+   "doi": "10.5061/dryad.tqjq2bvw5",
+   "form": "exponential",
+   "params": [
+    4.902725115968486,
+    -0.0012588396592631515
+   ],
+   "seed": 2816259227,
+   "x": "elevation",
+   "y": "amp"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Adaptive genetic potential and plasticity of trait variation in the foundation ' (Zenodo, doi 10.5061/dryad.tqjq2bvw5): 'amp' grows exponentially in 'elevation' (R\u00b2 = 0.957 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.h70rxwdmz",
+   "held_out_r2": 0.9461,
+   "held_out_rows": 39,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-475c4c6a1f65",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "2ac93b155868fac3.csv",
+   "doi": "10.5061/dryad.h70rxwdmz",
+   "form": "linear",
+   "params": [
+    -0.03395335116975845,
+    0.0011794490895105452
+   ],
+   "seed": 240220091,
+   "x": "Nseeds",
+   "y": "Mass1"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Long-term experimental drought alters floral scent and pollinator visits in a Mediterranea' (Zenodo, doi 10.5061/dryad.h70rxwdmz): 'Mass1' is linear in 'Nseeds' (R\u00b2 = 0.966 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.h70rxwdmz",
+   "held_out_r2": 0.9462,
+   "held_out_rows": 39,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-ea8cd2c89944",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "2ac93b155868fac3.csv",
+   "doi": "10.5061/dryad.h70rxwdmz",
+   "form": "linear",
+   "params": [
+    -0.03385379705190616,
+    0.0011792878948077529
+   ],
+   "seed": 240220091,
+   "x": "Nseeds",
+   "y": "Mass2"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Long-term experimental drought alters floral scent and pollinator visits in a Mediterranea' (Zenodo, doi 10.5061/dryad.h70rxwdmz): 'Mass2' is linear in 'Nseeds' (R\u00b2 = 0.966 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.h70rxwdmz",
+   "held_out_r2": 0.9462,
+   "held_out_rows": 39,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-3c08fc2de1e3",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "2ac93b155868fac3.csv",
+   "doi": "10.5061/dryad.h70rxwdmz",
+   "form": "linear",
+   "params": [
+    -0.03379487031650888,
+    0.001179141238791658
+   ],
+   "seed": 240220091,
+   "x": "Nseeds",
+   "y": "Mass3"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Long-term experimental drought alters floral scent and pollinator visits in a Mediterranea' (Zenodo, doi 10.5061/dryad.h70rxwdmz): 'Mass3' is linear in 'Nseeds' (R\u00b2 = 0.966 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.h70rxwdmz",
+   "held_out_r2": 0.9462,
+   "held_out_rows": 39,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-08af1317a4ea",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "2ac93b155868fac3.csv",
+   "doi": "10.5061/dryad.h70rxwdmz",
+   "form": "linear",
+   "params": [
+    -0.0338673094312159,
+    0.0011792927633700644
+   ],
+   "seed": 240220091,
+   "x": "Nseeds",
+   "y": "MeanMass"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Long-term experimental drought alters floral scent and pollinator visits in a Mediterranea' (Zenodo, doi 10.5061/dryad.h70rxwdmz): 'MeanMass' is linear in 'Nseeds' (R\u00b2 = 0.966 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.h70rxwdmz",
+   "held_out_r2": 0.9421,
+   "held_out_rows": 129,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-5b94ca44f891",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "31b1028b6750d513.csv",
+   "doi": "10.5061/dryad.h70rxwdmz",
+   "form": "linear",
+   "params": [
+    -0.15807053598740467,
+    1.0843429329428311
+   ],
+   "seed": 1731676612,
+   "x": "EB1",
+   "y": "EG1"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Long-term experimental drought alters floral scent and pollinator visits in a Mediterranea' (Zenodo, doi 10.5061/dryad.h70rxwdmz): 'EG1' is linear in 'EB1' (R\u00b2 = 0.949 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
