@@ -7323,3 +7323,8 @@ gradient
 - 2026-12-05 03:42 data feeds: online
 - 2026-12-05 03:43 data feeds: 42944 datasets analysed so far, 6333 confirmed findings
 - 2026-12-05 04:45 data feeds: online
+- 2026-12-05 04:46 FINDING (confirmed on held-out rows): In 'Macroeconomic Profit Efficiency Index (MPEI): US Healthcare Pilot Reproducibility Package ' (Zenodo, doi 10.5281/zenodo.22667733): 'high' follows a power law in 'central' (R² = 0.986 on the discovery half); held-out R² = 0.965 [emp-70db03227535]
+- 2026-12-05 04:47 FINDING (confirmed on held-out rows): In 'The Gold Barometer: monthly gold buying-conditions scores, 1971 to today' (Zenodo, doi 10.5281/zenodo.24005621): 'fwd_1y_real' is linear in 'fwd_1y_nominal' (R² = 0.986 on the discovery half); held-out R² = 0.979 [emp-5437aa4c8484]
+- 2026-12-05 04:47 FINDING (confirmed on held-out rows): In 'The Gold Barometer: monthly gold buying-conditions scores, 1971 to today' (Zenodo, doi 10.5281/zenodo.24005621): 'fwd_3y_real' is linear in 'fwd_3y_nominal' (R² = 0.974 on the discovery half); held-out R² = 0.964 [emp-92115f03ca2c]
+- 2026-12-05 04:48 FINDING (confirmed on held-out rows): In 'The Gold Barometer: monthly gold buying-conditions scores, 1971 to today' (Zenodo, doi 10.5281/zenodo.24005621): 'fwd_5y_real' is linear in 'fwd_5y_nominal' (R² = 0.926 on the discovery half); held-out R² = 0.904 [emp-bb93d5400980]
+- 2026-12-05 04:48 data feeds: 43039 datasets analysed so far, 6337 confirmed findings

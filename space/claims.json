@@ -4789164,5 +4789164,221 @@
   "statement": "Octal game 0.1171755 is completely solved: its Grundy values are periodic with pre-period 136 and period 8 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22667733",
+   "held_out_r2": -Infinity,
+   "held_out_rows": 48,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-eb3a1f4ff24c",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "8aca21ca5adead5d.csv",
+   "doi": "10.5281/zenodo.22667733",
+   "form": "power law",
+   "params": [
+    -0.3879280637626464,
+    1.020964881053136
+   ],
+   "seed": 2470853696,
+   "x": "central",
+   "y": "low"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Macroeconomic Profit Efficiency Index (MPEI): US Healthcare Pilot Reproducibility Package ' (Zenodo, doi 10.5281/zenodo.22667733): 'low' follows a power law in 'central' (R\u00b2 = 0.992 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22667733",
+   "held_out_r2": 0.965,
+   "held_out_rows": 48,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-70db03227535",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "8aca21ca5adead5d.csv",
+   "doi": "10.5281/zenodo.22667733",
+   "form": "power law",
+   "params": [
+    0.35162943195059865,
+    0.9873870944581368
+   ],
+   "seed": 2470853696,
+   "x": "central",
+   "y": "high"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Macroeconomic Profit Efficiency Index (MPEI): US Healthcare Pilot Reproducibility Package ' (Zenodo, doi 10.5281/zenodo.22667733): 'high' follows a power law in 'central' (R\u00b2 = 0.986 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22667733",
+   "held_out_r2": -Infinity,
+   "held_out_rows": 48,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-4e8d5c8442a1",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "8aca21ca5adead5d.csv",
+   "doi": "10.5281/zenodo.22667733",
+   "form": "power law",
+   "params": [
+    0.7805322932561988,
+    0.9508248855476005
+   ],
+   "seed": 2470853696,
+   "x": "low",
+   "y": "high"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Macroeconomic Profit Efficiency Index (MPEI): US Healthcare Pilot Reproducibility Package ' (Zenodo, doi 10.5281/zenodo.22667733): 'high' follows a power law in 'low' (R\u00b2 = 0.961 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.14967600",
+   "held_out_r2": 0.9625,
+   "held_out_rows": 900,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-9b2de000b13f",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "25e068e5e7d848eb.csv",
+   "doi": "10.5281/zenodo.14967600",
+   "form": "linear",
+   "params": [
+    -5.9340779361995555,
+    -0.9657557333292416
+   ],
+   "seed": 3190190170,
+   "x": "Demand",
+   "y": "correction"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'AI Serving Grid Stability' (Zenodo, doi 10.5281/zenodo.14967600): 'correction' is linear in 'Demand' (R\u00b2 = 0.969 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24005621",
+   "held_out_r2": 0.9792,
+   "held_out_rows": 304,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-5437aa4c8484",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "53891f119ec1f34b.csv",
+   "doi": "10.5281/zenodo.24005621",
+   "form": "linear",
+   "params": [
+    -0.031191914437512132,
+    0.8704464410004729
+   ],
+   "seed": 5885494,
+   "x": "fwd_1y_nominal",
+   "y": "fwd_1y_real"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The Gold Barometer: monthly gold buying-conditions scores, 1971 to today' (Zenodo, doi 10.5281/zenodo.24005621): 'fwd_1y_real' is linear in 'fwd_1y_nominal' (R\u00b2 = 0.986 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24005621",
+   "held_out_r2": 0.9644,
+   "held_out_rows": 304,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-92115f03ca2c",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "53891f119ec1f34b.csv",
+   "doi": "10.5281/zenodo.24005621",
+   "form": "linear",
+   "params": [
+    -0.0846296936586831,
+    0.7655344855766885
+   ],
+   "seed": 5885494,
+   "x": "fwd_3y_nominal",
+   "y": "fwd_3y_real"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The Gold Barometer: monthly gold buying-conditions scores, 1971 to today' (Zenodo, doi 10.5281/zenodo.24005621): 'fwd_3y_real' is linear in 'fwd_3y_nominal' (R\u00b2 = 0.974 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24005621",
+   "held_out_r2": 0.9041,
+   "held_out_rows": 304,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-bb93d5400980",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "53891f119ec1f34b.csv",
+   "doi": "10.5281/zenodo.24005621",
+   "form": "linear",
+   "params": [
+    -0.12559354292997782,
+    0.6883940539794624
+   ],
+   "seed": 5885494,
+   "x": "fwd_5y_nominal",
+   "y": "fwd_5y_real"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The Gold Barometer: monthly gold buying-conditions scores, 1971 to today' (Zenodo, doi 10.5281/zenodo.24005621): 'fwd_5y_real' is linear in 'fwd_5y_nominal' (R\u00b2 = 0.926 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24688984",
+   "held_out_r2": -Infinity,
+   "held_out_rows": 6128,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-4bc5926b9ad3",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "55d637c9b01b507d.csv",
+   "doi": "10.5281/zenodo.24688984",
+   "form": "power law",
+   "params": [
+    -0.25119971000328867,
+    1.1005484601305322
+   ],
+   "seed": 390599592,
+   "x": "Rabi_Area",
+   "y": "Rabi_Production"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'A Harmonized District-Level Crop Yield and Climatology Panel for India, 1997\u20132022' (Zenodo, doi 10.5281/zenodo.24688984): 'Rabi_Production' follows a power law in 'Rabi_Area' (R\u00b2 = 0.974 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
  }
 ]
