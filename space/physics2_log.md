@@ -10997,3 +10997,7 @@
 - 2026-12-05 19:44 round 9963: driven oscillator
 - 2026-12-05 19:45 round 9964: velocity addition
 - 2026-12-05 19:46 round 9965: Compton scattering
+- 2026-12-05 19:47 round 9966: Cournot duopoly
+- 2026-12-05 19:48 round 9967: insurance and risk
+- 2026-12-05 19:50 round 9968: auction with a reserve price
+- 2026-12-05 19:52 segment end: 9968 rounds, 5 discoveries, 2 known laws rediscovered
