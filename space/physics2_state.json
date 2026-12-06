@@ -324,7 +324,8 @@
    "Bidder Surplus Efficiency with Seller Value [model-proposed; physical meaning unverified]": "-r**2*v + 1 - (2*r**3/3 - r**2 + 1/3)/(1 - r**2)",
    "Bidder Surplus Efficiency Ratio with Seller Value [model-proposed; physical meaning unverified]": "(2*r**3/3 + r**2*v - r**2 + 1/3)/(2*r**3/3 + 2*r**2*v - r**2 + 1/3)",
    "Welfare Reserve Elasticity Ratio with Seller Value [model-proposed; physical meaning unverified]": "(-2*r**3/3 + r**2*v + 2/3)/(2*r**3/3 + r**2*v + r**2 + 2/3)",
-   "Welfare Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]": "(-2*r**3/3 + r**2*v + 2/3)/(2*r**3/3 + 2*r**2*v + r**2 + 2/3)"
+   "Welfare Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]": "(-2*r**3/3 + r**2*v + 2/3)/(2*r**3/3 + 2*r**2*v + r**2 + 2/3)",
+   "Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]": "(2*r**3/3 + r**2*v - r**2 + 1/3)/(2*r**3/3 + 2*r**2*v - 2*r**2 + 4/3)"
   }
  },
  "rejected": [
@@ -144772,6 +144773,111 @@
    "family": "insurance and risk",
    "expr": "(-L*p + 1)**2/(-p*sqrt(1 - L) + 1 + 1/(p*sqrt(1 - L) - p + 1))**2",
    "why": "a power or product of known quantities"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(-2*r**3/3 + r**2*v + 2/3)/(4*r**3/3 + r**2*v - r**2 + 1/3)",
+   "why": "affine combination of known quantities (expected revenue, Welfare Reserve Efficiency with Seller Value [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(2*r**3/3 + r**2*v - r**2 + 1/3)/(8*r**3/3 + 2*r**2*v - 2*r**2 + 2/3)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(-2*r**3/3 + r**2*v + 2/3)/(2*r**3/3 + 2*r**2*v + r**2 + 2/3)",
+   "why": "affine combination of known quantities (expected revenue, Welfare Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "two-body decay",
+   "expr": "sqrt((1 - (a - b)**2)*(1 - (a + b)**2))/sqrt((-a**2 + b**2 + 1)**2 + (a**2 - b**2 + 1)**2)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "two-body decay",
+   "expr": "sqrt(-(1 - (a - b)**2)*(1 - (a + b)**2)/4 + (a**2 - b**2 + 1)**2)/sqrt(-(1 - (a - b)**2)*(1 - (a + b",
+   "why": "affine combination of known quantities (momentum of each product / (Mc), Invariant Mass Ratio of Product 1 to Total [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "two-body decay",
+   "expr": "sqrt((1 - (a + b)**2)**2 + (-a**2 + b**2 + 1)**2)/sqrt((1 - (a + b)**2)**2 + (1 - (a + b)**2)*((a - ",
+   "why": "affine combination of known quantities (momentum of each product / (Mc), Invariant Mass Ratio of Product 2 to System [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "two-body decay",
+   "expr": "sqrt(2)*sqrt(a**2 - b**2 + 1)/(2*sqrt(a)*sqrt((-a**2 + b**2 + 1)/(2 - 2*a)))",
+   "why": "affine combination of known quantities (momentum of each product / (Mc), Relativistic Doppler Shift Factor for Product 1 [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "e*(m + 1)/(m**2 + 1) + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, Coefficient of Restitution Adjusted by Mass Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "e**2*m**2/((1 - e**2)*(m + 1)**2 + 1) + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, Normalized Kinetic Energy Ratio of Target to System [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "m/(e + 1) + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, Mass Ratio Adjusted by Restitution [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "(-e**2*m**2/(m + 1)**2 - e**2*m/(m + 1) - (1 - e**2)/(m + 1) + 2)/(-e**2*m**2/(m + 1)**2 - (1 - e**2",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt((1 - r**2)**2 + (2*z*r)**2)/sqrt(4*z**2 + 1)",
+   "why": "affine combination of known quantities (amplitude / static deflection, Mechanical Impedance Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt((1 - r**2)**2 + (2*z*r)**2)/sqrt(4*z**2 + 1)",
+   "why": "affine combination of known quantities (amplitude / static deflection, Mechanical Impedance Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt((1 + (2*z*r)**2)/((1 - r**2)**2 + (2*z*r)**2))",
+   "why": "affine combination of known quantities (amplitude / static deflection, transmissibility)"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "2*r**2*z/((1 - r**2)**2 + (2*z*r)**2)",
+   "why": "affine combination of known quantities (amplitude / static deflection, mean absorbed power (normalised))"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 + u)/(1 - u)) * sqrt((1 + v)/(1 - v)) / sqrt((1 + (u + v)/(1 + u*v))/(1 - (u + v)/(1 + u*v))",
+   "why": "affine combination of known quantities (composed speed / c)"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "(u + v)/(1 + u*v) / sqrt(1 - ((u + v)/(1 + u*v))**2)",
+   "why": "affine combination of known quantities (Lorentz factor of the composed motion, Doppler factor of the composed motion)"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "(-c/(c*x + 1) + 1)**2",
+   "why": "affine combination of known quantities (scattered photon energy / initial energy, Compton scattering factor squared [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "sqrt(c**2*x**2 + 1)/(x*(c*x + 1))",
+   "why": "affine combination of known quantities (scattered photon energy / initial energy, Scattered photon momentum / initial photon momentum [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "c*x**2/(x + 1) + c*x",
+   "why": "affine combination of known quantities (scattered photon energy / initial energy, Electron kinetic energy / initial photon energy [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "1/(c*x + 1) + (c*x + 1)**(-2)",
+   "why": "affine combination of known quantities (scattered photon energy / initial energy, Compton scattering cross-section factor [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -158356,7 +158462,31 @@
   "insurance and risk|Insurance Risk Exposure Index [model-proposed; physical meaning unverified]|Risk Adjustment Index Adjusted Squared [model-proposed; physical meaning unverified]",
   "insurance and risk|Risk Adjustment Ratio [model-proposed; physical meaning unverified]|Risk Adjustment Index Adjusted Squared [model-proposed; physical meaning unverified]",
   "insurance and risk|Expected Utility Adjustment Factor [model-proposed; physical meaning unverified]|Risk Adjustment Index Adjusted Squared [model-proposed; physical meaning unverified]",
-  "insurance and risk|Insurance Risk Sensitivity Index [model-proposed; physical meaning unverified]|Risk Adjustment Index Adjusted Squared [model-proposed; physical meaning unverified]"
+  "insurance and risk|Insurance Risk Sensitivity Index [model-proposed; physical meaning unverified]|Risk Adjustment Index Adjusted Squared [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|expected revenue|Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|seller's expected payoff|Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|probability the item is not sold|Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|expected total bidder surplus|Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|expected total welfare|Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|welfare with the efficient reserve (r = v)|Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|probability the seller's value is below reserve [model-proposed; physical meaning unverified]|Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|expected bidder surplus ratio [model-proposed; physical meaning unverified]|Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|reserve price elasticity of welfare [model-proposed; physical meaning unverified]|Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|expected bidder surplus given reserve [model-proposed; physical meaning unverified]|Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|reserve price elasticity of bidder surplus [model-proposed; physical meaning unverified]|Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|expected bidder surplus given reserve and seller's value [model-proposed; physical meaning unverified]|Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Welfare Efficiency Ratio [model-proposed; physical meaning unverified]|Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Bidder Surplus Given Reserve and Seller Value Ratio [model-proposed; physical meaning unverified]|Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Welfare Reserve Ratio [model-proposed; physical meaning unverified]|Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Bidder Surplus Reserve Ratio [model-proposed; physical meaning unverified]|Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Welfare Reserve Efficiency Ratio [model-proposed; physical meaning unverified]|Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Bidder Surplus Reserve Efficiency Ratio [model-proposed; physical meaning unverified]|Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Welfare Reserve Efficiency with Seller Value [model-proposed; physical meaning unverified]|Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Bidder Surplus Reserve Ratio with Seller Value [model-proposed; physical meaning unverified]|Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Welfare Reserve Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified]|Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Bidder Surplus Reserve Efficiency with Seller Value [model-proposed; physical meaning unverified]|Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Bidder Surplus Reserve Efficiency with Seller Value and Reserve Ratio [model-proposed; physical meaning unverified]|Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Expected Revenue to Seller's Value Ratio [model-proposed; physical meaning unverified]|Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -179862,9 +179992,57 @@
    "f": "Insurance Risk Adjustment Factor Squared [model-proposed; physical meaning unverified]",
    "g": "Risk Adjustment Index Adjusted Squared [model-proposed; physical meaning unverified]",
    "k": "1/4"
+  },
+  {
+   "family": "auction with a reserve price",
+   "f": "welfare with the efficient reserve (r = v)",
+   "g": "Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+   "k": "4/3"
+  },
+  {
+   "family": "auction with a reserve price",
+   "f": "reserve price elasticity of bidder surplus [model-proposed; physical meaning unverified]",
+   "g": "Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+   "k": "4"
+  },
+  {
+   "family": "auction with a reserve price",
+   "f": "expected bidder surplus given reserve and seller's value [model-proposed; physical meaning unverified]",
+   "g": "Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "auction with a reserve price",
+   "f": "Welfare Efficiency Ratio [model-proposed; physical meaning unverified]",
+   "g": "Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+   "k": "2"
+  },
+  {
+   "family": "auction with a reserve price",
+   "f": "Bidder Surplus Given Reserve and Seller Value Ratio [model-proposed; physical meaning unverified]",
+   "g": "Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "auction with a reserve price",
+   "f": "Bidder Surplus Reserve Ratio with Seller Value [model-proposed; physical meaning unverified]",
+   "g": "Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "auction with a reserve price",
+   "f": "Welfare Reserve Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+   "g": "Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "auction with a reserve price",
+   "f": "Expected Revenue to Seller's Value Ratio [model-proposed; physical meaning unverified]",
+   "g": "Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+   "k": "4/3"
   }
  ],
- "rounds": 10295,
+ "rounds": 10301,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
