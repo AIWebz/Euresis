@@ -7786,3 +7786,4 @@ gradient
 - 2026-12-06 18:54 FINDING (confirmed on held-out rows): In 'Data for Thomas et al Remotely sensed canopy structure improves prediction of soil organic' (Zenodo, doi 10.5281/zenodo.17944261): 'pai_z5_10m' grows exponentially in 'cover_z5_10m' (R² = 0.996 on the discovery half); held-out R² = 0.996 [emp-04587fbeac44]
 - 2026-12-06 18:54 FINDING (confirmed on held-out rows): In 'Data for Thomas et al Remotely sensed canopy structure improves prediction of soil organic' (Zenodo, doi 10.5281/zenodo.17944261): '%C_5' is linear in '%N_5' (R² = 0.971 on the discovery half); held-out R² = 0.956 [emp-9deb91504a64]
 - 2026-12-06 18:55 data feeds: 45856 datasets analysed so far, 6717 confirmed findings
+- 2026-12-06 19:33 data feeds: online
