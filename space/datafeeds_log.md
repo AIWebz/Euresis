@@ -7752,3 +7752,4 @@ gradient
 - 2026-12-06 14:51 FINDING (confirmed on held-out rows): In 'The Micro-Action Dataset: An Ordered Decomposition of O*NET Work Activities' (Zenodo, doi 10.5281/zenodo.21438654): 'Noise_share' is linear in 'Noise_count' (R² = 0.939 on the discovery half); held-out R² = 0.928 [emp-9794fed51a69]
 - 2026-12-06 14:51 data feeds: 45801 datasets analysed so far, 6690 confirmed findings
 - 2026-12-06 15:32 data feeds: online
+- 2026-12-06 15:32 data feeds: 45801 datasets analysed so far, 6690 confirmed findings
