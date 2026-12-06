@@ -143051,6 +143051,76 @@
    "family": "driven oscillator",
    "expr": "sqrt(4*r**2*z**2 + 1)/sqrt(4*z**2 + 1)",
    "why": "a power or product of known quantities"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 + u)/(1 - u)) * sqrt((1 + v)/(1 - v)) / sqrt((1 + (u + v)/(1 + u*v))/(1 - (u + v)/(1 + u*v))",
+   "why": "affine combination of known quantities (composed speed / c)"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt(1 - u**2) * sqrt(1 - v**2) + (u + v) * sqrt((1 - u**2) * (1 - v**2) + (u + v)**2/(u*v + 1)**2)/",
+   "why": "affine combination of known quantities (composed speed / c, Relativistic energy-momentum invariant [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 - u**2) * (1 - v**2) + (u + v)**2/(u*v + 1)**2) * (u + v)/(u*v + 1) - sqrt((1 - u**2) * (1 -",
+   "why": "affine combination of known quantities (composed speed / c)"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "(-c/(c*x + 1) + 1)**2",
+   "why": "affine combination of known quantities (scattered photon energy / initial energy, Compton scattering factor squared [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "c*x**2/(c*x + 1)**2",
+   "why": "affine combination of known quantities (scattered photon energy / initial energy, Electron kinetic energy to scattered photon energy ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "c/(x + 1) + 1/(x + 1)**2",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "c*x**2/(c*x + 1)**2 + c*x/(c*x + 1)",
+   "why": "affine combination of known quantities (scattered photon energy / initial energy, Electron kinetic energy to scattered photon energy ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "((-2*c1 + c2 + 1)*(c1 - 2*c2 + 1))/((-c1 - c2 + 1)**2)",
+   "why": "affine combination of known quantities (output of firm 1, 1/(Price Elasticity of Demand [model-proposed; physical meaning unverified]))"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "((-2*c1 + c2 + 1)**2 + (c1 - 2*c2 + 1)**2)/((1 - c1)**2 + (1 - c2)**2 + (-c1 - c2 + 1)**2)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "((c1/3 + 5*c2/6 - 1/6)**2 + (5*c1/6 + c2/3 - 1/6)**2)/((1 - c1)**2 + (1 - c2)**2)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "((-c1 - c2 + 1)**2/18)/(((1 - 2*c1 + c2)**2 + (1 - 2*c2 + c1)**2)/9)",
+   "why": "affine combination of known quantities (Price Elasticity of Demand [model-proposed; physical meaning unverified], Total Welfare Deviation Index [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/(-p*sqrt(1 - L) + sqrt(1 - L) + 1)",
+   "why": "affine combination of known quantities (expected wealth, Insurance Risk Exposure Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(-2*r**3/3 + r**2*v + 2/3)/(4*r**3/3 + r**2*v - r**2 + 1/3)",
+   "why": "affine combination of known quantities (expected revenue, Welfare Reserve Efficiency with Seller Value [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "two-body decay",
+   "expr": "sqrt((1 - (a + b)**2)*(1 - (a - b)**2)) / sqrt((-a**2 + b**2 + 1)**2 + (a**2 - b**2 + 1)**2)",
+   "why": "a power or product of known quantities"
   }
  ],
  "tried": [
@@ -156579,7 +156649,37 @@
   "Cournot duopoly|Cournot Price Deviation Ratio [model-proposed; physical meaning unverified]|Total Welfare Efficiency Ratio [model-proposed; physical meaning unverified]",
   "Cournot duopoly|Cournot Price Deviation Ratio [model-proposed; physical meaning unverified]|Output Deviation Index [model-proposed; physical meaning unverified]",
   "Cournot duopoly|Cournot Price Deviation Ratio [model-proposed; physical meaning unverified]|Total Welfare Deviation Ratio [model-proposed; physical meaning unverified]",
-  "Cournot duopoly|Cournot Price Deviation Ratio [model-proposed; physical meaning unverified]|Cournot Price Index [model-proposed; physical meaning unverified]"
+  "Cournot duopoly|Cournot Price Deviation Ratio [model-proposed; physical meaning unverified]|Cournot Price Index [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic energy-momentum invariant [model-proposed; physical meaning unverified]|Relativistic Velocity Addition Factor [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Velocity Addition Factor [model-proposed; physical meaning unverified]|composed speed / c",
+  "velocity addition|Relativistic Velocity Addition Factor [model-proposed; physical meaning unverified]|Galilean sum / c",
+  "velocity addition|Relativistic Velocity Addition Factor [model-proposed; physical meaning unverified]|Lorentz factor of the composed motion",
+  "velocity addition|Relativistic Velocity Addition Factor [model-proposed; physical meaning unverified]|product of the two Lorentz factors",
+  "velocity addition|Relativistic Velocity Addition Factor [model-proposed; physical meaning unverified]|Doppler factor of the composed motion",
+  "velocity addition|Relativistic Velocity Addition Factor [model-proposed; physical meaning unverified]|kinetic energy of the composed motion / mc\u00b2",
+  "velocity addition|Relativistic Velocity Addition Factor [model-proposed; physical meaning unverified]|sum of the two kinetic energies / mc\u00b2",
+  "velocity addition|Relativistic Velocity Addition Factor [model-proposed; physical meaning unverified]|Relativistic momentum ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Velocity Addition Factor [model-proposed; physical meaning unverified]|Lorentz gamma of the composed motion [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Velocity Addition Factor [model-proposed; physical meaning unverified]|Relative velocity in terms of rapidities [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Velocity Addition Factor [model-proposed; physical meaning unverified]|Relativistic velocity parameter [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Velocity Addition Factor [model-proposed; physical meaning unverified]|Energy-momentum invariant [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Velocity Addition Factor [model-proposed; physical meaning unverified]|Energy-momentum ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Velocity Addition Factor [model-proposed; physical meaning unverified]|Total relativistic energy / mc\u00b2 [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Velocity Addition Factor [model-proposed; physical meaning unverified]|Relativistic momentum magnitude ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Velocity Addition Factor [model-proposed; physical meaning unverified]|Relativistic Energy-Momentum Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Velocity Addition Factor [model-proposed; physical meaning unverified]|Relativistic Energy-Momentum Invariant [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Velocity Addition Factor [model-proposed; physical meaning unverified]|Relativistic Beta Addition [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Velocity Addition Factor [model-proposed; physical meaning unverified]|Total Relativistic Energy Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Velocity Addition Factor [model-proposed; physical meaning unverified]|Relativistic Momentum Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Velocity Addition Factor [model-proposed; physical meaning unverified]|Relativistic Velocity Addition [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Velocity Addition Factor [model-proposed; physical meaning unverified]|Relativistic Energy-Momentum Invariant Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Velocity Addition Factor [model-proposed; physical meaning unverified]|Energy-Momentum Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Cournot Price Deviation Ratio [model-proposed; physical meaning unverified]|Welfare Deviation Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Cournot Price Deviation Ratio [model-proposed; physical meaning unverified]|Market Price Deviation from Monopoly [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Cournot Price Deviation Ratio [model-proposed; physical meaning unverified]|Lerner Index for Firm 1 (Standard) [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Cournot Price Deviation Ratio [model-proposed; physical meaning unverified]|Price Markup Ratio for Firm 2 [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Cournot Price Deviation Ratio [model-proposed; physical meaning unverified]|Consumer Surplus Efficiency Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Cournot Price Deviation Ratio [model-proposed; physical meaning unverified]|Price Competition Ratio [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -178069,7 +178169,7 @@
    "k": "2"
   }
  ],
- "rounds": 10171,
+ "rounds": 10177,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
