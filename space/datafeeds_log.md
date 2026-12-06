@@ -7801,3 +7801,6 @@ gradient
 - 2026-12-06 19:35 FINDING (confirmed on held-out rows): In 'Observed properties of Starlink satellites' (Zenodo, doi 10.5281/zenodo.8199567): 'range' follows a power law in 'alt' (R² = 0.991 on the discovery half); held-out R² = 0.990 [emp-bca284500f0e]
 - 2026-12-06 19:35 data feeds: 45882 datasets analysed so far, 6729 confirmed findings
 - 2026-12-06 20:50 data feeds: online
+- 2026-12-06 20:51 FINDING (confirmed on held-out rows): In 'Outputs of the Jupyter Notebook - Tree crown detection using DeepForest' (Zenodo, doi 10.5281/zenodo.6190393): 'xmax' is linear in 'xmin' (R² = 0.965 on the discovery half); held-out R² = 0.894 [emp-c6abe2f84411]
+- 2026-12-06 20:51 FINDING (confirmed on held-out rows): In 'Outputs of the Jupyter Notebook - Tree crown detection using DeepForest' (Zenodo, doi 10.5281/zenodo.6190393): 'ymax' is linear in 'ymin' (R² = 0.984 on the discovery half); held-out R² = 0.885 [emp-ba50f9f3ca49]
+- 2026-12-06 20:51 data feeds: 45891 datasets analysed so far, 6731 confirmed findings
