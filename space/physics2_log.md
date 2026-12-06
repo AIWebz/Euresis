@@ -11332,3 +11332,5 @@
 - 2026-12-06 12:06 round 10264: auction with a reserve price
 - 2026-12-06 12:07 round 10265: two-body decay
 - 2026-12-06 12:10 segment end: 10265 rounds, 5 discoveries, 2 known laws rediscovered
+- 2026-12-06 12:50 segment start (budget 30 min; model: Qwen3-8B; 5 discoveries so far)
+- 2026-12-06 12:50 round 10266: collision
