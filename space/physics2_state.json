@@ -145509,6 +145509,16 @@
    "family": "two-body decay",
    "expr": "sqrt((1 - (a - b)**2)*(1 - (a + b)**2)/4 + (-a**2 + b**2 + 1)**2 + (a**2 - b**2 + 1)**2)",
    "why": "affine combination of known quantities (momentum of each product / (Mc), Lorentz Factor of the System [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "(-e**2*m**2/(m + 1)**2 - e**2*m/(m + 1) + 2)/(e**2*m**2/(m + 1)**2 + e**2*m/(m + 1))",
+   "why": "affine combination of known quantities (Fraction of Kinetic Energy Retained by the Projectile Relative to the Target [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "e**2*m**2/(e**2*m**2 + e**2*m/(m + 1) + (1 - e**2)/(m + 1) + 1)",
+   "why": "affine combination of known quantities (target speed / initial speed, Fraction of kinetic energy retained by the target relative to the system [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -180961,7 +180971,7 @@
    "k": "1/4"
   }
  ],
- "rounds": 10337,
+ "rounds": 10338,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
