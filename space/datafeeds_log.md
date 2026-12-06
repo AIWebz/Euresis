@@ -7559,3 +7559,4 @@ gradient
 - 2026-12-06 00:10 FINDING (confirmed on held-out rows): In 'Large females connect Atlantic cod spawning sites' (Zenodo, doi 10.5061/dryad.tb2rbp074): 'weight' follows a power law in 'length' (R² = 0.903 on the discovery half); held-out R² = 0.944 [emp-85ed50a58a0a]
 - 2026-12-06 00:11 FINDING (confirmed on held-out rows): In 'Large females connect Atlantic cod spawning sites' (Zenodo, doi 10.5061/dryad.tb2rbp074): 'lcm' follows a power law in 'weight' (R² = 0.926 on the discovery half); held-out R² = 0.900 [emp-08b1171aa948]
 - 2026-12-06 00:14 data feeds: 45052 datasets analysed so far, 6528 confirmed findings
+- 2026-12-06 00:43 data feeds: online
