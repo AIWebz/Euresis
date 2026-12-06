@@ -4935392,5 +4935392,167 @@
   "statement": "Octal game 0.1330033 is completely solved: its Grundy values are periodic with pre-period 0 and period 9 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.5707930",
+   "held_out_r2": 0.9851,
+   "held_out_rows": 100,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-4baecf01c421",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "6c597348b23e8db1.csv",
+   "doi": "10.5281/zenodo.5707930",
+   "form": "linear",
+   "params": [
+    0.01549455663816483,
+    1.0612767829310286
+   ],
+   "seed": 875194511,
+   "x": "av_strat_dur",
+   "y": "av_ice_dur"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Dataset for \"Winter inverse lake stratification under historic and future climate change\"' (Zenodo, doi 10.5281/zenodo.5707930): 'av_ice_dur' is linear in 'av_strat_dur' (R\u00b2 = 0.986 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.zgmsbcc61",
+   "held_out_r2": 0.9754,
+   "held_out_rows": 55,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-44715b319b13",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "2348dfe610dd73f1.csv",
+   "doi": "10.5061/dryad.zgmsbcc61",
+   "form": "power law",
+   "params": [
+    0.14369651756278146,
+    0.9890583034807726
+   ],
+   "seed": 4014622359,
+   "x": "min [O2]",
+   "y": "max [O2]"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'In the face of climate change and exhaustive exercise: The physiological response of an im' (Zenodo, doi 10.5061/dryad.zgmsbcc61): 'max [O2]' follows a power law in 'min [O2]' (R\u00b2 = 0.996 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.zgmsbcc61",
+   "held_out_r2": 0.8772,
+   "held_out_rows": 49,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-fd386ba7e249",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "04201d15b63c25b4.csv",
+   "doi": "10.5061/dryad.zgmsbcc61",
+   "form": "linear",
+   "params": [
+    -13.295057223719626,
+    -90835.90166596769
+   ],
+   "seed": 770254985,
+   "x": "slope",
+   "y": "MO2"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'In the face of climate change and exhaustive exercise: The physiological response of an im' (Zenodo, doi 10.5061/dryad.zgmsbcc61): 'MO2' is linear in 'slope' (R\u00b2 = 1.000 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.zgmsbcc61",
+   "held_out_r2": 0.9776,
+   "held_out_rows": 43,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-d6fc005d906d",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "abcdc3bcef04ce74.csv",
+   "doi": "10.5061/dryad.zgmsbcc61",
+   "form": "power law",
+   "params": [
+    0.381626114408077,
+    0.9408363102487409
+   ],
+   "seed": 1742900598,
+   "x": "min[O2]",
+   "y": "max[O2]"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'In the face of climate change and exhaustive exercise: The physiological response of an im' (Zenodo, doi 10.5061/dryad.zgmsbcc61): 'max[O2]' follows a power law in 'min[O2]' (R\u00b2 = 0.995 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6078/D1GB02",
+   "held_out_r2": -0.4824,
+   "held_out_rows": 62,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-3fa95a26ce65",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "c8b68b34177aa1a6.csv",
+   "doi": "10.6078/D1GB02",
+   "form": "linear",
+   "params": [
+    -338.92980787605296,
+    682.6741636048479
+   ],
+   "seed": 2040028487,
+   "x": "NumSites_5%_100m",
+   "y": "TotalHa_2000m"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data and Code for \"Drought Influences Habitat Associations and Abundances of Birds in Cali' (Zenodo, doi 10.6078/D1GB02): 'TotalHa_2000m' is linear in 'NumSites_5%_100m' (R\u00b2 = 0.919 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6078/D1GB02",
+   "held_out_r2": 0.1038,
+   "held_out_rows": 62,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-c3538bc28a2a",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "c8b68b34177aa1a6.csv",
+   "doi": "10.6078/D1GB02",
+   "form": "linear",
+   "params": [
+    -692.0668405378609,
+    575.6913592630909
+   ],
+   "seed": 2040028487,
+   "x": "NumSites_5%_500m",
+   "y": "TotalHa_2000m"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data and Code for \"Drought Influences Habitat Associations and Abundances of Birds in Cali' (Zenodo, doi 10.6078/D1GB02): 'TotalHa_2000m' is linear in 'NumSites_5%_500m' (R\u00b2 = 0.913 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
  }
 ]
