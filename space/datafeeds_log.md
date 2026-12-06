@@ -7647,3 +7647,4 @@ gradient
 - 2026-12-06 03:50 FINDING (confirmed on held-out rows): In 'Metabolic theory of ecology successfully predicts distinct scaling of ectoparasite load on' (Zenodo, doi 10.6075/J0P55KVH): 'Wtot*i*e^E/kT/(meanMp^.25)' follows a power law in 'Wp.tot' (R² = 0.979 on the discovery half); held-out R² = 0.975 [emp-f3e461c26cc8]
 - 2026-12-06 03:50 data feeds: 45460 datasets analysed so far, 6607 confirmed findings
 - 2026-12-06 04:33 data feeds: online
+- 2026-12-06 04:33 data feeds: 45460 datasets analysed so far, 6607 confirmed findings
