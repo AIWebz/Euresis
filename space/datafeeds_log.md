@@ -7568,3 +7568,4 @@ gradient
 - 2026-12-06 00:44 FINDING (confirmed on held-out rows): In 'The Best Cities for Running in the World, Ranked by Air, Green and Weather (Data Settles I' (Zenodo, doi 10.5281/zenodo.24738182): 'weather_rank' is linear in 'comfort_days' (R² = 0.919 on the discovery half); held-out R² = 0.922 [emp-6e239158d0fb]
 - 2026-12-06 00:45 FINDING (confirmed on held-out rows): In 'The Best Cities for Running in the World, Ranked by Air, Green and Weather (Data Settles I' (Zenodo, doi 10.5281/zenodo.24738182): 'pm_cells_valid' is linear in 'ucdb_area_km2' (R² = 0.947 on the discovery half); held-out R² = 0.898 [emp-41894e374506]
 - 2026-12-06 00:45 data feeds: 45088 datasets analysed so far, 6535 confirmed findings
+- 2026-12-06 01:47 data feeds: online
