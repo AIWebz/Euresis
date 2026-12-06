@@ -4907570,5 +4907570,86 @@
   "statement": "Octal game 0.1305155 is completely solved: its Grundy values are periodic with pre-period 792 and period 16 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24370685",
+   "held_out_r2": 0.9273,
+   "held_out_rows": 520,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-c233f53fb7f3",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "fef1e2311d9ae8b2.csv",
+   "doi": "10.5281/zenodo.24370685",
+   "form": "linear",
+   "params": [
+    7.076646200717686,
+    0.9250215359444287
+   ],
+   "seed": 3165802977,
+   "x": "animal_length",
+   "y": "plant_length"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Materials required for Beavan et al. Constructive neutral evolution provides a route to sp' (Zenodo, doi 10.5281/zenodo.24370685): 'plant_length' is linear in 'animal_length' (R\u00b2 = 0.913 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.tb2rbp074",
+   "held_out_r2": 0.9435,
+   "held_out_rows": 278,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-85ed50a58a0a",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "556e3cd8cae2b1bc.csv",
+   "doi": "10.5061/dryad.tb2rbp074",
+   "form": "power law",
+   "params": [
+    -11.783140933606418,
+    3.0481201220622576
+   ],
+   "seed": 2320659601,
+   "x": "length",
+   "y": "weight"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Large females connect Atlantic cod spawning sites' (Zenodo, doi 10.5061/dryad.tb2rbp074): 'weight' follows a power law in 'length' (R\u00b2 = 0.903 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.tb2rbp074",
+   "held_out_r2": 0.8996,
+   "held_out_rows": 222,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-08b1171aa948",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "84459d3ea114665f.csv",
+   "doi": "10.5061/dryad.tb2rbp074",
+   "form": "power law",
+   "params": [
+    1.744028020247538,
+    0.3043580519578377
+   ],
+   "seed": 2179861871,
+   "x": "weight",
+   "y": "lcm"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Large females connect Atlantic cod spawning sites' (Zenodo, doi 10.5061/dryad.tb2rbp074): 'lcm' follows a power law in 'weight' (R\u00b2 = 0.926 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]

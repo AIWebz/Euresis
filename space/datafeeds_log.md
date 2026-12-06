@@ -7554,3 +7554,8 @@ gradient
 - 2026-12-05 22:49 FINDING (confirmed on held-out rows): In 'Data from: Macro-detritivores assist resolving the dryland decomposition conundrum by engi' (Zenodo, doi 10.5061/dryad.qbzkh18dr): 'C_sam' is linear in 'CO2_flux' (R² = 0.963 on the discovery half); held-out R² = 0.957 [emp-d08c9ec41446]
 - 2026-12-05 22:49 FINDING (confirmed on held-out rows): In 'Data from: Macro-detritivores assist resolving the dryland decomposition conundrum by engi' (Zenodo, doi 10.5061/dryad.qbzkh18dr): 'C_sam' follows a power law in '13CO2' (R² = 0.983 on the discovery half); held-out R² = 0.983 [emp-5d697590a9b6]
 - 2026-12-05 22:50 data feeds: 44260 datasets analysed so far, 6525 confirmed findings
+- 2026-12-05 23:52 data feeds: online
+- 2026-12-05 23:53 FINDING (confirmed on held-out rows): In 'Materials required for Beavan et al. Constructive neutral evolution provides a route to sp' (Zenodo, doi 10.5281/zenodo.24370685): 'plant_length' is linear in 'animal_length' (R² = 0.913 on the discovery half); held-out R² = 0.927 [emp-c233f53fb7f3]
+- 2026-12-06 00:10 FINDING (confirmed on held-out rows): In 'Large females connect Atlantic cod spawning sites' (Zenodo, doi 10.5061/dryad.tb2rbp074): 'weight' follows a power law in 'length' (R² = 0.903 on the discovery half); held-out R² = 0.944 [emp-85ed50a58a0a]
+- 2026-12-06 00:11 FINDING (confirmed on held-out rows): In 'Large females connect Atlantic cod spawning sites' (Zenodo, doi 10.5061/dryad.tb2rbp074): 'lcm' follows a power law in 'weight' (R² = 0.926 on the discovery half); held-out R² = 0.900 [emp-08b1171aa948]
+- 2026-12-06 00:14 data feeds: 45052 datasets analysed so far, 6528 confirmed findings
