@@ -11186,3 +11186,5 @@
 - 2026-12-06 04:13 round 10134: Cournot duopoly
 - 2026-12-06 04:15 round 10135: insurance and risk
 - 2026-12-06 04:17 round 10136: auction with a reserve price
+- 2026-12-06 04:18 round 10137: two-body decay
+- 2026-12-06 04:20 segment end: 10137 rounds, 5 discoveries, 2 known laws rediscovered
