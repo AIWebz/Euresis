@@ -7592,3 +7592,4 @@ gradient
 - 2026-12-06 01:56 FINDING (confirmed on held-out rows): In 'Microseismic source physics reveals selective permeability enhancement in fractured crust' (Zenodo, doi 10.5281/zenodo.22167804): 'stress_drop' follows a power law in 'M0' (R² = 0.913 on the discovery half); held-out R² = 0.891 [emp-86a27299ff9e]
 - 2026-12-06 01:56 FINDING (confirmed on held-out rows): In 'Microseismic source physics reveals selective permeability enhancement in fractured crust' (Zenodo, doi 10.5281/zenodo.22167804): 'source radius' follows a power law in 'corner frequency' (R² = 0.998 on the discovery half); held-out R² = 0.998 [emp-deb7e85cd282]
 - 2026-12-06 01:56 data feeds: 45273 datasets analysed so far, 6557 confirmed findings
+- 2026-12-06 02:38 data feeds: online
