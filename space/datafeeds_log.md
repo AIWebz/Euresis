@@ -7800,3 +7800,4 @@ gradient
 - 2026-12-06 19:35 FINDING (confirmed on held-out rows): In 'Observed properties of Starlink satellites' (Zenodo, doi 10.5281/zenodo.8199567): 'flux' grows exponentially in 'vmag' (R² = 0.977 on the discovery half); held-out R² = 0.977 [emp-5eefaab3a321]
 - 2026-12-06 19:35 FINDING (confirmed on held-out rows): In 'Observed properties of Starlink satellites' (Zenodo, doi 10.5281/zenodo.8199567): 'range' follows a power law in 'alt' (R² = 0.991 on the discovery half); held-out R² = 0.990 [emp-bca284500f0e]
 - 2026-12-06 19:35 data feeds: 45882 datasets analysed so far, 6729 confirmed findings
+- 2026-12-06 20:50 data feeds: online
