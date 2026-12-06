@@ -4908272,5 +4908272,221 @@
   "statement": "[physics: collision] Fraction of Kinetic Energy Retained by the Projectile [model-proposed; physical meaning unverified] \u2265 1/2 \u00d7 Coefficient of Restitution Adjusted by Mass Ratio Squared [model-proposed; physical meaning unverified]   on m < 1, e < 1 (tight only at the edge of the domain, near (1, 1))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24738182",
+   "held_out_r2": 0.9668,
+   "held_out_rows": 957,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-926466b353be",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "10df36004c7fb000.csv",
+   "doi": "10.5281/zenodo.24738182",
+   "form": "linear",
+   "params": [
+    3.147174357429843,
+    103.3573564011044
+   ],
+   "seed": 1333639378,
+   "x": "pm_cells_valid",
+   "y": "ucdb_area_km2"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The Best Cities for Running in the World, Ranked by Air, Green and Weather (Data Settles I' (Zenodo, doi 10.5281/zenodo.24738182): 'ucdb_area_km2' is linear in 'pm_cells_valid' (R\u00b2 = 0.950 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24738182",
+   "held_out_r2": 0.929,
+   "held_out_rows": 957,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-d15665052104",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "34d53a45879dbac6.csv",
+   "doi": "10.5281/zenodo.24738182",
+   "form": "linear",
+   "params": [
+    0.7298212684748369,
+    -0.0003199695496547213
+   ],
+   "seed": 3426427611,
+   "x": "best_rank",
+   "y": "eqw_pct_score"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The Best Cities for Running in the World, Ranked by Air, Green and Weather (Data Settles I' (Zenodo, doi 10.5281/zenodo.24738182): 'eqw_pct_score' is linear in 'best_rank' (R\u00b2 = 0.927 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24738182",
+   "held_out_r2": 0.9817,
+   "held_out_rows": 957,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-05103259b04d",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "34d53a45879dbac6.csv",
+   "doi": "10.5281/zenodo.24738182",
+   "form": "logarithmic",
+   "params": [
+    -1927.3357930071104,
+    893.7272968675125
+   ],
+   "seed": 3426427611,
+   "x": "pm25_v3",
+   "y": "air_rank"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The Best Cities for Running in the World, Ranked by Air, Green and Weather (Data Settles I' (Zenodo, doi 10.5281/zenodo.24738182): 'air_rank' grows logarithmically in 'pm25_v3' (R\u00b2 = 0.980 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24738182",
+   "held_out_r2": 0.9689,
+   "held_out_rows": 957,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-a5811ee99f1c",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "34d53a45879dbac6.csv",
+   "doi": "10.5281/zenodo.24738182",
+   "form": "linear",
+   "params": [
+    2583.3456180025096,
+    -4529.43082968911
+   ],
+   "seed": 3426427611,
+   "x": "ndvi_v3",
+   "y": "green_rank"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The Best Cities for Running in the World, Ranked by Air, Green and Weather (Data Settles I' (Zenodo, doi 10.5281/zenodo.24738182): 'green_rank' is linear in 'ndvi_v3' (R\u00b2 = 0.967 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24738182",
+   "held_out_r2": 0.9223,
+   "held_out_rows": 957,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-f730b2bc922d",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "34d53a45879dbac6.csv",
+   "doi": "10.5281/zenodo.24738182",
+   "form": "linear",
+   "params": [
+    3150.3262775919443,
+    -3766.5767984418167
+   ],
+   "seed": 3426427611,
+   "x": "weather_share",
+   "y": "weather_rank"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The Best Cities for Running in the World, Ranked by Air, Green and Weather (Data Settles I' (Zenodo, doi 10.5281/zenodo.24738182): 'weather_rank' is linear in 'weather_share' (R\u00b2 = 0.919 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24738182",
+   "held_out_r2": 0.9223,
+   "held_out_rows": 957,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-6e239158d0fb",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "34d53a45879dbac6.csv",
+   "doi": "10.5281/zenodo.24738182",
+   "form": "linear",
+   "params": [
+    3150.3262775919466,
+    -1.0310913765239031
+   ],
+   "seed": 3426427611,
+   "x": "comfort_days",
+   "y": "weather_rank"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The Best Cities for Running in the World, Ranked by Air, Green and Weather (Data Settles I' (Zenodo, doi 10.5281/zenodo.24738182): 'weather_rank' is linear in 'comfort_days' (R\u00b2 = 0.919 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24738182",
+   "held_out_r2": 0.5633,
+   "held_out_rows": 35,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-47be4c8599b5",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "707db8b5353e7654.csv",
+   "doi": "10.5281/zenodo.24738182",
+   "form": "linear",
+   "params": [
+    110104.04362661386,
+    0.8613820488849805
+   ],
+   "seed": 1164635554,
+   "x": "ucdb_pop_2025",
+   "y": "indep_pop"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The Best Cities for Running in the World, Ranked by Air, Green and Weather (Data Settles I' (Zenodo, doi 10.5281/zenodo.24738182): 'indep_pop' is linear in 'ucdb_pop_2025' (R\u00b2 = 0.928 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24738182",
+   "held_out_r2": 0.8984,
+   "held_out_rows": 35,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-41894e374506",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "707db8b5353e7654.csv",
+   "doi": "10.5281/zenodo.24738182",
+   "form": "linear",
+   "params": [
+    -0.35742845693537106,
+    0.009976361194472202
+   ],
+   "seed": 1164635554,
+   "x": "ucdb_area_km2",
+   "y": "pm_cells_valid"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The Best Cities for Running in the World, Ranked by Air, Green and Weather (Data Settles I' (Zenodo, doi 10.5281/zenodo.24738182): 'pm_cells_valid' is linear in 'ucdb_area_km2' (R\u00b2 = 0.947 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
