@@ -11374,3 +11374,7 @@
 - 2026-12-06 15:07 round 10300: velocity addition
 - 2026-12-06 15:08 round 10301: Compton scattering
 - 2026-12-06 15:09 round 10302: Cournot duopoly
+- 2026-12-06 15:11 round 10303: insurance and risk
+- 2026-12-06 15:22 round 10304: auction with a reserve price
+- 2026-12-06 15:25 round 10305: two-body decay
+- 2026-12-06 15:27 segment end: 10305 rounds, 5 discoveries, 2 known laws rediscovered
