@@ -7857,3 +7857,5 @@ gradient
 - 2026-12-06 23:03 FINDING (confirmed on held-out rows): In 'Mesophyll photosynthetic sensitivity to leaf water potential in Eucalyptus: A new dimensio' (Zenodo, doi 10.5061/dryad.rn8pk0p8v): 'Amax.dc' follows a power law in 'Jmax.dc' (R² = 0.993 on the discovery half); held-out R² = 0.994 [emp-63428c3f7498]
 - 2026-12-06 23:04 data feeds: 46107 datasets analysed so far, 6779 confirmed findings
 - 2026-12-06 23:34 data feeds: online
+- 2026-12-06 23:35 FINDING (confirmed on held-out rows): In 'Habitat structural complexity predicts cognitive performance and behavior in western mosqu' (Zenodo, doi 10.5061/dryad.1g1jwsv3c): 'Solutionspeed(s)' is linear in 'Aroundbarrier(s)' (R² = 0.918 on the discovery half); held-out R² = 0.973 [emp-79ac5e583a98]
+- 2026-12-06 23:35 data feeds: 46180 datasets analysed so far, 6780 confirmed findings
