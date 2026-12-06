@@ -11243,3 +11243,26 @@
 - 2026-12-06 06:57 round 10185: two-body decay
 - 2026-12-06 06:59 round 10186: collision
 - 2026-12-06 07:01 segment end: 10186 rounds, 5 discoveries, 2 known laws rediscovered
+- 2026-12-06 07:37 segment start (budget 30 min; model: Qwen3-8B; 5 discoveries so far)
+- 2026-12-06 07:37 round 10187: driven oscillator
+- 2026-12-06 07:38 round 10188: velocity addition
+- 2026-12-06 07:39 round 10189: Compton scattering
+- 2026-12-06 07:40 round 10190: Cournot duopoly
+- 2026-12-06 07:41 round 10191: insurance and risk
+- 2026-12-06 07:42 round 10192: auction with a reserve price
+- 2026-12-06 07:44 round 10193: two-body decay
+- 2026-12-06 07:46 round 10194: collision
+- 2026-12-06 07:49 round 10195: driven oscillator
+- 2026-12-06 07:50 round 10196: velocity addition
+- 2026-12-06 07:51 round 10197: Compton scattering
+- 2026-12-06 07:52 round 10198: Cournot duopoly
+- 2026-12-06 07:54 round 10199: insurance and risk
+- 2026-12-06 07:55 round 10200: auction with a reserve price
+- 2026-12-06 07:55 round 10201: two-body decay
+- 2026-12-06 07:57 round 10202: collision
+- 2026-12-06 08:00 round 10203: driven oscillator
+- 2026-12-06 08:01 round 10204: velocity addition
+- 2026-12-06 08:03 round 10205: Compton scattering
+- 2026-12-06 08:03 round 10206: Cournot duopoly
+- 2026-12-06 08:05 round 10207: insurance and risk
+- 2026-12-06 08:07 segment end: 10207 rounds, 5 discoveries, 2 known laws rediscovered
