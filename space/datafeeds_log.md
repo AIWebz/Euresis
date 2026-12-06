@@ -7804,3 +7804,4 @@ gradient
 - 2026-12-06 20:51 FINDING (confirmed on held-out rows): In 'Outputs of the Jupyter Notebook - Tree crown detection using DeepForest' (Zenodo, doi 10.5281/zenodo.6190393): 'xmax' is linear in 'xmin' (R² = 0.965 on the discovery half); held-out R² = 0.894 [emp-c6abe2f84411]
 - 2026-12-06 20:51 FINDING (confirmed on held-out rows): In 'Outputs of the Jupyter Notebook - Tree crown detection using DeepForest' (Zenodo, doi 10.5281/zenodo.6190393): 'ymax' is linear in 'ymin' (R² = 0.984 on the discovery half); held-out R² = 0.885 [emp-ba50f9f3ca49]
 - 2026-12-06 20:51 data feeds: 45891 datasets analysed so far, 6731 confirmed findings
+- 2026-12-06 21:34 data feeds: online
