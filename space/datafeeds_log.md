@@ -7848,3 +7848,4 @@ gradient
 - 2026-12-06 21:42 FINDING (confirmed on held-out rows): In 'Impact of electron cyclotron wave resonance plasma on defect reduction in ZnO thin films' (Zenodo, doi 10.5281/zenodo.14847884): ' 100W.1' grows logarithmically in ' 200W' (R² = 0.982 on the discovery half); held-out R² = 0.988 [emp-827e66186b94]
 - 2026-12-06 21:42 FINDING (confirmed on held-out rows): In 'A Large-Sample Dataset of High-Flow Events and Their Hydrometeorological Characteristics a' (Figshare, doi 10.6084/m9.figshare.35112676.v1): 'TWI' follows a power law in 'Slope' (R² = 0.917 on the discovery half); held-out R² = 0.918 [emp-ad6f4e73a459]
 - 2026-12-06 21:42 data feeds: 46033 datasets analysed so far, 6773 confirmed findings
+- 2026-12-06 23:01 data feeds: online
