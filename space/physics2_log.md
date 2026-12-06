@@ -11406,3 +11406,11 @@
 - 2026-12-06 17:06 round 10328: auction with a reserve price
 - 2026-12-06 17:08 round 10329: two-body decay
 - 2026-12-06 17:10 round 10330: collision
+- 2026-12-06 17:14 round 10331: driven oscillator
+- 2026-12-06 17:15 round 10332: velocity addition
+- 2026-12-06 17:17 round 10333: Compton scattering
+- 2026-12-06 17:18 round 10334: Cournot duopoly
+- 2026-12-06 17:20 round 10335: insurance and risk
+- 2026-12-06 17:21 round 10336: auction with a reserve price
+- 2026-12-06 17:24 round 10337: two-body decay
+- 2026-12-06 17:26 segment end: 10337 rounds, 5 discoveries, 2 known laws rediscovered
