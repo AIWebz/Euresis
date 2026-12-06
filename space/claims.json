@@ -4917363,5 +4917363,221 @@
   "statement": "Octal game 0.1312232 is completely solved: its Grundy values are periodic with pre-period 10 and period 9 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.8029612",
+   "held_out_r2": 0.9515,
+   "held_out_rows": 1948,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-c6812569db2a",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "6c9bad706b477363.csv",
+   "doi": "10.5281/zenodo.8029612",
+   "form": "linear",
+   "params": [
+    2.4940189348384128e-05,
+    1.0540255062044752
+   ],
+   "seed": 1325512200,
+   "x": "R squared",
+   "y": "LipidCount"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Molecular dynamics simulations of CD59 and CD59-inhibited Membrane Attack Complex' (Zenodo, doi 10.5281/zenodo.8029612): 'LipidCount' is linear in 'R squared' (R\u00b2 = 0.954 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.8029612",
+   "held_out_r2": 0.95,
+   "held_out_rows": 1948,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-db18a029aa5c",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "6c9bad706b477363.csv",
+   "doi": "10.5281/zenodo.8029612",
+   "form": "linear",
+   "params": [
+    3.5002494617378543e-06,
+    1.0535731377112318
+   ],
+   "seed": 1325512200,
+   "x": "R squared_boot",
+   "y": "LipidCount"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Molecular dynamics simulations of CD59 and CD59-inhibited Membrane Attack Complex' (Zenodo, doi 10.5281/zenodo.8029612): 'LipidCount' is linear in 'R squared_boot' (R\u00b2 = 0.955 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10650475",
+   "held_out_r2": 0.9177,
+   "held_out_rows": 32,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-f377b528930a",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "b4c2e8ab400f270f.csv",
+   "doi": "10.5281/zenodo.10650475",
+   "form": "linear",
+   "params": [
+    236.0030228575175,
+    1.2368408651599183
+   ],
+   "seed": 4275266239,
+   "x": "DSi [umol/L]",
+   "y": "DSi [ug/L]"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Controls of sediment-bound and dissolved nutrient transport from a glaciated metasedimenta' (Zenodo, doi 10.5281/zenodo.10650475): 'DSi [ug/L]' is linear in 'DSi [umol/L]' (R\u00b2 = 0.988 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10650475",
+   "held_out_r2": 0.878,
+   "held_out_rows": 32,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-6b1b210c77e8",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "b4c2e8ab400f270f.csv",
+   "doi": "10.5281/zenodo.10650475",
+   "form": "linear",
+   "params": [
+    -22.50050223568853,
+    0.9774172023610114
+   ],
+   "seed": 4275266239,
+   "x": "FeA [umol/L]",
+   "y": "P Extract 2 [%]"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Controls of sediment-bound and dissolved nutrient transport from a glaciated metasedimenta' (Zenodo, doi 10.5281/zenodo.10650475): 'P Extract 2 [%]' is linear in 'FeA [umol/L]' (R\u00b2 = 1.000 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10650475",
+   "held_out_r2": 0.878,
+   "held_out_rows": 32,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-523b6e6d6b42",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "b4c2e8ab400f270f.csv",
+   "doi": "10.5281/zenodo.10650475",
+   "form": "linear",
+   "params": [
+    -22.44947405106109,
+    0.9774682829006592
+   ],
+   "seed": 4275266239,
+   "x": "FeA [umol/L]",
+   "y": "P Extract 3 [%]"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Controls of sediment-bound and dissolved nutrient transport from a glaciated metasedimenta' (Zenodo, doi 10.5281/zenodo.10650475): 'P Extract 3 [%]' is linear in 'FeA [umol/L]' (R\u00b2 = 1.000 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10650475",
+   "held_out_r2": 0.878,
+   "held_out_rows": 32,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-e0ab31e0145a",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "b4c2e8ab400f270f.csv",
+   "doi": "10.5281/zenodo.10650475",
+   "form": "linear",
+   "params": [
+    -22.49688927470942,
+    0.9774208190856881
+   ],
+   "seed": 4275266239,
+   "x": "FeA [umol/L]",
+   "y": "P Extract 4 [%]"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Controls of sediment-bound and dissolved nutrient transport from a glaciated metasedimenta' (Zenodo, doi 10.5281/zenodo.10650475): 'P Extract 4 [%]' is linear in 'FeA [umol/L]' (R\u00b2 = 1.000 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10650475",
+   "held_out_r2": 0.878,
+   "held_out_rows": 32,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-4857b824079b",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "b4c2e8ab400f270f.csv",
+   "doi": "10.5281/zenodo.10650475",
+   "form": "linear",
+   "params": [
+    -22.445788492688564,
+    0.9774719721439087
+   ],
+   "seed": 4275266239,
+   "x": "FeA [umol/L]",
+   "y": "Total P[%]"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Controls of sediment-bound and dissolved nutrient transport from a glaciated metasedimenta' (Zenodo, doi 10.5281/zenodo.10650475): 'Total P[%]' is linear in 'FeA [umol/L]' (R\u00b2 = 1.000 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.d7wm37q29",
+   "held_out_r2": 0.9318,
+   "held_out_rows": 30,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-94360e9dcace",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "6c53cd4640008b19.csv",
+   "doi": "10.5061/dryad.d7wm37q29",
+   "form": "power law",
+   "params": [
+    0.7439398728678811,
+    0.783376751982343
+   ],
+   "seed": 1303499324,
+   "x": "AR584.LOLI",
+   "y": "AR584.NFL"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Interactions between silicon and alkaloid defences in endophyte-infected grasses and the c' (Zenodo, doi 10.5061/dryad.d7wm37q29): 'AR584.NFL' follows a power law in 'AR584.LOLI' (R\u00b2 = 0.943 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
