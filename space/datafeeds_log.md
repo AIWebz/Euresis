@@ -7711,3 +7711,5 @@ gradient
 - 2026-12-06 07:35 FINDING (confirmed on held-out rows): In 'Data from: Eyes wide shut: the impact of dim-light vision on neural investment in marine t' (Zenodo, doi 10.5061/dryad.br097sc): 'pdmin' is linear in 'ld' (R² = 0.970 on the discovery half); held-out R² = 0.978 [emp-f268de9cd12d]
 - 2026-12-06 07:35 FINDING (confirmed on held-out rows): In 'Data from: Eyes wide shut: the impact of dim-light vision on neural investment in marine t' (Zenodo, doi 10.5061/dryad.br097sc): 'pdmin' is linear in 'pdmax' (R² = 0.920 on the discovery half); held-out R² = 0.960 [emp-f589b4924135]
 - 2026-12-06 07:35 data feeds: 45700 datasets analysed so far, 6664 confirmed findings
+- 2026-12-06 08:23 data feeds: OFFLINE — using datasets on disk
+- 2026-12-06 08:23 data feeds: 45700 datasets analysed so far, 6664 confirmed findings
