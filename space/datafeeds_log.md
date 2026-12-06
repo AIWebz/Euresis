@@ -7805,3 +7805,5 @@ gradient
 - 2026-12-06 20:51 FINDING (confirmed on held-out rows): In 'Outputs of the Jupyter Notebook - Tree crown detection using DeepForest' (Zenodo, doi 10.5281/zenodo.6190393): 'ymax' is linear in 'ymin' (R² = 0.984 on the discovery half); held-out R² = 0.885 [emp-ba50f9f3ca49]
 - 2026-12-06 20:51 data feeds: 45891 datasets analysed so far, 6731 confirmed findings
 - 2026-12-06 21:34 data feeds: online
+- 2026-12-06 21:34 FINDING (confirmed on held-out rows): In 'Data and instructional materials for the Continuous Variable Considered Constant (CVC) fra' (Zenodo, doi 10.5281/zenodo.21961935): 'hake_normalized_gain_g' is linear in 'score_gain' (R² = 0.910 on the discovery half); held-out R² = 0.903 [emp-f84f5c1a09eb]
+- 2026-12-06 21:36 FINDING (confirmed on held-out rows): In 'Global Facility-Level Solar Photovoltaic Inventory with Energy Generation and Loss Estimat' (Zenodo, doi 10.5281/zenodo.18794231): 'power_POA (kWh)' is linear in 'area_m2' (R² = 0.990 on the discovery half); held-out R² = 0.989 [emp-c17f59351130]
