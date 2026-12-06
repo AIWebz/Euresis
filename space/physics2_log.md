@@ -11096,3 +11096,7 @@
 - 2026-12-06 00:35 round 10052: velocity addition
 - 2026-12-06 00:36 round 10053: Compton scattering
 - 2026-12-06 00:37 round 10054: Cournot duopoly
+- 2026-12-06 00:39 round 10055: insurance and risk
+- 2026-12-06 00:40 round 10056: auction with a reserve price
+- 2026-12-06 00:41 round 10057: two-body decay
+- 2026-12-06 00:43 segment end: 10057 rounds, 5 discoveries, 2 known laws rediscovered
