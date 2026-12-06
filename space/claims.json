@@ -4932812,5 +4932812,32 @@
   "statement": "In 'Reverberation time and in-situ absorption data for a music practice room treated with air-' (Zenodo, doi 10.5281/zenodo.24527282): 'REFLECTION_COEFFICIENT_MAGNITUDE_R' is linear in 'ABSORPTION_COEFFICIENT_alpha' (R\u00b2 = 0.947 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "u < 1",
+    "v < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-fc64d0b4ec03",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "u < 1",
+    "v < 1"
+   ],
+   "claim": "(u + v)/(u*v + 1) >= 2*((-u - v)*sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)/((u*v + 1)*(sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2) + 1)) + (u + v)/(u*v + 1))",
+   "symbols": [
+    "u",
+    "v"
+   ]
+  },
+  "source": "physics_discover2 round 10164",
+  "statement": "[physics: velocity addition] composed speed / c \u2265 2 \u00d7 Relativistic Velocity Addition Factor [model-proposed; physical meaning unverified]   on u < 1, v < 1 (tight only at the edge of the domain, near (0.000113, 4.23e-13))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
