@@ -7698,3 +7698,4 @@ gradient
 - 2026-12-06 06:29 FINDING (confirmed on held-out rows): In 'In the face of climate change and exhaustive exercise: The physiological response of an im' (Zenodo, doi 10.5061/dryad.zgmsbcc61): 'MO2' is linear in 'slope' (R² = 1.000 on the discovery half); held-out R² = 0.877 [emp-fd386ba7e249]
 - 2026-12-06 06:29 FINDING (confirmed on held-out rows): In 'In the face of climate change and exhaustive exercise: The physiological response of an im' (Zenodo, doi 10.5061/dryad.zgmsbcc61): 'max[O2]' follows a power law in 'min[O2]' (R² = 0.995 on the discovery half); held-out R² = 0.978 [emp-d6fc005d906d]
 - 2026-12-06 06:31 data feeds: 45672 datasets analysed so far, 6653 confirmed findings
+- 2026-12-06 07:33 data feeds: online
