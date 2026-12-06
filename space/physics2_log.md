@@ -11137,3 +11137,11 @@
 - 2026-12-06 02:12 round 10089: two-body decay
 - 2026-12-06 02:14 round 10090: collision
 - 2026-12-06 02:17 round 10091: driven oscillator
+- 2026-12-06 02:18 round 10092: velocity addition
+- 2026-12-06 02:19 round 10093: Compton scattering
+- 2026-12-06 02:20 round 10094: Cournot duopoly
+- 2026-12-06 02:21 round 10095: insurance and risk
+- 2026-12-06 02:22 round 10096: auction with a reserve price
+- 2026-12-06 02:24 round 10097: two-body decay
+- 2026-12-06 02:25 round 10098: collision
+- 2026-12-06 02:28 segment end: 10098 rounds, 5 discoveries, 2 known laws rediscovered
