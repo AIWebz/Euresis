@@ -11511,3 +11511,6 @@
 - 2026-12-06 22:06 round 10423: insurance and risk
 - 2026-12-06 22:08 round 10424: auction with a reserve price
 - 2026-12-06 22:10 round 10425: two-body decay
+- 2026-12-06 22:14 round 10426: collision
+- 2026-12-06 22:17 round 10427: driven oscillator
+- 2026-12-06 22:19 segment end: 10427 rounds, 5 discoveries, 2 known laws rediscovered
