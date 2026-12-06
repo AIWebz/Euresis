@@ -4915036,5 +4915036,842 @@
   "statement": "Octal game 0.1311556 is completely solved: its Grundy values are periodic with pre-period 1 and period 9 (Guy\u2013Smith periodicity theorem)",
   "status": "proved",
   "verifier": "guy-smith-periodicity"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18146812",
+   "held_out_r2": -Infinity,
+   "held_out_rows": 50,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-731112f230f7",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "de3d19733c0863c7.csv",
+   "doi": "10.5281/zenodo.18146812",
+   "form": "logarithmic",
+   "params": [
+    0.5077895387682458,
+    -0.5040197757859384
+   ],
+   "seed": 745746369,
+   "x": "{'Collum 1': 'Variable Kondo Coupling'",
+   "y": " 'Collum 5': 'ES2 - EGS'}"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Superconducting Spin-Singlet QuBit in a Triangulene Spin Chain' (Zenodo, doi 10.5281/zenodo.18146812): ' 'Collum 5': 'ES2 - EGS'}' grows logarithmically in '{'Collum 1': 'Variable Kondo Coupling'' (R\u00b2 = 0.924 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18146812",
+   "held_out_r2": 0.9727,
+   "held_out_rows": 50,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-25e00154a372",
+  "kind": "empirical",
+  "novelty": "KNOWN: stellar structure relations (radius, log g, mass, luminosity, Teff) \u2014 not a discovery",
+  "payload": {
+   "dataset": "de3d19733c0863c7.csv",
+   "doi": "10.5281/zenodo.18146812",
+   "form": "linear",
+   "params": [
+    -0.3484744371194842,
+    1.4310335238377834
+   ],
+   "seed": 745746369,
+   "x": " 'Collum 4': 'ED2 - EGS'",
+   "y": " 'Collum 5': 'ES2 - EGS'}"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Superconducting Spin-Singlet QuBit in a Triangulene Spin Chain' (Zenodo, doi 10.5281/zenodo.18146812): ' 'Collum 5': 'ES2 - EGS'}' is linear in ' 'Collum 4': 'ED2 - EGS'' (R\u00b2 = 0.986 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.19774115",
+   "held_out_r2": 0.9971,
+   "held_out_rows": 2000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-e5968cc26289",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "10678927d5c48e34.csv",
+   "doi": "10.5281/zenodo.19774115",
+   "form": "power law",
+   "params": [
+    0.5739569660369628,
+    -0.9997399037016556
+   ],
+   "seed": 3364393981,
+   "x": "Delta",
+   "y": "Action_S"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Physics-Informed Machine Learning for Finite-Temperature Fission Dynamics' (Zenodo, doi 10.5281/zenodo.19774115): 'Action_S' follows a power law in 'Delta' (R\u00b2 = 0.997 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.19774115",
+   "held_out_r2": 0.9971,
+   "held_out_rows": 2000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-67329ae10504",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "10678927d5c48e34.csv",
+   "doi": "10.5281/zenodo.19774115",
+   "form": "power law",
+   "params": [
+    0.4330717013489526,
+    -0.9997399037016549
+   ],
+   "seed": 3364393981,
+   "x": "Delta",
+   "y": "log10_T12"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Physics-Informed Machine Learning for Finite-Temperature Fission Dynamics' (Zenodo, doi 10.5281/zenodo.19774115): 'log10_T12' follows a power law in 'Delta' (R\u00b2 = 0.997 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.19774115",
+   "held_out_r2": 0.9971,
+   "held_out_rows": 2000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-51bce28564bf",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "10678927d5c48e34.csv",
+   "doi": "10.5281/zenodo.19774115",
+   "form": "power law",
+   "params": [
+    0.5739569660369586,
+    0.49986995185083294
+   ],
+   "seed": 3364393981,
+   "x": "inv_Delta2",
+   "y": "Action_S"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Physics-Informed Machine Learning for Finite-Temperature Fission Dynamics' (Zenodo, doi 10.5281/zenodo.19774115): 'Action_S' follows a power law in 'inv_Delta2' (R\u00b2 = 0.997 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.19774115",
+   "held_out_r2": 0.9971,
+   "held_out_rows": 2000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-33831c39e00d",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "10678927d5c48e34.csv",
+   "doi": "10.5281/zenodo.19774115",
+   "form": "power law",
+   "params": [
+    0.4330717013489482,
+    0.4998699518508326
+   ],
+   "seed": 3364393981,
+   "x": "inv_Delta2",
+   "y": "log10_T12"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Physics-Informed Machine Learning for Finite-Temperature Fission Dynamics' (Zenodo, doi 10.5281/zenodo.19774115): 'log10_T12' follows a power law in 'inv_Delta2' (R\u00b2 = 0.997 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24854590",
+   "held_out_r2": 0.9948,
+   "held_out_rows": 8190,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-01868bdb061b",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "7af17c8b2487593e.csv",
+   "doi": "10.5281/zenodo.24854590",
+   "form": "power law",
+   "params": [
+    -1.6233704305626828,
+    1.0639934877218373
+   ],
+   "seed": 3118382010,
+   "x": "radiance_window1_max",
+   "y": "radiance_absorpt_mean"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Dataset of J-band SWIR Sky-Background Radiance (Mid-Latitude Summer, Rural Aerosol, SZA 30' (Zenodo, doi 10.5281/zenodo.24854590): 'radiance_absorpt_mean' follows a power law in 'radiance_window1_max' (R\u00b2 = 0.995 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24854590",
+   "held_out_r2": 0.9902,
+   "held_out_rows": 8190,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-9503855c22ba",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "7af17c8b2487593e.csv",
+   "doi": "10.5281/zenodo.24854590",
+   "form": "power law",
+   "params": [
+    -0.5754124691949997,
+    1.0311650455160513
+   ],
+   "seed": 3118382010,
+   "x": "radiance_window1_max",
+   "y": "radiance_absorpt_max"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Dataset of J-band SWIR Sky-Background Radiance (Mid-Latitude Summer, Rural Aerosol, SZA 30' (Zenodo, doi 10.5281/zenodo.24854590): 'radiance_absorpt_max' follows a power law in 'radiance_window1_max' (R\u00b2 = 0.990 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24854590",
+   "held_out_r2": 0.9946,
+   "held_out_rows": 8190,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-c1bafa8f1d8b",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "7af17c8b2487593e.csv",
+   "doi": "10.5281/zenodo.24854590",
+   "form": "power law",
+   "params": [
+    -1.6445084533518073,
+    1.064511299221864
+   ],
+   "seed": 3118382010,
+   "x": "radiance_window1_max",
+   "y": "radiance_absorpt_integrated_per_um"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Dataset of J-band SWIR Sky-Background Radiance (Mid-Latitude Summer, Rural Aerosol, SZA 30' (Zenodo, doi 10.5281/zenodo.24854590): 'radiance_absorpt_integrated_per_um' follows a power law in 'radiance_window1_max' (R\u00b2 = 0.995 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.15101029",
+   "held_out_r2": 0.984,
+   "held_out_rows": 91,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-4a68ade9c407",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "447fee1fdb8fe977.csv",
+   "doi": "10.5281/zenodo.15101029",
+   "form": "linear",
+   "params": [
+    -1.0203146671525034,
+    0.0007747783677502657
+   ],
+   "seed": 2719975147,
+   "x": "u [step] 2kHz",
+   "y": "y [mrad] 2kHz"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Dataset for Active alignment control system for thin disk regenerative amplifier' (Zenodo, doi 10.5281/zenodo.15101029): 'y [mrad] 2kHz' is linear in 'u [step] 2kHz' (R\u00b2 = 0.982 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.15101029",
+   "held_out_r2": 0.9822,
+   "held_out_rows": 91,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-bdb33fb9c13c",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "1657c2ab167811c0.csv",
+   "doi": "10.5281/zenodo.15101029",
+   "form": "linear",
+   "params": [
+    -1.1671899851967675,
+    0.0007872400328577306
+   ],
+   "seed": 2946656507,
+   "x": "u [step]",
+   "y": "y [mrad]"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Dataset for Active alignment control system for thin disk regenerative amplifier' (Zenodo, doi 10.5281/zenodo.15101029): 'y [mrad]' is linear in 'u [step]' (R\u00b2 = 0.984 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24372716",
+   "held_out_r2": 0.961,
+   "held_out_rows": 4637,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-3f78627d735d",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "fb0782c36704ffc3.csv",
+   "doi": "10.5281/zenodo.24372716",
+   "form": "power law",
+   "params": [
+    -0.9512108682517578,
+    1.0252411678925444
+   ],
+   "seed": 3781822090,
+   "x": "t_peak_BH2_med",
+   "y": "Dt_delay_16"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Simulation data for \"Tidally Induced Coda: Double Transients from Black Hole-Star Binary E' (Zenodo, doi 10.5281/zenodo.24372716): 'Dt_delay_16' follows a power law in 't_peak_BH2_med' (R\u00b2 = 0.961 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24372716",
+   "held_out_r2": 0.9196,
+   "held_out_rows": 4637,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-94391b3d3e1b",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "fb0782c36704ffc3.csv",
+   "doi": "10.5281/zenodo.24372716",
+   "form": "power law",
+   "params": [
+    1.1813644355633057,
+    0.952371791041262
+   ],
+   "seed": 3781822090,
+   "x": "t_peak_BH2_med",
+   "y": "Dt_delay_84"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Simulation data for \"Tidally Induced Coda: Double Transients from Black Hole-Star Binary E' (Zenodo, doi 10.5281/zenodo.24372716): 'Dt_delay_84' follows a power law in 't_peak_BH2_med' (R\u00b2 = 0.927 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24372716",
+   "held_out_r2": 0.9846,
+   "held_out_rows": 4637,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-0497e7f86dcb",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "fb0782c36704ffc3.csv",
+   "doi": "10.5281/zenodo.24372716",
+   "form": "power law",
+   "params": [
+    8.68930484356667,
+    0.9866498878811221
+   ],
+   "seed": 3781822090,
+   "x": "t_peak_BH2_med",
+   "y": "ratio_med"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Simulation data for \"Tidally Induced Coda: Double Transients from Black Hole-Star Binary E' (Zenodo, doi 10.5281/zenodo.24372716): 'ratio_med' follows a power law in 't_peak_BH2_med' (R\u00b2 = 0.986 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24372716",
+   "held_out_r2": 0.9847,
+   "held_out_rows": 4637,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-b3b5349dcc61",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "fb0782c36704ffc3.csv",
+   "doi": "10.5281/zenodo.24372716",
+   "form": "power law",
+   "params": [
+    8.694948944318785,
+    0.9846064011584761
+   ],
+   "seed": 3781822090,
+   "x": "Dt_delay_med",
+   "y": "ratio_med"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Simulation data for \"Tidally Induced Coda: Double Transients from Black Hole-Star Binary E' (Zenodo, doi 10.5281/zenodo.24372716): 'ratio_med' follows a power law in 'Dt_delay_med' (R\u00b2 = 0.986 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24372716",
+   "held_out_r2": 0.9524,
+   "held_out_rows": 4637,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-14f8c065d245",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "fb0782c36704ffc3.csv",
+   "doi": "10.5281/zenodo.24372716",
+   "form": "power law",
+   "params": [
+    9.593632963624918,
+    0.9283862268788556
+   ],
+   "seed": 3781822090,
+   "x": "Dt_delay_16",
+   "y": "ratio_med"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Simulation data for \"Tidally Induced Coda: Double Transients from Black Hole-Star Binary E' (Zenodo, doi 10.5281/zenodo.24372716): 'ratio_med' follows a power law in 'Dt_delay_16' (R\u00b2 = 0.955 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24372716",
+   "held_out_r2": 0.9126,
+   "held_out_rows": 4637,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-bc5ed02c8850",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "fb0782c36704ffc3.csv",
+   "doi": "10.5281/zenodo.24372716",
+   "form": "power law",
+   "params": [
+    7.593580362857865,
+    0.96325913372654
+   ],
+   "seed": 3781822090,
+   "x": "Dt_delay_84",
+   "y": "ratio_med"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Simulation data for \"Tidally Induced Coda: Double Transients from Black Hole-Star Binary E' (Zenodo, doi 10.5281/zenodo.24372716): 'ratio_med' follows a power law in 'Dt_delay_84' (R\u00b2 = 0.919 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18135131",
+   "held_out_r2": 0.9741,
+   "held_out_rows": 100,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-75e6cb9597e3",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "d7d9c9a527bd6e20.csv",
+   "doi": "10.5281/zenodo.18135131",
+   "form": "exponential",
+   "params": [
+    10.193692559515199,
+    -0.0091604103215111
+   ],
+   "seed": 302918838,
+   "x": "energy_deposit_MeV",
+   "y": "residual_range_mm"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'KAVACH PINN Proton Dosimetry Dataset: Physics-Informed Neural Networks for Scintillator-Ba' (Zenodo, doi 10.5281/zenodo.18135131): 'residual_range_mm' grows exponentially in 'energy_deposit_MeV' (R\u00b2 = 0.975 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18135131",
+   "held_out_r2": 0.9741,
+   "held_out_rows": 100,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-d24f00ee184e",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "d7d9c9a527bd6e20.csv",
+   "doi": "10.5281/zenodo.18135131",
+   "form": "exponential",
+   "params": [
+    10.193692559515203,
+    -9.160410321511105
+   ],
+   "seed": 302918838,
+   "x": "sim_dEdx_MeV_per_mm",
+   "y": "residual_range_mm"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'KAVACH PINN Proton Dosimetry Dataset: Physics-Informed Neural Networks for Scintillator-Ba' (Zenodo, doi 10.5281/zenodo.18135131): 'residual_range_mm' grows exponentially in 'sim_dEdx_MeV_per_mm' (R\u00b2 = 0.975 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18135131",
+   "held_out_r2": 0.9741,
+   "held_out_rows": 100,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-d8172d2b8a5d",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "d7d9c9a527bd6e20.csv",
+   "doi": "10.5281/zenodo.18135131",
+   "form": "exponential",
+   "params": [
+    10.193692559515199,
+    -146240632941.72675
+   ],
+   "seed": 302918838,
+   "x": "dose_Gy",
+   "y": "residual_range_mm"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'KAVACH PINN Proton Dosimetry Dataset: Physics-Informed Neural Networks for Scintillator-Ba' (Zenodo, doi 10.5281/zenodo.18135131): 'residual_range_mm' grows exponentially in 'dose_Gy' (R\u00b2 = 0.975 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18135131",
+   "held_out_r2": 0.9402,
+   "held_out_rows": 700,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-ef042cf21ceb",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "50524d5b90216d94.csv",
+   "doi": "10.5281/zenodo.18135131",
+   "form": "power law",
+   "params": [
+    3.6841077192254654,
+    -0.6783770464757102
+   ],
+   "seed": 4275856092,
+   "x": "energy_deposit_MeV",
+   "y": "beta"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'KAVACH PINN Proton Dosimetry Dataset: Physics-Informed Neural Networks for Scintillator-Ba' (Zenodo, doi 10.5281/zenodo.18135131): 'beta' follows a power law in 'energy_deposit_MeV' (R\u00b2 = 0.933 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18135131",
+   "held_out_r2": 0.9738,
+   "held_out_rows": 700,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-a1605797585c",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "50524d5b90216d94.csv",
+   "doi": "10.5281/zenodo.18135131",
+   "form": "linear",
+   "params": [
+    -0.028924493077971524,
+    0.0009581016557712347
+   ],
+   "seed": 4275856092,
+   "x": "energy_deposit_MeV",
+   "y": "nist_dEdx_MeV_per_mm"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'KAVACH PINN Proton Dosimetry Dataset: Physics-Informed Neural Networks for Scintillator-Ba' (Zenodo, doi 10.5281/zenodo.18135131): 'nist_dEdx_MeV_per_mm' is linear in 'energy_deposit_MeV' (R\u00b2 = 0.973 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18135131",
+   "held_out_r2": 0.9402,
+   "held_out_rows": 700,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-0ea4509a75fa",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "50524d5b90216d94.csv",
+   "doi": "10.5281/zenodo.18135131",
+   "form": "power law",
+   "params": [
+    -1.0019549047074268,
+    -0.6783770464757085
+   ],
+   "seed": 4275856092,
+   "x": "sim_dEdx_MeV_per_mm",
+   "y": "beta"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'KAVACH PINN Proton Dosimetry Dataset: Physics-Informed Neural Networks for Scintillator-Ba' (Zenodo, doi 10.5281/zenodo.18135131): 'beta' follows a power law in 'sim_dEdx_MeV_per_mm' (R\u00b2 = 0.933 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18135131",
+   "held_out_r2": 0.9402,
+   "held_out_rows": 700,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-debd87c77a8c",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "50524d5b90216d94.csv",
+   "doi": "10.5281/zenodo.18135131",
+   "form": "power law",
+   "params": [
+    -16.93949308195308,
+    -0.6783770464757073
+   ],
+   "seed": 4275856092,
+   "x": "dose_Gy",
+   "y": "beta"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'KAVACH PINN Proton Dosimetry Dataset: Physics-Informed Neural Networks for Scintillator-Ba' (Zenodo, doi 10.5281/zenodo.18135131): 'beta' follows a power law in 'dose_Gy' (R\u00b2 = 0.933 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18135131",
+   "held_out_r2": 0.9738,
+   "held_out_rows": 700,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-0f92496a5b42",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "50524d5b90216d94.csv",
+   "doi": "10.5281/zenodo.18135131",
+   "form": "linear",
+   "params": [
+    -0.028924493077971545,
+    15295536733.052015
+   ],
+   "seed": 4275856092,
+   "x": "dose_Gy",
+   "y": "nist_dEdx_MeV_per_mm"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'KAVACH PINN Proton Dosimetry Dataset: Physics-Informed Neural Networks for Scintillator-Ba' (Zenodo, doi 10.5281/zenodo.18135131): 'nist_dEdx_MeV_per_mm' is linear in 'dose_Gy' (R\u00b2 = 0.973 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18135131",
+   "held_out_r2": 0.9941,
+   "held_out_rows": 700,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-f93c36007827",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "50524d5b90216d94.csv",
+   "doi": "10.5281/zenodo.18135131",
+   "form": "power law",
+   "params": [
+    -1.6708727577233435,
+    -1.611023246442134
+   ],
+   "seed": 4275856092,
+   "x": "beta",
+   "y": "nist_dEdx_MeV_per_mm"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'KAVACH PINN Proton Dosimetry Dataset: Physics-Informed Neural Networks for Scintillator-Ba' (Zenodo, doi 10.5281/zenodo.18135131): 'nist_dEdx_MeV_per_mm' follows a power law in 'beta' (R\u00b2 = 0.994 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18135131",
+   "held_out_r2": 0.9025,
+   "held_out_rows": 700,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-fb2a9c8d5ba9",
+  "kind": "empirical",
+  "novelty": "KNOWN: equation of state of a simulated fluid (pressure, density, temperature, chemical potential, kinetic energy) \u2014 not a discovery",
+  "payload": {
+   "dataset": "50524d5b90216d94.csv",
+   "doi": "10.5281/zenodo.18135131",
+   "form": "power law",
+   "params": [
+    3.1938788499635584,
+    -3.6344978923775124
+   ],
+   "seed": 4275856092,
+   "x": "nist_dEdx_MeV_per_mm",
+   "y": "nist_range_mm"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'KAVACH PINN Proton Dosimetry Dataset: Physics-Informed Neural Networks for Scintillator-Ba' (Zenodo, doi 10.5281/zenodo.18135131): 'nist_range_mm' follows a power law in 'nist_dEdx_MeV_per_mm' (R\u00b2 = 0.904 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18135131",
+   "held_out_r2": 0.9067,
+   "held_out_rows": 700,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-907031a38e95",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "50524d5b90216d94.csv",
+   "doi": "10.5281/zenodo.18135131",
+   "form": "power law",
+   "params": [
+    3.1289928420298105,
+    -3.6778940234772395
+   ],
+   "seed": 4275856092,
+   "x": "nist_dEdx_MeV_per_mm",
+   "y": "residual_range_mm"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'KAVACH PINN Proton Dosimetry Dataset: Physics-Informed Neural Networks for Scintillator-Ba' (Zenodo, doi 10.5281/zenodo.18135131): 'residual_range_mm' follows a power law in 'nist_dEdx_MeV_per_mm' (R\u00b2 = 0.907 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22167804",
+   "held_out_r2": 0.8909,
+   "held_out_rows": 290,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-7eb431767816",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "c6bf8a359e3aeffd.csv",
+   "doi": "10.5281/zenodo.22167804",
+   "form": "exponential",
+   "params": [
+    9.143156373525734,
+    3.3631539626674325
+   ],
+   "seed": 772381512,
+   "x": "ML",
+   "y": "stress_drop"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Microseismic source physics reveals selective permeability enhancement in fractured crust' (Zenodo, doi 10.5281/zenodo.22167804): 'stress_drop' grows exponentially in 'ML' (R\u00b2 = 0.913 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22167804",
+   "held_out_r2": 0.8909,
+   "held_out_rows": 290,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-86a27299ff9e",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "c6bf8a359e3aeffd.csv",
+   "doi": "10.5281/zenodo.22167804",
+   "form": "power law",
+   "params": [
+    -11.260778573438879,
+    0.9737661420310018
+   ],
+   "seed": 772381512,
+   "x": "M0",
+   "y": "stress_drop"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Microseismic source physics reveals selective permeability enhancement in fractured crust' (Zenodo, doi 10.5281/zenodo.22167804): 'stress_drop' follows a power law in 'M0' (R\u00b2 = 0.913 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22167804",
+   "held_out_r2": 0.9978,
+   "held_out_rows": 290,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-deb7e85cd282",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "c6bf8a359e3aeffd.csv",
+   "doi": "10.5281/zenodo.22167804",
+   "form": "power law",
+   "params": [
+    7.072409740069455,
+    -0.9916538009275971
+   ],
+   "seed": 772381512,
+   "x": "corner frequency",
+   "y": "source radius"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Microseismic source physics reveals selective permeability enhancement in fractured crust' (Zenodo, doi 10.5281/zenodo.22167804): 'source radius' follows a power law in 'corner frequency' (R\u00b2 = 0.998 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
