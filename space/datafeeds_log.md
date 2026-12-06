@@ -7692,3 +7692,4 @@ gradient
 - 2026-12-06 05:45 FINDING (confirmed on held-out rows): In 'Supplemental Materials for: Spatial Zoning versus Temporal Revision of Rail Stress-Free Te' (Zenodo, doi 10.5281/zenodo.23362069): 'T50max_anchored_NoiBai_degC' grows exponentially in 'T50max_anchored_HaDong_degC' (R² = 0.931 on the discovery half); held-out R² = 0.872 [emp-6c63a93e2fda]
 - 2026-12-06 05:46 FINDING (confirmed on held-out rows): In 'Reverberation time and in-situ absorption data for a music practice room treated with air-' (Zenodo, doi 10.5281/zenodo.24527282): 'REFLECTION_COEFFICIENT_MAGNITUDE_R' is linear in 'ABSORPTION_COEFFICIENT_alpha' (R² = 0.947 on the discovery half); held-out R² = 0.935 [emp-e13a23c01750]
 - 2026-12-06 05:46 data feeds: 45578 datasets analysed so far, 6649 confirmed findings
+- 2026-12-06 06:27 data feeds: online
