@@ -7973,3 +7973,8 @@ gradient
 - 2026-12-07 04:53 FINDING (confirmed on held-out rows): In 'Bitcoin Market and Mining Dataset with Energy and Efficiency Metrics' (Zenodo, doi 10.5281/zenodo.15705316): 'Close' follows a power law in 'Difficulty' (R² = 0.945 on the discovery half); held-out R² = 0.940 [emp-0729fbb53611]
 - 2026-12-07 04:53 data feeds: 46321 datasets analysed so far, 6883 confirmed findings
 - 2026-12-07 05:22 data feeds: online
+- 2026-12-07 05:23 FINDING (confirmed on held-out rows): In 'FY 2027 U.S. Fair Market Rent, Section 8 SAFMR & Landlord Yield Benchmark Dataset' (Zenodo, doi 10.5281/zenodo.24499667): 'median_home_value' is linear in 'fmr_3br' (R² = 0.901 on the discovery half); held-out R² = 0.886 [emp-b8ae6c9044fb]
+- 2026-12-07 05:23 FINDING (confirmed on held-out rows): In 'FY 2027 U.S. Fair Market Rent, Section 8 SAFMR & Landlord Yield Benchmark Dataset' (Zenodo, doi 10.5281/zenodo.24499667): 'median_home_value' is linear in 'fmr_4br' (R² = 0.904 on the discovery half); held-out R² = 0.861 [emp-0d2ddf51f2cd]
+- 2026-12-07 05:23 FINDING (confirmed on held-out rows): In 'FY 2027 U.S. Fair Market Rent, Section 8 SAFMR & Landlord Yield Benchmark Dataset' (Zenodo, doi 10.5281/zenodo.24499667): 'est_dscr_3br' is linear in 'gross_yield_3br_pct' (R² = 0.950 on the discovery half); held-out R² = 0.959 [emp-1a079b0bf49f]
+- 2026-12-07 05:24 FINDING (confirmed on held-out rows): In 'Population Growth, Real GDP Per Capita, and Economic Welfare in Somalia, 1960–2024' (Zenodo, doi 10.5281/zenodo.21442404): 'Population' follows a power law in 'Nominal_GDP_USD_bn' (R² = 0.953 on the discovery half); held-out R² = 0.943 [emp-1a7bcf19d29c]
+- 2026-12-07 05:24 data feeds: 46405 datasets analysed so far, 6887 confirmed findings
