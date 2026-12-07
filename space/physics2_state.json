@@ -148992,6 +148992,26 @@
    "family": "driven oscillator",
    "expr": "2*r**2*z/(4*r**2*z**2 + (1 - r**2)**2 + 1)",
    "why": "affine combination of known quantities (amplitude / static deflection, Relative energy loss per cycle [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 + u)/(1 - u)) * sqrt((1 + v)/(1 - v)) / sqrt((1 + (u + v)/(1 + u*v))/(1 - (u + v)/(1 + u*v))",
+   "why": "affine combination of known quantities (composed speed / c)"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt(1 - u**2) + sqrt(1 - v**2) + (u*v + 1)/(sqrt(1 - u**2)*sqrt(1 - v**2))",
+   "why": "affine combination of known quantities (composed speed / c, Total relativistic energy / mc\u00b2 [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt(1 - u**2) + sqrt(1 - v**2) + (u*v + 1)/(sqrt(1 - u**2)*sqrt(1 - v**2)*(-2 + 1/sqrt(1 - v**2) + ",
+   "why": "affine combination of known quantities (composed speed / c, Total Relativistic Energy Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "-(u + v)*sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)/((u*v + 1)*(sqrt((1 - u**2)*(1 - v**2",
+   "why": "affine combination of known quantities (composed speed / c, Relativistic Velocity Addition Factor [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -184740,7 +184760,7 @@
    "k": "1/36"
   }
  ],
- "rounds": 10587,
+ "rounds": 10588,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
