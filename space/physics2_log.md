@@ -11655,3 +11655,7 @@
 - 2026-12-07 08:22 round 10544: auction with a reserve price
 - 2026-12-07 08:24 round 10545: two-body decay
 - 2026-12-07 08:27 round 10546: collision
+- 2026-12-07 08:31 round 10547: driven oscillator
+- 2026-12-07 08:33 round 10548: velocity addition
+- 2026-12-07 08:35 round 10549: Compton scattering
+- 2026-12-07 08:35 segment end: 10549 rounds, 6 discoveries, 2 known laws rediscovered
