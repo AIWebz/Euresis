@@ -7860,3 +7860,4 @@ gradient
 - 2026-12-06 23:35 FINDING (confirmed on held-out rows): In 'Habitat structural complexity predicts cognitive performance and behavior in western mosqu' (Zenodo, doi 10.5061/dryad.1g1jwsv3c): 'Solutionspeed(s)' is linear in 'Aroundbarrier(s)' (R² = 0.918 on the discovery half); held-out R² = 0.973 [emp-79ac5e583a98]
 - 2026-12-06 23:35 data feeds: 46180 datasets analysed so far, 6780 confirmed findings
 - 2026-12-07 00:55 data feeds: online
+- 2026-12-07 00:55 data feeds: 46180 datasets analysed so far, 6780 confirmed findings
