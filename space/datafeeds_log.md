@@ -8094,3 +8094,4 @@ gradient
 - 2026-12-07 13:51 FINDING (confirmed on held-out rows): In 'Physico-chemical properties of Saharan dust samples deposited across Europe in March 2022 ' (Zenodo, doi 10.5281/zenodo.14003603): 'specific_surface_area_m2.g-1' follows a power law in 'D10_mum' (R² = 0.959 on the discovery half); held-out R² = 0.940 [emp-f80e5e7e4aff]
 - 2026-12-07 13:52 FINDING (confirmed on held-out rows): In 'Data from: Burrowing crab effects on the properties and functions of coastal soft sediment' (Zenodo, doi 10.5061/dryad.3bk3j9kt3): 'n_high_crab' follows a power law in 'n_low_crab' (R² = 0.965 on the discovery half); held-out R² = 0.965 [emp-169bd90dfbc7]
 - 2026-12-07 13:52 data feeds: 46740 datasets analysed so far, 6987 confirmed findings
+- 2026-12-07 14:01 data feeds: online
