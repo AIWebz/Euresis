@@ -112,7 +112,8 @@
    "Relative Kinetic Energy Gain of Target [model-proposed; physical meaning unverified]": "e**2*m**2/(m**2 + 1) + e**2*m/(m + 1) - (1 - e**2)/(m + 1) + 1",
    "Normalized Kinetic Energy Gain Ratio of Target [model-proposed; physical meaning unverified]": "e**2*m**2/(e**2*m**2/(m + 1)**2 + (1 - e**2)*(m + 1)**2) + 1",
    "Coefficient of Restitution Adjusted by Mass Ratio Squared [model-proposed; physical meaning unverified]": "e*(m**2 + 1)/(m + 1) + 1",
-   "Fraction of Kinetic Energy Retained by the Projectile [model-proposed; physical meaning unverified]": "-m**2*(1 - e**2)/(m + 1)**2 + 1"
+   "Fraction of Kinetic Energy Retained by the Projectile [model-proposed; physical meaning unverified]": "-m**2*(1 - e**2)/(m + 1)**2 + 1",
+   "Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]": "e**2*m**2/(m + 1)**2 + e**2*m/(m + 1) + m**2*(1 - e**2)/(m + 1)**2 - m*(1 - e**2)/(m + 1) - 2*(1 - e**2)/(m + 1) + 2"
   },
   "driven oscillator": {
    "amplitude / static deflection": "1/sqrt((1 - r**2)**2 + (2*z*r)**2)",
@@ -149557,6 +149558,46 @@
    "family": "auction with a reserve price",
    "expr": "(2*r**3/3 + r**2*v - r**2 + 1/3)/(8*r**3/3 - 3*r**2 + 1)",
    "why": "affine combination of known quantities (expected revenue, Bidder Surplus Reserve Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "two-body decay",
+   "expr": "sqrt((1 - (a - b)**2)*(1 - (a + b)**2))/sqrt((-a**2 + b**2 + 1)**2 + (a**2 - b**2 + 1)**2)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "collision",
+   "expr": "e**2*m**2/(m + 1)**2 + e**2*m/(m + 1) - (1 - e**2)/(m + 1) + 1",
+   "why": "affine combination of known quantities (fraction of kinetic energy lost, Fraction of kinetic energy retained by the target [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "1 - m*(1 - e**2)/(m + 1) - (1 - e**2)/(m + 1) + m**2*(1 - e**2)/(m + 1)**2",
+   "why": "affine combination of known quantities (target speed / initial speed, Fraction of kinetic energy retained by projectile relative to initial [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "e*(1 - m)/(m + 1)",
+   "why": "affine combination of known quantities (target speed / initial speed, relative velocity after collision divided by initial velocity of projectile [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt((1 - r**2)**2 + (2*z*r)**2)/sqrt(4*z**2 + 1)",
+   "why": "affine combination of known quantities (amplitude / static deflection, Mechanical Impedance Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt((1 - r**2)**2 + (2*z*r)**2)/sqrt(4*z**2 + 1)",
+   "why": "affine combination of known quantities (amplitude / static deflection, Mechanical Impedance Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt(4*r**2*z**2 + 1)/sqrt(4*z**2 + 1)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt(4*z**2 + 1) - 1",
+   "why": "affine combination of known quantities (amplitude / static deflection, Resonance Width [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -163609,7 +163650,31 @@
   "Cournot duopoly|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]|Consumer Surplus Efficiency Index [model-proposed; physical meaning unverified]",
   "Cournot duopoly|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]|Price Competition Ratio [model-proposed; physical meaning unverified]",
   "Cournot duopoly|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]|Cournot Price Deviation Ratio [model-proposed; physical meaning unverified]",
-  "Cournot duopoly|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]|Market Price Deviation Ratio [model-proposed; physical meaning unverified]"
+  "Cournot duopoly|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]|Market Price Deviation Ratio [model-proposed; physical meaning unverified]",
+  "collision|target speed / initial speed|Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]",
+  "collision|momentum transferred / initial momentum|Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]",
+  "collision|fraction of kinetic energy lost|Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]",
+  "collision|fraction of kinetic energy given to the target|Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]",
+  "collision|speed of the centre of mass / initial speed|Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]",
+  "collision|relative speed after / relative speed before|Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]",
+  "collision|velocity ratio of target to projectile after collision [model-proposed; physical meaning unverified]|Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]",
+  "collision|velocity ratio of projectile to target after collision [model-proposed; physical meaning unverified]|Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]",
+  "collision|relative velocity after collision divided by initial velocity of projectile [model-proposed; physical meaning unverified]|Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]",
+  "collision|Fraction of kinetic energy retained by projectile [model-proposed; physical meaning unverified]|Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]",
+  "collision|Fraction of kinetic energy retained by target [model-proposed; physical meaning unverified]|Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]",
+  "collision|Fraction of kinetic energy retained by the system [model-proposed; physical meaning unverified]|Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]",
+  "collision|Fraction of kinetic energy retained by the projectile [model-proposed; physical meaning unverified]|Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]",
+  "collision|Fraction of kinetic energy transferred to the target [model-proposed; physical meaning unverified]|Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]",
+  "collision|Fraction of kinetic energy retained by the target [model-proposed; physical meaning unverified]|Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]",
+  "collision|Fraction of kinetic energy retained by the projectile relative to initial kineti [model-proposed; physical meaning unverified]|Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]",
+  "collision|Fraction of kinetic energy retained by projectile relative to initial kinetic en [model-proposed; physical meaning unverified]|Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]",
+  "collision|Fraction of kinetic energy transferred to the target relative to initial kinetic [model-proposed; physical meaning unverified]|Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]",
+  "collision|Fraction of kinetic energy retained by the system relative to initial kinetic en [model-proposed; physical meaning unverified]|Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]",
+  "collision|Kinetic energy ratio after collision [model-proposed; physical meaning unverified]|Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]",
+  "collision|Ratio of kinetic energy transferred to the target over initial kinetic energy [model-proposed; physical meaning unverified]|Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]",
+  "collision|Fraction of kinetic energy retained by projectile relative to target [model-proposed; physical meaning unverified]|Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]",
+  "collision|Kinetic energy ratio of the target to the projectile after collision [model-proposed; physical meaning unverified]|Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]",
+  "collision|Kinetic energy ratio of the target to the system after collision [model-proposed; physical meaning unverified]|Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -185415,9 +185480,33 @@
    "f": "Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
    "g": "Consumer Surplus Efficiency Index [model-proposed; physical meaning unverified]",
    "k": "1/2"
+  },
+  {
+   "family": "collision",
+   "f": "momentum transferred / initial momentum",
+   "g": "Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]",
+   "k": "4/11"
+  },
+  {
+   "family": "collision",
+   "f": "Fraction of kinetic energy retained by the projectile [model-proposed; physical meaning unverified]",
+   "g": "Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]",
+   "k": "3/11"
+  },
+  {
+   "family": "collision",
+   "f": "Fraction of kinetic energy retained by the projectile relative to initial kineti [model-proposed; physical meaning unverified]",
+   "g": "Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]",
+   "k": "2/11"
+  },
+  {
+   "family": "collision",
+   "f": "Fraction of kinetic energy retained by the system relative to initial kinetic en [model-proposed; physical meaning unverified]",
+   "g": "Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]",
+   "k": "3/11"
   }
  ],
- "rounds": 10624,
+ "rounds": 10627,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",

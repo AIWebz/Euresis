@@ -11750,3 +11750,6 @@
 - 2026-12-07 18:22 round 10623: insurance and risk
 - 2026-12-07 18:25 round 10624: auction with a reserve price
 - 2026-12-07 18:27 round 10625: two-body decay
+- 2026-12-07 18:29 round 10626: collision
+- 2026-12-07 18:34 round 10627: driven oscillator
+- 2026-12-07 18:36 round 10628: velocity addition
