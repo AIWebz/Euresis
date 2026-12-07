@@ -11587,3 +11587,5 @@
 - 2026-12-07 03:32 round 10487: insurance and risk
 - 2026-12-07 03:33 round 10488: auction with a reserve price
 - 2026-12-07 03:35 round 10489: two-body decay
+- 2026-12-07 03:38 round 10490: collision
+- 2026-12-07 03:41 round 10491: driven oscillator
