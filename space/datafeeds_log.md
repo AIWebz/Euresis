@@ -7972,3 +7972,4 @@ gradient
 - 2026-12-07 04:53 FINDING (confirmed on held-out rows): In 'Bitcoin Market and Mining Dataset with Energy and Efficiency Metrics' (Zenodo, doi 10.5281/zenodo.15705316): 'Close' follows a power law in 'Hashrate' (R² = 0.946 on the discovery half); held-out R² = 0.942 [emp-9f54ffeee7b6]
 - 2026-12-07 04:53 FINDING (confirmed on held-out rows): In 'Bitcoin Market and Mining Dataset with Energy and Efficiency Metrics' (Zenodo, doi 10.5281/zenodo.15705316): 'Close' follows a power law in 'Difficulty' (R² = 0.945 on the discovery half); held-out R² = 0.940 [emp-0729fbb53611]
 - 2026-12-07 04:53 data feeds: 46321 datasets analysed so far, 6883 confirmed findings
+- 2026-12-07 05:22 data feeds: online
