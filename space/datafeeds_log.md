@@ -7861,3 +7861,7 @@ gradient
 - 2026-12-06 23:35 data feeds: 46180 datasets analysed so far, 6780 confirmed findings
 - 2026-12-07 00:55 data feeds: online
 - 2026-12-07 00:55 data feeds: 46180 datasets analysed so far, 6780 confirmed findings
+- 2026-12-07 01:37 data feeds: online
+- 2026-12-07 01:38 FINDING (confirmed on held-out rows): In 'Supplementary materials and source data for Cross-Etiology Pseudobulk Transcriptomic Analy' (Zenodo, doi 10.5281/zenodo.23214619): 'BH_nominal_all_runs' follows a power law in 'NOM p-val' (R² = 0.946 on the discovery half); held-out R² = 0.944 [emp-c6b19236e158]
+- 2026-12-07 01:38 FINDING (confirmed on held-out rows): In 'OPMD microstructure image data version 1.0' (Zenodo, doi 10.5281/zenodo.7702179): 'Area_fraction' is linear in 'composition' (R² = 0.989 on the discovery half); held-out R² = 0.989 [emp-6dd3493f74dc]
+- 2026-12-07 01:38 data feeds: 46216 datasets analysed so far, 6782 confirmed findings
