@@ -8140,3 +8140,9 @@ gradient
 - 2026-12-07 18:04 data feeds: OFFLINE — using datasets on disk
 - 2026-12-07 18:05 data feeds: 46889 datasets analysed so far, 7022 confirmed findings
 - 2026-12-07 19:36 data feeds: online
+- 2026-12-07 19:38 FINDING (confirmed on held-out rows): In 'Framework-level NetCDF data for global water-resource vulnerability assessment' (Figshare, doi 10.6084/m9.figshare.34004856.v2): 'land_f' is linear in 'dV' (R² = 0.983 on the discovery half); held-out R² = 0.986 [emp-aec70ed5a5a6]
+- 2026-12-07 19:38 FINDING (confirmed on held-out rows): In 'Framework-level NetCDF data for global water-resource vulnerability assessment' (Figshare, doi 10.6084/m9.figshare.34004856.v2): 'rise' is linear in 'dV' (R² = 0.985 on the discovery half); held-out R² = 0.982 [emp-9ed038c0396f]
+- 2026-12-07 19:38 FINDING (confirmed on held-out rows): In 'Framework-level NetCDF data for global water-resource vulnerability assessment' (Figshare, doi 10.6084/m9.figshare.34004856.v2): 'rise' grows logarithmically in 'land_f' (R² = 0.982 on the discovery half); held-out R² = 0.974 [emp-19bc58afcc0b]
+- 2026-12-07 19:38 FINDING (confirmed on held-out rows): In 'Framework-level NetCDF data for global water-resource vulnerability assessment' (Figshare, doi 10.6084/m9.figshare.34004856.v2): 'remaining' is linear in 'land_h' (R² = 0.917 on the discovery half); held-out R² = 0.869 [emp-b3be430dedd2]
+- 2026-12-07 19:39 FINDING (confirmed on held-out rows): In 'Framework-level NetCDF data for global water-resource vulnerability assessment' (Figshare, doi 10.6084/m9.figshare.34004856.v2): 'remaining' is linear in 'land_f' (R² = 0.970 on the discovery half); held-out R² = 0.959 [emp-44044f1c5ec3]
+- 2026-12-07 19:39 data feeds: 46930 datasets analysed so far, 7027 confirmed findings
