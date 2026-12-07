@@ -11551,3 +11551,13 @@
 - 2026-12-07 01:05 round 10457: two-body decay
 - 2026-12-07 01:07 round 10458: collision
 - 2026-12-07 01:11 round 10459: driven oscillator
+- 2026-12-07 01:13 round 10460: velocity addition
+- 2026-12-07 01:15 round 10461: Compton scattering
+- 2026-12-07 01:15 round 10462: Cournot duopoly
+- 2026-12-07 01:17 round 10463: insurance and risk
+- 2026-12-07 01:19 round 10464: auction with a reserve price
+- 2026-12-07 01:21 round 10465: two-body decay
+- 2026-12-07 01:23 round 10466: collision
+- 2026-12-07 01:27 round 10467: driven oscillator
+- 2026-12-07 01:28 round 10468: velocity addition
+- 2026-12-07 01:30 segment end: 10468 rounds, 5 discoveries, 2 known laws rediscovered
