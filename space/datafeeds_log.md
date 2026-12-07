@@ -8107,3 +8107,4 @@ gradient
 - 2026-12-07 14:05 FINDING (confirmed on held-out rows): In 'Data for: Movements and residency of fin whales (Balaenoptera physalus) in the California ' (Zenodo, doi 10.5061/dryad.pg4f4qrsr): 'Yshore' grows exponentially in 'Loc.Code' (R² = 0.905 on the discovery half); held-out R² = 0.886 [emp-db06e95f9873]
 - 2026-12-07 14:05 data feeds: 46780 datasets analysed so far, 6997 confirmed findings
 - 2026-12-07 15:36 data feeds: online
+- 2026-12-07 15:36 data feeds: 46780 datasets analysed so far, 6997 confirmed findings
