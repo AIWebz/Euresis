@@ -11641,3 +11641,5 @@
 - 2026-12-07 07:07 round 10535: insurance and risk
 - 2026-12-07 07:20 DISCOVERY (proved, sharp to 1e-6, two-variable): [economics: insurance and risk] Relative Risk Aversion Index Adjusted Squared [model-proposed; physical meaning unverified] ≥ 14245/58 × Expected Utility Adjustment Factor [model-proposed; physical meaning unverified]   on p < 1, L < 1 (equality at (p, L) ≈ (0.624644, 0.628273))  [phy-eea553c191ec]
 - 2026-12-07 07:21 segment end: 10535 rounds, 6 discoveries, 2 known laws rediscovered
+- 2026-12-07 07:36 segment start (budget 30 min; model: Qwen3-8B; 6 discoveries so far)
+- 2026-12-07 07:36 round 10536: auction with a reserve price
