@@ -8085,3 +8085,4 @@ gradient
 - 2026-12-07 12:18 FINDING (confirmed on held-out rows): In 'Data and code for "Invariant-based master equation applied to a driven qutrit coupled to a' (Zenodo, doi 10.5281/zenodo.21524114): 'IS_4' is linear in 'RS_3' (R² = 0.942 on the discovery half); held-out R² = 0.949 [emp-bcbaca51e2c5]
 - 2026-12-07 12:18 FINDING (confirmed on held-out rows): In 'Data and code for "Invariant-based master equation applied to a driven qutrit coupled to a' (Zenodo, doi 10.5281/zenodo.21524114): 'LS_4' follows a power law in 'IS_4' (R² = 0.909 on the discovery half); held-out R² = 0.915 [emp-77ac32b3f9b7]
 - 2026-12-07 12:19 data feeds: 46689 datasets analysed so far, 6980 confirmed findings
+- 2026-12-07 13:48 data feeds: online
