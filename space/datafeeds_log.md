@@ -7927,3 +7927,4 @@ gradient
 - 2026-12-07 03:20 FINDING (confirmed on held-out rows): In 'Data from: Tree circumference dynamics in four forests characterized using automated dendr' (Zenodo, doi 10.5061/dryad.b327c): '007004B_1' is linear in '7088_1' (R² = 0.909 on the discovery half); held-out R² = 0.932 [emp-8017f08bf06d]
 - 2026-12-07 03:21 FINDING (confirmed on held-out rows): In 'Data from: Tree circumference dynamics in four forests characterized using automated dendr' (Zenodo, doi 10.5061/dryad.b327c): '007004B_1' is linear in '007004A_1' (R² = 0.966 on the discovery half); held-out R² = 0.963 [emp-a19bb6c086f7]
 - 2026-12-07 03:21 data feeds: 46293 datasets analysed so far, 6840 confirmed findings
+- 2026-12-07 04:44 data feeds: online
