@@ -8205,3 +8205,4 @@ gradient
 - 2026-12-07 22:14 FINDING (confirmed on held-out rows): In 'NiftyQuant-8Y: A Multi-Asset Indian Equity Dataset for Machine Learning Portfolio Research' (Zenodo, doi 10.5281/zenodo.22128197): 'CPSEETF.NS' follows a power law in 'BEL.NS' (R² = 0.938 on the discovery half); held-out R² = 0.938 [emp-67ec177cbc75]
 - 2026-12-07 22:14 FINDING (confirmed on held-out rows): In 'NiftyQuant-8Y: A Multi-Asset Indian Equity Dataset for Machine Learning Portfolio Research' (Zenodo, doi 10.5281/zenodo.22128197): 'CPSEETF.NS' is linear in 'COALINDIA.NS' (R² = 0.977 on the discovery half); held-out R² = 0.976 [emp-c5064391c5a6]
 - 2026-12-07 22:14 data feeds: 47167 datasets analysed so far, 7080 confirmed findings
+- 2026-12-07 23:49 data feeds: online
