@@ -149012,6 +149012,91 @@
    "family": "velocity addition",
    "expr": "-(u + v)*sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)/((u*v + 1)*(sqrt((1 - u**2)*(1 - v**2",
    "why": "affine combination of known quantities (composed speed / c, Relativistic Velocity Addition Factor [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "(-c/(c*x + 1) + 1)**2",
+   "why": "affine combination of known quantities (scattered photon energy / initial energy, Compton scattering factor squared [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "(1/(1 + x*c))**2",
+   "why": "affine combination of known quantities (scattered photon energy / initial energy, Compton scattering cross-section factor [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "(x*c/(1 + x*c))**2",
+   "why": "affine combination of known quantities (scattered photon energy / initial energy, Compton scattering cross-section factor [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "(c)**2",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "(-c1/3 - c2/3 + 1/3)/(c1/3 - c2/3 + 1/3)",
+   "why": "affine combination of known quantities (output of firm 1, Price Competition Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "((-2*c1/3 + c2/3 - (1 - c1)**2/4 + 1/3)**2)/((c1/3 - 2*c2/3 - (1 - c2)**2/4 + 1/3)**2)",
+   "why": "affine combination of known quantities (output of firm 1, Output Deviation Index [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "((5*c1/6 + c2/3 - 1/6)**2)/((c1/3 + 5*c2/6 - 1/6)**2)",
+   "why": "affine combination of known quantities (output of firm 1, Market Price Variance Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "sqrt((-2*c1 + c2 + 1)**2 + (c1 - 2*c2 + 1)**2)/((1 - c1)**2 + (1 - c2)**2 + (-c1 - c2 + 1)**2)",
+   "why": "affine combination of known quantities (output of firm 1, Total Welfare Efficiency Index [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/(-p*sqrt(1 - L) + sqrt(1 - L) + 1)",
+   "why": "affine combination of known quantities (expected wealth, Insurance Risk Exposure Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/(-p*sqrt(1 - L) + 1)",
+   "why": "affine combination of known quantities (expected wealth, Relative Risk Adjustment Index [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "L*p/(-p*sqrt(1 - L) + p + sqrt(1 - L) - sqrt(-L*p + 1) + 1)",
+   "why": "affine combination of known quantities (expected wealth, Insurance Risk Sensitivity Index [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "L*p/(-2*sqrt(1 - L) + sqrt(-L*p + 1) + 1)",
+   "why": "affine combination of known quantities (expected wealth, Relative Risk Sensitivity Index [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(-2*r**3/3 + r**2*v + 2/3)/(4*r**3/3 + r**2*v - r**2 + 1/3)",
+   "why": "affine combination of known quantities (expected revenue, Welfare Reserve Efficiency with Seller Value [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(2*r**3/3 + r**2*v - r**2 + 1/3)/(4*r**3/3 + r**2*v - 2*r**2 + 4/3)",
+   "why": "affine combination of known quantities (expected revenue, Bidder Surplus Reserve Efficiency with Seller Value [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(-2*r**3/3 + r**2*v + 2/3)/(2*r**3/3 + 2*r**2*v + r**2 + 2/3)",
+   "why": "affine combination of known quantities (expected revenue, Welfare Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(2*r**3/3 + r**2*v - r**2 + 1/3)/(2*r**3/3 + 2*r**2*v - 2*r**2 + 4/3)",
+   "why": "affine combination of known quantities (expected revenue, Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "two-body decay",
+   "expr": "sqrt((1 - (a + b)**2)*(1 - (a - b)**2))/sqrt((-a**2 + b**2 + 1)**2 + (a**2 - b**2 + 1)**2)",
+   "why": "a power or product of known quantities"
   }
  ],
  "tried": [
@@ -163006,7 +163091,31 @@
   "Cournot duopoly|Market Price Variance [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
   "Cournot duopoly|Total Welfare Efficiency Index [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
   "Cournot duopoly|Price Deviation Ratio [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
-  "Cournot duopoly|Cournot Equilibrium Deviation Ratio [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]"
+  "Cournot duopoly|Cournot Equilibrium Deviation Ratio [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Consumer Surplus to Total Welfare Ratio [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Consumer Surplus Efficiency Ratio [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Cournot Price Deviation Index [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Cournot Price Ratio [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Competition Index [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Total Welfare Efficiency Ratio [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Output Deviation Index [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Total Welfare Deviation Ratio [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Cournot Price Index [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Welfare Deviation Index [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Market Price Deviation from Monopoly [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Lerner Index for Firm 1 (Standard) [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Markup Ratio for Firm 2 [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Consumer Surplus Efficiency Index [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Competition Ratio [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Cournot Price Deviation Ratio [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Market Price Deviation Ratio [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]|output of firm 1",
+  "Cournot duopoly|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]|output of firm 2",
+  "Cournot duopoly|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]|market price",
+  "Cournot duopoly|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]|profit of firm 1",
+  "Cournot duopoly|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]|profit of firm 2",
+  "Cournot duopoly|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]|consumer surplus",
+  "Cournot duopoly|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]|total industry profit"
  ],
  "edges": [
   {
@@ -184758,9 +184867,39 @@
    "f": "Cournot Equilibrium Deviation Ratio [model-proposed; physical meaning unverified]",
    "g": "Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
    "k": "1/36"
+  },
+  {
+   "family": "Cournot duopoly",
+   "f": "Consumer Surplus to Total Welfare Ratio [model-proposed; physical meaning unverified]",
+   "g": "Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+   "k": "3/10"
+  },
+  {
+   "family": "Cournot duopoly",
+   "f": "Cournot Price Ratio [model-proposed; physical meaning unverified]",
+   "g": "Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+   "k": "3/4"
+  },
+  {
+   "family": "Cournot duopoly",
+   "f": "Market Price Deviation from Monopoly [model-proposed; physical meaning unverified]",
+   "g": "Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+   "k": "9/64"
+  },
+  {
+   "family": "Cournot duopoly",
+   "f": "Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+   "g": "output of firm 1",
+   "k": "3/2"
+  },
+  {
+   "family": "Cournot duopoly",
+   "f": "Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+   "g": "profit of firm 1",
+   "k": "40/9"
   }
  ],
- "rounds": 10588,
+ "rounds": 10593,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
