@@ -8166,3 +8166,4 @@ gradient
 - 2026-12-07 21:56 FINDING (confirmed on held-out rows): In 'Prediction of pharmaceuticals occurrence based on sales data and Machine learning algorith' (Figshare, doi 10.6084/m9.figshare.30017338.v6): 'cent_anvisa50' follows a power law in 'massatot_kg_anual' (R² = 0.977 on the discovery half); held-out R² = 0.977 [emp-f5c5710d8198]
 - 2026-12-07 21:56 FINDING (confirmed on held-out rows): In 'Prediction of pharmaceuticals occurrence based on sales data and Machine learning algorith' (Figshare, doi 10.6084/m9.figshare.30017338.v6): 'cent_anvisa75' follows a power law in 'massatot_kg_anual' (R² = 0.977 on the discovery half); held-out R² = 0.977 [emp-e379ac566ed2]
 - 2026-12-07 21:56 data feeds: 47066 datasets analysed so far, 7043 confirmed findings
+- 2026-12-07 22:07 data feeds: online
