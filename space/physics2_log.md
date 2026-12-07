@@ -11652,3 +11652,6 @@
 - 2026-12-07 07:47 round 10543: insurance and risk
 - 2026-12-07 08:05 segment start (budget 30 min; model: Qwen3-8B; 6 discoveries so far)
 - 2026-12-07 08:05 round 10543: insurance and risk
+- 2026-12-07 08:22 round 10544: auction with a reserve price
+- 2026-12-07 08:24 round 10545: two-body decay
+- 2026-12-07 08:27 round 10546: collision
