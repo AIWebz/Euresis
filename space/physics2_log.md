@@ -11662,3 +11662,7 @@
 - 2026-12-07 09:34 segment start (budget 17 min; model: Qwen3-8B; 6 discoveries so far)
 - 2026-12-07 09:34 round 10550: Cournot duopoly
 - 2026-12-07 09:36 round 10551: insurance and risk
+- 2026-12-07 09:38 round 10552: auction with a reserve price
+- 2026-12-07 09:41 round 10553: two-body decay
+- 2026-12-07 09:48 round 10554: collision
+- 2026-12-07 09:53 segment end: 10554 rounds, 6 discoveries, 2 known laws rediscovered
