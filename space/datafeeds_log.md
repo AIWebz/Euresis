@@ -8159,3 +8159,4 @@ gradient
 - 2026-12-07 20:18 FINDING (confirmed on held-out rows): In 'Data from: Host-parasite arms races and rapid changes in bird egg appearance' (Zenodo, doi 10.5061/dryad.ft56mn76): 'MW' follows a power law in 'SW' (R² = 0.964 on the discovery half); held-out R² = 0.971 [emp-0e5f9036a51b]
 - 2026-12-07 20:18 FINDING (confirmed on held-out rows): In 'Data from: Host-parasite arms races and rapid changes in bird egg appearance' (Zenodo, doi 10.5061/dryad.ft56mn76): 'D' is linear in 'MW' (R² = 0.929 on the discovery half); held-out R² = 0.943 [emp-2881df736a5e]
 - 2026-12-07 20:18 data feeds: 47033 datasets analysed so far, 7038 confirmed findings
+- 2026-12-07 21:54 data feeds: online
