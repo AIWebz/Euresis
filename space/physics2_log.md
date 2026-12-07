@@ -11753,3 +11753,8 @@
 - 2026-12-07 18:29 round 10626: collision
 - 2026-12-07 18:34 round 10627: driven oscillator
 - 2026-12-07 18:36 round 10628: velocity addition
+- 2026-12-07 18:38 round 10629: Compton scattering
+- 2026-12-07 18:39 round 10630: Cournot duopoly
+- 2026-12-07 18:41 round 10631: insurance and risk
+- 2026-12-07 18:43 round 10632: auction with a reserve price
+- 2026-12-07 18:45 segment end: 10632 rounds, 6 discoveries, 2 known laws rediscovered
