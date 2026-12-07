@@ -7978,3 +7978,4 @@ gradient
 - 2026-12-07 05:23 FINDING (confirmed on held-out rows): In 'FY 2027 U.S. Fair Market Rent, Section 8 SAFMR & Landlord Yield Benchmark Dataset' (Zenodo, doi 10.5281/zenodo.24499667): 'est_dscr_3br' is linear in 'gross_yield_3br_pct' (R² = 0.950 on the discovery half); held-out R² = 0.959 [emp-1a079b0bf49f]
 - 2026-12-07 05:24 FINDING (confirmed on held-out rows): In 'Population Growth, Real GDP Per Capita, and Economic Welfare in Somalia, 1960–2024' (Zenodo, doi 10.5281/zenodo.21442404): 'Population' follows a power law in 'Nominal_GDP_USD_bn' (R² = 0.953 on the discovery half); held-out R² = 0.943 [emp-1a7bcf19d29c]
 - 2026-12-07 05:24 data feeds: 46405 datasets analysed so far, 6887 confirmed findings
+- 2026-12-07 06:49 data feeds: online
