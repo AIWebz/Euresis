@@ -8135,3 +8135,5 @@ gradient
 - 2026-12-07 16:22 FINDING (confirmed on held-out rows): In 'Additional file 5 of From compliance to competitiveness: an EDI-enabled quality assurance ' (Figshare, doi 10.6084/m9.figshare.35137008.v1): 'f1' grows exponentially in 'recall' (R² = 0.957 on the discovery half); held-out R² = 0.960 [emp-8a74de59af89]
 - 2026-12-07 16:22 FINDING (confirmed on held-out rows): In 'Additional file 4 of From compliance to competitiveness: an EDI-enabled quality assurance ' (Figshare, doi 10.6084/m9.figshare.35137005.v1): 'L3' follows a power law in 'cnc' (R² = 0.952 on the discovery half); held-out R² = 0.950 [emp-4863e3be1bc7]
 - 2026-12-07 16:22 data feeds: 46889 datasets analysed so far, 7022 confirmed findings
+- 2026-12-07 17:53 data feeds: OFFLINE — using datasets on disk
+- 2026-12-07 17:53 data feeds: 46889 datasets analysed so far, 7022 confirmed findings
