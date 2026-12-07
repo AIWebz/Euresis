@@ -11646,3 +11646,7 @@
 - 2026-12-07 07:38 round 10537: two-body decay
 - 2026-12-07 07:39 round 10538: collision
 - 2026-12-07 07:42 round 10539: driven oscillator
+- 2026-12-07 07:43 round 10540: velocity addition
+- 2026-12-07 07:45 round 10541: Compton scattering
+- 2026-12-07 07:45 round 10542: Cournot duopoly
+- 2026-12-07 07:47 round 10543: insurance and risk
