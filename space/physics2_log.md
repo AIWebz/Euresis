@@ -11685,3 +11685,8 @@
 - 2026-12-07 10:45 segment end: 10569 rounds, 6 discoveries, 2 known laws rediscovered
 - 2026-12-07 11:44 segment start (budget 12 min; model: Qwen3-8B; 6 discoveries so far)
 - 2026-12-07 11:44 round 10570: collision
+- 2026-12-07 11:49 round 10571: driven oscillator
+- 2026-12-07 11:51 round 10572: velocity addition
+- 2026-12-07 11:52 round 10573: Compton scattering
+- 2026-12-07 11:53 round 10574: Cournot duopoly
+- 2026-12-07 11:55 round 10575: insurance and risk
