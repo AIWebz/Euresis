@@ -8003,3 +8003,4 @@ gradient
 - 2026-12-07 10:04 FINDING (confirmed on held-out rows): In 'Data from: Context-dependent scaling of kinematics and energetics during contests and feed' (Zenodo, doi 10.5061/dryad.d4m3986): 'ChordW' follows a power law in 'SBL' (R² = 0.917 on the discovery half); held-out R² = 0.876 [emp-dd2a2c354ff5]
 - 2026-12-07 10:04 FINDING (confirmed on held-out rows): In 'Data from: Context-dependent scaling of kinematics and energetics during contests and feed' (Zenodo, doi 10.5061/dryad.d4m3986): 'PE' follows a power law in 'maxKE' (R² = 0.968 on the discovery half); held-out R² = 0.956 [emp-74091ad5e670]
 - 2026-12-07 10:05 data feeds: 46496 datasets analysed so far, 6902 confirmed findings
+- 2026-12-07 11:32 data feeds: online
