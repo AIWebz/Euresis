@@ -11607,3 +11607,5 @@
 - 2026-12-07 05:06 round 10505: two-body decay
 - 2026-12-07 05:08 round 10506: collision
 - 2026-12-07 05:11 round 10507: driven oscillator
+- 2026-12-07 05:12 round 10508: velocity addition
+- 2026-12-07 05:14 segment end: 10508 rounds, 5 discoveries, 2 known laws rediscovered
