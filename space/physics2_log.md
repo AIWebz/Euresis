@@ -11695,3 +11695,13 @@
 - 2026-12-07 12:28 round 10576: auction with a reserve price
 - 2026-12-07 12:31 round 10577: two-body decay
 - 2026-12-07 12:33 round 10578: collision
+- 2026-12-07 12:38 round 10579: driven oscillator
+- 2026-12-07 12:39 round 10580: velocity addition
+- 2026-12-07 12:41 round 10581: Compton scattering
+- 2026-12-07 12:42 round 10582: Cournot duopoly
+- 2026-12-07 12:45 round 10583: insurance and risk
+- 2026-12-07 12:47 round 10584: auction with a reserve price
+- 2026-12-07 12:49 round 10585: two-body decay
+- 2026-12-07 12:51 round 10586: collision
+- 2026-12-07 12:55 round 10587: driven oscillator
+- 2026-12-07 12:57 round 10588: velocity addition

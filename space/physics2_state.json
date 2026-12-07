@@ -237,7 +237,8 @@
    "Consumer Surplus Efficiency Index [model-proposed; physical meaning unverified]": "(-c1 - c2 + 1)**2/((1 - c1)**2 + (1 - c2)**2 - (-c1 - c2 + 1)**2)",
    "Price Competition Ratio [model-proposed; physical meaning unverified]": "(-c1/3 - c2/3 + 1/3)/(c1/3 - c2/3 + 1/3)",
    "Cournot Price Deviation Ratio [model-proposed; physical meaning unverified]": "(-c1/6 + c2/3 - 1/6)**2/(c1/3 - c2/6 + (-c1 - c2 + 1)**2/18 - 1/6)**2",
-   "Market Price Deviation Ratio [model-proposed; physical meaning unverified]": "(-2*c1/3 - 2*c2/3)**2/(-c1/3 - c2/3 - (1 - c1)**2/4 + 1/3)**2"
+   "Market Price Deviation Ratio [model-proposed; physical meaning unverified]": "(-2*c1/3 - 2*c2/3)**2/(-c1/3 - c2/3 - (1 - c1)**2/4 + 1/3)**2",
+   "Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]": "((1 - c2)**2 + (-2*c1 + c2 + 1)**2 - (-2*c1 + c2 + 1)*(c1 - 2*c2 + 1))/((-2*c1 + c2 + 1)**2 + (c1 - 2*c2 + 1)**2)"
   },
   "insurance and risk": {
    "expected wealth": "1 - p*L",
@@ -148846,6 +148847,151 @@
    "family": "two-body decay",
    "expr": "sqrt((1 - (a - b)**2)*(1 - (a + b)**2))/sqrt((-a**2 + b**2 + 1)**2 + (a**2 - b**2 + 1)**2)",
    "why": "a power or product of known quantities"
+  },
+  {
+   "family": "collision",
+   "expr": "e*(m**2 + 1)/(m + 1) + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, Coefficient of Restitution Adjusted by Mass Ratio Squared [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "e**2*m**2/(e**2*m**2/(m + 1)**2 + (1 - e**2)*(m + 1)**2) + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, Normalized Kinetic Energy Gain Ratio of Target [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "e*(1 - m)/(m + 1) + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, relative velocity after collision divided by initial velocity of projectile [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "(-e**2*m**2/(m + 1)**2 - e**2*m/(m + 1) - (1 - e**2)/(m + 1) + 2)/(e**2*m**2/(m + 1)**2 + e**2*m/(m ",
+   "why": "affine combination of known quantities (target speed / initial speed, Ratio of Kinetic Energy of Projectile to Kinetic Energy of System After Collisio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt((1 - r**2)**2 + (2*z*r)**2)/sqrt(4*z**2 + 1)",
+   "why": "affine combination of known quantities (amplitude / static deflection, Mechanical Impedance Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt(4*r**2*z**2 + 1)/sqrt(4*z**2 + 1)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt((1 + (2*z*r)**2)/((1 - r**2)**2 + (2*z*r)**2))",
+   "why": "affine combination of known quantities (amplitude / static deflection, transmissibility)"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "r**2/sqrt((1 - r**2)**2 + (2*z*r)**2)",
+   "why": "affine combination of known quantities (amplitude / static deflection, acceleration amplitude / (\u03c90\u00b2 \u00d7 static deflection))"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)",
+   "why": "affine combination of known quantities (composed speed / c, Relativistic Beta Addition [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt(1 - u**2)*sqrt(1 - v**2) + (u + v)*sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)/(u*v +",
+   "why": "affine combination of known quantities (composed speed / c, Relativistic energy-momentum invariant [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)/(u*v + 1)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((u**2 + 2*u*v + v**2)/(u*v + 1)**2 + (u*v + 1)**2/((1 - u**2)*(1 - v**2)))",
+   "why": "affine combination of known quantities (composed speed / c, Relativistic momentum magnitude ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "1 - c/(c*x + 1)",
+   "why": "not positive on the physical domain"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/(-p*sqrt(1 - L) + sqrt(1 - L) + 1)",
+   "why": "affine combination of known quantities (expected wealth, Insurance Risk Exposure Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/(-p*sqrt(1 - L) + 1)",
+   "why": "affine combination of known quantities (expected wealth, Relative Risk Adjustment Index [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "L*p/(-p*sqrt(1 - L) + p + sqrt(1 - L) - sqrt(-L*p + 1) + 1)",
+   "why": "affine combination of known quantities (expected wealth, Insurance Risk Sensitivity Index [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "L*p/(-2*sqrt(1 - L) + sqrt(-L*p + 1) + 1)",
+   "why": "affine combination of known quantities (expected wealth, Relative Risk Sensitivity Index [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(2*r**3/3 + r**2*v - r**2 + 1/3)/(2*r**3/3 + r**2*v - 2*r**2 + 4/3)",
+   "why": "affine combination of known quantities (expected revenue, Bidder Surplus Reserve Ratio with Seller Value [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "two-body decay",
+   "expr": "sqrt((1 - (a + b)**2)*(1 - (a - b)**2)) / (sqrt((-a**2 + b**2 + 1)**2) + sqrt((a**2 - b**2 + 1)**2))",
+   "why": "only + \u2212 \u00d7 \u00f7, integer powers and square roots (so the prover can decide it)"
+  },
+  {
+   "family": "two-body decay",
+   "expr": "sqrt((1 - (a + b)**2)*(1 - (a - b)**2)) / (sqrt((-a**2 + b**2 + 1)**2) + sqrt((a**2 - b**2 + 1)**2))",
+   "why": "only + \u2212 \u00d7 \u00f7, integer powers and square roots (so the prover can decide it)"
+  },
+  {
+   "family": "two-body decay",
+   "expr": "(-b**2 + (1 - a)**2) / (-a**2 - b**2 + (1 - a)**2 + 1)",
+   "why": "affine combination of known quantities (momentum of each product / (Mc), Ratio of kinetic energy of product 1 to total kinetic energy [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "e**2*m**2/(m + 1)**2 + e**2*m/(m + 1) - (1 - e**2)/(m + 1) + 1",
+   "why": "affine combination of known quantities (fraction of kinetic energy lost, Fraction of kinetic energy retained by the target [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "(-e**2*m**2/(m + 1)**2 - e**2*m/(m + 1) + 2)/(e**2*m**2/(m + 1)**2 + e**2*m/(m + 1))",
+   "why": "affine combination of known quantities (Fraction of Kinetic Energy Retained by the Projectile Relative to the Target [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "e**2*m**2/(m + 1)**2 + e**2*m/(m + 1) - 2*m*(1 - e**2)/(m + 1) + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, Fraction of kinetic energy transferred to the target relative to initial kinetic [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "-e**2*m**2/(m + 1)**2 - m*(1 - e**2)/(m + 1) + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, Fraction of kinetic energy retained by the system relative to initial kinetic en [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt((1 - r**2)**2 + (2*z*r)**2)/sqrt(4*z**2 + 1)",
+   "why": "affine combination of known quantities (amplitude / static deflection, Mechanical Impedance Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt(4*r**2*z**2 + 1)/sqrt(4*z**2 + 1)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt(1 - z**2)/sqrt(1 + z**2)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "2*r**2*z/(4*r**2*z**2 + (1 - r**2)**2 + 1)",
+   "why": "affine combination of known quantities (amplitude / static deflection, Relative energy loss per cycle [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -162816,7 +162962,31 @@
   "two-body decay|Relative Momentum Magnitude [model-proposed; physical meaning unverified]|Invariant Mass Ratio of Product 1 to Total [model-proposed; physical meaning unverified]",
   "two-body decay|Relative Momentum Magnitude [model-proposed; physical meaning unverified]|Invariant Mass Ratio of the System to Product 1 [model-proposed; physical meaning unverified]",
   "two-body decay|Relative Momentum Magnitude [model-proposed; physical meaning unverified]|Invariant Mass Ratio of Product 1 to System [model-proposed; physical meaning unverified]",
-  "two-body decay|Relative Momentum Magnitude [model-proposed; physical meaning unverified]|Invariant Mass Ratio of Product 2 to System [model-proposed; physical meaning unverified]"
+  "two-body decay|Relative Momentum Magnitude [model-proposed; physical meaning unverified]|Invariant Mass Ratio of Product 2 to System [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|output of firm 1|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|output of firm 2|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|market price|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|profit of firm 1|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|profit of firm 2|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|consumer surplus|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|total industry profit|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|firm 1's profit as a monopolist|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Lerner Index for Firm 1 [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Hirshleifer Index [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Mark-up Ratio [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Elasticity of Demand [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Market Price to Marginal Cost Ratio [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price to Marginal Cost Ratio for Firm 2 [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Deviation Index [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Deviation from Monopoly Price [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Market Price Variance Ratio [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Total Welfare Index [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Welfare Efficiency Ratio [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Total Welfare Deviation Index [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Market Price Variance [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Total Welfare Efficiency Index [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Deviation Ratio [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Cournot Equilibrium Deviation Ratio [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -184544,9 +184714,33 @@
    "f": "Relative Momentum Magnitude [model-proposed; physical meaning unverified]",
    "g": "Relative Velocity Magnitude [model-proposed; physical meaning unverified]",
    "k": "1/2"
+  },
+  {
+   "family": "Cournot duopoly",
+   "f": "market price",
+   "g": "Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+   "k": "9/20"
+  },
+  {
+   "family": "Cournot duopoly",
+   "f": "Price to Marginal Cost Ratio for Firm 2 [model-proposed; physical meaning unverified]",
+   "g": "Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+   "k": "9/10"
+  },
+  {
+   "family": "Cournot duopoly",
+   "f": "Price Deviation Ratio [model-proposed; physical meaning unverified]",
+   "g": "Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+   "k": "18/35"
+  },
+  {
+   "family": "Cournot duopoly",
+   "f": "Cournot Equilibrium Deviation Ratio [model-proposed; physical meaning unverified]",
+   "g": "Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
+   "k": "1/36"
   }
  ],
- "rounds": 10577,
+ "rounds": 10587,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
