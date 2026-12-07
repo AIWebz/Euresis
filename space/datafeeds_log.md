@@ -8017,3 +8017,4 @@ gradient
 - 2026-12-07 11:35 FINDING (confirmed on held-out rows): In 'Data from Combustion of Solid Fuels (Smoky and Low-Smoke Types) and Field Sampling Campaig' (Zenodo, doi 10.5281/zenodo.18258386): 'smokeless_smth' follows a power law in 'peat_smth' (R² = 0.980 on the discovery half); held-out R² = 0.980 [emp-dda9608b5e6d]
 - 2026-12-07 11:35 FINDING (confirmed on held-out rows): In 'Data from Combustion of Solid Fuels (Smoky and Low-Smoke Types) and Field Sampling Campaig' (Zenodo, doi 10.5281/zenodo.18258386): 'smokelessS2_smth' follows a power law in 'peat_smth' (R² = 0.992 on the discovery half); held-out R² = 0.990 [emp-a462fb7e5e82]
 - 2026-12-07 11:35 data feeds: 46531 datasets analysed so far, 6914 confirmed findings
+- 2026-12-07 12:06 data feeds: online
