@@ -11576,3 +11576,5 @@
 - 2026-12-07 02:07 round 10480: auction with a reserve price
 - 2026-12-07 02:08 round 10481: two-body decay
 - 2026-12-07 02:11 round 10482: collision
+- 2026-12-07 02:15 round 10483: driven oscillator
+- 2026-12-07 02:16 segment end: 10483 rounds, 5 discoveries, 2 known laws rediscovered
