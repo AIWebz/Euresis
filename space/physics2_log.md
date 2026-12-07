@@ -11616,3 +11616,17 @@
 - 2026-12-07 05:36 round 10512: auction with a reserve price
 - 2026-12-07 05:38 round 10513: two-body decay
 - 2026-12-07 05:40 round 10514: collision
+- 2026-12-07 05:43 round 10515: driven oscillator
+- 2026-12-07 05:44 round 10516: velocity addition
+- 2026-12-07 05:46 round 10517: Compton scattering
+- 2026-12-07 05:46 round 10518: Cournot duopoly
+- 2026-12-07 05:49 round 10519: insurance and risk
+- 2026-12-07 05:51 round 10520: auction with a reserve price
+- 2026-12-07 05:53 round 10521: two-body decay
+- 2026-12-07 05:54 round 10522: collision
+- 2026-12-07 05:56 round 10523: driven oscillator
+- 2026-12-07 05:58 round 10524: velocity addition
+- 2026-12-07 05:59 round 10525: Compton scattering
+- 2026-12-07 05:59 round 10526: Cournot duopoly
+- 2026-12-07 06:01 round 10527: insurance and risk
+- 2026-12-07 06:04 segment end: 10527 rounds, 5 discoveries, 2 known laws rediscovered
