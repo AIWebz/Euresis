@@ -7995,3 +7995,4 @@ gradient
 - 2026-12-07 09:25 FINDING (confirmed on held-out rows): In 'Limited effect of thermal pruning on wild blueberry crop and its root-associated microbiot' (Zenodo, doi 10.5281/zenodo.6544474): 'Carbon_PC' is linear in 'Nitrogen_PC' (R² = 0.985 on the discovery half); held-out R² = 0.994 [emp-67f2b4993eae]
 - 2026-12-07 09:25 FINDING (confirmed on held-out rows): In 'Limited effect of thermal pruning on wild blueberry crop and its root-associated microbiot' (Zenodo, doi 10.5281/zenodo.6544474): 'Plot_16' is linear in 'Minutes' (R² = 0.902 on the discovery half); held-out R² = 0.892 [emp-27315c52b873]
 - 2026-12-07 09:26 data feeds: 46452 datasets analysed so far, 6896 confirmed findings
+- 2026-12-07 10:02 data feeds: online
