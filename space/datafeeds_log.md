@@ -8385,3 +8385,4 @@ gradient
 - 2026-12-08 14:01 FINDING (confirmed on held-out rows): In 'Japan Construction Cost Database (JCCDB) v5.1: 95,403 line items and 430,725 sourced obser' (Zenodo, doi 10.5281/zenodo.23133068): 'bytes' follows a power law in 'rows_priced' (R² = 0.980 on the discovery half); held-out R² = 0.962 [emp-65789bb28258]
 - 2026-12-08 14:01 data feeds: 47940 datasets analysed so far, 7229 confirmed findings
 - 2026-12-08 15:51 data feeds: online
+- 2026-12-08 15:52 data feeds: 47940 datasets analysed so far, 7229 confirmed findings
