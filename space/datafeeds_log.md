@@ -8407,3 +8407,4 @@ gradient
 - 2026-12-08 19:51 FINDING (confirmed on held-out rows): In 'Data from: Do high-impact invaders have the strongest negative effects on abundant and fun' (Zenodo, doi 10.5061/dryad.mb1vd): 'N' follows a power law in 'CN' (R² = 0.982 on the discovery half); held-out R² = 0.933 [emp-fd47aca44d9f]
 - 2026-12-08 19:51 data feeds: 48026 datasets analysed so far, 7243 confirmed findings
 - 2026-12-08 20:08 data feeds: online
+- 2026-12-08 20:09 data feeds: 48055 datasets analysed so far, 7243 confirmed findings
