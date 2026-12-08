@@ -8368,3 +8368,4 @@ gradient
 - 2026-12-08 11:43 FINDING (confirmed on held-out rows): In 'Data from: The evolution of feather coloration and song in Old World orioles (genus Oriolu' (Zenodo, doi 10.5061/dryad.c3c51): 'auratus.M.bre' is linear in 'albiloris.M.wwc' (R² = 0.988 on the discovery half); held-out R² = 0.988 [emp-c9cccfa49811]
 - 2026-12-08 11:43 data feeds: 47713 datasets analysed so far, 7216 confirmed findings
 - 2026-12-08 11:57 data feeds: online
+- 2026-12-08 11:58 FINDING (confirmed on held-out rows): In 'Supplementary material for 'In-situ full-field measurements for 3D printed polymers during' (Zenodo, doi 10.5281/zenodo.6382502): '  "y"' grows exponentially in '  "U"' (R² = 0.901 on the discovery half); held-out R² = 0.898 [emp-5a141f43274c]
