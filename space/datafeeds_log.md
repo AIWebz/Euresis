@@ -8285,3 +8285,4 @@ gradient
 - 2026-12-08 05:25 FINDING (confirmed on held-out rows): In 'SurfPotDB — surface electrostatics database (index & README)' (Zenodo, doi 10.5281/zenodo.21080828): 'n_residues' is linear in 'total_energy' (R² = 0.987 on the discovery half); held-out R² = 0.989 [emp-10875d522f50]
 - 2026-12-08 05:25 FINDING (confirmed on held-out rows): In 'SurfPotDB — surface electrostatics database (index & README)' (Zenodo, doi 10.5281/zenodo.21080828): 'n_residues' follows a power law in 'n_atoms' (R² = 0.995 on the discovery half); held-out R² = 0.994 [emp-05a521bb1ac5]
 - 2026-12-08 05:25 data feeds: 47384 datasets analysed so far, 7146 confirmed findings
+- 2026-12-08 05:38 data feeds: online
