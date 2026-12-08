@@ -8291,3 +8291,4 @@ gradient
 - 2026-12-08 05:43 FINDING (confirmed on held-out rows): In 'Historical Sea Surface Temperature (SST) data and thermal stress indices of the Tara Pacif' (Zenodo, doi 10.5281/zenodo.6499374): 'seasonal_min_DegC' grows logarithmically in 'SST_min_DegC' (R² = 0.921 on the discovery half); held-out R² = 0.923 [emp-0d1c1419aa31]
 - 2026-12-08 05:43 FINDING (confirmed on held-out rows): In 'Historical Sea Surface Temperature (SST) data and thermal stress indices of the Tara Pacif' (Zenodo, doi 10.5281/zenodo.6499374): 'seasonal_mean_DegC' is linear in 'SST_mean_DegC' (R² = 0.978 on the discovery half); held-out R² = 0.970 [emp-d157724513f1]
 - 2026-12-08 05:45 data feeds: 47529 datasets analysed so far, 7150 confirmed findings
+- 2026-12-08 07:24 data feeds: online
