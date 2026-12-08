@@ -8367,3 +8367,4 @@ gradient
 - 2026-12-08 11:42 FINDING (confirmed on held-out rows): In 'Data from: The evolution of feather coloration and song in Old World orioles (genus Oriolu' (Zenodo, doi 10.5061/dryad.c3c51): 'auratus.M.bel' is linear in 'albiloris.M.wwc' (R² = 0.989 on the discovery half); held-out R² = 0.989 [emp-dbb69868a101]
 - 2026-12-08 11:43 FINDING (confirmed on held-out rows): In 'Data from: The evolution of feather coloration and song in Old World orioles (genus Oriolu' (Zenodo, doi 10.5061/dryad.c3c51): 'auratus.M.bre' is linear in 'albiloris.M.wwc' (R² = 0.988 on the discovery half); held-out R² = 0.988 [emp-c9cccfa49811]
 - 2026-12-08 11:43 data feeds: 47713 datasets analysed so far, 7216 confirmed findings
+- 2026-12-08 11:57 data feeds: online
