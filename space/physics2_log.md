@@ -11960,3 +11960,4 @@
 - 2026-12-08 18:30 round 10805: Compton scattering
 - 2026-12-08 18:31 round 10806: Cournot duopoly
 - 2026-12-08 18:34 round 10807: insurance and risk
+- 2026-12-08 18:37 round 10808: auction with a reserve price
