@@ -8230,3 +8230,4 @@ gradient
 - 2026-12-08 01:35 FINDING (confirmed on held-out rows): In 'Legacy filtering drives deterministic assembly of soil microbiomes at continental scale' (Zenodo, doi 10.5281/zenodo.18700420): 'P.Cycling' is linear in 'C.degradation' (R² = 0.938 on the discovery half); held-out R² = 0.874 [emp-99ab667cb3b0]
 - 2026-12-08 01:36 FINDING (confirmed on held-out rows): In 'Legacy filtering drives deterministic assembly of soil microbiomes at continental scale' (Zenodo, doi 10.5281/zenodo.18700420): 'N.Cycling' is linear in 'C.fixation' (R² = 0.928 on the discovery half); held-out R² = 0.919 [emp-ac06bb0b569b]
 - 2026-12-08 01:36 data feeds: 47229 datasets analysed so far, 7097 confirmed findings
+- 2026-12-08 03:16 data feeds: online
