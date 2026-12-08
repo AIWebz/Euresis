@@ -8235,3 +8235,4 @@ gradient
 - 2026-12-08 03:17 FINDING (confirmed on held-out rows): In 'Data from: Combined measurements of prey availability explain habitat selection in foragin' (Zenodo, doi 10.5061/dryad.0n94k1s): 'MaxNASC' is linear in 'MeanNASC' (R² = 0.960 on the discovery half); held-out R² = 0.931 [emp-5eaf7f002724]
 - 2026-12-08 03:17 FINDING (confirmed on held-out rows): In 'Data from: Combined measurements of prey availability explain habitat selection in foragin' (Zenodo, doi 10.5061/dryad.0n94k1s): 'MaxNASC' is linear in 'SumNASC' (R² = 0.989 on the discovery half); held-out R² = 0.953 [emp-4c52ade22568]
 - 2026-12-08 03:19 data feeds: 47300 datasets analysed so far, 7100 confirmed findings
+- 2026-12-08 03:31 data feeds: online
