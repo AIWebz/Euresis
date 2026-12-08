@@ -8296,3 +8296,4 @@ gradient
 - 2026-12-08 07:26 FINDING (confirmed on held-out rows): In 'Data for "Park age shapes soil ecosystem services in urban environments at a national scal' (Figshare, doi 10.6084/m9.figshare.30712454.v1): 'Ctot' is linear in 'Corg' (R² = 0.963 on the discovery half); held-out R² = 0.921 [emp-f5d2a293d65f]
 - 2026-12-08 07:26 data feeds: 47584 datasets analysed so far, 7152 confirmed findings
 - 2026-12-08 07:39 data feeds: online
+- 2026-12-08 07:40 data feeds: 47584 datasets analysed so far, 7152 confirmed findings
