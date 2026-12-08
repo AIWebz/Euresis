@@ -8369,3 +8369,7 @@ gradient
 - 2026-12-08 11:43 data feeds: 47713 datasets analysed so far, 7216 confirmed findings
 - 2026-12-08 11:57 data feeds: online
 - 2026-12-08 11:58 FINDING (confirmed on held-out rows): In 'Supplementary material for 'In-situ full-field measurements for 3D printed polymers during' (Zenodo, doi 10.5281/zenodo.6382502): '  "y"' grows exponentially in '  "U"' (R² = 0.901 on the discovery half); held-out R² = 0.898 [emp-5a141f43274c]
+- 2026-12-08 12:08 FINDING (confirmed on held-out rows): In 'The Impacts of Sentiments and Tones in Community-Generated Issue Discussions' (Zenodo, doi 10.5281/zenodo.4486943): 'additions' is linear in 'total' (R² = 0.953 on the discovery half); held-out R² = 0.918 [emp-0f35f0c8ba8a]
+- 2026-12-08 12:10 FINDING (confirmed on held-out rows): In 'Can cryptic female choice prevent invasive hybridization in external fertilizing fish?' (Zenodo, doi 10.5061/dryad.wpzgmsbt0): 'Prog' is linear in 'VAP' (R² = 0.943 on the discovery half); held-out R² = 0.943 [emp-7f88b4650a63]
+- 2026-12-08 12:10 FINDING (confirmed on held-out rows): In 'Can cryptic female choice prevent invasive hybridization in external fertilizing fish?' (Zenodo, doi 10.5061/dryad.wpzgmsbt0): 'Prog' is linear in 'VSL' (R² = 0.986 on the discovery half); held-out R² = 0.986 [emp-63e3f5882989]
+- 2026-12-08 12:10 data feeds: 47890 datasets analysed so far, 7220 confirmed findings
