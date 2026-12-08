@@ -57133,3 +57133,7 @@
 - 2026-12-08 03:03 SOLVED (proved): 0.1414552 — pre-period 355, period 77  [gam-2c285b1a42e7]
 - 2026-12-08 03:03 SOLVED (proved): 0.1414553 — pre-period 355, period 77  [gam-37e488a2b73b]
 - 2026-12-08 03:03 SOLVED (proved): 0.1414561 — pre-period 355, period 77  [gam-06e44ad77240]
+- 2026-12-08 03:04 SOLVED (proved): 0.1414562 — pre-period 355, period 77  [gam-00db93798271]
+- 2026-12-08 03:04 SOLVED (proved): 0.1414563 — pre-period 355, period 77  [gam-ea1b06a868ee]
+- 2026-12-08 03:04 SOLVED (proved): 0.1414571 — pre-period 355, period 77  [gam-a0752cb56747]
+- 2026-12-08 03:04 games: 108081 octal games solved, 503832 unresolved up to n = 3000
