@@ -11799,3 +11799,9 @@
 - 2026-12-08 00:19 round 10664: auction with a reserve price
 - 2026-12-08 00:22 round 10665: two-body decay
 - 2026-12-08 00:23 round 10666: collision
+- 2026-12-08 00:29 round 10667: driven oscillator
+- 2026-12-08 00:31 round 10668: velocity addition
+- 2026-12-08 00:32 round 10669: Compton scattering
+- 2026-12-08 00:33 round 10670: Cournot duopoly
+- 2026-12-08 00:35 round 10671: insurance and risk
+- 2026-12-08 00:37 round 10672: auction with a reserve price
