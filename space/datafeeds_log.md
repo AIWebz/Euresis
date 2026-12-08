@@ -8292,3 +8292,6 @@ gradient
 - 2026-12-08 05:43 FINDING (confirmed on held-out rows): In 'Historical Sea Surface Temperature (SST) data and thermal stress indices of the Tara Pacif' (Zenodo, doi 10.5281/zenodo.6499374): 'seasonal_mean_DegC' is linear in 'SST_mean_DegC' (R² = 0.978 on the discovery half); held-out R² = 0.970 [emp-d157724513f1]
 - 2026-12-08 05:45 data feeds: 47529 datasets analysed so far, 7150 confirmed findings
 - 2026-12-08 07:24 data feeds: online
+- 2026-12-08 07:25 FINDING (confirmed on held-out rows): In 'Data from: Information use and resource competition: an integrative framework' (Zenodo, doi 10.5061/dryad.mn36c): 'Food' follows a power law in 'Fitness' (R² = 0.916 on the discovery half); held-out R² = 0.895 [emp-e9f35000bc86]
+- 2026-12-08 07:26 FINDING (confirmed on held-out rows): In 'Data for "Park age shapes soil ecosystem services in urban environments at a national scal' (Figshare, doi 10.6084/m9.figshare.30712454.v1): 'Ctot' is linear in 'Corg' (R² = 0.963 on the discovery half); held-out R² = 0.921 [emp-f5d2a293d65f]
+- 2026-12-08 07:26 data feeds: 47584 datasets analysed so far, 7152 confirmed findings
