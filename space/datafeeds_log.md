@@ -8414,3 +8414,4 @@ gradient
 - 2026-12-08 21:58 FINDING (confirmed on held-out rows): In 'The size and shape of carbonate grains: a comparison of experimental and measurement techn' (Zenodo, doi 10.5281/zenodo.14294942): 'calculated.12' grows logarithmically in 'measured.1' (R² = 0.912 on the discovery half); held-out R² = 0.884 [emp-d44dabe1f103]
 - 2026-12-08 21:59 FINDING (confirmed on held-out rows): In 'Data from: Narrow entrance of short-tubed Aloe flowers facilitates pollen transfer on long' (Zenodo, doi 10.5061/dryad.812p16c): 'svol' grows logarithmically in 'Beforemass' (R² = 0.967 on the discovery half); held-out R² = 0.963 [emp-e092a7496152]
 - 2026-12-08 22:00 data feeds: 48147 datasets analysed so far, 7247 confirmed findings
+- 2026-12-08 22:16 data feeds: online
