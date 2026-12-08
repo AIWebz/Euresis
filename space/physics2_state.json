@@ -151529,6 +151529,16 @@
    "family": "Cournot duopoly",
    "expr": "((5*c1/6 + c2/3 - 1/6)**2)/((c1/3 + 5*c2/6 - 1/6)**2)",
    "why": "affine combination of known quantities (output of firm 1, Market Price Variance Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/(-p*sqrt(1 - L) + sqrt(1 - L) + 1)",
+   "why": "affine combination of known quantities (expected wealth, Insurance Risk Exposure Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(-2*r**3/3 + r**2*v + 2/3)/(2*r**3/3 + r**2*v + 2*r**2 + 2/3)",
+   "why": "affine combination of known quantities (expected revenue, Welfare Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -188309,7 +188319,7 @@
    "k": "1/2"
   }
  ],
- "rounds": 10758,
+ "rounds": 10760,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
