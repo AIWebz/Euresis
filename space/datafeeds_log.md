@@ -8250,3 +8250,4 @@ gradient
 - 2026-12-08 03:33 FINDING (confirmed on held-out rows): In 'Single cell ATAC-seq Mouse Kidney Data: Chromatin-accessibility estimation from single-cel' (Zenodo, doi 10.5281/zenodo.5524218): 'nFrags' follows a power law in 'nMonoFrags' (R² = 0.974 on the discovery half); held-out R² = 0.973 [emp-252dd0a5ee02]
 - 2026-12-08 03:33 FINDING (confirmed on held-out rows): In 'Single cell ATAC-seq Mouse Kidney Data: Chromatin-accessibility estimation from single-cel' (Zenodo, doi 10.5281/zenodo.5524218): 'nDiFrags' follows a power law in 'nFrags' (R² = 0.963 on the discovery half); held-out R² = 0.963 [emp-079fd65236e8]
 - 2026-12-08 03:34 data feeds: 47344 datasets analysed so far, 7113 confirmed findings
+- 2026-12-08 05:17 data feeds: online
