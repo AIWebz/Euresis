@@ -8231,3 +8231,7 @@ gradient
 - 2026-12-08 01:36 FINDING (confirmed on held-out rows): In 'Legacy filtering drives deterministic assembly of soil microbiomes at continental scale' (Zenodo, doi 10.5281/zenodo.18700420): 'N.Cycling' is linear in 'C.fixation' (R² = 0.928 on the discovery half); held-out R² = 0.919 [emp-ac06bb0b569b]
 - 2026-12-08 01:36 data feeds: 47229 datasets analysed so far, 7097 confirmed findings
 - 2026-12-08 03:16 data feeds: online
+- 2026-12-08 03:16 FINDING (confirmed on held-out rows): In 'Data from: Combined measurements of prey availability explain habitat selection in foragin' (Zenodo, doi 10.5061/dryad.0n94k1s): 'SumNASC' is linear in 'MeanNASC' (R² = 0.947 on the discovery half); held-out R² = 0.888 [emp-e78d0b441155]
+- 2026-12-08 03:17 FINDING (confirmed on held-out rows): In 'Data from: Combined measurements of prey availability explain habitat selection in foragin' (Zenodo, doi 10.5061/dryad.0n94k1s): 'MaxNASC' is linear in 'MeanNASC' (R² = 0.960 on the discovery half); held-out R² = 0.931 [emp-5eaf7f002724]
+- 2026-12-08 03:17 FINDING (confirmed on held-out rows): In 'Data from: Combined measurements of prey availability explain habitat selection in foragin' (Zenodo, doi 10.5061/dryad.0n94k1s): 'MaxNASC' is linear in 'SumNASC' (R² = 0.989 on the discovery half); held-out R² = 0.953 [emp-4c52ade22568]
+- 2026-12-08 03:19 data feeds: 47300 datasets analysed so far, 7100 confirmed findings
