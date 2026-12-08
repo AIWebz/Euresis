@@ -8217,3 +8217,4 @@ gradient
 - 2026-12-08 00:02 FINDING (confirmed on held-out rows): In '<b>Penguins Exploit Tidal Currents for Efficient Navigation and Opportunistic Foraging: </' (Figshare, doi 10.6084/m9.figshare.28517873.v1): 'Prop.time.travelled' follows a power law in 'PropDistanceBins' (R² = 0.963 on the discovery half); held-out R² = 0.960 [emp-a7e9e250f564]
 - 2026-12-08 00:02 FINDING (confirmed on held-out rows): In '<b>Penguins Exploit Tidal Currents for Efficient Navigation and Opportunistic Foraging: </' (Figshare, doi 10.6084/m9.figshare.28517873.v1): 'Prop.time.travelled' follows a power law in 'Prop.distance.travelled' (R² = 0.967 on the discovery half); held-out R² = 0.966 [emp-06f87c56cdf5]
 - 2026-12-08 00:02 data feeds: 47185 datasets analysed so far, 7088 confirmed findings
+- 2026-12-08 00:59 data feeds: online
