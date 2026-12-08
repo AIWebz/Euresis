@@ -11818,3 +11818,6 @@
 - 2026-12-08 01:24 round 10681: two-body decay
 - 2026-12-08 01:26 round 10682: collision
 - 2026-12-08 01:29 round 10683: driven oscillator
+- 2026-12-08 01:30 round 10684: velocity addition
+- 2026-12-08 01:32 round 10685: Compton scattering
+- 2026-12-08 01:32 round 10686: Cournot duopoly
