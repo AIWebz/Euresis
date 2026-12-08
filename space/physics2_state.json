@@ -150258,6 +150258,61 @@
    "family": "insurance and risk",
    "expr": "L*p/(-p*sqrt(1 - L) + p + sqrt(1 - L) - sqrt(-L*p + 1) + 1)",
    "why": "affine combination of known quantities (expected wealth, Insurance Risk Sensitivity Index [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(2*r**3/3 + r**2*v - r**2 + 1/3)/(2*r**3/3 + 2*r**2*v - r**2 + 1/3)",
+   "why": "affine combination of known quantities (expected revenue, Bidder Surplus Efficiency Ratio with Seller Value [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(-2*r**3/3 + r**2*v + 2/3)/(-2*r**3/3 + r**2*v + 2*r**2 + 2/3)",
+   "why": "affine combination of known quantities (expected revenue, Welfare Efficiency with Seller Value Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(-2*r**3/3 + r**2*v + 2/3)/(4*r**3/3 + r**2*v - r**2 + 1/3)",
+   "why": "affine combination of known quantities (expected revenue, Welfare Reserve Efficiency with Seller Value [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(2*r**3/3 + r**2*v - r**2 + 1/3)/(4*r**3/3 + r**2*v - 2*r**2 + 4/3)",
+   "why": "affine combination of known quantities (expected revenue, Bidder Surplus Reserve Efficiency with Seller Value [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "two-body decay",
+   "expr": "sqrt((1 - (a - b)**2)*(1 - (a + b)**2))/sqrt((-a**2 + b**2 + 1)**2 + (a**2 - b**2 + 1)**2)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "collision",
+   "expr": "e*(m + 1)/(m**2 + 1) + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, Coefficient of Restitution Adjusted by Mass Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "e**2*m**2/(e**2*m**2/(m + 1)**2 + m**2 + 1)",
+   "why": "affine combination of known quantities (target speed / initial speed, Normalized Kinetic Energy Transfer Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt((1 - r**2)**2 + (2*z*r)**2)/sqrt(4*z**2 + 1)",
+   "why": "affine combination of known quantities (amplitude / static deflection, Mechanical Impedance Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt(4*r**2*z**2 + 1)/sqrt(4*z**2 + 1)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt(1 + (2*z*r)**2)/sqrt((1 - r**2)**2 + (2*z*r)**2)",
+   "why": "affine combination of known quantities (amplitude / static deflection, transmissibility)"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt(r**4 + 4*r**2*z**2 + 1)/sqrt((1 - r**2)**2 + (2*z*r)**2)",
+   "why": "affine combination of known quantities (amplitude / static deflection, Acceleration Transmissibility [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -164454,7 +164509,13 @@
   "collision|Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]|Coefficient of Restitution Adjusted by Mass Ratio [model-proposed; physical meaning unverified]",
   "collision|Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]|Velocity Ratio of Target to Projectile After Collision [model-proposed; physical meaning unverified]",
   "collision|Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]|Normalized Kinetic Energy Retention Ratio of Target [model-proposed; physical meaning unverified]",
-  "collision|Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]|Square Root of Coefficient of Restitution Plus Reciprocal of Mass Ratio [model-proposed; physical meaning unverified]"
+  "collision|Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]|Square Root of Coefficient of Restitution Plus Reciprocal of Mass Ratio [model-proposed; physical meaning unverified]",
+  "collision|Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]|Ratio of Final Velocities of Target to Projectile [model-proposed; physical meaning unverified]",
+  "collision|Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]|Normalized Kinetic Energy Ratio of Projectile to Target [model-proposed; physical meaning unverified]",
+  "collision|Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]|Relative Kinetic Energy Gain of Target [model-proposed; physical meaning unverified]",
+  "collision|Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]|Normalized Kinetic Energy Gain Ratio of Target [model-proposed; physical meaning unverified]",
+  "collision|Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]|Coefficient of Restitution Adjusted by Mass Ratio Squared [model-proposed; physical meaning unverified]",
+  "collision|Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]|Fraction of Kinetic Energy Retained by the Projectile [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -186566,9 +186627,21 @@
    "f": "Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]",
    "g": "Kinetic Energy Ratio of Target to System Adjusted by Mass [model-proposed; physical meaning unverified]",
    "k": "33/8"
+  },
+  {
+   "family": "collision",
+   "f": "Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]",
+   "g": "Normalized Kinetic Energy Ratio of Projectile to Target [model-proposed; physical meaning unverified]",
+   "k": "1/2"
+  },
+  {
+   "family": "collision",
+   "f": "Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]",
+   "g": "Relative Kinetic Energy Gain of Target [model-proposed; physical meaning unverified]",
+   "k": "1"
   }
  ],
- "rounds": 10671,
+ "rounds": 10675,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
