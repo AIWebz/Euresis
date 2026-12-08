@@ -8303,3 +8303,4 @@ gradient
 - 2026-12-08 09:42 FINDING (confirmed on held-out rows): In 'Supplementary data from: Current and past climate co-shape community-level plant species r' (Zenodo, doi 10.5061/dryad.cjsxksn8j): '1' is linear in '0.5' (R² = 0.990 on the discovery half); held-out R² = 0.989 [emp-89c34ddced88]
 - 2026-12-08 09:42 FINDING (confirmed on held-out rows): In 'Supplementary data from: Current and past climate co-shape community-level plant species r' (Zenodo, doi 10.5061/dryad.cjsxksn8j): '1' is linear in '0.6' (R² = 0.989 on the discovery half); held-out R² = 0.988 [emp-df7e0f3cee6d]
 - 2026-12-08 09:43 data feeds: 47684 datasets analysed so far, 7154 confirmed findings
+- 2026-12-08 11:29 data feeds: online
