@@ -8373,3 +8373,4 @@ gradient
 - 2026-12-08 12:10 FINDING (confirmed on held-out rows): In 'Can cryptic female choice prevent invasive hybridization in external fertilizing fish?' (Zenodo, doi 10.5061/dryad.wpzgmsbt0): 'Prog' is linear in 'VAP' (R² = 0.943 on the discovery half); held-out R² = 0.943 [emp-7f88b4650a63]
 - 2026-12-08 12:10 FINDING (confirmed on held-out rows): In 'Can cryptic female choice prevent invasive hybridization in external fertilizing fish?' (Zenodo, doi 10.5061/dryad.wpzgmsbt0): 'Prog' is linear in 'VSL' (R² = 0.986 on the discovery half); held-out R² = 0.986 [emp-63e3f5882989]
 - 2026-12-08 12:10 data feeds: 47890 datasets analysed so far, 7220 confirmed findings
+- 2026-12-08 13:58 data feeds: online
