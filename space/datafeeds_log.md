@@ -8566,3 +8566,4 @@ gradient
 - 2026-12-09 12:36 data feeds: online
 - 2026-12-09 12:37 FINDING (confirmed on held-out rows): In 'Elevation-dependent permafrost thaw on the Tibetan Plateau delays seasonal discharge and p' (Figshare, doi 10.6084/m9.figshare.30435604.v1): 'RP_mean_catchment' follows a power law in 'RP_mean_grid' (R² = 0.948 on the discovery half); held-out R² = 0.960 [emp-5e2068c93a4d]
 - 2026-12-09 12:37 data feeds: 48756 datasets analysed so far, 7375 confirmed findings
+- 2026-12-09 14:28 data feeds: online
