@@ -12192,3 +12192,7 @@
 - 2026-12-09 21:49 round 11009: two-body decay
 - 2026-12-09 21:50 round 11010: collision
 - 2026-12-09 21:54 round 11011: driven oscillator
+- 2026-12-09 21:56 round 11012: velocity addition
+- 2026-12-09 21:57 round 11013: Compton scattering
+- 2026-12-09 21:58 round 11014: Cournot duopoly
+- 2026-12-09 22:00 segment end: 11014 rounds, 6 discoveries, 2 known laws rediscovered
