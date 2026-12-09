@@ -8554,3 +8554,4 @@ gradient
 - 2026-12-09 06:35 FINDING (confirmed on held-out rows): In 'RSOI: Sea ice properties collected during the detection of oil on-in-and-under ice experim' (Zenodo, doi 10.5281/zenodo.3237874): 'permeability.7' is linear in 'OR+X' (R² = 0.922 on the discovery half); held-out R² = 0.904 [emp-4c74c49114fc]
 - 2026-12-09 06:35 FINDING (confirmed on held-out rows): In 'RSOI: Sea ice properties collected during the detection of oil on-in-and-under ice experim' (Zenodo, doi 10.5281/zenodo.3237874): 'permeability.8' is linear in 'OR+X' (R² = 0.946 on the discovery half); held-out R² = 0.921 [emp-9b08d93a9746]
 - 2026-12-09 06:35 data feeds: 48623 datasets analysed so far, 7371 confirmed findings
+- 2026-12-09 08:26 data feeds: online
