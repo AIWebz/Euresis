@@ -12138,3 +12138,10 @@
 - 2026-12-09 15:16 round 10961: two-body decay
 - 2026-12-09 15:18 round 10962: collision
 - 2026-12-09 15:22 round 10963: driven oscillator
+- 2026-12-09 15:24 round 10964: velocity addition
+- 2026-12-09 15:26 round 10965: Compton scattering
+- 2026-12-09 15:27 round 10966: Cournot duopoly
+- 2026-12-09 15:29 round 10967: insurance and risk
+- 2026-12-09 15:31 round 10968: auction with a reserve price
+- 2026-12-09 15:34 round 10969: two-body decay
+- 2026-12-09 15:36 round 10970: collision
