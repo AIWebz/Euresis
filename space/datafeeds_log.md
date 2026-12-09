@@ -8583,3 +8583,4 @@ gradient
 - 2026-12-09 16:58 FINDING (confirmed on held-out rows): In 'Acoustic and meteorological long-term measurement dataset from a wind farm monitoring camp' (Zenodo, doi 10.5281/zenodo.15721844): 'RH_20M' is linear in 'WIND_SPEED_80M' (R² = 0.950 on the discovery half); held-out R² = 0.947 [emp-b2bef8e4a6a4]
 - 2026-12-09 16:59 FINDING (confirmed on held-out rows): In 'Dataset article "Demand-Response Control of Electric Storage Water Heaters Based on Dynami' (Zenodo, doi 10.5281/zenodo.7861588): 'TT [C]' follows a power law in 'TO [C]' (R² = 0.991 on the discovery half); held-out R² = 0.981 [emp-a3e348e3a34a]
 - 2026-12-09 16:59 data feeds: 48874 datasets analysed so far, 7386 confirmed findings
+- 2026-12-09 18:56 data feeds: online
