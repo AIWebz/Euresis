@@ -8600,3 +8600,4 @@ gradient
 - 2026-12-09 19:00 FINDING (confirmed on held-out rows): In 'Atmospheric Muon Differential Spectra Database' (Zenodo, doi 10.5281/zenodo.23777258): 'stat_error' follows a power law in 'intensity' (R² = 0.941 on the discovery half); held-out R² = 0.925 [emp-bd2f093b924d]
 - 2026-12-09 19:01 FINDING (confirmed on held-out rows): In 'Atmospheric Muon Differential Spectra Database' (Zenodo, doi 10.5281/zenodo.23777258): 'total_error' follows a power law in 'intensity' (R² = 0.978 on the discovery half); held-out R² = 0.973 [emp-c56631558574]
 - 2026-12-09 19:01 data feeds: 48937 datasets analysed so far, 7401 confirmed findings
+- 2026-12-09 20:57 data feeds: online
