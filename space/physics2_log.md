@@ -12010,3 +12010,4 @@
 - 2026-12-09 00:54 round 10849: two-body decay
 - 2026-12-09 01:15 segment start (budget 30 min; model: Qwen3-8B; 6 discoveries so far)
 - 2026-12-09 01:15 round 10849: two-body decay
+- 2026-12-09 01:21 round 10850: collision
