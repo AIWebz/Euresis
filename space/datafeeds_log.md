@@ -8560,3 +8560,4 @@ gradient
 - 2026-12-09 08:28 FINDING (confirmed on held-out rows): In 'College ROI Data: 30-year net present value of U.S. colleges and majors' (Zenodo, doi 10.5281/zenodo.22945909): 'npv_nonresident_usd' is linear in 'npv_resident_usd' (R² = 0.926 on the discovery half); held-out R² = 0.949 [emp-eee101bb74f9]
 - 2026-12-09 08:33 data feeds: 48723 datasets analysed so far, 7374 confirmed findings
 - 2026-12-09 10:26 data feeds: online
+- 2026-12-09 10:26 data feeds: 48729 datasets analysed so far, 7374 confirmed findings
