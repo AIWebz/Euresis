@@ -8577,3 +8577,5 @@ gradient
 - 2026-12-09 14:49 FINDING (confirmed on held-out rows): In 'Data from: Stress in native grasses under ecologically relevant heat waves' (Zenodo, doi 10.5061/dryad.13sb67b): 'Dry Weight Biomass' is linear in 'Fresh Weight biomass' (R² = 0.983 on the discovery half); held-out R² = 0.966 [emp-cf71d40dc001]
 - 2026-12-09 14:50 data feeds: 48824 datasets analysed so far, 7381 confirmed findings
 - 2026-12-09 16:49 data feeds: online
+- 2026-12-09 16:49 FINDING (confirmed on held-out rows): In 'Data and code for: Optimal clutch size revisited: separating individual quality from the c' (Zenodo, doi 10.5061/dryad.q83bk3jnk): 'vi2' is linear in 'e.se' (R² = 0.966 on the discovery half); held-out R² = 0.933 [emp-86e8df7e2724]
+- 2026-12-09 16:50 FINDING (confirmed on held-out rows): In 'Data and code for: Optimal clutch size revisited: separating individual quality from the c' (Zenodo, doi 10.5061/dryad.q83bk3jnk): 'm.vi2' is linear in 'e.m.se' (R² = 0.980 on the discovery half); held-out R² = 0.921 [emp-69807dbd2286]
