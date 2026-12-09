@@ -12008,3 +12008,5 @@
 - 2026-12-09 00:50 round 10847: insurance and risk
 - 2026-12-09 00:52 round 10848: auction with a reserve price
 - 2026-12-09 00:54 round 10849: two-body decay
+- 2026-12-09 01:15 segment start (budget 30 min; model: Qwen3-8B; 6 discoveries so far)
+- 2026-12-09 01:15 round 10849: two-body decay
