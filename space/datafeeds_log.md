@@ -8567,3 +8567,8 @@ gradient
 - 2026-12-09 12:37 FINDING (confirmed on held-out rows): In 'Elevation-dependent permafrost thaw on the Tibetan Plateau delays seasonal discharge and p' (Figshare, doi 10.6084/m9.figshare.30435604.v1): 'RP_mean_catchment' follows a power law in 'RP_mean_grid' (R² = 0.948 on the discovery half); held-out R² = 0.960 [emp-5e2068c93a4d]
 - 2026-12-09 12:37 data feeds: 48756 datasets analysed so far, 7375 confirmed findings
 - 2026-12-09 14:28 data feeds: online
+- 2026-12-09 14:29 FINDING (confirmed on held-out rows): In 'Long-term effects of intercropping on multi-trophic structure and bio-thermodynamic health' (Zenodo, doi 10.5061/dryad.59zw3r2ff): 'evenness' follows a power law in 'Shannon.Wiener' (R² = 0.925 on the discovery half); held-out R² = 0.875 [emp-79d418c9c054]
+- 2026-12-09 14:30 FINDING (confirmed on held-out rows): In 'Large dataset of soil organic carbon and topographic derivatives' (Zenodo, doi 10.5281/zenodo.6611475): 'DevME D' is linear in 'Elev' (R² = 0.969 on the discovery half); held-out R² = 0.967 [emp-57509e1ec24f]
+- 2026-12-09 14:30 FINDING (confirmed on held-out rows): In 'Large dataset of soil organic carbon and topographic derivatives' (Zenodo, doi 10.5281/zenodo.6611475): 'DiffME D' grows logarithmically in 'Elev' (R² = 0.978 on the discovery half); held-out R² = 0.977 [emp-6d0d8d59e758]
+- 2026-12-09 14:30 FINDING (confirmed on held-out rows): In 'Large dataset of soil organic carbon and topographic derivatives' (Zenodo, doi 10.5281/zenodo.6611475): 'DiffME C' is linear in 'DevME C' (R² = 0.981 on the discovery half); held-out R² = 0.983 [emp-05c32118ea2b]
+- 2026-12-09 14:30 data feeds: 48788 datasets analysed so far, 7379 confirmed findings
