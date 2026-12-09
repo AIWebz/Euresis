@@ -8428,3 +8428,4 @@ gradient
 - 2026-12-08 22:21 FINDING (confirmed on held-out rows): In 'Dataset & Trained Checkpoints: Physics-Informed Convolutional Neural Networks for Atomic E' (Zenodo, doi 10.5281/zenodo.24683901): 'dipole_polarizability_au' follows a power law in 'atomic_radius_pm' (R² = 0.918 on the discovery half); held-out R² = 0.878 [emp-4d8e57ae9f0d]
 - 2026-12-08 22:21 FINDING (confirmed on held-out rows): In 'Dataset & Trained Checkpoints: Physics-Informed Convolutional Neural Networks for Atomic E' (Zenodo, doi 10.5281/zenodo.24683901): 'spectral_entropy_bits' grows logarithmically in 'active_peak_count' (R² = 0.981 on the discovery half); held-out R² = 0.976 [emp-f389142184b4]
 - 2026-12-08 22:22 data feeds: 48266 datasets analysed so far, 7259 confirmed findings
+- 2026-12-09 00:05 data feeds: online
