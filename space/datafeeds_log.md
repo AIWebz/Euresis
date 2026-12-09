@@ -8544,3 +8544,4 @@ gradient
 - 2026-12-09 06:17 FINDING (confirmed on held-out rows): In 'Data from: Beyond animals and plants: dynamic maternal effects in the fungus Neurospora cr' (Zenodo, doi 10.5061/dryad.ff051): 'BFITCAmean' grows logarithmically in 'BSSCHmean' (R² = 0.976 on the discovery half); held-out R² = 0.891 [emp-1bb29331d054]
 - 2026-12-09 06:17 FINDING (confirmed on held-out rows): In 'Data from: Beyond animals and plants: dynamic maternal effects in the fungus Neurospora cr' (Zenodo, doi 10.5061/dryad.ff051): 'BFITCHmean' grows logarithmically in 'BSSCHmean' (R² = 0.973 on the discovery half); held-out R² = 0.888 [emp-faa0bbe7bc03]
 - 2026-12-09 06:17 data feeds: 48579 datasets analysed so far, 7363 confirmed findings
+- 2026-12-09 06:33 data feeds: online
