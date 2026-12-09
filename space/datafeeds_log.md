@@ -8519,3 +8519,4 @@ gradient
 - 2026-12-09 03:05 FINDING (confirmed on held-out rows): In 'Data and original code for: A generalized approach to characterise optical properties of n' (Zenodo, doi 10.5061/dryad.2v6wwpznp): 'aurs2' follows a power law in 'pvul3' (R² = 0.940 on the discovery half); held-out R² = 0.942 [emp-47083e2f322c]
 - 2026-12-09 03:05 FINDING (confirmed on held-out rows): In 'Data and original code for: A generalized approach to characterise optical properties of n' (Zenodo, doi 10.5061/dryad.2v6wwpznp): 'aurs3' follows a power law in 'pvul3' (R² = 0.952 on the discovery half); held-out R² = 0.954 [emp-89d4aca6a452]
 - 2026-12-09 03:05 data feeds: 48506 datasets analysed so far, 7342 confirmed findings
+- 2026-12-09 04:22 data feeds: online
