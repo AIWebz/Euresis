@@ -8493,3 +8493,4 @@ gradient
 - 2026-12-09 00:57 FINDING (confirmed on held-out rows): In 'Sexual dimorphism in pollen foraging and sensory traits in Heliconius butterflies' (Zenodo, doi 10.5281/zenodo.18527957): 'log_OL' grows exponentially in 'log_ME' (R² = 0.970 on the discovery half); held-out R² = 0.945 [emp-080449479d4d]
 - 2026-12-09 00:57 data feeds: 48414 datasets analysed so far, 7319 confirmed findings
 - 2026-12-09 02:46 data feeds: online
+- 2026-12-09 02:46 data feeds: 48415 datasets analysed so far, 7319 confirmed findings
