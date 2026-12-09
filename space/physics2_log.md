@@ -12162,3 +12162,5 @@
 - 2026-12-09 17:43 round 10983: insurance and risk
 - 2026-12-09 17:46 round 10984: auction with a reserve price
 - 2026-12-09 17:48 segment end: 10984 rounds, 6 discoveries, 2 known laws rediscovered
+- 2026-12-09 19:19 segment start (budget 30 min; model: Qwen3-8B; 6 discoveries so far)
+- 2026-12-09 19:19 round 10985: two-body decay
