@@ -153744,6 +153744,26 @@
    "family": "two-body decay",
    "expr": "sqrt(2)*sqrt(a**2 - b**2 + 1)/(2*sqrt(a)*sqrt((-a**2 + b**2 + 1)/(2 - 2*a)))",
    "why": "affine combination of known quantities (momentum of each product / (Mc), Relativistic Doppler Shift Factor for Product 1 [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "e*(m**2 + 1)/(m + 1) + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, Coefficient of Restitution Adjusted by Mass Ratio Squared [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "m/(1/e + 1) + 1",
+   "why": "affine combination of known quantities (1/(momentum transferred / initial momentum), 1/(Impulse ratio of target to projectile [model-proposed; physical meaning unverified]))"
+  },
+  {
+   "family": "collision",
+   "expr": "(-e**2*m**2/(m + 1)**2 - e**2*m/(m + 1) - (1 - e**2)/(m + 1) + 2)/(-e**2*m**2/(m + 1)**2 - (1 - e**2",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "collision",
+   "expr": "e**2*m**2/(m + 1)**2 + e**2*m/(m + 1) - m*(1 - e**2)/(m + 1) - (1 - e**2)/(m + 1) + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, Fraction of kinetic energy retained by projectile relative to initial kinetic en [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -190524,7 +190544,7 @@
    "k": "1/2"
   }
  ],
- "rounds": 10913,
+ "rounds": 10914,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
