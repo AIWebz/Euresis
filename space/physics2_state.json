@@ -154979,6 +154979,26 @@
    "family": "insurance and risk",
    "expr": "L*p/(-2*sqrt(1 - L) + sqrt(-L*p + 1) + 1)",
    "why": "affine combination of known quantities (expected wealth, Relative Risk Sensitivity Index [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(-2*r**3/3 + r**2*v + 2/3)/(4*r**3/3 + r**2*v - r**2 + 1/3)",
+   "why": "affine combination of known quantities (expected revenue, Welfare Reserve Efficiency with Seller Value [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "two-body decay",
+   "expr": "sqrt((1 - (a - b)**2)*(1 - (a + b)**2))/sqrt((-a**2 + b**2 + 1)**2 + (a**2 - b**2 + 1)**2)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "two-body decay",
+   "expr": "sqrt((1 - (a + b)**2)*((a - b)**2 - 1)/4 + (a**2 - b**2 + 1)**2)/sqrt((1 - (a + b)**2)**2 + (-a**2 +",
+   "why": "affine combination of known quantities (momentum of each product / (Mc), Invariant Mass Ratio of Product 1 to System [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "two-body decay",
+   "expr": "sqrt((1 - (a + b)**2)**2 + (-a**2 + b**2 + 1)**2)/sqrt((1 - (a + b)**2)*((a - b)**2 - 1)/4 + (-a**2 ",
+   "why": "a power or product of known quantities"
   }
  ],
  "tried": [
@@ -191759,7 +191779,7 @@
    "k": "1/2"
   }
  ],
- "rounds": 10999,
+ "rounds": 11001,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
