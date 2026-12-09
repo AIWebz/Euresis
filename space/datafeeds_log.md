@@ -8618,3 +8618,4 @@ gradient
 - 2026-12-09 21:01 FINDING (confirmed on held-out rows): In 'Superoxide dismutase shapes manganese stoichiometry in Southern Ocean diatoms' (Zenodo, doi 10.5281/zenodo.19633274): 'n_peptides' is linear in 'n_fragments' (R² = 0.980 on the discovery half); held-out R² = 0.977 [emp-f935542f3404]
 - 2026-12-09 21:01 FINDING (confirmed on held-out rows): In 'Multi-criteria samples of architecturally-characterized multi-planet systems' (Zenodo, doi 10.5281/zenodo.21492978): '    NAMD_UP68 ' follows a power law in '    NAMD_LO68 ' (R² = 0.914 on the discovery half); held-out R² = 0.919 [emp-735ce937d2be]
 - 2026-12-09 21:11 data feeds: 49410 datasets analysed so far, 7417 confirmed findings
+- 2026-12-09 23:08 data feeds: online
