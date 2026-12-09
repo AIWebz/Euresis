@@ -8572,3 +8572,4 @@ gradient
 - 2026-12-09 14:30 FINDING (confirmed on held-out rows): In 'Large dataset of soil organic carbon and topographic derivatives' (Zenodo, doi 10.5281/zenodo.6611475): 'DiffME D' grows logarithmically in 'Elev' (R² = 0.978 on the discovery half); held-out R² = 0.977 [emp-6d0d8d59e758]
 - 2026-12-09 14:30 FINDING (confirmed on held-out rows): In 'Large dataset of soil organic carbon and topographic derivatives' (Zenodo, doi 10.5281/zenodo.6611475): 'DiffME C' is linear in 'DevME C' (R² = 0.981 on the discovery half); held-out R² = 0.983 [emp-05c32118ea2b]
 - 2026-12-09 14:30 data feeds: 48788 datasets analysed so far, 7379 confirmed findings
+- 2026-12-09 14:48 data feeds: online
