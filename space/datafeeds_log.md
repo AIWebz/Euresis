@@ -8573,3 +8573,6 @@ gradient
 - 2026-12-09 14:30 FINDING (confirmed on held-out rows): In 'Large dataset of soil organic carbon and topographic derivatives' (Zenodo, doi 10.5281/zenodo.6611475): 'DiffME C' is linear in 'DevME C' (R² = 0.981 on the discovery half); held-out R² = 0.983 [emp-05c32118ea2b]
 - 2026-12-09 14:30 data feeds: 48788 datasets analysed so far, 7379 confirmed findings
 - 2026-12-09 14:48 data feeds: online
+- 2026-12-09 14:49 FINDING (confirmed on held-out rows): In 'FishShapes v1: functionally relevant measurements of teleost shape and size on three dimen' (Zenodo, doi 10.5061/dryad.vt4b8gtvf): 'Head_depth' follows a power law in 'Max_body_depth' (R² = 0.927 on the discovery half); held-out R² = 0.927 [emp-2b7c3fd79c6b]
+- 2026-12-09 14:49 FINDING (confirmed on held-out rows): In 'Data from: Stress in native grasses under ecologically relevant heat waves' (Zenodo, doi 10.5061/dryad.13sb67b): 'Dry Weight Biomass' is linear in 'Fresh Weight biomass' (R² = 0.983 on the discovery half); held-out R² = 0.966 [emp-cf71d40dc001]
+- 2026-12-09 14:50 data feeds: 48824 datasets analysed so far, 7381 confirmed findings
