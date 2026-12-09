@@ -8555,3 +8555,7 @@ gradient
 - 2026-12-09 06:35 FINDING (confirmed on held-out rows): In 'RSOI: Sea ice properties collected during the detection of oil on-in-and-under ice experim' (Zenodo, doi 10.5281/zenodo.3237874): 'permeability.8' is linear in 'OR+X' (R² = 0.946 on the discovery half); held-out R² = 0.921 [emp-9b08d93a9746]
 - 2026-12-09 06:35 data feeds: 48623 datasets analysed so far, 7371 confirmed findings
 - 2026-12-09 08:26 data feeds: online
+- 2026-12-09 08:27 FINDING (confirmed on held-out rows): In 'Local and National Economic Policy Uncertainty Predictability: A New Look at the U.S. Heal' (Zenodo, doi 10.5281/zenodo.22125914): 'Population' follows a power law in 'Deaths' (R² = 0.971 on the discovery half); held-out R² = 0.974 [emp-10798402238e]
+- 2026-12-09 08:27 FINDING (confirmed on held-out rows): In 'Wildlife Strikes on Civil Aircraft in the United States, 1990-2026 (aggregated FAA Wildlif' (Zenodo, doi 10.5281/zenodo.23143194): 'speed_sum_kt' is linear in 'strikes' (R² = 0.941 on the discovery half); held-out R² = 0.954 [emp-74b041ac2a5a]
+- 2026-12-09 08:28 FINDING (confirmed on held-out rows): In 'College ROI Data: 30-year net present value of U.S. colleges and majors' (Zenodo, doi 10.5281/zenodo.22945909): 'npv_nonresident_usd' is linear in 'npv_resident_usd' (R² = 0.926 on the discovery half); held-out R² = 0.949 [emp-eee101bb74f9]
+- 2026-12-09 08:33 data feeds: 48723 datasets analysed so far, 7374 confirmed findings
