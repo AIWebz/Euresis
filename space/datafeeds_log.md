@@ -8481,3 +8481,4 @@ gradient
 - 2026-12-09 00:16 FINDING (confirmed on held-out rows): In 'Data supporting "Background ozone suppresses local net photochemical ozone production in h' (Zenodo, doi 10.5281/zenodo.24163585): 'k_OH_s_1' follows a power law in 'k_effective_thermal_s_1' (R² = 0.916 on the discovery half); held-out R² = 0.921 [emp-36e87148baaf]
 - 2026-12-09 00:16 FINDING (confirmed on held-out rows): In 'Data supporting "Background ozone suppresses local net photochemical ozone production in h' (Zenodo, doi 10.5281/zenodo.24163585): 'k_net_chemical_s_1' follows a power law in 'k_OH_s_1' (R² = 0.917 on the discovery half); held-out R² = 0.921 [emp-f61310889acf]
 - 2026-12-09 00:19 data feeds: 48341 datasets analysed so far, 7310 confirmed findings
+- 2026-12-09 00:54 data feeds: online
