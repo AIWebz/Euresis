@@ -12183,3 +12183,12 @@
 - 2026-12-09 21:29 round 11000: auction with a reserve price
 - 2026-12-09 21:32 round 11001: two-body decay
 - 2026-12-09 21:35 round 11002: collision
+- 2026-12-09 21:38 round 11003: driven oscillator
+- 2026-12-09 21:39 round 11004: velocity addition
+- 2026-12-09 21:41 round 11005: Compton scattering
+- 2026-12-09 21:42 round 11006: Cournot duopoly
+- 2026-12-09 21:43 round 11007: insurance and risk
+- 2026-12-09 21:46 round 11008: auction with a reserve price
+- 2026-12-09 21:49 round 11009: two-body decay
+- 2026-12-09 21:50 round 11010: collision
+- 2026-12-09 21:54 round 11011: driven oscillator
