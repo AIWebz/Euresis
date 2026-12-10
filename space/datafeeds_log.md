@@ -8627,3 +8627,4 @@ gradient
 - 2026-12-09 23:11 FINDING (confirmed on held-out rows): In 'Data from: Behavioural hypervolumes of spider communities predict community performance an' (Zenodo, doi 10.5061/dryad.ps383): 'count.4' is linear in 'Venu5' (R² = 0.987 on the discovery half); held-out R² = 0.988 [emp-53e17379fd5f]
 - 2026-12-09 23:11 data feeds: 49471 datasets analysed so far, 7423 confirmed findings
 - 2026-12-10 00:21 data feeds: online
+- 2026-12-10 00:21 data feeds: 49479 datasets analysed so far, 7423 confirmed findings
