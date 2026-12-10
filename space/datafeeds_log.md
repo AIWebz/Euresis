@@ -8626,3 +8626,4 @@ gradient
 - 2026-12-09 23:10 FINDING (confirmed on held-out rows): In 'Data from: A global bionomic database for the dominant vectors of human malaria' (Zenodo, doi 10.5061/dryad.49p7f): 'year_end' grows exponentially in 'year_start' (R² = 0.990 on the discovery half); held-out R² = 0.985 [emp-5d4683ded92e]
 - 2026-12-09 23:11 FINDING (confirmed on held-out rows): In 'Data from: Behavioural hypervolumes of spider communities predict community performance an' (Zenodo, doi 10.5061/dryad.ps383): 'count.4' is linear in 'Venu5' (R² = 0.987 on the discovery half); held-out R² = 0.988 [emp-53e17379fd5f]
 - 2026-12-09 23:11 data feeds: 49471 datasets analysed so far, 7423 confirmed findings
+- 2026-12-10 00:21 data feeds: online
