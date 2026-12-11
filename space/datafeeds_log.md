@@ -8645,3 +8645,5 @@ gradient
 - 2026-12-11 12:38 FINDING (confirmed on held-out rows): In 'Hackenberg et al 2021' (Zenodo, doi 10.5281/zenodo.5131717): 'volume(TLS)' is linear in 'VolCropped' (R² = 0.952 on the discovery half); held-out R² = 0.925 [emp-a1eacb84fb51]
 - 2026-12-11 12:39 FINDING (confirmed on held-out rows): In 'Hackenberg et al 2021' (Zenodo, doi 10.5281/zenodo.5131717): 'Vol=AGB/WD(reference)[m^3]' is linear in 'AGB (from reference) [kg]' (R² = 0.968 on the discovery half); held-out R² = 0.967 [emp-f99415b15508]
 - 2026-12-11 12:39 FINDING (confirmed on held-out rows): In 'Hackenberg et al 2021' (Zenodo, doi 10.5281/zenodo.5131717): 'volume(TLS)' is linear in 'AGB (from reference) [kg]' (R² = 0.944 on the discovery half); held-out R² = 0.900 [emp-8e368bed82f2]
+- 2026-12-11 12:39 FINDING (confirmed on held-out rows): In 'Hackenberg et al 2021' (Zenodo, doi 10.5281/zenodo.5131717): 'volume(TLS)' is linear in 'Vol=AGB/WD(reference)[m^3]' (R² = 0.966 on the discovery half); held-out R² = 0.936 [emp-be55f198ef5f]
+- 2026-12-11 12:39 data feeds: 49614 datasets analysed so far, 7434 confirmed findings
