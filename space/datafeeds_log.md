@@ -8648,3 +8648,4 @@ gradient
 - 2026-12-11 12:39 FINDING (confirmed on held-out rows): In 'Hackenberg et al 2021' (Zenodo, doi 10.5281/zenodo.5131717): 'volume(TLS)' is linear in 'Vol=AGB/WD(reference)[m^3]' (R² = 0.966 on the discovery half); held-out R² = 0.936 [emp-be55f198ef5f]
 - 2026-12-11 12:39 data feeds: 49614 datasets analysed so far, 7434 confirmed findings
 - 2026-12-11 14:37 data feeds: online
+- 2026-12-11 14:39 data feeds: 49652 datasets analysed so far, 7434 confirmed findings
