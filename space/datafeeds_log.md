@@ -8635,3 +8635,4 @@ gradient
 - 2026-12-11 08:40 data feeds: OFFLINE — using datasets on disk
 - 2026-12-11 08:40 data feeds: 49518 datasets analysed so far, 7425 confirmed findings
 - 2026-12-11 10:37 data feeds: online
+- 2026-12-11 10:38 FINDING (confirmed on held-out rows): In 'Data from: Body shrinkage due to Arctic warming reduces red knot fitness in tropical winte' (Zenodo, doi 10.5061/dryad.n1m8d): 'depth.mm' is linear in 'length.mm' (R² = 0.987 on the discovery half); held-out R² = 0.987 [emp-7cbde8958e5a]
