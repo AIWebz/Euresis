@@ -8629,3 +8629,6 @@ gradient
 - 2026-12-10 00:21 data feeds: online
 - 2026-12-10 00:21 data feeds: 49479 datasets analysed so far, 7423 confirmed findings
 - 2026-12-11 06:38 data feeds: online
+- 2026-12-11 06:39 FINDING (confirmed on held-out rows): In 'Dataset: Using taxonomic treatments to assess an author's taxonomic range: the impactful c' (Zenodo, doi 10.5281/zenodo.4319233): 'Number of Treatment Citations' follows a power law in 'Number of Treatments' (R² = 0.926 on the discovery half); held-out R² = 0.908 [emp-74591e35ebb5]
+- 2026-12-11 06:39 FINDING (confirmed on held-out rows): In 'Dataset: Using taxonomic treatments to assess an author's taxonomic range: the impactful c' (Zenodo, doi 10.5281/zenodo.4319233): 'Number of Materials Citations' follows a power law in 'Number of Treatments' (R² = 0.946 on the discovery half); held-out R² = 0.955 [emp-f1ffce81755a]
+- 2026-12-11 06:41 data feeds: 49518 datasets analysed so far, 7425 confirmed findings
