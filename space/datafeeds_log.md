@@ -8636,3 +8636,5 @@ gradient
 - 2026-12-11 08:40 data feeds: 49518 datasets analysed so far, 7425 confirmed findings
 - 2026-12-11 10:37 data feeds: online
 - 2026-12-11 10:38 FINDING (confirmed on held-out rows): In 'Data from: Body shrinkage due to Arctic warming reduces red knot fitness in tropical winte' (Zenodo, doi 10.5061/dryad.n1m8d): 'depth.mm' is linear in 'length.mm' (R² = 0.987 on the discovery half); held-out R² = 0.987 [emp-7cbde8958e5a]
+- 2026-12-11 10:41 FINDING (confirmed on held-out rows): In 'Indoor climate projections at 90 workplaces in the Upper Rhine Valley modelled by artifici' (Zenodo, doi 10.5281/zenodo.8229253): 'Office_26_Ti_C' follows a power law in 'Office_26_PETi_C' (R² = 0.948 on the discovery half); held-out R² = 0.947 [emp-ab351b6357fd]
+- 2026-12-11 10:42 data feeds: 49568 datasets analysed so far, 7427 confirmed findings
