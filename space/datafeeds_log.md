@@ -8690,3 +8690,5 @@ gradient
 - 2026-12-12 06:05 FINDING (confirmed on held-out rows): In 'A.L.C.O. / AeroGuard-Net: 41,454-Cycle Multi-Physics Co-Design Telemetry, Multi-Regime Aer' (Zenodo, doi 10.5281/zenodo.24621665): 'Nz_Uncontrolled_g' is linear in 'CL_AeroGuard' (R² = 0.961 on the discovery half); held-out R² = 0.963 [emp-df738c5f6b9c]
 - 2026-12-12 06:05 FINDING (confirmed on held-out rows): In 'A.L.C.O. / AeroGuard-Net: 41,454-Cycle Multi-Physics Co-Design Telemetry, Multi-Regime Aer' (Zenodo, doi 10.5281/zenodo.24621665): 'Actuator_Effort' grows logarithmically in 'Nz_AeroGuard_g' (R² = 0.951 on the discovery half); held-out R² = 0.954 [emp-1599248d8453]
 - 2026-12-12 06:06 data feeds: 49908 datasets analysed so far, 7459 confirmed findings
+- 2026-12-12 08:11 data feeds: online
+- 2026-12-12 08:12 data feeds: 49930 datasets analysed so far, 7459 confirmed findings
