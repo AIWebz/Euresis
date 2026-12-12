@@ -8669,3 +8669,5 @@ gradient
 - 2026-12-12 00:52 FINDING (confirmed on held-out rows): In 'Effects of leaf silicon on drought performance of tropical tree seedlings' (Zenodo, doi 10.5061/dryad.vdncjsz1g): 'L_W' follows a power law in 'Area' (R² = 0.989 on the discovery half); held-out R² = 0.990 [emp-73b181ec0847]
 - 2026-12-12 00:53 data feeds: 49757 datasets analysed so far, 7443 confirmed findings
 - 2026-12-12 01:48 data feeds: online
+- 2026-12-12 01:49 FINDING (confirmed on held-out rows): In 'Data from: Convergence across a continent: adaptive diversification in a recent radiation ' (Zenodo, doi 10.5061/dryad.j4r56): 'CHEEK' follows a power law in 'HL' (R² = 0.916 on the discovery half); held-out R² = 0.908 [emp-a40887f6bc86]
+- 2026-12-12 01:49 FINDING (confirmed on held-out rows): In 'Data from: Planting design influences green infrastructure performance: Plant species iden' (Zenodo, doi 10.5061/dryad.6m905qg1v): 'Transpiration' follows a power law in 'Conductance' (R² = 0.930 on the discovery half); held-out R² = 0.927 [emp-fed469cc165a]
