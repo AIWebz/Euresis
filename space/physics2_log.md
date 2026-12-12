@@ -12382,3 +12382,5 @@
 - 2026-12-11 23:35 round 11177: two-body decay
 - 2026-12-11 23:37 round 11178: collision
 - 2026-12-11 23:41 segment end: 11178 rounds, 6 discoveries, 2 known laws rediscovered
+- 2026-12-12 01:13 segment start (budget 30 min; model: Qwen3-8B; 6 discoveries so far)
+- 2026-12-12 01:13 round 11179: driven oscillator
