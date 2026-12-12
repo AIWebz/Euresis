@@ -8696,3 +8696,6 @@ gradient
 - 2026-12-12 10:20 data feeds: 49934 datasets analysed so far, 7459 confirmed findings
 - 2026-12-12 12:28 data feeds: online
 - 2026-12-12 12:29 data feeds: 49934 datasets analysed so far, 7459 confirmed findings
+- 2026-12-12 14:39 data feeds: online
+- 2026-12-12 14:40 FINDING (confirmed on held-out rows): In 'Reproducibility materials for estimating the eclipse contribution to Spain's 2026 photovol' (Zenodo, doi 10.5281/zenodo.25081532): 'energy_mwh' follows a power law in 'peak_mw' (R² = 0.964 on the discovery half); held-out R² = 0.925 [emp-42ca98966a5c]
+- 2026-12-12 14:41 data feeds: 50018 datasets analysed so far, 7460 confirmed findings
