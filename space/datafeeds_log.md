@@ -8671,3 +8671,5 @@ gradient
 - 2026-12-12 01:48 data feeds: online
 - 2026-12-12 01:49 FINDING (confirmed on held-out rows): In 'Data from: Convergence across a continent: adaptive diversification in a recent radiation ' (Zenodo, doi 10.5061/dryad.j4r56): 'CHEEK' follows a power law in 'HL' (R² = 0.916 on the discovery half); held-out R² = 0.908 [emp-a40887f6bc86]
 - 2026-12-12 01:49 FINDING (confirmed on held-out rows): In 'Data from: Planting design influences green infrastructure performance: Plant species iden' (Zenodo, doi 10.5061/dryad.6m905qg1v): 'Transpiration' follows a power law in 'Conductance' (R² = 0.930 on the discovery half); held-out R² = 0.927 [emp-fed469cc165a]
+- 2026-12-12 01:50 FINDING (confirmed on held-out rows): In 'Organic pesticide database with 716 molecules analyzed with chemical ionization mass spect' (Zenodo, doi 10.5281/zenodo.11208543): 'DBrMe_1_ng/ul_1ul' is linear in 'DBrMe_100_pg/ul_10ul' (R² = 0.967 on the discovery half); held-out R² = 0.945 [emp-e1e9749d2b87]
+- 2026-12-12 01:51 data feeds: 49796 datasets analysed so far, 7446 confirmed findings
