@@ -8767,3 +8767,5 @@ gradient
 - 2026-12-12 21:35 FINDING (confirmed on held-out rows): In 'Machine Learning Application for Predicting Optimal Production Policy Parameters of a Prod' (Zenodo, doi 10.5281/zenodo.23004203): 'r2_c' is linear in 'nmae_c' (R² = 0.915 on the discovery half); held-out R² = 0.899 [emp-1927e3744415]
 - 2026-12-12 21:35 FINDING (confirmed on held-out rows): In 'Machine Learning Application for Predicting Optimal Production Policy Parameters of a Prod' (Zenodo, doi 10.5281/zenodo.23004203): 'r2_c' grows logarithmically in 'r2_z' (R² = 0.988 on the discovery half); held-out R² = 0.989 [emp-62877462e1fc]
 - 2026-12-12 21:35 data feeds: 50211 datasets analysed so far, 7522 confirmed findings
+- 2026-12-12 23:49 data feeds: online
+- 2026-12-12 23:51 data feeds: 50211 datasets analysed so far, 7522 confirmed findings
