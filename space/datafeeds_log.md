@@ -8668,3 +8668,4 @@ gradient
 - 2026-12-12 00:52 FINDING (confirmed on held-out rows): In 'Effects of leaf silicon on drought performance of tropical tree seedlings' (Zenodo, doi 10.5061/dryad.vdncjsz1g): 'L_W' follows a power law in 'Width' (R² = 0.930 on the discovery half); held-out R² = 0.937 [emp-fc9f3ce679dd]
 - 2026-12-12 00:52 FINDING (confirmed on held-out rows): In 'Effects of leaf silicon on drought performance of tropical tree seedlings' (Zenodo, doi 10.5061/dryad.vdncjsz1g): 'L_W' follows a power law in 'Area' (R² = 0.989 on the discovery half); held-out R² = 0.990 [emp-73b181ec0847]
 - 2026-12-12 00:53 data feeds: 49757 datasets analysed so far, 7443 confirmed findings
+- 2026-12-12 01:48 data feeds: online
