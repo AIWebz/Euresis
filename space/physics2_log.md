@@ -12807,3 +12807,9 @@
 - 2026-12-13 21:24 round 11560: auction with a reserve price
 - 2026-12-13 21:26 round 11561: two-body decay
 - 2026-12-13 21:28 round 11562: collision
+- 2026-12-13 21:31 round 11563: driven oscillator
+- 2026-12-13 21:32 round 11564: velocity addition
+- 2026-12-13 21:33 round 11565: Compton scattering
+- 2026-12-13 21:34 round 11566: Cournot duopoly
+- 2026-12-13 21:35 round 11567: insurance and risk
+- 2026-12-13 21:37 round 11568: auction with a reserve price
