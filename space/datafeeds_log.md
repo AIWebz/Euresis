@@ -8859,3 +8859,8 @@ gradient
 - 2026-12-13 18:37 FINDING (confirmed on held-out rows): In 'Testing island biogeography theory to biotic islands: Microbial communities in epiphytic b' (Zenodo, doi 10.5281/zenodo.24945931): 'non-chimeric' follows a power law in 'percentage of input merged' (R² = 0.997 on the discovery half); held-out R² = 0.999 [emp-406daa5dd7cb]
 - 2026-12-13 18:37 data feeds: 50623 datasets analysed so far, 7595 confirmed findings
 - 2026-12-13 20:54 data feeds: online
+- 2026-12-13 20:55 FINDING (confirmed on held-out rows): In 'Data from: Interspecific dominance via vocal interactions mediates altitudinal zonation in' (Zenodo, doi 10.5061/dryad.v43b8): '1TR' follows a power law in '1TC' (R² = 0.927 on the discovery half); held-out R² = 0.905 [emp-dc889b04c1be]
+- 2026-12-13 20:55 FINDING (confirmed on held-out rows): In 'Data from: Interspecific dominance via vocal interactions mediates altitudinal zonation in' (Zenodo, doi 10.5061/dryad.v43b8): '2XR' grows logarithmically in '2XC' (R² = 0.937 on the discovery half); held-out R² = 0.950 [emp-388e4dbbf19f]
+- 2026-12-13 20:55 FINDING (confirmed on held-out rows): In 'Data from: Interspecific dominance via vocal interactions mediates altitudinal zonation in' (Zenodo, doi 10.5061/dryad.v43b8): '4XR' grows exponentially in '4XC' (R² = 0.931 on the discovery half); held-out R² = 0.941 [emp-39d5b24c82af]
+- 2026-12-13 20:55 FINDING (confirmed on held-out rows): In 'Data from: The rules for symbiont community assembly change along a mutualism-parasitism c' (Zenodo, doi 10.5061/dryad.cq983): 'mass' follows a power law in 'cl' (R² = 0.983 on the discovery half); held-out R² = 0.969 [emp-793fe8b71d2e]
+- 2026-12-13 20:56 data feeds: 50688 datasets analysed so far, 7599 confirmed findings
