@@ -8790,3 +8790,4 @@ gradient
 - 2026-12-13 09:12 FINDING (confirmed on held-out rows): In 'Data and Code for Interactions Among Mycorrhizal Fungi are Potential Barriers to Ecosystem' (Figshare, doi 10.6084/m9.figshare.33214695.v2): 'MIR_TOC%' follows a power law in 'MIR_ROC%' (R² = 0.938 on the discovery half); held-out R² = 0.954 [emp-7c5d85ce94f8]
 - 2026-12-13 09:12 FINDING (confirmed on held-out rows): In 'Data and Code for Interactions Among Mycorrhizal Fungi are Potential Barriers to Ecosystem' (Figshare, doi 10.6084/m9.figshare.33214695.v2): 'MIR_TN%' follows a power law in 'MIR_TOC%' (R² = 0.942 on the discovery half); held-out R² = 0.892 [emp-c5f61821bf12]
 - 2026-12-13 09:12 data feeds: 50308 datasets analysed so far, 7535 confirmed findings
+- 2026-12-13 11:29 data feeds: online
