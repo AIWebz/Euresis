@@ -8799,3 +8799,4 @@ gradient
 - 2026-12-13 11:30 FINDING (confirmed on held-out rows): In 'Edgar Anderson's Iris Data' (Zenodo, doi 10.5281/zenodo.1319069): 'Petal.Width' is linear in 'Petal.Length' (R² = 0.943 on the discovery half); held-out R² = 0.908 [emp-46ca16cc2cf5]
 - 2026-12-13 11:31 FINDING (confirmed on held-out rows): In 'Rotation Period Predictions for Low-mass Stars with Kinematic Information from Gaia DR3' (Zenodo, doi 10.5281/zenodo.8088182): 'abs_G' grows exponentially in 'bp_rp' (R² = 0.934 on the discovery half); held-out R² = 0.935 [emp-5071ee33bcf7]
 - 2026-12-13 11:31 data feeds: 50334 datasets analysed so far, 7542 confirmed findings
+- 2026-12-13 13:49 data feeds: online
