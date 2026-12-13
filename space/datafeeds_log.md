@@ -8833,3 +8833,4 @@ gradient
 - 2026-12-13 16:20 FINDING (confirmed on held-out rows): In 'Physics-Informed Edge Visual-Thermal Condition Monitoring and Dynamic Line Rating Interloc' (Zenodo, doi 10.5281/zenodo.24377644): 'T_DLR_C' follows a power law in 'I_load_A' (R² = 0.944 on the discovery half); held-out R² = 0.943 [emp-074f4ec92a82]
 - 2026-12-13 16:20 FINDING (confirmed on held-out rows): In 'Storm of 21-26 November 2026 on the Polish Baltic coast: hourly wind and wave series at th' (Figshare, doi 10.6084/m9.figshare.35142112.v1): 'wind_gusts_10m_ms' is linear in 'wind_speed_10m_ms' (R² = 0.975 on the discovery half); held-out R² = 0.982 [emp-2bee96ad1292]
 - 2026-12-13 16:20 data feeds: 50540 datasets analysed so far, 7572 confirmed findings
+- 2026-12-13 18:32 data feeds: online
