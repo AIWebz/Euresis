@@ -8806,3 +8806,4 @@ gradient
 - 2026-12-13 13:51 FINDING (confirmed on held-out rows): In 'Dataset for Body size impacts critical thermal maximum measurements in lizards' (Zenodo, doi 10.5061/dryad.18931zcv8): 'Mass..g.' follows a power law in 'SVL..cm.' (R² = 0.952 on the discovery half); held-out R² = 0.944 [emp-0ae254fba227]
 - 2026-12-13 13:51 FINDING (confirmed on held-out rows): In 'Dataset for Body size impacts critical thermal maximum measurements in lizards' (Zenodo, doi 10.5061/dryad.18931zcv8): 'TubeTemp' is linear in 'time_sec' (R² = 0.951 on the discovery half); held-out R² = 0.951 [emp-48f53b68de1f]
 - 2026-12-13 13:52 data feeds: 50460 datasets analysed so far, 7547 confirmed findings
+- 2026-12-13 16:10 data feeds: online
