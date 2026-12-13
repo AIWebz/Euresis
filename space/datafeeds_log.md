@@ -8773,3 +8773,7 @@ gradient
 - 2026-12-13 02:12 data feeds: 50212 datasets analysed so far, 7522 confirmed findings
 - 2026-12-13 04:34 data feeds: online
 - 2026-12-13 04:35 data feeds: 50220 datasets analysed so far, 7522 confirmed findings
+- 2026-12-13 06:52 data feeds: online
+- 2026-12-13 06:52 FINDING (confirmed on held-out rows): In 'Distinguishing regional spatio-temporal hydrological regimes' (Figshare, doi 10.6084/m9.figshare.32406957.v1): 'Deveron' is linear in 'Lossie' (R² = 0.902 on the discovery half); held-out R² = 0.917 [emp-06547d253262]
+- 2026-12-13 06:53 FINDING (confirmed on held-out rows): In 'Distinguishing regional spatio-temporal hydrological regimes' (Figshare, doi 10.6084/m9.figshare.32406957.v1): 'Dee' is linear in 'Deveron' (R² = 0.948 on the discovery half); held-out R² = 0.854 [emp-82fe4350cc85]
+- 2026-12-13 06:53 data feeds: 50228 datasets analysed so far, 7524 confirmed findings
