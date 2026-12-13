@@ -8858,3 +8858,4 @@ gradient
 - 2026-12-13 18:37 FINDING (confirmed on held-out rows): In 'Testing island biogeography theory to biotic islands: Microbial communities in epiphytic b' (Zenodo, doi 10.5281/zenodo.24945931): 'percentage of input non-chimeric' follows a power law in 'merged' (R² = 0.996 on the discovery half); held-out R² = 0.998 [emp-4289e6ee91aa]
 - 2026-12-13 18:37 FINDING (confirmed on held-out rows): In 'Testing island biogeography theory to biotic islands: Microbial communities in epiphytic b' (Zenodo, doi 10.5281/zenodo.24945931): 'non-chimeric' follows a power law in 'percentage of input merged' (R² = 0.997 on the discovery half); held-out R² = 0.999 [emp-406daa5dd7cb]
 - 2026-12-13 18:37 data feeds: 50623 datasets analysed so far, 7595 confirmed findings
+- 2026-12-13 20:54 data feeds: online
