@@ -8864,3 +8864,4 @@ gradient
 - 2026-12-13 20:55 FINDING (confirmed on held-out rows): In 'Data from: Interspecific dominance via vocal interactions mediates altitudinal zonation in' (Zenodo, doi 10.5061/dryad.v43b8): '4XR' grows exponentially in '4XC' (R² = 0.931 on the discovery half); held-out R² = 0.941 [emp-39d5b24c82af]
 - 2026-12-13 20:55 FINDING (confirmed on held-out rows): In 'Data from: The rules for symbiont community assembly change along a mutualism-parasitism c' (Zenodo, doi 10.5061/dryad.cq983): 'mass' follows a power law in 'cl' (R² = 0.983 on the discovery half); held-out R² = 0.969 [emp-793fe8b71d2e]
 - 2026-12-13 20:56 data feeds: 50688 datasets analysed so far, 7599 confirmed findings
+- 2026-12-13 23:16 data feeds: online
