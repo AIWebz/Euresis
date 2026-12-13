@@ -162245,6 +162245,26 @@
    "family": "Cournot duopoly",
    "expr": "((-c1/6 + c2/3 - 1/6)**2)/(c1/3 - c2/6 + (-c1 - c2 + 1)**2/18 - 1/6)**2",
    "why": "affine combination of known quantities (output of firm 1, Cournot Price Deviation Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/(-p*sqrt(1 - L) + p + 1)",
+   "why": "affine combination of known quantities (expected wealth, Risk Adjustment Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/(-p*sqrt(1 - L) + 1)",
+   "why": "affine combination of known quantities (expected wealth, Relative Risk Adjustment Index [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "-1 + sqrt(-L*p + 1)/sqrt(1 - L)",
+   "why": "affine combination of known quantities (expected wealth, Insurance Risk Exposure Index [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/(-p*sqrt(1 - L) - p + 2)",
+   "why": "affine combination of known quantities (expected wealth, Risk Adjustment Index [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -199223,7 +199243,7 @@
    "k": "1"
   }
  ],
- "rounds": 11502,
+ "rounds": 11503,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
