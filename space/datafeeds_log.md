@@ -8877,3 +8877,6 @@ gradient
 - 2026-12-14 08:49 data feeds: OFFLINE — using datasets on disk
 - 2026-12-14 08:49 data feeds: 50776 datasets analysed so far, 7601 confirmed findings
 - 2026-12-14 11:14 data feeds: online
+- 2026-12-14 11:18 FINDING (confirmed on held-out rows): In 'OpenADMET PXR blind challenge data' (Zenodo, doi 10.5281/zenodo.21617804): 'Corrected Semi-Pure pEC50 ±95% CI (log)' grows exponentially in 'Semi-Pure DRC pEC50 SE (log)' (R² = 0.939 on the discovery half); held-out R² = 0.922 [emp-553deddc5483]
+- 2026-12-14 11:18 FINDING (confirmed on held-out rows): In 'OpenADMET PXR blind challenge data' (Zenodo, doi 10.5281/zenodo.21617804): 'Semi-Pure pEC50 ±95% CI (log)' grows logarithmically in 'Corrected Semi-Pure pEC50 ±1 SE (log)' (R² = 0.939 on the discovery half); held-out R² = 0.923 [emp-e9ddd0b2119a]
+- 2026-12-14 11:18 FINDING (confirmed on held-out rows): In 'OpenADMET PXR blind challenge data' (Zenodo, doi 10.5281/zenodo.21617804): 'fdr_bh' is linear in 'p_value' (R² = 0.971 on the discovery half); held-out R² = 0.970 [emp-903ae03e49ba]
