@@ -61718,3 +61718,4 @@
 - 2026-12-14 10:42 SOLVED (proved): 0.1470561 — pre-period 136, period 73  [gam-062a978a00da]
 - 2026-12-14 10:43 SOLVED (proved): 0.1470562 — pre-period 136, period 73  [gam-962bb2f96ccb]
 - 2026-12-14 10:43 games: 115107 octal games solved, 516512 unresolved up to n = 3000
+- 2026-12-14 16:56 SOLVED (proved): 0.1470563 — pre-period 136, period 73  [gam-78a033ac2dee]
