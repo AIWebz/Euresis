@@ -8892,3 +8892,5 @@ gradient
 - 2026-12-14 20:13 data feeds: online
 - 2026-12-14 20:14 FINDING (confirmed on held-out rows): In 'Data repository for Seasonality modulates coral trophic plasticity in anextreme, multi-str' (Figshare, doi 10.21942/uva.28696544.v1): 'Range' is linear in 'Daily Max' (R² = 0.983 on the discovery half); held-out R² = 0.978 [emp-192a054b4931]
 - 2026-12-14 20:14 data feeds: 52202 datasets analysed so far, 7607 confirmed findings
+- 2026-12-14 22:43 data feeds: online
+- 2026-12-14 22:43 data feeds: 52205 datasets analysed so far, 7607 confirmed findings
