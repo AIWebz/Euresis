@@ -8881,3 +8881,5 @@ gradient
 - 2026-12-14 11:18 FINDING (confirmed on held-out rows): In 'OpenADMET PXR blind challenge data' (Zenodo, doi 10.5281/zenodo.21617804): 'Semi-Pure pEC50 ±95% CI (log)' grows logarithmically in 'Corrected Semi-Pure pEC50 ±1 SE (log)' (R² = 0.939 on the discovery half); held-out R² = 0.923 [emp-e9ddd0b2119a]
 - 2026-12-14 11:18 FINDING (confirmed on held-out rows): In 'OpenADMET PXR blind challenge data' (Zenodo, doi 10.5281/zenodo.21617804): 'fdr_bh' is linear in 'p_value' (R² = 0.971 on the discovery half); held-out R² = 0.970 [emp-903ae03e49ba]
 - 2026-12-14 11:44 data feeds: 51968 datasets analysed so far, 7604 confirmed findings
+- 2026-12-14 13:21 data feeds: online
+- 2026-12-14 13:21 FINDING (confirmed on held-out rows): In 'Data and code: external video verification of crowd-reconstructed point-level data from th' (Zenodo, doi 10.5281/zenodo.24133357): 'loser_holds' is linear in 'winner_holds' (R² = 0.971 on the discovery half); held-out R² = 0.971 [emp-52f480e026e5]
