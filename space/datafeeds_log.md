@@ -8884,3 +8884,4 @@ gradient
 - 2026-12-14 13:21 data feeds: online
 - 2026-12-14 13:21 FINDING (confirmed on held-out rows): In 'Data and code: external video verification of crowd-reconstructed point-level data from th' (Zenodo, doi 10.5281/zenodo.24133357): 'loser_holds' is linear in 'winner_holds' (R² = 0.971 on the discovery half); held-out R² = 0.971 [emp-52f480e026e5]
 - 2026-12-14 13:21 FINDING (confirmed on held-out rows): In 'Data and code: external video verification of crowd-reconstructed point-level data from th' (Zenodo, doi 10.5281/zenodo.24133357): 'clock_min' follows a power law in 'point_no' (R² = 0.908 on the discovery half); held-out R² = 0.905 [emp-8b41a48ce3f9]
+- 2026-12-14 13:41 data feeds: 52194 datasets analysed so far, 7606 confirmed findings
