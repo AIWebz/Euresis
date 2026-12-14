@@ -8871,3 +8871,4 @@ gradient
 - 2026-12-14 01:40 FINDING (confirmed on held-out rows): In 'Supporting data for: Optical properties of electrochemically gated La1-xSrxCoO3-δ as a top' (Zenodo, doi 10.5061/dryad.p8cz8w9v9): 'Real Refractive Index, n (Unitless) for As-Grown LSCO Film (Vg = 0 V), x = 0.50 Composition' is linear in 'Imaginary Refractive Index, k (Unitless) for As-Grown LSCO Film (Vg = 0 V), x = 0.10 Composition' (R² = 0.941 on the discovery half); held-out R² = 0.936 [emp-5b0f7a1019fb]
 - 2026-12-14 01:41 data feeds: 50749 datasets analysed so far, 7601 confirmed findings
 - 2026-12-14 04:00 data feeds: online
+- 2026-12-14 04:03 data feeds: 50776 datasets analysed so far, 7601 confirmed findings
