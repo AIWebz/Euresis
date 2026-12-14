@@ -13001,3 +13001,6 @@
 - 2026-12-14 18:27 round 11736: auction with a reserve price
 - 2026-12-14 18:29 round 11737: two-body decay
 - 2026-12-14 18:31 round 11738: collision
+- 2026-12-14 18:34 round 11739: driven oscillator
+- 2026-12-14 18:35 round 11740: velocity addition
+- 2026-12-14 18:37 round 11741: Compton scattering
