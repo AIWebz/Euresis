@@ -13024,3 +13024,12 @@
 - 2026-12-14 21:00 round 11757: Compton scattering
 - 2026-12-14 21:01 round 11758: Cournot duopoly
 - 2026-12-14 21:02 round 11759: insurance and risk
+- 2026-12-14 21:03 round 11760: auction with a reserve price
+- 2026-12-14 21:05 round 11761: two-body decay
+- 2026-12-14 21:07 round 11762: collision
+- 2026-12-14 21:10 round 11763: driven oscillator
+- 2026-12-14 21:11 round 11764: velocity addition
+- 2026-12-14 21:13 round 11765: Compton scattering
+- 2026-12-14 21:13 round 11766: Cournot duopoly
+- 2026-12-14 21:15 round 11767: insurance and risk
+- 2026-12-14 21:17 segment end: 11767 rounds, 6 discoveries, 2 known laws rediscovered
