@@ -12940,3 +12940,7 @@
 - 2026-12-14 12:27 round 11681: two-body decay
 - 2026-12-14 12:28 round 11682: collision
 - 2026-12-14 12:32 round 11683: driven oscillator
+- 2026-12-14 12:33 round 11684: velocity addition
+- 2026-12-14 12:34 round 11685: Compton scattering
+- 2026-12-14 12:35 round 11686: Cournot duopoly
+- 2026-12-14 12:36 round 11687: insurance and risk
