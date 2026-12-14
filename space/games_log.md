@@ -61456,3 +61456,12 @@
 - 2026-12-14 03:29 SOLVED (proved): 0.1457357 — pre-period 315, period 179  [gam-8fc32bb0d62c]
 - 2026-12-14 03:30 SOLVED (proved): 0.1457364 — pre-period 315, period 179  [gam-82a3af6d6f14]
 - 2026-12-14 03:30 SOLVED (proved): 0.1457365 — pre-period 315, period 179  [gam-12fcddcb45ab]
+- 2026-12-14 03:30 SOLVED (proved): 0.1457366 — pre-period 315, period 179  [gam-7bd6d59b3c64]
+- 2026-12-14 03:30 SOLVED (proved): 0.1457367 — pre-period 315, period 179  [gam-4b2fb031441e]
+- 2026-12-14 03:31 SOLVED (proved): 0.1457374 — pre-period 315, period 179  [gam-cae4666848e5]
+- 2026-12-14 03:31 SOLVED (proved): 0.1457375 — pre-period 315, period 179  [gam-000fa7ac789b]
+- 2026-12-14 03:31 SOLVED (proved): 0.1457376 — pre-period 315, period 179  [gam-23500ec7d276]
+- 2026-12-14 03:32 SOLVED (proved): 0.1457377 — pre-period 315, period 179  [gam-b30ccf1cb8eb]
+- 2026-12-14 03:32 SOLVED (proved): 0.1457404 — pre-period 315, period 179  [gam-6f7dbef08bc1]
+- 2026-12-14 03:33 SOLVED (proved): 0.1457405 — pre-period 315, period 179  [gam-a423e3160993]
+- 2026-12-14 03:33 games: 114748 octal games solved, 512744 unresolved up to n = 3000
