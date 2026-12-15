@@ -13171,3 +13171,13 @@
 - 2026-12-15 19:19 round 11886: Cournot duopoly
 - 2026-12-15 19:21 round 11887: insurance and risk
 - 2026-12-15 19:23 round 11888: auction with a reserve price
+- 2026-12-15 19:26 round 11889: two-body decay
+- 2026-12-15 19:28 round 11890: collision
+- 2026-12-15 19:32 round 11891: driven oscillator
+- 2026-12-15 19:34 round 11892: velocity addition
+- 2026-12-15 19:36 round 11893: Compton scattering
+- 2026-12-15 19:37 round 11894: Cournot duopoly
+- 2026-12-15 19:39 round 11895: insurance and risk
+- 2026-12-15 19:41 round 11896: auction with a reserve price
+- 2026-12-15 19:44 round 11897: two-body decay
+- 2026-12-15 19:47 segment end: 11897 rounds, 6 discoveries, 2 known laws rediscovered
