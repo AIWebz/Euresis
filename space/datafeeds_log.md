@@ -9015,3 +9015,4 @@ gradient
 - 2026-12-15 06:16 FINDING (confirmed on held-out rows): In 'Automated XAI Pipeline for Feature Attribution and Functional Similarity Analysis in Exper' (Zenodo, doi 10.5281/zenodo.21893822): 'dw' follows a power law in 'a' (R² = 0.947 on the discovery half); held-out R² = 0.977 [emp-6d63b0067c3f]
 - 2026-12-15 06:17 FINDING (confirmed on held-out rows): In 'Automated XAI Pipeline for Feature Attribution and Functional Similarity Analysis in Exper' (Zenodo, doi 10.5281/zenodo.21893822): 'dw' follows a power law in 'dc' (R² = 0.920 on the discovery half); held-out R² = 0.966 [emp-cbf5e0147024]
 - 2026-12-15 06:17 data feeds: 52485 datasets analysed so far, 7720 confirmed findings
+- 2026-12-15 08:42 data feeds: OFFLINE — using datasets on disk
