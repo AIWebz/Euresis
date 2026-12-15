@@ -9034,3 +9034,4 @@ gradient
 - 2026-12-15 16:18 FINDING (confirmed on held-out rows): In 'Filovirus-NPC1 Prediction dataset' (Figshare, doi 10.25390/caryinstitute.32013111.v2): 'age_first_reproduction_d' is linear in 'female_maturity_d' (R² = 0.910 on the discovery half); held-out R² = 0.904 [emp-9164ebd8b29c]
 - 2026-12-15 16:19 FINDING (confirmed on held-out rows): In 'Filovirus-NPC1 training data' (Figshare, doi 10.25390/caryinstitute.32002644.v2): 'female_relative_maturity' is linear in 'relative_age_first_birth' (R² = 0.906 on the discovery half); held-out R² = 0.934 [emp-d1d1f8dc33b7]
 - 2026-12-15 16:19 data feeds: 52561 datasets analysed so far, 7731 confirmed findings
+- 2026-12-15 18:39 data feeds: online
