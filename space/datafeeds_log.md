@@ -9003,3 +9003,4 @@ gradient
 - 2026-12-15 03:55 FINDING (confirmed on held-out rows): In 'Data from: Multispecies interactions shape the transition to multicellularity' (Zenodo, doi 10.5281/zenodo.8263618): 'Differential Growth Rate [ln(x1/x2)]' is linear in 'Multicellular K. lactis Frequency (x1)' (R² = 0.972 on the discovery half); held-out R² = 0.960 [emp-416d7843e427]
 - 2026-12-15 03:55 FINDING (confirmed on held-out rows): In 'Data from: Multispecies interactions shape the transition to multicellularity' (Zenodo, doi 10.5281/zenodo.8263618): 'Differential Growth Rate [ln(x1/x2)]' is linear in 'Multicellular S. cerevisiae Frequency (x2)' (R² = 0.972 on the discovery half); held-out R² = 0.960 [emp-0b57daec71ea]
 - 2026-12-15 03:55 data feeds: 52450 datasets analysed so far, 7710 confirmed findings
+- 2026-12-15 06:14 data feeds: online
