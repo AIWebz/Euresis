@@ -13107,3 +13107,8 @@
 - 2026-12-15 09:18 segment start (budget 30 min; model: Qwen3-8B; 6 discoveries so far)
 - 2026-12-15 09:18 round 11831: insurance and risk
 - 2026-12-15 09:21 round 11832: auction with a reserve price
+- 2026-12-15 09:24 round 11833: two-body decay
+- 2026-12-15 09:28 round 11834: collision
+- 2026-12-15 09:33 round 11835: driven oscillator
+- 2026-12-15 09:34 round 11836: velocity addition
+- 2026-12-15 09:36 round 11837: Compton scattering
