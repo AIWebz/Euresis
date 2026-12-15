@@ -9020,3 +9020,6 @@ gradient
 - 2026-12-15 11:11 data feeds: OFFLINE — using datasets on disk
 - 2026-12-15 11:11 data feeds: 52485 datasets analysed so far, 7720 confirmed findings
 - 2026-12-15 13:40 data feeds: online
+- 2026-12-15 13:41 FINDING (confirmed on held-out rows): In 'COVID-19 urine samples measured by NMR and LC-MS to evaluate MQlearn' (Zenodo, doi 10.5281/zenodo.21650421): 'Valine' follows a power law in 'Phenylalanine' (R² = 0.902 on the discovery half); held-out R² = 0.858 [emp-9dff1f2f9a14]
+- 2026-12-15 13:46 FINDING (confirmed on held-out rows): In 'GDB-9 Point Group Symmetry Classification' (Zenodo, doi 10.5281/zenodo.21314294): 'molecular_weight' follows a power law in 'n_electrons' (R² = 0.945 on the discovery half); held-out R² = 0.947 [emp-e650f3265cc9]
+- 2026-12-15 13:46 data feeds: 52521 datasets analysed so far, 7722 confirmed findings
