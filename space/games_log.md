@@ -62265,3 +62265,9 @@
 - 2026-12-15 18:05 SOLVED (proved): 0.1473716 — pre-period 307, period 8  [gam-4512221368b5]
 - 2026-12-15 18:05 SOLVED (proved): 0.1473717 — pre-period 307, period 8  [gam-d5e4fd2df7e7]
 - 2026-12-15 18:05 games: 115691 octal games solved, 517354 unresolved up to n = 3000
+- 2026-12-15 20:24 SOLVED (proved): 0.1473741 — pre-period 59, period 73  [gam-191c2fb49886]
+- 2026-12-15 20:24 SOLVED (proved): 0.1473742 — pre-period 59, period 73  [gam-091604c2750d]
+- 2026-12-15 20:24 SOLVED (proved): 0.1473743 — pre-period 59, period 73  [gam-dc2de7965414]
+- 2026-12-15 20:24 SOLVED (proved): 0.1473751 — pre-period 59, period 73  [gam-757ffdcff9bc]
+- 2026-12-15 20:25 SOLVED (proved): 0.1473752 — pre-period 59, period 73  [gam-c14d73adf8b3]
+- 2026-12-15 20:25 SOLVED (proved): 0.1473753 — pre-period 59, period 73  [gam-e151c4136f36]
