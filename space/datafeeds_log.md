@@ -8956,3 +8956,5 @@ gradient
 - 2026-12-15 01:18 FINDING (confirmed on held-out rows): In 'Data and code for: Dismantling of soil disease suppressiveness marks the degradation of al' (Figshare, doi 10.6084/m9.figshare.34942741.v2): 'antagonist_primary' follows a power law in 'assigned_reads' (R² = 0.930 on the discovery half); held-out R² = 0.937 [emp-63677b09ea9b]
 - 2026-12-15 01:18 data feeds: 52302 datasets analysed so far, 7666 confirmed findings
 - 2026-12-15 01:21 data feeds: online
+- 2026-12-15 01:26 FINDING (confirmed on held-out rows): In 'Productivity of riparian Populus forests: satellite assessment along a prairie river with ' (Zenodo, doi 10.5061/dryad.1jwstqjwg): 'NIRv_spline' is linear in 'NIRvP_spline_mol_m-2_d-1' (R² = 0.967 on the discovery half); held-out R² = 0.969 [emp-8b360c1ef97b]
+- 2026-12-15 01:27 data feeds: 52403 datasets analysed so far, 7667 confirmed findings
