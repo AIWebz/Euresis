@@ -8955,3 +8955,4 @@ gradient
 - 2026-12-15 01:18 FINDING (confirmed on held-out rows): In 'Biochar increases whole-profile soil organic carbon through depth-specific mechanisms' (Figshare, doi 10.6084/m9.figshare.34944175.v1): 'BC2_3' is linear in 'CK8_3' (R² = 0.979 on the discovery half); held-out R² = 0.981 [emp-5e75c6eaaf09]
 - 2026-12-15 01:18 FINDING (confirmed on held-out rows): In 'Data and code for: Dismantling of soil disease suppressiveness marks the degradation of al' (Figshare, doi 10.6084/m9.figshare.34942741.v2): 'antagonist_primary' follows a power law in 'assigned_reads' (R² = 0.930 on the discovery half); held-out R² = 0.937 [emp-63677b09ea9b]
 - 2026-12-15 01:18 data feeds: 52302 datasets analysed so far, 7666 confirmed findings
+- 2026-12-15 01:21 data feeds: online
