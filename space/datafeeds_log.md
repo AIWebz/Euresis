@@ -9130,3 +9130,4 @@ gradient
 - 2026-12-16 10:48 FINDING (confirmed on held-out rows): In '<b>Anchoring Machine Learning to Persistence: A Regime-Aware Residual-Learning Framework f' (Figshare, doi 10.6084/m9.figshare.33086285.v2): 'Monthly Average 182-Day Treasury Bill Discount Rate (%)' follows a power law in 'Monthly Average 91-Day Treasury Bill  Interest rate Equivalent (%)' (R² = 0.990 on the discovery half); held-out R² = 0.989 [emp-c8e0d2388bfd]
 - 2026-12-16 10:48 data feeds: 53252 datasets analysed so far, 7810 confirmed findings
 - 2026-12-16 13:10 data feeds: online
+- 2026-12-16 13:11 data feeds: 53252 datasets analysed so far, 7810 confirmed findings
