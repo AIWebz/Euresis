@@ -9167,3 +9167,4 @@ gradient
 - 2026-12-16 20:50 FINDING (confirmed on held-out rows): In 'Root traits reveal safety and efficiency differences in grasses and shrubs exposed to diff' (Zenodo, doi 10.5061/dryad.dr7sqvb0g): 'XY_diameter' follows a power law in 'XY_area_median' (R² = 0.977 on the discovery half); held-out R² = 0.869 [emp-9be9e332b187]
 - 2026-12-16 20:50 FINDING (confirmed on held-out rows): In 'Data from: Local and landscape scale woodland cover and diversification of agroecological ' (Zenodo, doi 10.5061/dryad.5qfttdz9p): 'Wood_per' is linear in 'Agriculture_per' (R² = 0.938 on the discovery half); held-out R² = 0.928 [emp-f44788c7474d]
 - 2026-12-16 20:51 data feeds: 53388 datasets analysed so far, 7840 confirmed findings
+- 2026-12-16 23:13 data feeds: online
