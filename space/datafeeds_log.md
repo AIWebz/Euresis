@@ -9155,3 +9155,8 @@ gradient
 - 2026-12-16 18:13 data feeds: online
 - 2026-12-16 18:13 data feeds: 53309 datasets analysed so far, 7829 confirmed findings
 - 2026-12-16 20:44 data feeds: online
+- 2026-12-16 20:45 FINDING (confirmed on held-out rows): In 'Wetting strengthens transpiration-streamflow coupling and drying decouples their source po' (Zenodo, doi 10.5281/zenodo.22018900): 'GRO' is linear in 'R.std' (R² = 0.989 on the discovery half); held-out R² = 0.990 [emp-a1d420dd6ddf]
+- 2026-12-16 20:45 FINDING (confirmed on held-out rows): In 'Wetting strengthens transpiration-streamflow coupling and drying decouples their source po' (Zenodo, doi 10.5281/zenodo.22018900): 'd18O_corrected' is linear in 'd2H' (R² = 0.939 on the discovery half); held-out R² = 0.857 [emp-7f5b5394c83c]
+- 2026-12-16 20:46 FINDING (confirmed on held-out rows): In 'Plant specialisation may limit climate‐induced vegetation change to within topographic and' (Zenodo, doi 10.5061/dryad.stqjq2c5z): 'Ti' is linear in 'Al' (R² = 0.959 on the discovery half); held-out R² = 0.966 [emp-09f60c7d43a3]
+- 2026-12-16 20:46 FINDING (confirmed on held-out rows): In 'Plant specialisation may limit climate‐induced vegetation change to within topographic and' (Zenodo, doi 10.5061/dryad.stqjq2c5z): 'Fe' is linear in 'Al' (R² = 0.924 on the discovery half); held-out R² = 0.958 [emp-78917b990324]
+- 2026-12-16 20:46 FINDING (confirmed on held-out rows): In 'Plant specialisation may limit climate‐induced vegetation change to within topographic and' (Zenodo, doi 10.5061/dryad.stqjq2c5z): 'Fe' is linear in 'Ti' (R² = 0.944 on the discovery half); held-out R² = 0.995 [emp-cac413293ea7]
