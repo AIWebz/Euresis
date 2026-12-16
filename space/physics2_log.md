@@ -13269,3 +13269,6 @@
 - 2026-12-16 09:35 round 11972: velocity addition
 - 2026-12-16 09:36 round 11973: Compton scattering
 - 2026-12-16 09:37 round 11974: Cournot duopoly
+- 2026-12-16 09:39 round 11975: insurance and risk
+- 2026-12-16 09:42 round 11976: auction with a reserve price
+- 2026-12-16 09:44 round 11977: two-body decay
