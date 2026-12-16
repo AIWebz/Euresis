@@ -9053,3 +9053,5 @@ gradient
 - 2026-12-16 01:13 FINDING (confirmed on held-out rows): In 'Data from: Rainy springs linked to poor nestling growth in a declining avian aerial insect' (Zenodo, doi 10.5061/dryad.7m41jd8): 'incdate' follows a power law in 'laydate' (R² = 0.959 on the discovery half); held-out R² = 0.948 [emp-511311943642]
 - 2026-12-16 01:14 FINDING (confirmed on held-out rows): In 'Code for Warming and drying drive a 75-year increase in lake evaporation in Central Europe' (Figshare, doi 10.6084/m9.figshare.32257413.v2): 'Sławianowskie' follows a power law in 'Sławskie' (R² = 0.911 on the discovery half); held-out R² = 0.870 [emp-5d162b8c1742]
 - 2026-12-16 01:20 data feeds: 53049 datasets analysed so far, 7742 confirmed findings
+- 2026-12-16 03:39 data feeds: OFFLINE — using datasets on disk
+- 2026-12-16 03:40 data feeds: 53049 datasets analysed so far, 7742 confirmed findings
