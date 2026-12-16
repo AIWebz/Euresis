@@ -9152,3 +9152,4 @@ gradient
 - 2026-12-16 15:45 FINDING (confirmed on held-out rows): In 'Water Quality Data, Indian River Lagoon, MarineGEO, Smithsonian Marine Station' (Figshare, doi 10.25573/serc.24794241.v4): 'water_pressure_psia' follows a power law in 'sonde_depth_m' (R² = 0.973 on the discovery half); held-out R² = 0.973 [emp-3c4842e59c84]
 - 2026-12-16 15:46 FINDING (confirmed on held-out rows): In 'Water Quality Data, Indian River Lagoon, MarineGEO, Smithsonian Marine Station' (Figshare, doi 10.25573/serc.24794241.v4): 'fdom_rfu' is linear in 'fdom_qsu' (R² = 0.974 on the discovery half); held-out R² = 0.974 [emp-858c6b01143b]
 - 2026-12-16 15:46 data feeds: 53278 datasets analysed so far, 7829 confirmed findings
+- 2026-12-16 18:13 data feeds: online
