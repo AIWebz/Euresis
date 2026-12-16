@@ -9065,3 +9065,4 @@ gradient
 - 2026-12-16 06:10 FINDING (confirmed on held-out rows): In 'Transcriptome-resolved diel metabolism of a coastal Phaeocystis bloom links cellular physi' (Zenodo, doi 10.5281/zenodo.15389417): 'Rel_ab_sample' follows a power law in 'Taxon_count_sample' (R² = 0.968 on the discovery half); held-out R² = 0.965 [emp-7899b5b2f523]
 - 2026-12-16 06:10 FINDING (confirmed on held-out rows): In 'Transcriptome-resolved diel metabolism of a coastal Phaeocystis bloom links cellular physi' (Zenodo, doi 10.5281/zenodo.15389417): 'Rel_dens_sample' follows a power law in 'Taxon_count_sample' (R² = 0.967 on the discovery half); held-out R² = 0.964 [emp-a0c48344c587]
 - 2026-12-16 06:11 data feeds: 53147 datasets analysed so far, 7750 confirmed findings
+- 2026-12-16 08:33 data feeds: online
