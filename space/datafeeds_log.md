@@ -9083,3 +9083,4 @@ gradient
 - 2026-12-16 08:55 FINDING (confirmed on held-out rows): In 'Scripts and Datasets' (Zenodo, doi 10.5281/zenodo.23369947): 'H10% (m)' is linear in 'Swell Height (m)' (R² = 0.926 on the discovery half); held-out R² = 0.931 [emp-f3818f5cf8fd]
 - 2026-12-16 08:55 FINDING (confirmed on held-out rows): In 'Scripts and Datasets' (Zenodo, doi 10.5281/zenodo.23369947): 'Hmax (m)' is linear in 'Swell Height (m)' (R² = 0.926 on the discovery half); held-out R² = 0.931 [emp-a6ff6d23712b]
 - 2026-12-16 08:58 data feeds: 53224 datasets analysed so far, 7766 confirmed findings
+- 2026-12-16 10:40 data feeds: online
