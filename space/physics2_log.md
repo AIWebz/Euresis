@@ -13349,3 +13349,5 @@
 - 2026-12-16 19:14 round 12044: velocity addition
 - 2026-12-16 19:15 round 12045: Compton scattering
 - 2026-12-16 19:16 round 12046: Cournot duopoly
+- 2026-12-16 19:18 round 12047: insurance and risk
+- 2026-12-16 19:21 segment end: 12047 rounds, 6 discoveries, 2 known laws rediscovered
