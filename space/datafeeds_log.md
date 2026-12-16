@@ -9049,3 +9049,4 @@ gradient
 - 2026-12-15 23:40 FINDING (confirmed on held-out rows): In 'DFT-computed datasets for cation ordering in double perovskites' (Zenodo, doi 10.5281/zenodo.6570994): 'MagpieData avg_dev MendeleevNumber' grows exponentially in 'MagpieData minimum MendeleevNumber' (R² = 0.925 on the discovery half); held-out R² = 0.910 [emp-97222782166b]
 - 2026-12-15 23:40 FINDING (confirmed on held-out rows): In 'DFT-computed datasets for cation ordering in double perovskites' (Zenodo, doi 10.5281/zenodo.6570994): 'MagpieData avg_dev MendeleevNumber' grows exponentially in 'MagpieData range MendeleevNumber' (R² = 0.925 on the discovery half); held-out R² = 0.910 [emp-6b69e2500c5f]
 - 2026-12-15 23:41 data feeds: 52620 datasets analysed so far, 7740 confirmed findings
+- 2026-12-16 01:12 data feeds: online
