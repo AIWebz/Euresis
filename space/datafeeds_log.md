@@ -9195,3 +9195,4 @@ gradient
 - 2026-12-17 00:50 FINDING (confirmed on held-out rows): In 'A Global Paired Argo Dataset for Ocean Thermal and Salinity Responses to Tropical Cyclones' (Figshare, doi 10.6084/m9.figshare.32820563.v3): 'N_unique_Argo_floats' follows a power law in 'N_unique_Argo_profiles' (R² = 0.950 on the discovery half); held-out R² = 0.941 [emp-bd4416c9588b]
 - 2026-12-17 00:50 data feeds: 53511 datasets analysed so far, 7861 confirmed findings
 - 2026-12-17 03:20 data feeds: online
+- 2026-12-17 03:20 FINDING (confirmed on held-out rows): In 'Raw and processed multi-technique datasets supporting the taphogeochemical study of Lower ' (Zenodo, doi 10.5281/zenodo.19968907): 'Average Size' follows a power law in 'Count' (R² = 1.000 on the discovery half); held-out R² = 1.000 [emp-8cc14631e897]
