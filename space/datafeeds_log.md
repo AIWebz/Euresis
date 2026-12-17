@@ -9247,3 +9247,4 @@ gradient
 - 2026-12-17 14:14 FINDING (confirmed on held-out rows): In 'Data for "The Metal Abundances across Cosmic Time (MACT) Survey. III - The relationship be' (Figshare, doi 10.6084/m9.figshare.19243293.v1): 'f_IA598' follows a power law in 'f_Z' (R² = 0.952 on the discovery half); held-out R² = 0.950 [emp-edb1b9bb9069]
 - 2026-12-17 14:14 FINDING (confirmed on held-out rows): In 'Data for "The Metal Abundances across Cosmic Time (MACT) Survey. III - The relationship be' (Figshare, doi 10.6084/m9.figshare.19243293.v1): 'f_IA679' is linear in 'f_Z' (R² = 0.962 on the discovery half); held-out R² = 0.983 [emp-9cea5ac4deb3]
 - 2026-12-17 14:14 data feeds: 53610 datasets analysed so far, 7904 confirmed findings
+- 2026-12-17 16:05 data feeds: online
