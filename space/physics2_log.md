@@ -13468,3 +13468,13 @@
 - 2026-12-17 12:17 round 12149: Compton scattering
 - 2026-12-17 12:17 round 12150: Cournot duopoly
 - 2026-12-17 12:19 round 12151: insurance and risk
+- 2026-12-17 12:21 round 12152: auction with a reserve price
+- 2026-12-17 12:23 round 12153: two-body decay
+- 2026-12-17 12:25 round 12154: collision
+- 2026-12-17 12:28 round 12155: driven oscillator
+- 2026-12-17 12:29 round 12156: velocity addition
+- 2026-12-17 12:30 round 12157: Compton scattering
+- 2026-12-17 12:31 round 12158: Cournot duopoly
+- 2026-12-17 12:33 round 12159: insurance and risk
+- 2026-12-17 12:35 round 12160: auction with a reserve price
+- 2026-12-17 12:37 round 12161: two-body decay
