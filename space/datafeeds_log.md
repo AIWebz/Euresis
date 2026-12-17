@@ -9175,3 +9175,4 @@ gradient
 - 2026-12-16 23:15 FINDING (confirmed on held-out rows): In 'Testing time order and Leggett-Garg inequalities with noninvasive measurements on public q' (Zenodo, doi 10.5281/zenodo.16402161): 'Prob meas1 prep0 ' is linear in 'Readout assignment error ' (R² = 0.963 on the discovery half); held-out R² = 0.972 [emp-381d953402d3]
 - 2026-12-16 23:15 data feeds: 53445 datasets analysed so far, 7845 confirmed findings
 - 2026-12-17 00:16 data feeds: online
+- 2026-12-17 00:17 FINDING (confirmed on held-out rows): In 'From Eccentric Force to Explosive Output: A Multidimensional Analysis of Mechanical Effici' (Zenodo, doi 10.5281/zenodo.15370833): 'Flight Time' follows a power law in 'Jump Height' (R² = 1.000 on the discovery half); held-out R² = 1.000 [emp-3a6af1fb8102]
