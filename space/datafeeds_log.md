@@ -9253,3 +9253,7 @@ gradient
 - 2026-12-17 16:07 FINDING (confirmed on held-out rows): In 'Clinical Validation of Candidate Serum Biomarkers for Placenta Accreta Spectrum: De-identi' (Zenodo, doi 10.5281/zenodo.24624089): 'clinical_only' is linear in 'threshold' (R² = 0.940 on the discovery half); held-out R² = 0.948 [emp-aea24095df9d]
 - 2026-12-17 16:07 data feeds: 53664 datasets analysed so far, 7907 confirmed findings
 - 2026-12-17 18:01 data feeds: online
+- 2026-12-17 18:02 FINDING (confirmed on held-out rows): In 'Spatial and temporal variability of phytoplankton photophysiology in the Atlantic Southern' (Zenodo, doi 10.5281/zenodo.6989253): 'fm' follows a power law in 'fo' (R² = 0.955 on the discovery half); held-out R² = 0.956 [emp-b026a77f2ed5]
+- 2026-12-17 18:02 FINDING (confirmed on held-out rows): In 'Attribution of extreme weather events at UNESCO Cultural World Heritage Sites' (Zenodo, doi 10.5281/zenodo.17969670): 'Tx90p_ALL_DIFF' is linear in 'Tx90p_Anthro' (R² = 0.990 on the discovery half); held-out R² = 0.987 [emp-6e05e6fa1e1c]
+- 2026-12-17 18:02 FINDING (confirmed on held-out rows): In 'Attribution of extreme weather events at UNESCO Cultural World Heritage Sites' (Zenodo, doi 10.5281/zenodo.17969670): 'Tx90p_SSP_DIFF' is linear in 'Tx90p_ALL_DIFF' (R² = 0.906 on the discovery half); held-out R² = 0.895 [emp-e8d9a67cd159]
+- 2026-12-17 18:03 data feeds: 53692 datasets analysed so far, 7910 confirmed findings
