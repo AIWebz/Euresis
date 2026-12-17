@@ -9223,3 +9223,4 @@ gradient
 - 2026-12-17 06:30 FINDING (confirmed on held-out rows): In 'Implementation of biotic interactions in niche analyses unravels the patterns underneath c' (Zenodo, doi 10.5061/dryad.2bvq83bv8): 'fixefVar_0.025' is linear in 'ENGG' (R² = 0.927 on the discovery half); held-out R² = 0.934 [emp-fb7381335335]
 - 2026-12-17 06:30 FINDING (confirmed on held-out rows): In 'Implementation of biotic interactions in niche analyses unravels the patterns underneath c' (Zenodo, doi 10.5061/dryad.2bvq83bv8): 'fixefVar_0.975' is linear in 'ENGG' (R² = 0.911 on the discovery half); held-out R² = 0.921 [emp-3ec49fa00197]
 - 2026-12-17 06:31 data feeds: 53600 datasets analysed so far, 7886 confirmed findings
+- 2026-12-17 09:03 data feeds: OFFLINE — using datasets on disk
