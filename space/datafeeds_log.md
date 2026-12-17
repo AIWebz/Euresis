@@ -9266,3 +9266,4 @@ gradient
 - 2026-12-17 19:58 FINDING (confirmed on held-out rows): In 'Wide spectrum and high frequency of genomic structural variation, including transposable e' (Zenodo, doi 10.5061/dryad.cfxpnvx25): 'Score' is linear in 'Size' (R² = 0.976 on the discovery half); held-out R² = 0.994 [emp-24e7750cda5b]
 - 2026-12-17 19:58 FINDING (confirmed on held-out rows): In 'Wide spectrum and high frequency of genomic structural variation, including transposable e' (Zenodo, doi 10.5061/dryad.cfxpnvx25): 'Score' follows a power law in 'P.Size' (R² = 0.974 on the discovery half); held-out R² = 0.986 [emp-af880cf6125a]
 - 2026-12-17 19:58 data feeds: 53747 datasets analysed so far, 7917 confirmed findings
+- 2026-12-17 21:52 data feeds: online
