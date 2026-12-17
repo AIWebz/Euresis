@@ -13478,3 +13478,7 @@
 - 2026-12-17 12:33 round 12159: insurance and risk
 - 2026-12-17 12:35 round 12160: auction with a reserve price
 - 2026-12-17 12:37 round 12161: two-body decay
+- 2026-12-17 12:40 round 12162: collision
+- 2026-12-17 12:43 round 12163: driven oscillator
+- 2026-12-17 12:44 round 12164: velocity addition
+- 2026-12-17 12:46 segment end: 12164 rounds, 6 discoveries, 2 known laws rediscovered
