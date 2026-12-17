@@ -9212,3 +9212,4 @@ gradient
 - 2026-12-17 03:24 FINDING (confirmed on held-out rows): In 'AMES_xTB: GFN2-xTB quantum-chemical descriptors for the Ames mutagenicity dataset' (Zenodo, doi 10.5281/zenodo.22919496): 'electrophilicity_index_Eh' follows a power law in 'homo_lumo_gap_Eh' (R² = 0.924 on the discovery half); held-out R² = 0.930 [emp-4f16c951d23b]
 - 2026-12-17 03:24 FINDING (confirmed on held-out rows): In 'AMES_xTB: GFN2-xTB quantum-chemical descriptors for the Ames mutagenicity dataset' (Zenodo, doi 10.5281/zenodo.22919496): 'total_polarizability_bohr3' is linear in 'total_energy_Eh' (R² = 0.918 on the discovery half); held-out R² = 0.910 [emp-07c631aaeb58]
 - 2026-12-17 03:24 data feeds: 53565 datasets analysed so far, 7877 confirmed findings
+- 2026-12-17 06:29 data feeds: online
