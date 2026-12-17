@@ -9248,3 +9248,7 @@ gradient
 - 2026-12-17 14:14 FINDING (confirmed on held-out rows): In 'Data for "The Metal Abundances across Cosmic Time (MACT) Survey. III - The relationship be' (Figshare, doi 10.6084/m9.figshare.19243293.v1): 'f_IA679' is linear in 'f_Z' (R² = 0.962 on the discovery half); held-out R² = 0.983 [emp-9cea5ac4deb3]
 - 2026-12-17 14:14 data feeds: 53610 datasets analysed so far, 7904 confirmed findings
 - 2026-12-17 16:05 data feeds: online
+- 2026-12-17 16:06 FINDING (confirmed on held-out rows): In 'Data and Reproducibility Materials for "CMR-Derived Myocardial Deformation in Autoimmune R' (Zenodo, doi 10.5281/zenodo.24150247): 'n_disease' is linear in 'k' (R² = 0.965 on the discovery half); held-out R² = 0.959 [emp-a24add4a119e]
+- 2026-12-17 16:07 FINDING (confirmed on held-out rows): In 'Data and Reproducibility Materials for "CMR-Derived Myocardial Deformation in Autoimmune R' (Zenodo, doi 10.5281/zenodo.24150247): 'n_control' is linear in 'k' (R² = 0.971 on the discovery half); held-out R² = 0.973 [emp-4533960b4a8a]
+- 2026-12-17 16:07 FINDING (confirmed on held-out rows): In 'Clinical Validation of Candidate Serum Biomarkers for Placenta Accreta Spectrum: De-identi' (Zenodo, doi 10.5281/zenodo.24624089): 'clinical_only' is linear in 'threshold' (R² = 0.940 on the discovery half); held-out R² = 0.948 [emp-aea24095df9d]
+- 2026-12-17 16:07 data feeds: 53664 datasets analysed so far, 7907 confirmed findings
