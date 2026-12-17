@@ -9176,3 +9176,4 @@ gradient
 - 2026-12-16 23:15 data feeds: 53445 datasets analysed so far, 7845 confirmed findings
 - 2026-12-17 00:16 data feeds: online
 - 2026-12-17 00:17 FINDING (confirmed on held-out rows): In 'From Eccentric Force to Explosive Output: A Multidimensional Analysis of Mechanical Effici' (Zenodo, doi 10.5281/zenodo.15370833): 'Flight Time' follows a power law in 'Jump Height' (R² = 1.000 on the discovery half); held-out R² = 1.000 [emp-3a6af1fb8102]
+- 2026-12-17 00:18 data feeds: 53467 datasets analysed so far, 7846 confirmed findings
