@@ -9174,3 +9174,4 @@ gradient
 - 2026-12-16 23:15 FINDING (confirmed on held-out rows): In 'Marri ACi x Temp dataset' (Zenodo, doi 10.5281/zenodo.5130624): 'TBlk' follows a power law in 'Tleaf' (R² = 0.954 on the discovery half); held-out R² = 0.959 [emp-dc29c63e4797]
 - 2026-12-16 23:15 FINDING (confirmed on held-out rows): In 'Testing time order and Leggett-Garg inequalities with noninvasive measurements on public q' (Zenodo, doi 10.5281/zenodo.16402161): 'Prob meas1 prep0 ' is linear in 'Readout assignment error ' (R² = 0.963 on the discovery half); held-out R² = 0.972 [emp-381d953402d3]
 - 2026-12-16 23:15 data feeds: 53445 datasets analysed so far, 7845 confirmed findings
+- 2026-12-17 00:16 data feeds: online
