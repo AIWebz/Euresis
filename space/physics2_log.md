@@ -13388,3 +13388,11 @@
 - 2026-12-17 00:16 round 12079: insurance and risk
 - 2026-12-17 01:31 segment start (budget 30 min; model: Qwen3-8B; 6 discoveries so far)
 - 2026-12-17 01:31 round 12079: insurance and risk
+- 2026-12-17 01:35 round 12080: auction with a reserve price
+- 2026-12-17 01:37 round 12081: two-body decay
+- 2026-12-17 01:39 round 12082: collision
+- 2026-12-17 01:42 round 12083: driven oscillator
+- 2026-12-17 01:44 round 12084: velocity addition
+- 2026-12-17 01:45 round 12085: Compton scattering
+- 2026-12-17 01:45 round 12086: Cournot duopoly
+- 2026-12-17 01:47 round 12087: insurance and risk
