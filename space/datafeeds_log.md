@@ -9252,3 +9252,4 @@ gradient
 - 2026-12-17 16:07 FINDING (confirmed on held-out rows): In 'Data and Reproducibility Materials for "CMR-Derived Myocardial Deformation in Autoimmune R' (Zenodo, doi 10.5281/zenodo.24150247): 'n_control' is linear in 'k' (R² = 0.971 on the discovery half); held-out R² = 0.973 [emp-4533960b4a8a]
 - 2026-12-17 16:07 FINDING (confirmed on held-out rows): In 'Clinical Validation of Candidate Serum Biomarkers for Placenta Accreta Spectrum: De-identi' (Zenodo, doi 10.5281/zenodo.24624089): 'clinical_only' is linear in 'threshold' (R² = 0.940 on the discovery half); held-out R² = 0.948 [emp-aea24095df9d]
 - 2026-12-17 16:07 data feeds: 53664 datasets analysed so far, 7907 confirmed findings
+- 2026-12-17 18:01 data feeds: online
