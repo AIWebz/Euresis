@@ -9257,3 +9257,4 @@ gradient
 - 2026-12-17 18:02 FINDING (confirmed on held-out rows): In 'Attribution of extreme weather events at UNESCO Cultural World Heritage Sites' (Zenodo, doi 10.5281/zenodo.17969670): 'Tx90p_ALL_DIFF' is linear in 'Tx90p_Anthro' (R² = 0.990 on the discovery half); held-out R² = 0.987 [emp-6e05e6fa1e1c]
 - 2026-12-17 18:02 FINDING (confirmed on held-out rows): In 'Attribution of extreme weather events at UNESCO Cultural World Heritage Sites' (Zenodo, doi 10.5281/zenodo.17969670): 'Tx90p_SSP_DIFF' is linear in 'Tx90p_ALL_DIFF' (R² = 0.906 on the discovery half); held-out R² = 0.895 [emp-e8d9a67cd159]
 - 2026-12-17 18:03 data feeds: 53692 datasets analysed so far, 7910 confirmed findings
+- 2026-12-17 19:56 data feeds: online
