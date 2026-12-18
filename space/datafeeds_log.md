@@ -9300,3 +9300,7 @@ gradient
 - 2026-12-18 07:30 FINDING (confirmed on held-out rows): In 'Responses to water limitation and variation with soil and climatic provenance in a serpent' (Zenodo, doi 10.5281/zenodo.20468395): 'Area' follows a power law in 'Width' (R² = 0.961 on the discovery half); held-out R² = 0.976 [emp-6d85998f5913]
 - 2026-12-18 07:30 data feeds: 53965 datasets analysed so far, 7938 confirmed findings
 - 2026-12-18 09:27 data feeds: online
+- 2026-12-18 09:27 FINDING (confirmed on held-out rows): In 'CABO forest inventory survey data: Tree-level dendrometric properties, positions, and crow' (Zenodo, doi 10.5281/zenodo.17818756): 'tree_lat' is linear in 'tree_lon' (R² = 0.915 on the discovery half); held-out R² = 0.919 [emp-c7d7afe77938]
+- 2026-12-18 09:28 FINDING (confirmed on held-out rows): In 'CABO forest inventory survey data: Tree-level dendrometric properties, positions, and crow' (Zenodo, doi 10.5281/zenodo.17818756): 'plot_lat' is linear in 'plot_lon' (R² = 0.940 on the discovery half); held-out R² = 0.934 [emp-fca2b6455757]
+- 2026-12-18 09:28 FINDING (confirmed on held-out rows): In 'Research Data for Spatial and Seasonal Mapping of Riverine Solid Waste Hotspots in Bacolod' (Zenodo, doi 10.5281/zenodo.25229975): 'Mean' is linear in 'Analyst 1_Area_m^2' (R² = 0.988 on the discovery half); held-out R² = 0.991 [emp-a867a1676dce]
+- 2026-12-18 09:30 data feeds: 54041 datasets analysed so far, 7941 confirmed findings
