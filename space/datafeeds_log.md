@@ -9328,3 +9328,6 @@ gradient
 - 2026-12-18 13:35 FINDING (confirmed on held-out rows): In 'Galaxy Rotation Curves Show a Surface-Density–Dependent Transition Geometry (κ–Σ) That MON' (Zenodo, doi 10.5281/zenodo.19681725): 'Omega_last' follows a power law in 'Max_χΩ' (R² = 0.939 on the discovery half); held-out R² = 0.954 [emp-74ac47369285]
 - 2026-12-18 14:04 data feeds: 55786 datasets analysed so far, 7960 confirmed findings
 - 2026-12-18 16:07 data feeds: online
+- 2026-12-18 16:08 FINDING (confirmed on held-out rows): In 'Neoepitope prediction integrated with DNA repair gene profiling: mutation list, peptide–HL' (Zenodo, doi 10.5281/zenodo.23601622): 's_FC_of_20' follows a power law in 'fold_change' (R² = 0.995 on the discovery half); held-out R² = 0.995 [emp-ca0ac8d05169]
+- 2026-12-18 16:08 FINDING (confirmed on held-out rows): In 'Neoepitope prediction integrated with DNA repair gene profiling: mutation list, peptide–HL' (Zenodo, doi 10.5281/zenodo.23601622): 's_share_of_20' follows a power law in 'sharing_frequency_mutations' (R² = 0.972 on the discovery half); held-out R² = 0.970 [emp-f0e6b682dad8]
+- 2026-12-18 16:10 data feeds: 55851 datasets analysed so far, 7962 confirmed findings
