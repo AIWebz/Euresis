@@ -9346,3 +9346,4 @@ gradient
 - 2026-12-18 18:12 FINDING (confirmed on held-out rows): In 'Variance in offspring sex ratio and maternal allocation in a highly invasive mammal' (Zenodo, doi 10.5061/dryad.pzgmsbcrz): 'femaleMass' follows a power law in 'predictedageR' (R² = 0.943 on the discovery half); held-out R² = 0.946 [emp-fb06fcf47227]
 - 2026-12-18 18:12 FINDING (confirmed on held-out rows): In 'Variance in offspring sex ratio and maternal allocation in a highly invasive mammal' (Zenodo, doi 10.5061/dryad.pzgmsbcrz): 'femaleMass' follows a power law in 'LitterMass' (R² = 0.998 on the discovery half); held-out R² = 0.998 [emp-c4d3e43e1b9d]
 - 2026-12-18 18:12 data feeds: 55889 datasets analysed so far, 7975 confirmed findings
+- 2026-12-18 20:11 data feeds: online
