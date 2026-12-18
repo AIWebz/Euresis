@@ -9320,3 +9320,4 @@ gradient
 - 2026-12-18 11:34 FINDING (confirmed on held-out rows): In 'Empirical audit data and code for "RAGE in astrocyte biology' (Zenodo, doi 10.5281/zenodo.25194299): 'q_BH_within_group' follows a power law in 'q_BH_all' (R² = 0.916 on the discovery half); held-out R² = 0.910 [emp-7f5799f4658e]
 - 2026-12-18 11:34 data feeds: 54156 datasets analysed so far, 7954 confirmed findings
 - 2026-12-18 13:34 data feeds: online
+- 2026-12-18 13:34 FINDING (confirmed on held-out rows): In 'Galaxy Rotation Curves Show a Surface-Density–Dependent Transition Geometry (κ–Σ) That MON' (Zenodo, doi 10.5281/zenodo.19681725): 'Mean_PR' grows exponentially in 'κ' (R² = 0.988 on the discovery half); held-out R² = 0.979 [emp-3bfd491bcbfb]
