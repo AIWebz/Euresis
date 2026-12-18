@@ -9327,3 +9327,4 @@ gradient
 - 2026-12-18 13:35 FINDING (confirmed on held-out rows): In 'Galaxy Rotation Curves Show a Surface-Density–Dependent Transition Geometry (κ–Σ) That MON' (Zenodo, doi 10.5281/zenodo.19681725): 'Omega_last' is linear in 'Mean_PR' (R² = 0.967 on the discovery half); held-out R² = 0.974 [emp-a8a2fc82dc3f]
 - 2026-12-18 13:35 FINDING (confirmed on held-out rows): In 'Galaxy Rotation Curves Show a Surface-Density–Dependent Transition Geometry (κ–Σ) That MON' (Zenodo, doi 10.5281/zenodo.19681725): 'Omega_last' follows a power law in 'Max_χΩ' (R² = 0.939 on the discovery half); held-out R² = 0.954 [emp-74ac47369285]
 - 2026-12-18 14:04 data feeds: 55786 datasets analysed so far, 7960 confirmed findings
+- 2026-12-18 16:07 data feeds: online
