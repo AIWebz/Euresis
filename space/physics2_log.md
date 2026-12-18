@@ -13675,3 +13675,9 @@
 - 2026-12-18 12:18 round 12334: Cournot duopoly
 - 2026-12-18 12:21 round 12335: insurance and risk
 - 2026-12-18 12:24 round 12336: auction with a reserve price
+- 2026-12-18 12:27 round 12337: two-body decay
+- 2026-12-18 12:29 round 12338: collision
+- 2026-12-18 12:33 round 12339: driven oscillator
+- 2026-12-18 12:34 round 12340: velocity addition
+- 2026-12-18 12:36 round 12341: Compton scattering
+- 2026-12-18 12:37 round 12342: Cournot duopoly
