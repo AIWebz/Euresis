@@ -9279,3 +9279,4 @@ gradient
 - 2026-12-17 21:55 FINDING (confirmed on held-out rows): In 'Persistent evapotranspiration in a shallow boreal shield peatland despite summer drought: ' (Zenodo, doi 10.5281/zenodo.21176820): 'LE_turb_LE_fall' is linear in 'Rg_fall' (R² = 0.900 on the discovery half); held-out R² = 0.901 [emp-e86679d835af]
 - 2026-12-17 22:07 data feeds: 53903 datasets analysed so far, 7927 confirmed findings
 - 2026-12-18 00:00 data feeds: online
+- 2026-12-18 00:00 data feeds: 53903 datasets analysed so far, 7927 confirmed findings
