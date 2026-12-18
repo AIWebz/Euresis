@@ -9299,3 +9299,4 @@ gradient
 - 2026-12-18 07:30 FINDING (confirmed on held-out rows): In 'Responses to water limitation and variation with soil and climatic provenance in a serpent' (Zenodo, doi 10.5281/zenodo.20468395): 'Area' follows a power law in 'Length' (R² = 0.964 on the discovery half); held-out R² = 0.976 [emp-744975302c62]
 - 2026-12-18 07:30 FINDING (confirmed on held-out rows): In 'Responses to water limitation and variation with soil and climatic provenance in a serpent' (Zenodo, doi 10.5281/zenodo.20468395): 'Area' follows a power law in 'Width' (R² = 0.961 on the discovery half); held-out R² = 0.976 [emp-6d85998f5913]
 - 2026-12-18 07:30 data feeds: 53965 datasets analysed so far, 7938 confirmed findings
+- 2026-12-18 09:27 data feeds: online
