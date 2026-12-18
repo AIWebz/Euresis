@@ -9304,3 +9304,4 @@ gradient
 - 2026-12-18 09:28 FINDING (confirmed on held-out rows): In 'CABO forest inventory survey data: Tree-level dendrometric properties, positions, and crow' (Zenodo, doi 10.5281/zenodo.17818756): 'plot_lat' is linear in 'plot_lon' (R² = 0.940 on the discovery half); held-out R² = 0.934 [emp-fca2b6455757]
 - 2026-12-18 09:28 FINDING (confirmed on held-out rows): In 'Research Data for Spatial and Seasonal Mapping of Riverine Solid Waste Hotspots in Bacolod' (Zenodo, doi 10.5281/zenodo.25229975): 'Mean' is linear in 'Analyst 1_Area_m^2' (R² = 0.988 on the discovery half); held-out R² = 0.991 [emp-a867a1676dce]
 - 2026-12-18 09:30 data feeds: 54041 datasets analysed so far, 7941 confirmed findings
+- 2026-12-18 11:29 data feeds: online
