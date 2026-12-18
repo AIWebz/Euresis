@@ -9331,3 +9331,4 @@ gradient
 - 2026-12-18 16:08 FINDING (confirmed on held-out rows): In 'Neoepitope prediction integrated with DNA repair gene profiling: mutation list, peptide–HL' (Zenodo, doi 10.5281/zenodo.23601622): 's_FC_of_20' follows a power law in 'fold_change' (R² = 0.995 on the discovery half); held-out R² = 0.995 [emp-ca0ac8d05169]
 - 2026-12-18 16:08 FINDING (confirmed on held-out rows): In 'Neoepitope prediction integrated with DNA repair gene profiling: mutation list, peptide–HL' (Zenodo, doi 10.5281/zenodo.23601622): 's_share_of_20' follows a power law in 'sharing_frequency_mutations' (R² = 0.972 on the discovery half); held-out R² = 0.970 [emp-f0e6b682dad8]
 - 2026-12-18 16:10 data feeds: 55851 datasets analysed so far, 7962 confirmed findings
+- 2026-12-18 18:10 data feeds: online
