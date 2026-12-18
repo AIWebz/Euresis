@@ -9319,3 +9319,4 @@ gradient
 - 2026-12-18 11:33 FINDING (confirmed on held-out rows): In 'Empirical audit data and code for "RAGE in astrocyte biology' (Zenodo, doi 10.5281/zenodo.25194299): 'mean_norm_cp10k' is linear in 'mean_dem_cp10k' (R² = 0.991 on the discovery half); held-out R² = 0.981 [emp-ff732b6b4bdd]
 - 2026-12-18 11:34 FINDING (confirmed on held-out rows): In 'Empirical audit data and code for "RAGE in astrocyte biology' (Zenodo, doi 10.5281/zenodo.25194299): 'q_BH_within_group' follows a power law in 'q_BH_all' (R² = 0.916 on the discovery half); held-out R² = 0.910 [emp-7f5799f4658e]
 - 2026-12-18 11:34 data feeds: 54156 datasets analysed so far, 7954 confirmed findings
+- 2026-12-18 13:34 data feeds: online
