@@ -9391,3 +9391,4 @@ gradient
 - 2026-12-19 21:38 data feeds: online
 - 2026-12-19 21:39 FINDING (confirmed on held-out rows): In 'ICESat-2 Validation Survey for Pastures of the Rio Vermelho Watershed' (Zenodo, doi 10.5281/zenodo.14860219): 'mean' is linear in 'med' (R² = 0.965 on the discovery half); held-out R² = 0.963 [emp-73239120fad5]
 - 2026-12-19 21:39 FINDING (confirmed on held-out rows): In 'ICESat-2 Validation Survey for Pastures of the Rio Vermelho Watershed' (Zenodo, doi 10.5281/zenodo.14860219): 'max' is linear in 'q95' (R² = 0.977 on the discovery half); held-out R² = 0.980 [emp-a716e0f85e15]
+- 2026-12-19 21:39 FINDING (confirmed on held-out rows): In 'ICESat-2 Validation Survey for Pastures of the Rio Vermelho Watershed' (Zenodo, doi 10.5281/zenodo.14860219): 'n_sig' follows a power law in 'n_tot' (R² = 0.968 on the discovery half); held-out R² = 0.936 [emp-8a49583d494d]
