@@ -9366,3 +9366,5 @@ gradient
 - 2026-12-19 00:42 FINDING (confirmed on held-out rows): In 'Cybersecurity-driven communication framework for edge-assisted satellite internet of thing' (Figshare, doi 10.6084/m9.figshare.35074378.v1): 'ACE_SSR' is linear in 'ACE_FDI' (R² = 0.951 on the discovery half); held-out R² = 0.942 [emp-1cb07fa24cd8]
 - 2026-12-19 00:42 FINDING (confirmed on held-out rows): In 'Cybersecurity-driven communication framework for edge-assisted satellite internet of thing' (Figshare, doi 10.6084/m9.figshare.35074378.v1): 'ACE_SSR' is linear in 'ACE_SPF' (R² = 0.954 on the discovery half); held-out R² = 0.939 [emp-91fb8830aa5d]
 - 2026-12-19 00:42 data feeds: 56031 datasets analysed so far, 7989 confirmed findings
+- 2026-12-19 02:37 data feeds: online
+- 2026-12-19 02:38 data feeds: 56040 datasets analysed so far, 7989 confirmed findings
