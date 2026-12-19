@@ -13781,3 +13781,13 @@
 - 2026-12-19 07:33 round 12426: collision
 - 2026-12-19 07:37 round 12427: driven oscillator
 - 2026-12-19 07:38 round 12428: velocity addition
+- 2026-12-19 07:40 round 12429: Compton scattering
+- 2026-12-19 07:40 round 12430: Cournot duopoly
+- 2026-12-19 07:43 round 12431: insurance and risk
+- 2026-12-19 07:45 round 12432: auction with a reserve price
+- 2026-12-19 07:47 round 12433: two-body decay
+- 2026-12-19 07:49 round 12434: collision
+- 2026-12-19 07:53 round 12435: driven oscillator
+- 2026-12-19 07:54 round 12436: velocity addition
+- 2026-12-19 07:56 round 12437: Compton scattering
+- 2026-12-19 07:56 segment end: 12437 rounds, 6 discoveries, 2 known laws rediscovered
