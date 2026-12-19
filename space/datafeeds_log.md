@@ -9378,3 +9378,14 @@ gradient
 - 2026-12-19 13:46 data feeds: 56103 datasets analysed so far, 7989 confirmed findings
 - 2026-12-19 16:21 data feeds: online
 - 2026-12-19 16:22 data feeds: 56103 datasets analysed so far, 7989 confirmed findings
+- 2026-12-19 18:20 data feeds: online
+- 2026-12-19 18:21 FINDING (confirmed on held-out rows): In 'Characterization of the Agroecological Zones of Europe' (Zenodo, doi 10.5281/zenodo.8224594): 'Clim_WaterBalance_M' is linear in 'Clim_DryDay_M' (R² = 0.909 on the discovery half); held-out R² = 0.914 [emp-d42338394f75]
+- 2026-12-19 18:21 FINDING (confirmed on held-out rows): In 'Data from: Exotic species drive patterns of plant species diversity in 93 restored tallgra' (Zenodo, doi 10.5061/dryad.2547d7wp2): 'fqi' follows a power law in 'mean_c' (R² = 0.939 on the discovery half); held-out R² = 0.881 [emp-5e4ab5f0f3ab]
+- 2026-12-19 18:22 FINDING (confirmed on held-out rows): In 'Data from: Enhancing plant diversity in a novel grassland using seed addition' (Zenodo, doi 10.5061/dryad.3913b): 'reprod2015' is linear in 'count2015' (R² = 0.907 on the discovery half); held-out R² = 0.850 [emp-7f1a9e84d6b4]
+- 2026-12-19 18:23 FINDING (confirmed on held-out rows): In 'Fungi in the Müller-Lyer Illusion' (Zenodo, doi 10.5281/zenodo.25146659): 'WL_percent' is linear in 'wood_dried weight' (R² = 0.927 on the discovery half); held-out R² = 0.905 [emp-08dd1e46771f]
+- 2026-12-19 18:24 FINDING (confirmed on held-out rows): In 'Biotic and abiotic drivers of coalescence asymmetry between soil and manure microbiomes' (Zenodo, doi 10.5281/zenodo.7668528): 'B3C13' is linear in 'BCK1' (R² = 0.969 on the discovery half); held-out R² = 0.871 [emp-7349e0db149b]
+- 2026-12-19 18:24 FINDING (confirmed on held-out rows): In 'Biotic and abiotic drivers of coalescence asymmetry between soil and manure microbiomes' (Zenodo, doi 10.5281/zenodo.7668528): 'BC13' is linear in 'BCK3' (R² = 0.988 on the discovery half); held-out R² = 0.902 [emp-e8d9e2218b09]
+- 2026-12-19 18:25 FINDING (confirmed on held-out rows): In 'Biotic and abiotic drivers of coalescence asymmetry between soil and manure microbiomes' (Zenodo, doi 10.5281/zenodo.7668528): 'B3C11' is linear in 'BCK3' (R² = 0.952 on the discovery half); held-out R² = 0.863 [emp-9a2097cf1679]
+- 2026-12-19 18:25 FINDING (confirmed on held-out rows): In 'Biotic and abiotic drivers of coalescence asymmetry between soil and manure microbiomes' (Zenodo, doi 10.5281/zenodo.7668528): 'B3C32' is linear in 'BCK3' (R² = 0.975 on the discovery half); held-out R² = 0.888 [emp-dfd43af3e3f4]
+- 2026-12-19 18:25 data feeds: 56151 datasets analysed so far, 7997 confirmed findings
+- 2026-12-19 21:38 data feeds: online
