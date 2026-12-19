@@ -9389,3 +9389,5 @@ gradient
 - 2026-12-19 18:25 FINDING (confirmed on held-out rows): In 'Biotic and abiotic drivers of coalescence asymmetry between soil and manure microbiomes' (Zenodo, doi 10.5281/zenodo.7668528): 'B3C32' is linear in 'BCK3' (R² = 0.975 on the discovery half); held-out R² = 0.888 [emp-dfd43af3e3f4]
 - 2026-12-19 18:25 data feeds: 56151 datasets analysed so far, 7997 confirmed findings
 - 2026-12-19 21:38 data feeds: online
+- 2026-12-19 21:39 FINDING (confirmed on held-out rows): In 'ICESat-2 Validation Survey for Pastures of the Rio Vermelho Watershed' (Zenodo, doi 10.5281/zenodo.14860219): 'mean' is linear in 'med' (R² = 0.965 on the discovery half); held-out R² = 0.963 [emp-73239120fad5]
+- 2026-12-19 21:39 FINDING (confirmed on held-out rows): In 'ICESat-2 Validation Survey for Pastures of the Rio Vermelho Watershed' (Zenodo, doi 10.5281/zenodo.14860219): 'max' is linear in 'q95' (R² = 0.977 on the discovery half); held-out R² = 0.980 [emp-a716e0f85e15]
