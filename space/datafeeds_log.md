@@ -9352,3 +9352,4 @@ gradient
 - 2026-12-18 22:11 FINDING (confirmed on held-out rows): In 'Replication Package for "Digital Access, Labour Productivity Catch-up and Structural Trans' (Zenodo, doi 10.5281/zenodo.25076472): 'RMSE' follows a power law in 'MAE' (R² = 0.992 on the discovery half); held-out R² = 0.970 [emp-39a9a9c18f57]
 - 2026-12-18 22:12 FINDING (confirmed on held-out rows): In 'Data and R code for: Genetic line-specific plasticity across life stages and sexes under f' (Zenodo, doi 10.5281/zenodo.21469401): 'ag_gonad_ratio' follows a power law in 'GSI' (R² = 0.905 on the discovery half); held-out R² = 0.907 [emp-7735cc21b070]
 - 2026-12-18 22:13 data feeds: 55950 datasets analysed so far, 7977 confirmed findings
+- 2026-12-19 00:39 data feeds: online
