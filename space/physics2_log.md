@@ -13757,3 +13757,7 @@
 - 2026-12-18 22:55 round 12406: Cournot duopoly
 - 2026-12-19 01:29 segment start (budget 30 min; model: Qwen3-8B; 6 discoveries so far)
 - 2026-12-19 01:29 round 12406: Cournot duopoly
+- 2026-12-19 01:32 round 12407: insurance and risk
+- 2026-12-19 01:34 round 12408: auction with a reserve price
+- 2026-12-19 01:36 round 12409: two-body decay
+- 2026-12-19 01:37 round 12410: collision
