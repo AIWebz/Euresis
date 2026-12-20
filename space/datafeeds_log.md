@@ -9410,3 +9410,6 @@ gradient
 - 2026-12-19 21:42 FINDING (confirmed on held-out rows): In 'Prediction of Hysteretic Matric Potential Dynamics Using Artificial Intelligence: Applicat' (Zenodo, doi 10.5281/zenodo.10600669): 'Zunzgen' is linear in 'Stusslingen' (R² = 0.917 on the discovery half); held-out R² = 0.918 [emp-14507b067731]
 - 2026-12-19 21:44 data feeds: 56245 datasets analysed so far, 8016 confirmed findings
 - 2026-12-20 03:37 data feeds: online
+- 2026-12-20 03:38 FINDING (confirmed on held-out rows): In 'Data from: Compensatory growth is accompanied by changes in insulin-like growth factor-1 b' (Zenodo, doi 10.5061/dryad.crjdfn33p): 'Wing' follows a power law in 'Sampling Period' (R² = 0.976 on the discovery half); held-out R² = 0.974 [emp-29c1598296b5]
+- 2026-12-20 03:39 FINDING (confirmed on held-out rows): In 'Data from: Compensatory growth is accompanied by changes in insulin-like growth factor-1 b' (Zenodo, doi 10.5061/dryad.crjdfn33p): 'Culmen' follows a power law in 'Wing' (R² = 0.912 on the discovery half); held-out R² = 0.894 [emp-8d98e757dcce]
+- 2026-12-20 03:39 data feeds: 56276 datasets analysed so far, 8018 confirmed findings
