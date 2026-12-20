@@ -9485,3 +9485,5 @@ gradient
 - 2026-12-20 08:57 data feeds: 56496 datasets analysed so far, 8082 confirmed findings
 - 2026-12-20 10:57 data feeds: online
 - 2026-12-20 10:57 data feeds: 56496 datasets analysed so far, 8082 confirmed findings
+- 2026-12-20 12:53 data feeds: online
+- 2026-12-20 12:54 FINDING (confirmed on held-out rows): In 'Supplementary Materials: Compacting Random Forest and XGBoost for 24-Hour M/X Solar Flare ' (Zenodo, doi 10.5281/zenodo.25416931): 'Precision' grows exponentially in 'TNR' (R² = 0.976 on the discovery half); held-out R² = 0.979 [emp-a0d1e910e9c6]
