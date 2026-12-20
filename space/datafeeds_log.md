@@ -9531,3 +9531,4 @@ gradient
 - 2026-12-20 17:01 FINDING (confirmed on held-out rows): In 'Supplementary material for "Combining δ2H and δ34S stable isotopes identifies diverse moul' (Zenodo, doi 10.5281/zenodo.18339418): 'S_resid' is linear in 'S_isotope' (R² = 0.966 on the discovery half); held-out R² = 0.962 [emp-67f007e59f82]
 - 2026-12-20 17:01 FINDING (confirmed on held-out rows): In 'Supplementary material for "Combining δ2H and δ34S stable isotopes identifies diverse moul' (Zenodo, doi 10.5281/zenodo.18339418): 'H_resid' is linear in 'H_isotope' (R² = 0.984 on the discovery half); held-out R² = 0.983 [emp-f4802c3f60bb]
 - 2026-12-20 17:01 data feeds: 56623 datasets analysed so far, 8122 confirmed findings
+- 2026-12-20 19:02 data feeds: online
