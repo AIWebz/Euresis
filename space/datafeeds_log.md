@@ -9515,3 +9515,4 @@ gradient
 - 2026-12-20 12:57 FINDING (confirmed on held-out rows): In 'Supplementary Materials: Compacting Random Forest and XGBoost for 24-Hour M/X Solar Flare ' (Zenodo, doi 10.5281/zenodo.25416931): 'FP' is linear in 'TNR' (R² = 0.980 on the discovery half); held-out R² = 0.981 [emp-9cffc5c639ad]
 - 2026-12-20 12:58 FINDING (confirmed on held-out rows): In 'Replication Data and Computational Code for "Can Rice Carbon Markets Deliver Net Economic ' (Zenodo, doi 10.5281/zenodo.25053607): 'mitigation_MtCO2e' follows a power law in 'eligibility' (R² = 0.979 on the discovery half); held-out R² = 0.980 [emp-9b49a8149b4f]
 - 2026-12-20 12:58 data feeds: 56526 datasets analysed so far, 8110 confirmed findings
+- 2026-12-20 14:58 data feeds: online
