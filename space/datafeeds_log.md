@@ -9483,3 +9483,4 @@ gradient
 - 2026-12-20 08:57 FINDING (confirmed on held-out rows): In 'Data for "Irreversible Southern Ocean Productivity Enhancement and Low-Latitude Nutrient D' (Figshare, doi 10.6084/m9.figshare.29861396.v4): 'PO4_preformed_deep_90-45S_anom_mmol_m3_member0701' is linear in 'PO4_preformed_deep_90-45S_anom_mean_plus_1sd_mmol_m3' (R² = 0.959 on the discovery half); held-out R² = 0.956 [emp-03f8b9d8c3a8]
 - 2026-12-20 08:57 FINDING (confirmed on held-out rows): In 'Data for "Irreversible Southern Ocean Productivity Enhancement and Low-Latitude Nutrient D' (Figshare, doi 10.6084/m9.figshare.29861396.v4): 'PO4_preformed_deep_90-45S_anom_mmol_m3_member0801' is linear in 'PO4_preformed_deep_90-45S_anom_mean_plus_1sd_mmol_m3' (R² = 0.919 on the discovery half); held-out R² = 0.911 [emp-c27a82973435]
 - 2026-12-20 08:57 data feeds: 56496 datasets analysed so far, 8082 confirmed findings
+- 2026-12-20 10:57 data feeds: online
