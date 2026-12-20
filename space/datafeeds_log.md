@@ -9409,3 +9409,4 @@ gradient
 - 2026-12-19 21:42 FINDING (confirmed on held-out rows): In 'Prediction of Hysteretic Matric Potential Dynamics Using Artificial Intelligence: Applicat' (Zenodo, doi 10.5281/zenodo.10600669): 'Stusslingen' grows exponentially in 'Matzendorf' (R² = 0.966 on the discovery half); held-out R² = 0.965 [emp-6422d0337f80]
 - 2026-12-19 21:42 FINDING (confirmed on held-out rows): In 'Prediction of Hysteretic Matric Potential Dynamics Using Artificial Intelligence: Applicat' (Zenodo, doi 10.5281/zenodo.10600669): 'Zunzgen' is linear in 'Stusslingen' (R² = 0.917 on the discovery half); held-out R² = 0.918 [emp-14507b067731]
 - 2026-12-19 21:44 data feeds: 56245 datasets analysed so far, 8016 confirmed findings
+- 2026-12-20 03:37 data feeds: online
