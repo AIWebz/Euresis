@@ -9528,3 +9528,6 @@ gradient
 - 2026-12-20 16:58 data feeds: online
 - 2026-12-20 16:59 FINDING (confirmed on held-out rows): In 'Selection on a small genomic region underpins differentiation in multiple color traits bet' (Zenodo, doi 10.5061/dryad.bnzs7h470): 'effAB' is linear in 'effB' (R² = 0.918 on the discovery half); held-out R² = 0.914 [emp-f14a3f7d3d34]
 - 2026-12-20 16:59 FINDING (confirmed on held-out rows): In 'Selection on a small genomic region underpins differentiation in multiple color traits bet' (Zenodo, doi 10.5061/dryad.bnzs7h470): 'Pc1df' grows exponentially in 'chi2.1df' (R² = 0.977 on the discovery half); held-out R² = 0.975 [emp-42775e8ef43e]
+- 2026-12-20 17:01 FINDING (confirmed on held-out rows): In 'Supplementary material for "Combining δ2H and δ34S stable isotopes identifies diverse moul' (Zenodo, doi 10.5281/zenodo.18339418): 'S_resid' is linear in 'S_isotope' (R² = 0.966 on the discovery half); held-out R² = 0.962 [emp-67f007e59f82]
+- 2026-12-20 17:01 FINDING (confirmed on held-out rows): In 'Supplementary material for "Combining δ2H and δ34S stable isotopes identifies diverse moul' (Zenodo, doi 10.5281/zenodo.18339418): 'H_resid' is linear in 'H_isotope' (R² = 0.984 on the discovery half); held-out R² = 0.983 [emp-f4802c3f60bb]
+- 2026-12-20 17:01 data feeds: 56623 datasets analysed so far, 8122 confirmed findings
