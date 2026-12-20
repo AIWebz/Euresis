@@ -9525,3 +9525,4 @@ gradient
 - 2026-12-20 15:00 FINDING (confirmed on held-out rows): In 'Balsam fir seedling bank in Whiteface Mountain (2014–2015)' (Zenodo, doi 10.5061/dryad.280gb5msj): 'Fv' is linear in 'Fm' (R² = 0.955 on the discovery half); held-out R² = 0.959 [emp-9890f9014535]
 - 2026-12-20 15:00 FINDING (confirmed on held-out rows): In 'Balsam fir seedling bank in Whiteface Mountain (2014–2015)' (Zenodo, doi 10.5061/dryad.280gb5msj): 'VPD' grows logarithmically in 'RH' (R² = 0.953 on the discovery half); held-out R² = 0.949 [emp-6fcce8f5f904]
 - 2026-12-20 15:00 data feeds: 56567 datasets analysed so far, 8118 confirmed findings
+- 2026-12-20 16:58 data feeds: online
