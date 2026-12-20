@@ -9457,3 +9457,4 @@ gradient
 - 2026-12-20 06:50 FINDING (confirmed on held-out rows): In 'Anonymized Achievement and Perception Data for a Study of 2D and 3D Visualization-Based Ch' (Zenodo, doi 10.5281/zenodo.24995293): 'HOTS_Delayed' grows logarithmically in 'CCL_delayed' (R² = 0.947 on the discovery half); held-out R² = 0.945 [emp-dff5c62134e1]
 - 2026-12-20 06:51 FINDING (confirmed on held-out rows): In 'Disease-signature reversal links pharmacological perturbations to JAK2-directed compound p' (Zenodo, doi 10.5281/zenodo.21902459): 'P.Value' follows a power law in 'adj.P.Val' (R² = 0.999 on the discovery half); held-out R² = 0.999 [emp-8bc1eca5cf50]
 - 2026-12-20 06:51 data feeds: 56424 datasets analysed so far, 8058 confirmed findings
+- 2026-12-20 08:52 data feeds: online
