@@ -9448,3 +9448,4 @@ gradient
 - 2026-12-20 04:54 FINDING (confirmed on held-out rows): In 'Non-target mass spectrometry atmospheric water-soluble organic aerosol composition data fo' (Zenodo, doi 10.5281/zenodo.20383919): 'HO_norm_wb_sub_ambient_fb_sub' is linear in 'CH3_norm_wb_sub_ambient_fb_sub' (R² = 0.979 on the discovery half); held-out R² = 0.963 [emp-0687d557458f]
 - 2026-12-20 04:54 FINDING (confirmed on held-out rows): In 'Non-target mass spectrometry atmospheric water-soluble organic aerosol composition data fo' (Zenodo, doi 10.5281/zenodo.20383919): 'CO2plus2_norm_wb_sub_ambient_fb_sub' is linear in 'CH3_norm_wb_sub_ambient_fb_sub' (R² = 0.977 on the discovery half); held-out R² = 0.955 [emp-da71aaf0948d]
 - 2026-12-20 04:54 data feeds: 56359 datasets analysed so far, 8051 confirmed findings
+- 2026-12-20 06:48 data feeds: online
