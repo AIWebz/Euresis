@@ -13883,3 +13883,11 @@
 - 2026-12-20 04:43 round 12516: velocity addition
 - 2026-12-20 05:44 segment start (budget 30 min; model: Qwen3-8B; 6 discoveries so far)
 - 2026-12-20 05:44 round 12516: velocity addition
+- 2026-12-20 05:47 round 12517: Compton scattering
+- 2026-12-20 05:48 round 12518: Cournot duopoly
+- 2026-12-20 05:50 round 12519: insurance and risk
+- 2026-12-20 05:52 round 12520: auction with a reserve price
+- 2026-12-20 05:54 round 12521: two-body decay
+- 2026-12-20 05:56 round 12522: collision
+- 2026-12-20 06:12 round 12523: driven oscillator
+- 2026-12-20 06:13 round 12524: velocity addition
