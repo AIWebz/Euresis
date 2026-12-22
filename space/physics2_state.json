@@ -175,7 +175,8 @@
    "Relativistic Kinetic Energy Ratio [model-proposed; physical meaning unverified]": "(sqrt(1 - u**2) + sqrt(1 - v**2) - 2)/(sqrt(-(u + v)**2/(u*v + 1)**2 + 1) - 1)",
    "Relativistic energy-momentum invariant [model-proposed; physical meaning unverified]": "sqrt(1 - u**2)*sqrt(1 - v**2) + (u + v)*sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)/(u*v + 1)",
    "Relativistic Velocity Addition Factor [model-proposed; physical meaning unverified]": "-(u + v)*sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)/((u*v + 1)*(sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2) + 1)) + (u + v)/(u*v + 1)",
-   "Relative Momentum Elasticity [model-proposed; physical meaning unverified]": "sqrt(u**2 + v**2)/sqrt(u*v + 1)"
+   "Relative Momentum Elasticity [model-proposed; physical meaning unverified]": "sqrt(u**2 + v**2)/sqrt(u*v + 1)",
+   "Relativistic Elasticity Factor [model-proposed; physical meaning unverified]": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)/(sqrt((1 - u**2)*(1 - v**2)) + (u + v)/(u*v + 1))"
   },
   "Compton scattering": {
    "scattered photon energy / initial energy": "1/(1 + x*c)",
@@ -179863,6 +179864,21 @@
    "family": "driven oscillator",
    "expr": "sqrt(4*r**2*z**2 + (1 - r**2)**2)/sqrt(4*z**2 + 1)",
    "why": "affine combination of known quantities (amplitude / static deflection, Mechanical Impedance Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)/(sqrt(1 - u**2) + sqrt(1 - v**2))",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)/(sqrt(1 - u**2) * sqrt(1 - v**2))",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)/(sqrt(1 - u**2) + sqrt(1 - v**2) - 2)",
+   "why": "not positive on the physical domain"
   }
  ],
  "tried": [
@@ -195115,7 +195131,31 @@
   "driven oscillator|Energy Transfer Efficiency [model-proposed; physical meaning unverified]|Power Amplification Ratio [model-proposed; physical meaning unverified]",
   "driven oscillator|Energy Transfer Efficiency [model-proposed; physical meaning unverified]|Resonance Width [model-proposed; physical meaning unverified]",
   "driven oscillator|Energy Transfer Efficiency [model-proposed; physical meaning unverified]|Mechanical Impedance Ratio [model-proposed; physical meaning unverified]",
-  "driven oscillator|Energy Transfer Efficiency [model-proposed; physical meaning unverified]|Normalized Power Transmission (Corrected) [model-proposed; physical meaning unverified]"
+  "driven oscillator|Energy Transfer Efficiency [model-proposed; physical meaning unverified]|Normalized Power Transmission (Corrected) [model-proposed; physical meaning unverified]",
+  "velocity addition|composed speed / c|Relativistic Elasticity Factor [model-proposed; physical meaning unverified]",
+  "velocity addition|Galilean sum / c|Relativistic Elasticity Factor [model-proposed; physical meaning unverified]",
+  "velocity addition|Lorentz factor of the composed motion|Relativistic Elasticity Factor [model-proposed; physical meaning unverified]",
+  "velocity addition|product of the two Lorentz factors|Relativistic Elasticity Factor [model-proposed; physical meaning unverified]",
+  "velocity addition|Doppler factor of the composed motion|Relativistic Elasticity Factor [model-proposed; physical meaning unverified]",
+  "velocity addition|kinetic energy of the composed motion / mc\u00b2|Relativistic Elasticity Factor [model-proposed; physical meaning unverified]",
+  "velocity addition|sum of the two kinetic energies / mc\u00b2|Relativistic Elasticity Factor [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic momentum ratio [model-proposed; physical meaning unverified]|Relativistic Elasticity Factor [model-proposed; physical meaning unverified]",
+  "velocity addition|Lorentz gamma of the composed motion [model-proposed; physical meaning unverified]|Relativistic Elasticity Factor [model-proposed; physical meaning unverified]",
+  "velocity addition|Relative velocity in terms of rapidities [model-proposed; physical meaning unverified]|Relativistic Elasticity Factor [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic velocity parameter [model-proposed; physical meaning unverified]|Relativistic Elasticity Factor [model-proposed; physical meaning unverified]",
+  "velocity addition|Energy-momentum invariant [model-proposed; physical meaning unverified]|Relativistic Elasticity Factor [model-proposed; physical meaning unverified]",
+  "velocity addition|Energy-momentum ratio [model-proposed; physical meaning unverified]|Relativistic Elasticity Factor [model-proposed; physical meaning unverified]",
+  "velocity addition|Total relativistic energy / mc\u00b2 [model-proposed; physical meaning unverified]|Relativistic Elasticity Factor [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic momentum magnitude ratio [model-proposed; physical meaning unverified]|Relativistic Elasticity Factor [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Energy-Momentum Ratio [model-proposed; physical meaning unverified]|Relativistic Elasticity Factor [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Energy-Momentum Invariant [model-proposed; physical meaning unverified]|Relativistic Elasticity Factor [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Beta Addition [model-proposed; physical meaning unverified]|Relativistic Elasticity Factor [model-proposed; physical meaning unverified]",
+  "velocity addition|Total Relativistic Energy Ratio [model-proposed; physical meaning unverified]|Relativistic Elasticity Factor [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Momentum Ratio [model-proposed; physical meaning unverified]|Relativistic Elasticity Factor [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Velocity Addition [model-proposed; physical meaning unverified]|Relativistic Elasticity Factor [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Energy-Momentum Invariant Ratio [model-proposed; physical meaning unverified]|Relativistic Elasticity Factor [model-proposed; physical meaning unverified]",
+  "velocity addition|Energy-Momentum Ratio [model-proposed; physical meaning unverified]|Relativistic Elasticity Factor [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Kinetic Energy Ratio [model-proposed; physical meaning unverified]|Relativistic Elasticity Factor [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -218655,9 +218695,15 @@
    "f": "Energy Transfer Efficiency [model-proposed; physical meaning unverified]",
    "g": "Normalized Power Transmission (Corrected) [model-proposed; physical meaning unverified]",
    "k": "1"
+  },
+  {
+   "family": "velocity addition",
+   "f": "Relativistic Beta Addition [model-proposed; physical meaning unverified]",
+   "g": "Relativistic Elasticity Factor [model-proposed; physical meaning unverified]",
+   "k": "1"
   }
  ],
- "rounds": 12699,
+ "rounds": 12700,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
@@ -219945,5 +219991,5 @@
    "known": "\u03b3_w = \u03b3_u \u03b3_v (1 + uv)"
   }
  ],
- "accepted_this_segment": 2
+ "accepted_this_segment": 3
 }

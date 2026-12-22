@@ -109883,5 +109883,86 @@
   "statement": "[physics: driven oscillator] Energy Transfer Efficiency [model-proposed; physical meaning unverified] \u2265 1 \u00d7 Normalized Power Transmission (Corrected) [model-proposed; physical meaning unverified]   on r > 0, z > 0, r < 2, z < 1 (tight only at the edge of the domain, near (2, 0.25))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "u < 1",
+    "v < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-8a7f47c2caff",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "u < 1",
+    "v < 1"
+   ],
+   "claim": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2) >= 1*(sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)/(sqrt((1 - u**2)*(1 - v**2)) + (u + v)/(u*v + 1)))",
+   "symbols": [
+    "u",
+    "v"
+   ]
+  },
+  "source": "physics_discover2 round 12700",
+  "statement": "[physics: velocity addition] Relativistic Beta Addition [model-proposed; physical meaning unverified] \u2265 1 \u00d7 Relativistic Elasticity Factor [model-proposed; physical meaning unverified]   on u > 0, v > 0, u < 1, v < 1 (tight only at the edge of the domain, near (2.93e-14, 8.89e-14))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "x < 2",
+    "c < 2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-755ed2a59b6a",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "x < 2",
+    "c < 2"
+   ],
+   "claim": "c*x/(c*x**2 + c*x + 1) >= 5/13*(c*x/(c*x + 1))",
+   "symbols": [
+    "x",
+    "c"
+   ]
+  },
+  "source": "physics_discover2 round 12701",
+  "statement": "[physics: Compton scattering] Compton scattering efficiency [model-proposed; physical meaning unverified] \u2265 5/13 \u00d7 electron kinetic energy / photon energy   on x > 0, c > 0, x < 2, c < 2 (tight only at the edge of the domain, near (2, 2))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "x < 2",
+    "c < 2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-8b1edfb5f7f2",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'electron kinetic energy / photon energy'",
+  "payload": {
+   "assumptions": [
+    "x < 2",
+    "c < 2"
+   ],
+   "claim": "c*x/(c*x**2 + c*x + 1) >= 5/26*(c*x**2/(c*x + 1))",
+   "symbols": [
+    "x",
+    "c"
+   ]
+  },
+  "source": "physics_discover2 round 12701",
+  "statement": "[physics: Compton scattering] Compton scattering efficiency [model-proposed; physical meaning unverified] \u2265 5/26 \u00d7 electron kinetic energy / (m_e c\u00b2)   on x > 0, c > 0, x < 2, c < 2 (tight only at the edge of the domain, near (2, 2))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
