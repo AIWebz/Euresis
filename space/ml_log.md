@@ -49,3 +49,4 @@
 - 2026-12-22 15:58 ADOPTED into Euresis' training recipe: batch = 32 (batch size (at an equal number of training examples)) — later experiments start from the improved recipe 2c3176bc87
 - 2026-12-22 15:59 recipe progress: sort held-out loss 0.0702 → 0.0092 (86.9% lower); hist held-out loss 0.0354 → 0.0075 (79.0% lower)
 - 2026-12-22 16:05 segment end: 8 experiments (3 replicated findings, 2 failed to replicate, 3 no effect); 3 changes adopted in total
+- 2026-12-22 17:39 segment start (budget 20 min; 16 findings, 3 adopted so far)
