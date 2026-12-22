@@ -1454,10 +1454,68 @@
   "verifier": "fresh-seed-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.03495,
+      0.03419,
+      0.04753,
+      0.03656,
+      0.03593
+     ],
+     "improved_in": 1,
+     "of": 5,
+     "relative_change": -0.3092,
+     "seeds": [
+      1167,
+      1168,
+      1169,
+      1170,
+      1171
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.04585,
+      0.05522,
+      0.04676,
+      0.05059,
+      0.04924
+     ]
+    },
+    {
+     "base_loss": [
+      0.07799,
+      0.02256,
+      0.01829,
+      0.01446,
+      0.01975
+     ],
+     "improved_in": 1,
+     "of": 5,
+     "relative_change": -0.1846,
+     "seeds": [
+      1167,
+      1168,
+      1169,
+      1170,
+      1171
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.02873,
+      0.02391,
+      0.057,
+      0.02319,
+      0.04846
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
   "id": "ml-b28cd2f74312",
   "kind": "ml",
-  "novelty": "not checked",
+  "novelty": "did not replicate \u2014 screening effect was noise or task-specific",
   "payload": {
    "base": {
     "act": "relu",
@@ -1518,7 +1576,133 @@
   },
   "source": "ml_research (grid)",
   "statement": "[AI research: small transformers] changing warmup = 0.2 (fraction of steps with linear learning-rate warm-up) hurts held-out loss (held-out loss +53.6% in screening, recipe 02b1860a09)",
-  "status": "candidate",
-  "verifier": null
+  "status": "refuted",
+  "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.03386,
+      0.03649,
+      0.0396,
+      0.03976,
+      0.0345
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -1.6872,
+     "seeds": [
+      1180,
+      1181,
+      1182,
+      1183,
+      1184
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.09625,
+      0.09641,
+      0.1094,
+      0.10017,
+      0.09282
+     ]
+    },
+    {
+     "base_loss": [
+      0.03381,
+      0.01673,
+      0.01298,
+      0.06257,
+      0.0304
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -3.8864,
+     "seeds": [
+      1180,
+      1181,
+      1182,
+      1183,
+      1184
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.06487,
+      0.10612,
+      0.07328,
+      0.0638,
+      0.45657
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
+  "id": "ml-56dcc7c7bba8",
+  "kind": "ml",
+  "novelty": "replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +168.4%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Label Noise in Adversarial Training: A Novel Perspective to Study Robust Overfitting (https://arxiv.org/abs/2110.03135v4)",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 64,
+    "beta2": 0.999,
+    "depth": 2,
+    "grad_clip": 0.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.001,
+    "norm": "post",
+    "schedule": "constant",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "label_smoothing": 0.05
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    1180,
+    1181,
+    1182,
+    1183,
+    1184
+   ],
+   "screen": {
+    "base_loss": [
+     0.03889,
+     0.05496,
+     0.03643,
+     0.03734
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -1.3689,
+    "seeds": [
+     1176,
+     1177,
+     1178,
+     1179
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.10453,
+     0.10134,
+     0.09771,
+     0.0935
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (model)",
+  "statement": "[AI research: small transformers] changing label_smoothing = 0.05 (label smoothing of the cross-entropy target) hurts held-out loss (held-out loss +136.9% in screening, recipe 02b1860a09)",
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]
