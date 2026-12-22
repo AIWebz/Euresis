@@ -40,3 +40,4 @@
 - 2026-12-22 14:31 every single change on the menu has been tested against the current recipe
 - 2026-12-22 14:31 segment end: 6 experiments (3 replicated findings, 0 failed to replicate, 3 no effect); 1 changes adopted in total
 - 2026-12-22 14:31 model proposals not runnable (already tested, unchanged, or off the menu): [{"pick": [1], "reason": "a"}, {"pick": [2, 9], "reason": "b"}, {"pick": [999], "reason": "c"}, {"change": {"act": "gelu"}, "reason": "d"}]
+- 2026-12-22 15:38 segment start (budget 27 min; 13 findings, 1 adopted so far)
