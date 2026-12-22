@@ -15,3 +15,5 @@
 - 2026-12-22 18:38 width 256 screen — warm-up 10%: sort 0.00483 (0/3 diverged); hist 0.05028 (0/3 diverged)
 - 2026-12-22 18:41 width 256 screen — pre-LN: sort 0.66204 (3/3 diverged); hist 0.47655 (1/3 diverged)
 - 2026-12-22 18:46 width 256 screen — pre-LN + warm-up 10%: sort 0.00463 (0/3 diverged); hist 0.13042 (0/3 diverged)
+- 2026-12-22 18:49 width 256 screen — gradient clipping 1.0: sort 0.00468 (0/3 diverged); hist 1.33848 (3/3 diverged)
+- 2026-12-22 18:49 best stabiliser on screening seeds: warm-up 10% — the gate re-tests it on fresh seeds (501, 502, 503) at width 256 and checks it does not hurt at width 64 [ml-ec9e9eb1803e]

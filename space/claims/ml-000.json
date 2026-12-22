@@ -3921,10 +3921,68 @@
   "verifier": "fresh-seed-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.00878,
+      0.00825,
+      0.00933,
+      0.00997,
+      0.00961
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -5.4661,
+     "seeds": [
+      1450,
+      1451,
+      1452,
+      1453,
+      1454
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.04853,
+      0.05296,
+      0.05671,
+      0.06691,
+      0.07193
+     ]
+    },
+    {
+     "base_loss": [
+      0.0043,
+      0.0067,
+      0.00448,
+      0.01117,
+      0.00517
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -4.1818,
+     "seeds": [
+      1450,
+      1451,
+      1452,
+      1453,
+      1454
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.03922,
+      0.02059,
+      0.02587,
+      0.03413,
+      0.0451
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
   "id": "ml-5592b1b7ae6f",
   "kind": "ml",
-  "novelty": "not checked",
+  "novelty": "replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +321.0%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Small Batch Size Training for Language Models: When Vanilla SGD Works, and Why Gradient Ac (https://arxiv.org/abs/2507.07101v4)",
   "payload": {
    "base": {
     "act": "relu",
@@ -3985,6 +4043,98 @@
   },
   "source": "ml_research (model)",
   "statement": "[AI research: small transformers] changing batch = 128 (batch size (at an equal number of training examples)) hurts held-out loss (held-out loss +559.6% in screening, recipe 2c3176bc87)",
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": null,
+  "id": "ml-ec9e9eb1803e",
+  "kind": "ml",
+  "novelty": "not checked",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.999,
+    "depth": 2,
+    "grad_clip": 0.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "warmup": 0.1
+   },
+   "gate_seeds": [
+    501,
+    502,
+    503
+   ],
+   "law": "scale_fix",
+   "screen": {
+    "gradient clipping 1.0": {
+     "hist": {
+      "diverged": 3,
+      "mean": 1.33848
+     },
+     "sort": {
+      "diverged": 0,
+      "mean": 0.00468
+     }
+    },
+    "pre-LN": {
+     "hist": {
+      "diverged": 1,
+      "mean": 0.47655
+     },
+     "sort": {
+      "diverged": 3,
+      "mean": 0.66204
+     }
+    },
+    "pre-LN + warm-up 10%": {
+     "hist": {
+      "diverged": 0,
+      "mean": 0.13042
+     },
+     "sort": {
+      "diverged": 0,
+      "mean": 0.00463
+     }
+    },
+    "recipe": {
+     "hist": {
+      "diverged": 3,
+      "mean": 1.34447
+     },
+     "sort": {
+      "diverged": 0,
+      "mean": 0.00501
+     }
+    },
+    "warm-up 10%": {
+     "hist": {
+      "diverged": 0,
+      "mean": 0.05028
+     },
+     "sort": {
+      "diverged": 0,
+      "mean": 0.00483
+     }
+    }
+   },
+   "small_width": 64,
+   "width": 256
+  },
+  "source": "frontier (scale-up stabiliser)",
+  "statement": "Euresis's self-improved transformer recipe (post-LN, lr 0.003, linear decay, batch 32) diverges on the hist task at width 256; adding warm-up 10% removes the divergence",
   "status": "candidate",
   "verifier": null
  }
