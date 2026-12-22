@@ -53,11 +53,15 @@ def _get(url: str, timeout=30, limit: int | None = None) -> bytes:
 
 
 def online() -> bool:
-    try:
-        _get("https://zenodo.org/api/records?size=1", timeout=10)
-        return True
-    except Exception:
-        return False
+    """True if Zenodo answers. Retries with back-off, so one slow reply doesn't cost a whole stage."""
+    for wait in (0, 5, 15, 30):
+        time.sleep(wait)
+        try:
+            _get("https://zenodo.org/api/records?size=1", timeout=20)
+            return True
+        except Exception:
+            pass
+    return False
 
 
 # ------------------------------------------------------------------ sources
