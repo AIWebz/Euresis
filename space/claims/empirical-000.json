@@ -318658,5 +318658,54 @@
   "statement": "In 'Dataset for host resources and storms shape monthly<i> Bactrocera dorsalis</i> abundance o' (Figshare, doi 10.6084/m9.figshare.33960814.v2): 'offset_log' grows logarithmically in 'trap_days' (R\u00b2 = 0.935 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.2ngf1vhjq",
+   "held_out_r2": 0.9256,
+   "held_out_rows": 6709,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-5e93ee2fc86f",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "a9e97cac8089f649.csv",
+   "doi": "10.5061/dryad.2ngf1vhjq",
+   "form": "power law",
+   "params": [
+    -2.1194225820737316,
+    0.9653217010137167
+   ],
+   "seed": 3241271623,
+   "x": "hostconnectivity1000",
+   "y": "pathogenconnectivity1000"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The spread of a wild plant pathogen is driven by the road network' (Zenodo, doi 10.5061/dryad.2ngf1vhjq): 'pathogenconnectivity1000' follows a power law in 'hostconnectivity1000' (R\u00b2 = 0.941 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": null,
+  "id": "emp-0641c1135e70",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "a9e97cac8089f649.csv",
+   "doi": "10.5061/dryad.2ngf1vhjq",
+   "form": "power law",
+   "params": [
+    -6.28416005660103,
+    1.8378744908893534
+   ],
+   "seed": 3241271623,
+   "x": "hostconnectivity1000",
+   "y": "pathogenconnectivity500"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The spread of a wild plant pathogen is driven by the road network' (Zenodo, doi 10.5061/dryad.2ngf1vhjq): 'pathogenconnectivity500' follows a power law in 'hostconnectivity1000' (R\u00b2 = 0.931 on the discovery half)",
+  "status": "candidate",
+  "verifier": null
  }
 ]
