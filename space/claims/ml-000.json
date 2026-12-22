@@ -696,5 +696,73 @@
   "statement": "[AI research: small transformers] changing schedule = cosine (learning-rate decay after warm-up) hurts held-out loss (held-out loss +213.8% in screening, recipe 0df7763786)",
   "status": "verified-numeric",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": null,
+  "id": "ml-cc8c427f1fd3",
+  "kind": "ml",
+  "novelty": "not checked",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 64,
+    "beta2": 0.999,
+    "depth": 2,
+    "grad_clip": 0.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.001,
+    "norm": "post",
+    "schedule": "constant",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "schedule": "linear"
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    1073,
+    1074,
+    1075,
+    1076,
+    1077
+   ],
+   "screen": {
+    "base_loss": [
+     0.03059,
+     0.03662,
+     0.03724,
+     0.03745
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -2.3809,
+    "seeds": [
+     1069,
+     1070,
+     1071,
+     1072
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.11008,
+     0.12141,
+     0.12866,
+     0.11963
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (model)",
+  "statement": "[AI research: small transformers] changing schedule = linear (learning-rate decay after warm-up) hurts held-out loss (held-out loss +238.1% in screening, recipe 02b1860a09)",
+  "status": "candidate",
+  "verifier": null
  }
 ]
