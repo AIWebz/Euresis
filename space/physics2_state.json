@@ -179776,6 +179776,16 @@
    "family": "velocity addition",
    "expr": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)",
    "why": "affine combination of known quantities (composed speed / c, Relativistic Beta Addition [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "c*x/(c*x**2 + c*x + 1)",
+   "why": "affine combination of known quantities (scattered photon energy / initial energy, Compton scattering efficiency [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "((1 - 2*c1 + c2)**2 + (1 - 2*c2 + c1)**2)/((1 - c1)**2 + (1 - c2)**2)",
+   "why": "affine combination of known quantities (output of firm 1, Hirshleifer Index [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -194884,7 +194894,55 @@
   "velocity addition|Relative Momentum Elasticity [model-proposed; physical meaning unverified]|Total Relativistic Energy Ratio [model-proposed; physical meaning unverified]",
   "velocity addition|Relative Momentum Elasticity [model-proposed; physical meaning unverified]|Relativistic Momentum Ratio [model-proposed; physical meaning unverified]",
   "velocity addition|Relative Momentum Elasticity [model-proposed; physical meaning unverified]|Relativistic Velocity Addition [model-proposed; physical meaning unverified]",
-  "velocity addition|Relative Momentum Elasticity [model-proposed; physical meaning unverified]|Relativistic Energy-Momentum Invariant Ratio [model-proposed; physical meaning unverified]"
+  "velocity addition|Relative Momentum Elasticity [model-proposed; physical meaning unverified]|Relativistic Energy-Momentum Invariant Ratio [model-proposed; physical meaning unverified]",
+  "Compton scattering|Scattered photon wavelength / Compton wavelength [model-proposed; physical meaning unverified]|Compton scattering efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|Scattered photon wavelength / Compton wavelength [model-proposed; physical meaning unverified]|Photon energy transfer factor [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron recoil angle (sine squared) [model-proposed; physical meaning unverified]|Compton scattering efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron recoil angle (sine squared) [model-proposed; physical meaning unverified]|Photon energy transfer factor [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron momentum fraction [model-proposed; physical meaning unverified]|Compton scattering efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron momentum fraction [model-proposed; physical meaning unverified]|Photon energy transfer factor [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy fraction [model-proposed; physical meaning unverified]|Compton scattering efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy fraction [model-proposed; physical meaning unverified]|Photon energy transfer factor [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy / initial photon energy [model-proposed; physical meaning unverified]|Compton scattering efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy / initial photon energy [model-proposed; physical meaning unverified]|Photon energy transfer factor [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering factor [model-proposed; physical meaning unverified]|Compton scattering efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering factor [model-proposed; physical meaning unverified]|Photon energy transfer factor [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering cross-section factor [model-proposed; physical meaning unverified]|Compton scattering efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering cross-section factor [model-proposed; physical meaning unverified]|Photon energy transfer factor [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy to scattered photon energy ratio [model-proposed; physical meaning unverified]|Compton scattering efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy to scattered photon energy ratio [model-proposed; physical meaning unverified]|Photon energy transfer factor [model-proposed; physical meaning unverified]",
+  "Compton scattering|Scattered photon wavelength shift factor [model-proposed; physical meaning unverified]|Compton scattering efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|Scattered photon wavelength shift factor [model-proposed; physical meaning unverified]|Photon energy transfer factor [model-proposed; physical meaning unverified]",
+  "Compton scattering|Recoil electron momentum to initial photon momentum ratio [model-proposed; physical meaning unverified]|Compton scattering efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|Recoil electron momentum to initial photon momentum ratio [model-proposed; physical meaning unverified]|Photon energy transfer factor [model-proposed; physical meaning unverified]",
+  "Compton scattering|Scattered photon wavelength shift factor (alternative) [model-proposed; physical meaning unverified]|Compton scattering efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|Scattered photon wavelength shift factor (alternative) [model-proposed; physical meaning unverified]|Photon energy transfer factor [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy to scattered photon energy ratio (alternative) [model-proposed; physical meaning unverified]|Compton scattering efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy to scattered photon energy ratio (alternative) [model-proposed; physical meaning unverified]|Photon energy transfer factor [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Market Price to Marginal Cost Ratio [model-proposed; physical meaning unverified]|Profit Symmetry Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Market Price to Marginal Cost Ratio [model-proposed; physical meaning unverified]|Market Price Resilience Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price to Marginal Cost Ratio for Firm 2 [model-proposed; physical meaning unverified]|Profit Symmetry Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price to Marginal Cost Ratio for Firm 2 [model-proposed; physical meaning unverified]|Market Price Resilience Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Deviation Index [model-proposed; physical meaning unverified]|Profit Symmetry Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Deviation Index [model-proposed; physical meaning unverified]|Market Price Resilience Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Deviation from Monopoly Price [model-proposed; physical meaning unverified]|Profit Symmetry Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Deviation from Monopoly Price [model-proposed; physical meaning unverified]|Market Price Resilience Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Market Price Variance Ratio [model-proposed; physical meaning unverified]|Profit Symmetry Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Market Price Variance Ratio [model-proposed; physical meaning unverified]|Market Price Resilience Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Total Welfare Index [model-proposed; physical meaning unverified]|Profit Symmetry Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Total Welfare Index [model-proposed; physical meaning unverified]|Market Price Resilience Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Welfare Efficiency Ratio [model-proposed; physical meaning unverified]|Profit Symmetry Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Welfare Efficiency Ratio [model-proposed; physical meaning unverified]|Market Price Resilience Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Total Welfare Deviation Index [model-proposed; physical meaning unverified]|Profit Symmetry Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Total Welfare Deviation Index [model-proposed; physical meaning unverified]|Market Price Resilience Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Market Price Variance [model-proposed; physical meaning unverified]|Profit Symmetry Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Market Price Variance [model-proposed; physical meaning unverified]|Market Price Resilience Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Total Welfare Efficiency Index [model-proposed; physical meaning unverified]|Profit Symmetry Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Total Welfare Efficiency Index [model-proposed; physical meaning unverified]|Market Price Resilience Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Deviation Ratio [model-proposed; physical meaning unverified]|Profit Symmetry Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Deviation Ratio [model-proposed; physical meaning unverified]|Market Price Resilience Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Cournot Equilibrium Deviation Ratio [model-proposed; physical meaning unverified]|Profit Symmetry Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Cournot Equilibrium Deviation Ratio [model-proposed; physical meaning unverified]|Market Price Resilience Index [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -218286,9 +218344,69 @@
    "f": "Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
    "g": "Relative velocity in terms of rapidities [model-proposed; physical meaning unverified]",
    "k": "1"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Electron kinetic energy / initial photon energy [model-proposed; physical meaning unverified]",
+   "g": "Compton scattering efficiency [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Electron kinetic energy / initial photon energy [model-proposed; physical meaning unverified]",
+   "g": "Photon energy transfer factor [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Compton scattering factor [model-proposed; physical meaning unverified]",
+   "g": "Compton scattering efficiency [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Compton scattering factor [model-proposed; physical meaning unverified]",
+   "g": "Photon energy transfer factor [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Compton scattering cross-section factor [model-proposed; physical meaning unverified]",
+   "g": "Compton scattering efficiency [model-proposed; physical meaning unverified]",
+   "k": "39/50"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Compton scattering cross-section factor [model-proposed; physical meaning unverified]",
+   "g": "Photon energy transfer factor [model-proposed; physical meaning unverified]",
+   "k": "63/50"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Electron kinetic energy to scattered photon energy ratio [model-proposed; physical meaning unverified]",
+   "g": "Compton scattering efficiency [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Electron kinetic energy to scattered photon energy ratio [model-proposed; physical meaning unverified]",
+   "g": "Photon energy transfer factor [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Scattered photon wavelength shift factor [model-proposed; physical meaning unverified]",
+   "g": "Compton scattering efficiency [model-proposed; physical meaning unverified]",
+   "k": "2/9"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Scattered photon wavelength shift factor [model-proposed; physical meaning unverified]",
+   "g": "Photon energy transfer factor [model-proposed; physical meaning unverified]",
+   "k": "2/9"
   }
  ],
- "rounds": 12692,
+ "rounds": 12694,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
