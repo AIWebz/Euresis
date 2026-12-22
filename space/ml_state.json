@@ -1,0 +1,48 @@
+{
+ "adopted": [],
+ "base": {
+  "act": "relu",
+  "batch": 64,
+  "beta2": 0.999,
+  "depth": 2,
+  "grad_clip": 0.0,
+  "heads": 4,
+  "init_scale": 1.0,
+  "label_smoothing": 0.0,
+  "lr": 0.001,
+  "norm": "pre",
+  "schedule": "constant",
+  "steps": 600,
+  "warmup": 0.0,
+  "weight_decay": 0.0,
+  "width": 64
+ },
+ "findings": [],
+ "progress": [
+  {
+   "hist": {
+    "current": 0.0354,
+    "improvement": 0.0,
+    "original": 0.0354
+   },
+   "recipe": "e16957f2e9",
+   "sort": {
+    "current": 0.0702,
+    "improvement": 0.0,
+    "original": 0.0702
+   },
+   "when": "2026-12-22 07:40"
+  }
+ ],
+ "seed_counter": 1004,
+ "tested": [
+  {
+   "base_hash": "e16957f2e9",
+   "change": {
+    "warmup": 0.1
+   },
+   "outcome": "no consistent effect in screening (1/4 seeds better, held-out loss +13.9%)",
+   "source": "grid"
+  }
+ ]
+}

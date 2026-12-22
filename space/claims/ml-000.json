@@ -1,0 +1,70 @@
+[
+ {
+  "evidence": null,
+  "id": "ml-ed06a250a674",
+  "kind": "ml",
+  "novelty": "not checked",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 64,
+    "beta2": 0.999,
+    "depth": 2,
+    "grad_clip": 0.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.001,
+    "norm": "pre",
+    "schedule": "constant",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "lr": 0.0003
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    1008,
+    1009,
+    1010,
+    1011,
+    1012
+   ],
+   "screen": {
+    "base_loss": [
+     0.06812,
+     0.04722,
+     0.0727,
+     0.0616
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -5.3345,
+    "seeds": [
+     1004,
+     1005,
+     1006,
+     1007
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.39458,
+     0.34653,
+     0.46088,
+     0.3793
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (grid)",
+  "statement": "[AI research: small transformers] changing lr = 0.0003 (peak learning rate (AdamW)) hurts held-out loss (held-out loss +533.5% in screening, recipe e16957f2e9)",
+  "status": "candidate",
+  "verifier": null
+ }
+]
