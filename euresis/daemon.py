@@ -76,7 +76,11 @@ def _stage_in_child(call: str, minutes: float, log=print):
             starts = [ln for ln in LOG.read_text().splitlines() if "segment start" in ln] if LOG.exists() else []
             if starts and "14B" in starts[-1]:
                 self_tune.reward_rate("physics.model", "14b", 0, minutes)
-                log("  physics process was killed while using the 14B model (likely out of memory) — 14B marked down")
+                f = ROOT / "data" / "14b_oom_count"
+                n = (int(f.read_text()) if f.exists() else 0) + 1
+                f.write_text(str(n))
+                log(f"  physics process was killed while using the 14B model (likely out of memory; {n} so far) — "
+                    f"14B marked down{'; it will not be chosen again (delete data/14b_oom_count to retry)' if n >= 2 else ''}")
         raise RuntimeError(f"{call} process exited with code {r.returncode}")
 
 

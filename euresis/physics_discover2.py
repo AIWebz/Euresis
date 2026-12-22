@@ -558,6 +558,9 @@ def run(minutes=100.0, use_llm=None, echo=print):
     prev_ctx = os.environ.get("EURESIS_LOCAL_CTX")
     if use_llm:
         sizes = [k for k in local_llm.MODELS if local_llm._installed(k)]
+        oom = ROOT / "data" / "14b_oom_count"
+        if oom.exists() and int(oom.read_text() or 0) >= 2:       # killed twice for lack of memory: stop trying it
+            sizes = [k for k in sizes if k != "14b"]
         if len(sizes) > 1:
             model_arm = self_tune.choose_rate("physics.model", sizes)
             local_llm.unload()                          # free the current model first, then measure
