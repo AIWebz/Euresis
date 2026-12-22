@@ -15,3 +15,4 @@
 - 2026-12-22 09:34 recipe progress: sort held-out loss 0.0702 → 0.0457 (+34.8%); hist held-out loss 0.0354 → 0.0215 (+39.4%)
 - 2026-12-22 09:39 FINDING (replicated on fresh seeds and a second task): changing schedule = linear (learning-rate decay after warm-up) hurts held-out loss of small transformers — held-out loss +211.5% on sort, held-out loss +28.1% on hist; holds at 2× width (held-out loss +33.9%); literature: related work exists — read the closest papers before claiming novelty; closest paper: Accelerating Vision Transformer Training via a Patch Sampling Schedule (https://arxiv.org/abs/2208.09520v1) [ml-cc8c427f1fd3]
 - 2026-12-22 09:42 segment end: 2 experiments (1 replicated findings, 1 failed to replicate, 0 no effect); 2 changes adopted in total
+- 2026-12-22 10:46 segment start (budget 30 min; 3 findings, 1 adopted so far)
