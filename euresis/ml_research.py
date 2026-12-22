@@ -330,8 +330,10 @@ def llm_hypotheses(st, n=4, echo=print) -> list[dict]:
            f"Current recipe: {json.dumps(st['base'])}\n\nYou may change one or two settings, choosing values ONLY from"
            f" this menu:\n{menu}\n\nAlready tested on this line of recipes (outcome):\n{hist}\n\n"
            f"Propose {n} NEW changes most likely to lower held-out loss, each with a one-sentence reason grounded in "
-           'how optimisation or generalisation works. Reply with JSON only: [{"change": {"setting": value}, '
-           '"reason": "..."}, ...]')
+           'how optimisation or generalisation works. Use the setting names exactly as written in the menu (lr, warmup, '
+           'schedule, init_scale, weight_decay, beta2, grad_clip, batch, depth, act, label_smoothing, norm, heads). '
+           'Reply with JSON only, for example: [{"change": {"weight_decay": 0.1}, "reason": "..."}, '
+           '{"change": {"act": "gelu", "warmup": 0.05}, "reason": "..."}]')
     r = local_llm.complete("You are the machine-learning research planner of Euresis. You propose; replicated "
                            "experiments decide. Reply with JSON only.", [{"role": "user", "content": msg}],
                            think=False, max_tokens=700, temperature=0.7, log=echo)
