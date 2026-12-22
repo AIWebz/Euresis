@@ -269,6 +269,21 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Accelerating Vision Transformer Training via a Patch Sampling Schedule (https://arxiv.org/abs/2208.09520v1)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "2e33c930e2",
+   "change": {
+    "lr": 0.0005
+   },
+   "claim": "ml-33d7227b9074",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -9.0538,
+    "hist": -12.003,
+    "sort": -21.9837
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Training Transformers Together (https://arxiv.org/abs/2207.03481v1)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -343,7 +358,7 @@
    "when": "2026-12-22 15:49"
   }
  ],
- "seed_counter": 1359,
+ "seed_counter": 1372,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -700,6 +715,14 @@
    },
    "outcome": "improves: replicated (held-out loss -55.9% sort, held-out loss -23.5% hist); holds at 2\u00d7 width (held-out loss -48.0%)",
    "source": "model"
+  },
+  {
+   "base_hash": "2e33c930e2",
+   "change": {
+    "lr": 0.0005
+   },
+   "outcome": "hurts: replicated (held-out loss +2198.4% sort, held-out loss +1200.3% hist); holds at 2\u00d7 width (held-out loss +905.4%)",
+   "source": "grid"
   }
  ]
 }
