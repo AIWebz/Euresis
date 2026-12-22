@@ -33,7 +33,7 @@ def score(c: dict) -> tuple[float, str] | None:
     low = nov.lower()
     if st not in ("proved", "verified-numeric"):
         return None
-    if low.startswith(("known", "model output", "trivial", "did not replicate")) or "follows from proved" in low \
+    if low.startswith(("known", "model output", "trivial", "did not replicate", "withdrawn")) or "follows from proved" in low \
             or "not counted" in low:
         return None
     s, cat = 0.0, kind
@@ -54,7 +54,7 @@ def score(c: dict) -> tuple[float, str] | None:
             s -= 3
     elif kind == "ml":
         cat = "AI-research finding"
-        s += 8
+        s += 8 - (3 if low.startswith("provisional") else 0)
         if "holds at 2× width" in nov:
             s += 3
         try:
