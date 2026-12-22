@@ -404,9 +404,9 @@ def run(minutes: float = 30, echo=print, reg: Registry | None = None) -> dict:
     t0 = time.time()
     net = online()
     log(f"data feeds: {'online' if net else 'OFFLINE — using datasets on disk'}", echo)
-    queue = []
-    if net:
-        while not queue and time.time() - t0 < minutes * 60:
+    def next_batch() -> list[dict]:
+        queue, tries = [], 0
+        while net and not queue and time.time() - t0 < minutes * 60 and tries < 10 * len(QUERIES):
             q = QUERIES[st["query_pos"] % len(QUERIES)]
             for src in (search_zenodo, search_figshare):
                 try:
@@ -414,29 +414,39 @@ def run(minutes: float = 30, echo=print, reg: Registry | None = None) -> dict:
                 except Exception as e:
                     echo(f"  {src.__name__}: unavailable ({type(e).__name__})")
             st["query_pos"] += 1
+            tries += 1
             if st["query_pos"] % len(QUERIES) == 0:
                 st["page"] += 1
-            if not queue and st["query_pos"] > 10 * len(QUERIES):
+        return queue
+
+    # keep fetching new batches until the time is used (it used to stop after the first batch)
+    offline_pass_done = False
+    while time.time() - t0 < minutes * 60:
+        queue = next_batch()
+        if not queue:
+            if offline_pass_done:
                 break
-    if not queue:
-        queue = [it for it in local_datasets() if ("local:" + it["file"]) not in st["seen"]] or local_datasets()
-    for item in queue:
-        if time.time() - t0 > minutes * 60:
-            break
-        key = (item["doi"] + item["file"]) if item["source"] != "local" else "local:" + item["file"]
-        if key in st["seen"]:
-            continue
-        st["seen"].append(key)
-        try:
-            path = fetch(item)
-            if path is None:
+            queue = [it for it in local_datasets() if ("local:" + it["file"]) not in st["seen"]]
+            offline_pass_done = True
+            if not queue:
+                break
+        for item in queue:
+            if time.time() - t0 > minutes * 60:
+                break
+            key = (item["doi"] + item["file"]) if item["source"] != "local" else "local:" + item["file"]
+            if key in st["seen"]:
                 continue
-            echo(f"  dataset: {item['title'][:70]} [{item['source']}] — {item['file'][:40]}")
-            st["findings"] += analyse(path, item, reg, echo)
-        except Exception as e:
-            echo(f"  skipped {item['file'][:40]}: {type(e).__name__}: {str(e)[:80]}")
-        st["pairs"] = sorted(_SEEN_PAIRS)
-        atomic_write(STATE, json.dumps(st) + "\n")
+            st["seen"].append(key)
+            try:
+                path = fetch(item)
+                if path is None:
+                    continue
+                echo(f"  dataset: {item['title'][:70]} [{item['source']}] — {item['file'][:40]}")
+                st["findings"] += analyse(path, item, reg, echo)
+            except Exception as e:
+                echo(f"  skipped {item['file'][:40]}: {type(e).__name__}: {str(e)[:80]}")
+            st["pairs"] = sorted(_SEEN_PAIRS)
+            atomic_write(STATE, json.dumps(st) + "\n")
     st["pairs"] = sorted(_SEEN_PAIRS)
     atomic_write(STATE, json.dumps(st) + "\n")
     log(f"data feeds: {len(st['seen'])} datasets analysed so far, {len(st['findings'])} confirmed findings", echo)
