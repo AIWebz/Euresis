@@ -2839,5 +2839,132 @@
   "statement": "[AI research: small transformers] changing lr = 0.003 (peak learning rate (AdamW)), act = gelu (MLP activation function) improves held-out loss (held-out loss -90.5% in screening, recipe 02b1860a09)",
   "status": "refuted",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.05123,
+      0.05228,
+      0.03457,
+      0.03585,
+      0.04005
+     ],
+     "improved_in": 5,
+     "of": 5,
+     "relative_change": 0.5591,
+     "seeds": [
+      1350,
+      1351,
+      1352,
+      1353,
+      1354
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.01906,
+      0.02143,
+      0.0149,
+      0.0183,
+      0.02065
+     ]
+    },
+    {
+     "base_loss": [
+      0.01915,
+      0.01781,
+      0.01293,
+      0.00923,
+      0.00899
+     ],
+     "improved_in": 5,
+     "of": 5,
+     "relative_change": 0.2351,
+     "seeds": [
+      1350,
+      1351,
+      1352,
+      1353,
+      1354
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.01417,
+      0.01612,
+      0.00793,
+      0.0056,
+      0.00828
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
+  "id": "ml-7ce7ded2f6e0",
+  "kind": "ml",
+  "novelty": "replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss -48.0%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Accelerating Vision Transformer Training via a Patch Sampling Schedule (https://arxiv.org/abs/2208.09520v1)",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 64,
+    "beta2": 0.999,
+    "depth": 2,
+    "grad_clip": 0.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.001,
+    "norm": "post",
+    "schedule": "constant",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "lr": 0.003,
+    "schedule": "linear"
+   },
+   "direction": "improves",
+   "gate_seeds": [
+    1350,
+    1351,
+    1352,
+    1353,
+    1354
+   ],
+   "screen": {
+    "base_loss": [
+     0.03936,
+     0.03811,
+     0.04074,
+     0.03842
+    ],
+    "improved_in": 4,
+    "of": 4,
+    "relative_change": 0.523,
+    "seeds": [
+     1346,
+     1347,
+     1348,
+     1349
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.01629,
+     0.02004,
+     0.01959,
+     0.01879
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (model)",
+  "statement": "[AI research: small transformers] changing lr = 0.003 (peak learning rate (AdamW)), schedule = linear (learning-rate decay after warm-up) improves held-out loss (held-out loss -52.3% in screening, recipe 02b1860a09)",
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]
