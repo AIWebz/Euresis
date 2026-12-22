@@ -33,7 +33,7 @@ def score(c: dict) -> tuple[float, str] | None:
     low = nov.lower()
     if st not in ("proved", "verified-numeric"):
         return None
-    if low.startswith(("known", "model output", "trivial", "did not replicate", "withdrawn")) or "follows from proved" in low \
+    if low.startswith(("known", "model output", "trivial", "did not replicate", "withdrawn", "expected by construction")) or "follows from proved" in low \
             or "not counted" in low:
         return None
     s, cat = 0.0, kind
