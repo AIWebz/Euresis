@@ -66,5 +66,131 @@
   "statement": "[AI research: small transformers] changing lr = 0.0003 (peak learning rate (AdamW)) hurts held-out loss (held-out loss +533.5% in screening, recipe e16957f2e9)",
   "status": "candidate",
   "verifier": null
+ },
+ {
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.05689,
+      0.05498,
+      0.05929,
+      0.05685,
+      0.06095
+     ],
+     "improved_in": 5,
+     "of": 5,
+     "relative_change": 0.2993,
+     "seeds": [
+      1016,
+      1017,
+      1018,
+      1019,
+      1020
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.03583,
+      0.04125,
+      0.03683,
+      0.04115,
+      0.0474
+     ]
+    },
+    {
+     "base_loss": [
+      0.06151,
+      0.02455,
+      0.02676,
+      0.02647,
+      0.02412
+     ],
+     "improved_in": 5,
+     "of": 5,
+     "relative_change": 0.4105,
+     "seeds": [
+      1016,
+      1017,
+      1018,
+      1019,
+      1020
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.02709,
+      0.0205,
+      0.01127,
+      0.01563,
+      0.02185
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
+  "id": "ml-9501e249af86",
+  "kind": "ml",
+  "novelty": "replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss -74.7%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Consistency Training Along the Transformer Stack (https://openalex.org/W7163714912)",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 64,
+    "beta2": 0.999,
+    "depth": 2,
+    "grad_clip": 0.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.001,
+    "norm": "pre",
+    "schedule": "constant",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "norm": "post"
+   },
+   "direction": "improves",
+   "gate_seeds": [
+    1016,
+    1017,
+    1018,
+    1019,
+    1020
+   ],
+   "screen": {
+    "base_loss": [
+     0.06753,
+     0.0556,
+     0.06611,
+     0.0682
+    ],
+    "improved_in": 4,
+    "of": 4,
+    "relative_change": 0.3647,
+    "seeds": [
+     1012,
+     1013,
+     1014,
+     1015
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.033,
+     0.04072,
+     0.03951,
+     0.05031
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (grid)",
+  "statement": "[AI research: small transformers] changing norm = post (layer-normalisation placement (pre-LN, post-LN, none)) improves held-out loss (held-out loss -36.5% in screening, recipe e16957f2e9)",
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]
