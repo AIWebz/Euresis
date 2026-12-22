@@ -2460,5 +2460,131 @@
   "statement": "[AI research: small transformers] changing batch = 256 (batch size (at an equal number of training examples)) hurts held-out loss (held-out loss +606.0% in screening, recipe 02b1860a09)",
   "status": "verified-numeric",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.04139,
+      0.04528,
+      0.03756,
+      0.04132,
+      0.03022
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -1.677,
+     "seeds": [
+      1303,
+      1304,
+      1305,
+      1306,
+      1307
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.10521,
+      0.11126,
+      0.09477,
+      0.116,
+      0.09684
+     ]
+    },
+    {
+     "base_loss": [
+      0.01456,
+      0.01775,
+      0.01127,
+      0.01593,
+      0.01464
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -2.9299,
+     "seeds": [
+      1303,
+      1304,
+      1305,
+      1306,
+      1307
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.06012,
+      0.05902,
+      0.05131,
+      0.06577,
+      0.05516
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
+  "id": "ml-029ddc72148b",
+  "kind": "ml",
+  "novelty": "replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +52.8%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Simplifying Transformer Blocks (https://openalex.org/W4388444691)",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 64,
+    "beta2": 0.999,
+    "depth": 2,
+    "grad_clip": 0.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.001,
+    "norm": "post",
+    "schedule": "constant",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "depth": 1
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    1303,
+    1304,
+    1305,
+    1306,
+    1307
+   ],
+   "screen": {
+    "base_loss": [
+     0.05713,
+     0.04982,
+     0.04708,
+     0.04045
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -1.0576,
+    "seeds": [
+     1299,
+     1300,
+     1301,
+     1302
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.0972,
+     0.09803,
+     0.10467,
+     0.10024
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (model)",
+  "statement": "[AI research: small transformers] changing depth = 1 (number of transformer blocks) hurts held-out loss (held-out loss +105.8% in screening, recipe 02b1860a09)",
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]
