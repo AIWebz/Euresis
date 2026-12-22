@@ -5,3 +5,4 @@
 - 2026-12-22 07:47 segment start (budget 30 min; 0 findings, 0 adopted so far)
 - 2026-12-22 07:55 FINDING (replicated on fresh seeds and a second task): changing norm = post (layer-normalisation placement (pre-LN, post-LN, none)) improves held-out loss of small transformers — held-out loss -29.9% on sort, held-out loss -41.0% on hist; holds at 2× width (held-out loss -74.7%); literature: related work exists — read the closest papers before claiming novelty; closest paper: Consistency Training Along the Transformer Stack (https://openalex.org/W7163714912) [ml-9501e249af86]
 - 2026-12-22 07:55 ADOPTED into Euresis' training recipe: norm = post (layer-normalisation placement (pre-LN, post-LN, none)) — later experiments start from the improved recipe 02b1860a09
+- 2026-12-22 07:56 recipe progress: sort held-out loss 0.0702 → 0.0457 (+34.8%); hist held-out loss 0.0354 → 0.0215 (+39.4%)

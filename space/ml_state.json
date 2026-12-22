@@ -1,5 +1,13 @@
 {
- "adopted": [],
+ "adopted": [
+  {
+   "change": {
+    "norm": "post"
+   },
+   "claim": "ml-9501e249af86",
+   "when": "2026-12-22 07:55"
+  }
+ ],
  "base": {
   "act": "relu",
   "batch": 64,
@@ -10,14 +18,30 @@
   "init_scale": 1.0,
   "label_smoothing": 0.0,
   "lr": 0.001,
-  "norm": "pre",
+  "norm": "post",
   "schedule": "constant",
   "steps": 600,
   "warmup": 0.0,
   "weight_decay": 0.0,
   "width": 64
  },
- "findings": [],
+ "findings": [
+  {
+   "base_hash": "e16957f2e9",
+   "change": {
+    "norm": "post"
+   },
+   "claim": "ml-9501e249af86",
+   "direction": "improves",
+   "effect": {
+    "2x_width": 0.7468,
+    "hist": 0.4105,
+    "sort": 0.2993
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Consistency Training Along the Transformer Stack (https://openalex.org/W7163714912)",
+   "transfer_holds": true
+  }
+ ],
  "progress": [
   {
    "hist": {
@@ -32,9 +56,23 @@
     "original": 0.0702
    },
    "when": "2026-12-22 07:40"
+  },
+  {
+   "hist": {
+    "current": 0.0215,
+    "improvement": 0.3944,
+    "original": 0.0354
+   },
+   "recipe": "02b1860a09",
+   "sort": {
+    "current": 0.0457,
+    "improvement": 0.3483,
+    "original": 0.0702
+   },
+   "when": "2026-12-22 07:55"
   }
  ],
- "seed_counter": 1012,
+ "seed_counter": 1025,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -58,6 +96,14 @@
     "beta2": 0.98
    },
    "outcome": "no consistent effect in screening (1/4 seeds better, held-out loss +1.5%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "e16957f2e9",
+   "change": {
+    "norm": "post"
+   },
+   "outcome": "improves: replicated (held-out loss -29.9% sort, held-out loss -41.0% hist); holds at 2\u00d7 width (held-out loss -74.7%)",
    "source": "grid"
   }
  ]
