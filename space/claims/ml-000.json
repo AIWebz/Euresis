@@ -948,5 +948,131 @@
   "statement": "[AI research: small transformers] changing norm = pre (layer-normalisation placement (pre-LN, post-LN, none)) hurts held-out loss (held-out loss +60.3% in screening, recipe 02b1860a09)",
   "status": "refuted",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.03514,
+      0.03577,
+      0.03344,
+      0.05674,
+      0.03473
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -2.3653,
+     "seeds": [
+      1095,
+      1096,
+      1097,
+      1098,
+      1099
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.13523,
+      0.1304,
+      0.12033,
+      0.14046,
+      0.13256
+     ]
+    },
+    {
+     "base_loss": [
+      0.0753,
+      0.01834,
+      0.03764,
+      0.01384,
+      0.01532
+     ],
+     "improved_in": 1,
+     "of": 5,
+     "relative_change": -0.1319,
+     "seeds": [
+      1095,
+      1096,
+      1097,
+      1098,
+      1099
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.03756,
+      0.03712,
+      0.03769,
+      0.04234,
+      0.02692
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
+  "id": "ml-11e0451f1f77",
+  "kind": "ml",
+  "novelty": "replicated on fresh seeds and a second task; does NOT hold at 2\u00d7 width (held-out loss -67.1%) \u2014 may not scale; literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Accelerating Vision Transformer Training via a Patch Sampling Schedule (https://arxiv.org/abs/2208.09520v1)",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 64,
+    "beta2": 0.999,
+    "depth": 2,
+    "grad_clip": 0.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.001,
+    "norm": "post",
+    "schedule": "constant",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "schedule": "cosine"
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    1095,
+    1096,
+    1097,
+    1098,
+    1099
+   ],
+   "screen": {
+    "base_loss": [
+     0.04111,
+     0.03984,
+     0.03975,
+     0.03727
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -2.5192,
+    "seeds": [
+     1091,
+     1092,
+     1093,
+     1094
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.13674,
+     0.14956,
+     0.13005,
+     0.13957
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (model)",
+  "statement": "[AI research: small transformers] changing schedule = cosine (learning-rate decay after warm-up) hurts held-out loss (held-out loss +251.9% in screening, recipe 02b1860a09)",
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]
