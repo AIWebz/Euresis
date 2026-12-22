@@ -179838,6 +179838,31 @@
    "family": "two-body decay",
    "expr": "sqrt((1 - (a + b)**2)*(1 - (a - b)**2))/((1 + a**2 - b**2) * (1 - a**2 + b**2))",
    "why": "affine combination of known quantities (speed of product 1 / c, speed of product 2 / c)"
+  },
+  {
+   "family": "collision",
+   "expr": "e**2*m**2/(e**2*m**2 + (1 - e**2)*(m + 1)**2) + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, Normalized Kinetic Energy Retention Ratio of Target [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "e**2*m**2/(e**2*m**2 + (1 - e**2)*(m + 1)**2) + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, Normalized Kinetic Energy Retention Ratio of Target [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "m**2*(1 - e**2)/(m + 1)**2 + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, Fraction of Kinetic Energy Retained by the Projectile [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "e**2*m/(m + 1) + 1",
+   "why": "affine combination of known quantities (fraction of kinetic energy lost, Fraction of kinetic energy retained by the projectile relative to initial kineti [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt(4*r**2*z**2 + (1 - r**2)**2)/sqrt(4*z**2 + 1)",
+   "why": "affine combination of known quantities (amplitude / static deflection, Mechanical Impedance Ratio [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -195042,7 +195067,55 @@
   "auction with a reserve price|Bidder Surplus Efficiency with Seller Value [model-proposed; physical meaning unverified]|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
   "auction with a reserve price|Bidder Surplus Efficiency with Seller Value [model-proposed; physical meaning unverified]|Bidder Surplus Efficiency with Seller Value and Reserve Ratio [model-proposed; physical meaning unverified]",
   "auction with a reserve price|Bidder Surplus Efficiency Ratio with Seller Value [model-proposed; physical meaning unverified]|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
-  "auction with a reserve price|Bidder Surplus Efficiency Ratio with Seller Value [model-proposed; physical meaning unverified]|Bidder Surplus Efficiency with Seller Value and Reserve Ratio [model-proposed; physical meaning unverified]"
+  "auction with a reserve price|Bidder Surplus Efficiency Ratio with Seller Value [model-proposed; physical meaning unverified]|Bidder Surplus Efficiency with Seller Value and Reserve Ratio [model-proposed; physical meaning unverified]",
+  "collision|Sum of Squares of Mass Ratio and Coefficient of Restitution [model-proposed; physical meaning unverified]|Elasticity Factor [model-proposed; physical meaning unverified]",
+  "collision|Sum of Squares of Mass Ratio and Coefficient of Restitution [model-proposed; physical meaning unverified]|Impact Quality Factor [model-proposed; physical meaning unverified]",
+  "collision|Mass ratio squared plus coefficient of restitution [model-proposed; physical meaning unverified]|Elasticity Factor [model-proposed; physical meaning unverified]",
+  "collision|Mass ratio squared plus coefficient of restitution [model-proposed; physical meaning unverified]|Impact Quality Factor [model-proposed; physical meaning unverified]",
+  "collision|Mass Ratio Squared Plus Reciprocal [model-proposed; physical meaning unverified]|Elasticity Factor [model-proposed; physical meaning unverified]",
+  "collision|Mass Ratio Squared Plus Reciprocal [model-proposed; physical meaning unverified]|Impact Quality Factor [model-proposed; physical meaning unverified]",
+  "collision|Sum of Square Roots of Mass Ratio and Coefficient of Restitution [model-proposed; physical meaning unverified]|Elasticity Factor [model-proposed; physical meaning unverified]",
+  "collision|Sum of Square Roots of Mass Ratio and Coefficient of Restitution [model-proposed; physical meaning unverified]|Impact Quality Factor [model-proposed; physical meaning unverified]",
+  "collision|Square Root of Mass Ratio Plus Coefficient of Restitution [model-proposed; physical meaning unverified]|Elasticity Factor [model-proposed; physical meaning unverified]",
+  "collision|Square Root of Mass Ratio Plus Coefficient of Restitution [model-proposed; physical meaning unverified]|Impact Quality Factor [model-proposed; physical meaning unverified]",
+  "collision|Ratio of Kinetic Energy of Target to System After Collision [model-proposed; physical meaning unverified]|Elasticity Factor [model-proposed; physical meaning unverified]",
+  "collision|Ratio of Kinetic Energy of Target to System After Collision [model-proposed; physical meaning unverified]|Impact Quality Factor [model-proposed; physical meaning unverified]",
+  "collision|Square Root of Coefficient of Restitution Plus Mass Ratio [model-proposed; physical meaning unverified]|Elasticity Factor [model-proposed; physical meaning unverified]",
+  "collision|Square Root of Coefficient of Restitution Plus Mass Ratio [model-proposed; physical meaning unverified]|Impact Quality Factor [model-proposed; physical meaning unverified]",
+  "collision|Ratio of Kinetic Energy of Projectile to Kinetic Energy of System After Collisio [model-proposed; physical meaning unverified]|Elasticity Factor [model-proposed; physical meaning unverified]",
+  "collision|Ratio of Kinetic Energy of Projectile to Kinetic Energy of System After Collisio [model-proposed; physical meaning unverified]|Impact Quality Factor [model-proposed; physical meaning unverified]",
+  "collision|Square Root of Mass Ratio Plus Reciprocal of Coefficient of Restitution [model-proposed; physical meaning unverified]|Elasticity Factor [model-proposed; physical meaning unverified]",
+  "collision|Square Root of Mass Ratio Plus Reciprocal of Coefficient of Restitution [model-proposed; physical meaning unverified]|Impact Quality Factor [model-proposed; physical meaning unverified]",
+  "collision|Kinetic Energy Ratio of Projectile to Target After Collision [model-proposed; physical meaning unverified]|Elasticity Factor [model-proposed; physical meaning unverified]",
+  "collision|Kinetic Energy Ratio of Projectile to Target After Collision [model-proposed; physical meaning unverified]|Impact Quality Factor [model-proposed; physical meaning unverified]",
+  "collision|Mass Ratio Adjusted by Restitution [model-proposed; physical meaning unverified]|Elasticity Factor [model-proposed; physical meaning unverified]",
+  "collision|Mass Ratio Adjusted by Restitution [model-proposed; physical meaning unverified]|Impact Quality Factor [model-proposed; physical meaning unverified]",
+  "collision|Kinetic Energy Ratio of Target to Projectile After Collision [model-proposed; physical meaning unverified]|Elasticity Factor [model-proposed; physical meaning unverified]",
+  "collision|Kinetic Energy Ratio of Target to Projectile After Collision [model-proposed; physical meaning unverified]|Impact Quality Factor [model-proposed; physical meaning unverified]",
+  "driven oscillator|Acceleration Transmissibility [model-proposed; physical meaning unverified]|Energy Transfer Efficiency [model-proposed; physical meaning unverified]",
+  "driven oscillator|Acceleration Transmissibility [model-proposed; physical meaning unverified]|Dynamic Compliance Factor [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency [model-proposed; physical meaning unverified]|amplitude / static deflection",
+  "driven oscillator|Energy Transfer Efficiency [model-proposed; physical meaning unverified]|transmissibility",
+  "driven oscillator|Energy Transfer Efficiency [model-proposed; physical meaning unverified]|velocity amplitude / (\u03c90 \u00d7 static deflection)",
+  "driven oscillator|Energy Transfer Efficiency [model-proposed; physical meaning unverified]|acceleration amplitude / (\u03c90\u00b2 \u00d7 static deflection)",
+  "driven oscillator|Energy Transfer Efficiency [model-proposed; physical meaning unverified]|mean absorbed power (normalised)",
+  "driven oscillator|Energy Transfer Efficiency [model-proposed; physical meaning unverified]|quality factor",
+  "driven oscillator|Energy Transfer Efficiency [model-proposed; physical meaning unverified]|log decrement [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency [model-proposed; physical meaning unverified]|resonance frequency ratio [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency [model-proposed; physical meaning unverified]|resonance amplitude ratio [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency [model-proposed; physical meaning unverified]|Resonance frequency shift [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency [model-proposed; physical meaning unverified]|Peak amplitude ratio [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency [model-proposed; physical meaning unverified]|Resonance frequency ratio (corrected) [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency [model-proposed; physical meaning unverified]|Relative energy loss per cycle [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency [model-proposed; physical meaning unverified]|Normalized power transmission [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency [model-proposed; physical meaning unverified]|Velocity transmissibility [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency [model-proposed; physical meaning unverified]|Acceleration transmissibility [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency [model-proposed; physical meaning unverified]|Energy Dissipation Ratio [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency [model-proposed; physical meaning unverified]|Power Amplification Factor [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency [model-proposed; physical meaning unverified]|Power Amplification Ratio [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency [model-proposed; physical meaning unverified]|Resonance Width [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency [model-proposed; physical meaning unverified]|Mechanical Impedance Ratio [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency [model-proposed; physical meaning unverified]|Normalized Power Transmission (Corrected) [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -218552,9 +218625,39 @@
    "f": "Bidder Surplus Efficiency Ratio with Seller Value [model-proposed; physical meaning unverified]",
    "g": "Bidder Surplus Efficiency with Seller Value and Reserve Ratio [model-proposed; physical meaning unverified]",
    "k": "1"
+  },
+  {
+   "family": "collision",
+   "f": "Kinetic Energy Ratio of Projectile to Target After Collision [model-proposed; physical meaning unverified]",
+   "g": "Elasticity Factor [model-proposed; physical meaning unverified]",
+   "k": "1/4"
+  },
+  {
+   "family": "collision",
+   "f": "Kinetic Energy Ratio of Projectile to Target After Collision [model-proposed; physical meaning unverified]",
+   "g": "Impact Quality Factor [model-proposed; physical meaning unverified]",
+   "k": "1/4"
+  },
+  {
+   "family": "collision",
+   "f": "Mass Ratio Adjusted by Restitution [model-proposed; physical meaning unverified]",
+   "g": "Elasticity Factor [model-proposed; physical meaning unverified]",
+   "k": "1/2"
+  },
+  {
+   "family": "collision",
+   "f": "Mass Ratio Adjusted by Restitution [model-proposed; physical meaning unverified]",
+   "g": "Impact Quality Factor [model-proposed; physical meaning unverified]",
+   "k": "1/2"
+  },
+  {
+   "family": "driven oscillator",
+   "f": "Energy Transfer Efficiency [model-proposed; physical meaning unverified]",
+   "g": "Normalized Power Transmission (Corrected) [model-proposed; physical meaning unverified]",
+   "k": "1"
   }
  ],
- "rounds": 12697,
+ "rounds": 12699,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
