@@ -63096,3 +63096,6 @@
 - 2026-12-22 14:32 SOLVED (proved): 0.1500366 — pre-period 4, period 15  [gam-8f7f3958e019]
 - 2026-12-22 14:32 SOLVED (proved): 0.1500367 — pre-period 4, period 15  [gam-f7c7ccee1ac0]
 - 2026-12-22 14:33 SOLVED (proved): 0.1500371 — pre-period 32, period 57  [gam-da6f5a8eae28]
+- 2026-12-22 14:33 SOLVED (proved): 0.1500372 — pre-period 4, period 14  [gam-073d5b74367a]
+- 2026-12-22 14:33 SOLVED (proved): 0.1500373 — pre-period 4, period 14  [gam-d146643cd701]
+- 2026-12-22 14:33 SOLVED (proved): 0.1500374 — pre-period 4, period 15  [gam-7e4fc06e4ce6]
