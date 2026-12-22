@@ -9553,3 +9553,4 @@ gradient
 - 2026-12-22 10:13 data feeds: OFFLINE — using datasets on disk
 - 2026-12-22 10:13 data feeds: 56711 datasets analysed so far, 8131 confirmed findings
 - 2026-12-22 11:37 data feeds: online
+- 2026-12-22 11:38 FINDING (confirmed on held-out rows): In 'The role of climate and population change in global flood exposure and vulnerability' (Figshare, doi 10.6084/m9.figshare.26980498.v1): 'gdp_fraction_inundated' is linear in 'population_fraction_inundated' (R² = 0.938 on the discovery half); held-out R² = 0.933 [emp-baf7bca246a4]

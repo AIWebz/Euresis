@@ -314149,5 +314149,32 @@
   "statement": "In 'C-NET: Enhanced Temporal Residual Convolution for Carbon Price Forecasting with Explainabl' (Zenodo, doi 10.5281/zenodo.18181659): 'gen_coal' follows a power law in 'emissions_intensity_gco2_per_kwh' (R\u00b2 = 0.913 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.26980498.v1",
+   "held_out_r2": 0.9333,
+   "held_out_rows": 10000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-baf7bca246a4",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "5f90df73b714326e.csv",
+   "doi": "10.6084/m9.figshare.26980498.v1",
+   "form": "linear",
+   "params": [
+    0.002481315639363381,
+    1.0191356432174923
+   ],
+   "seed": 2016556385,
+   "x": "population_fraction_inundated",
+   "y": "gdp_fraction_inundated"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The role of climate and population change in global flood exposure and vulnerability' (Figshare, doi 10.6084/m9.figshare.26980498.v1): 'gdp_fraction_inundated' is linear in 'population_fraction_inundated' (R\u00b2 = 0.938 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
