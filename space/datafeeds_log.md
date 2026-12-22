@@ -9681,3 +9681,4 @@ gradient
 - 2026-12-22 18:32 FINDING (confirmed on held-out rows): In 'Seminal fluid protein divergence among populations exhibiting postmating prezygotic reprod' (Zenodo, doi 10.5061/dryad.pvmcvdnhw): 'Unique.peptides' is linear in 'Peptide.counts..all.' (R² = 0.978 on the discovery half); held-out R² = 0.989 [emp-6ba2d1edc64b]
 - 2026-12-22 18:32 FINDING (confirmed on held-out rows): In 'Seminal fluid protein divergence among populations exhibiting postmating prezygotic reprod' (Zenodo, doi 10.5061/dryad.pvmcvdnhw): 'Peptides' is linear in 'Peptide.counts..unique.' (R² = 0.978 on the discovery half); held-out R² = 0.989 [emp-f1de256db9ec]
 - 2026-12-22 18:32 data feeds: 57722 datasets analysed so far, 8248 confirmed findings
+- 2026-12-22 19:41 data feeds: online
