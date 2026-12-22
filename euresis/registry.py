@@ -14,8 +14,10 @@ Novelty is tracked separately (``novelty`` field): whether it is new is a
 different question from whether it is true.
 
 The database is SQLite at ``data/registry.db`` (machine-local). Every write also
-exports ``space/claims.json`` — the committed, human-readable source of truth from
-which the database is rebuilt on a fresh machine.
+exports the claims to ``space/claims/<kind>-<NNN>.json`` (shards of at most
+``SHARD_SIZE`` claims, so no committed file approaches GitHub's 100 MB limit) — the
+committed, human-readable source of truth from which the database is rebuilt on a
+fresh machine. A legacy single-file ``space/claims.json`` is still read if present.
 """
 from __future__ import annotations
 
@@ -29,7 +31,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DB_PATH = ROOT / "data" / "registry.db"
-EXPORT = ROOT / "space" / "claims.json"
+EXPORT = ROOT / "space" / "claims.json"       # logical name; shards live in space/claims/
+SHARD_SIZE = 20000                              # claims per shard file (~20 MB for the largest kind)
 
 STATUSES = ("candidate", "proved", "verified-numeric", "refuted", "unverified")
 KINDS = ("inequality", "z3", "identity", "constant", "orbit", "lean", "physics-relation", "music", "game",
@@ -87,7 +90,7 @@ class Registry:
         fresh = not self.path.exists()
         with self._conn() as c:
             c.executescript(SCHEMA)
-        if fresh and self.export_path and self.export_path.exists():
+        if fresh and self.export_path and self._export_files():
             self.load_export()
 
     @contextmanager
@@ -168,20 +171,42 @@ class Registry:
         return d
 
     # ------------------------------------------------------------ export
+    @property
+    def shard_dir(self) -> Path:
+        return self.export_path.with_suffix("")
+
+    def _export_files(self) -> list[Path]:
+        """Legacy single file (if any) first, then the shards in order."""
+        files = [self.export_path] if self.export_path.exists() else []
+        if self.shard_dir.is_dir():
+            files += sorted(self.shard_dir.glob("*.json"))
+        return files
+
     def _export(self):
         if not self.export_path:
             return
-        data = self.claims()
-        for d in data:
+        by_kind: dict[str, list] = {}
+        for d in self.claims():                    # ordered by creation, so new claims land in the last shard
             d.pop("created", None)
             d.pop("updated", None)
-        self.export_path.parent.mkdir(parents=True, exist_ok=True)
-        tmp = self.export_path.with_suffix(f".tmp{os.getpid()}")
-        tmp.write_text(json.dumps(data, indent=1, sort_keys=True, default=str) + "\n")
-        os.replace(tmp, self.export_path)          # atomic: readers (e.g. git) never see a half-written file
+            by_kind.setdefault(d["kind"], []).append(d)
+        self.shard_dir.mkdir(parents=True, exist_ok=True)
+        keep = set()
+        for kind, rows in by_kind.items():
+            for i in range(0, len(rows), SHARD_SIZE):
+                path = self.shard_dir / f"{kind}-{i // SHARD_SIZE:03d}.json"
+                keep.add(path.name)
+                text = json.dumps(rows[i:i + SHARD_SIZE], indent=1, sort_keys=True, default=str) + "\n"
+                if path.exists() and path.read_text() == text:
+                    continue                       # unchanged shard: leave it alone (keeps git diffs small)
+                atomic_write(path, text)           # atomic: readers (e.g. git) never see a half-written file
+        for old in self.shard_dir.glob("*.json"):
+            if old.name not in keep:
+                old.unlink()
+        self.export_path.unlink(missing_ok=True)   # superseded by the shards
 
     def load_export(self):
-        data = json.loads(self.export_path.read_text())
+        data = [d for f in self._export_files() for d in json.loads(f.read_text())]
         now = time.time()
         with self._conn() as c:
             for d in data:

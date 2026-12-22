@@ -1,0 +1,113 @@
+[
+ {
+  "evidence": {
+   "samples": 200000,
+   "sampling_min": 8.30833419507293e-06,
+   "sharp": true,
+   "z3": "proved"
+  },
+  "id": "ine-30e44f74930a",
+  "kind": "inequality",
+  "novelty": "known (very likely: both sides classical)",
+  "payload": {
+   "P": "(a**2 + b**2 + c**2)/(a*b + a*c + b*c)",
+   "Q": "a/(b + c) + b/(a + c) + c/(a + b)",
+   "k": "1"
+  },
+  "source": "theorems.py",
+  "statement": "For all a,b,c > 0:  [(a\u00b2+b\u00b2+c\u00b2)/(ab+bc+ca)] \u2212 min  \u2265  1 \u00b7 ([a/(b+c)+b/(c+a)+c/(a+b)] \u2212 min)",
+  "status": "proved",
+  "verifier": "z3+sampling"
+ },
+ {
+  "evidence": {
+   "samples": 200000,
+   "sampling_min": 8.379998729601823e-06,
+   "sharp": true,
+   "z3": "proved"
+  },
+  "id": "ine-614fbcc71762",
+  "kind": "inequality",
+  "novelty": "known (very likely: both sides classical)",
+  "payload": {
+   "P": "a/(b + c) + b/(a + c) + c/(a + b)",
+   "Q": "(a**2 + b**2 + c**2)/(a*b + a*c + b*c)",
+   "k": "1/2"
+  },
+  "source": "theorems.py",
+  "statement": "For all a,b,c > 0:  [a/(b+c)+b/(c+a)+c/(a+b)] \u2212 min  \u2265  1/2 \u00b7 ([(a\u00b2+b\u00b2+c\u00b2)/(ab+bc+ca)] \u2212 min)",
+  "status": "proved",
+  "verifier": "z3+sampling"
+ },
+ {
+  "evidence": {
+   "samples": 200000,
+   "sampling_min": 4.540349007875477e-08,
+   "sharp": true,
+   "z3": "proved"
+  },
+  "id": "ine-1d5e9eb56bf3",
+  "kind": "inequality",
+  "novelty": "not among the classical inequalities Euresis knows; inequality literature not searched",
+  "payload": {
+   "P": "a/(b + c) + b/(a + c) + c/(a + b)",
+   "Q": "(3*a**2 + 3*b**2 + 3*c**2)/(a + b + c)**2",
+   "k": "1"
+  },
+  "source": "theorems.py",
+  "statement": "For all a,b,c > 0:  [a/(b+c)+b/(c+a)+c/(a+b)] \u2212 min  \u2265  1 \u00b7 ([3(a\u00b2+b\u00b2+c\u00b2)/(a+b+c)\u00b2] \u2212 min)",
+  "status": "proved",
+  "verifier": "z3+sampling"
+ },
+ {
+  "evidence": {
+   "error": "TypeError: unsupported operand type(s) for *: 'FunctionClass' and 'Symbol'"
+  },
+  "id": "ine-628f54ee6f44",
+  "kind": "inequality",
+  "novelty": "known (Relativistic kinetic energy inequality)",
+  "payload": {
+   "P": "gamma*m*c^2 - m*c^2",
+   "Q": "0.5*m*v^2",
+   "k": "1"
+  },
+  "source": "reasoning-core (local Qwen3-14B): Is relativistic kinetic energy always at least the classical value m v^2/2 for 0",
+  "statement": "Relativistic kinetic energy is always at least the classical value m v^2/2 for 0 < v < c.",
+  "status": "unverified",
+  "verifier": "z3+sampling"
+ },
+ {
+  "evidence": {
+   "error": "TypeError: unsupported operand type(s) for *: 'FunctionClass' and 'Symbol'"
+  },
+  "id": "ine-02ee0c144b53",
+  "kind": "inequality",
+  "novelty": "known (Known result)",
+  "payload": {
+   "P": "gamma * m * c^2 - m * c^2",
+   "Q": "0.5 * m * v^2",
+   "k": "1"
+  },
+  "source": "reasoning-core (local Qwen3-14B): Is relativistic kinetic energy always at least the classical value m v^2/2 for 0",
+  "statement": "Relativistic kinetic energy is always at least the classical value m v^2/2 for 0 < v < c",
+  "status": "unverified",
+  "verifier": "z3+sampling"
+ },
+ {
+  "evidence": {
+   "error": "SympifyError: Sympify of expression 'could not parse 'Relativistic kinetic energy'' failed, because of exception being raised:\nSyntaxError: invalid syntax (<string>, line 1)"
+  },
+  "id": "ine-689be17330ff",
+  "kind": "inequality",
+  "novelty": "known (Relativistic kinetic energy is greater than or equal to classical kinetic energy in the range 0 < v < c)",
+  "payload": {
+   "P": "Relativistic kinetic energy",
+   "Q": "Classical kinetic energy",
+   "k": "For all velocities 0 < v < c"
+  },
+  "source": "reasoning-core (local Qwen3-14B): Is relativistic kinetic energy always at least the classical value m v^2/2 for 0",
+  "statement": "Relativistic kinetic energy is always at least the classical value m v^2/2 for 0 < v < c.",
+  "status": "unverified",
+  "verifier": "z3+sampling"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "evidence": {
+   "box": {
+    "p1": [
+     0.3394074119858467,
+     0.3394074119958561
+    ],
+    "p2": [
+     0.5361849781491369,
+     0.5361849781537203
+    ],
+    "tau": [
+     3.1454093825280376,
+     3.1454093825479568
+    ]
+   },
+   "contraction_bounds": [
+    0.00011379385507304107
+   ],
+   "log_tail": [
+    "  x0 in [0.33940741198584667,0.33940741199585612]  width 1.0009437723113024e-11",
+    "  x1 in [0.5361849781491369,0.53618497815372035]  width 4.5834447348624963e-12",
+    "  x2 in [3.1454093825280375,3.1454093825479568]  width 1.9919177418614709e-11",
+    "  period 2*tau in [6.2908187650560751,6.2908187650959136]",
+    "",
+    "real\t17m19.181s",
+    "user\t17m2.709s",
+    "sys\t0m0.495s"
+   ],
+   "period": [
+    6.290818765056075,
+    6.2908187650959135
+   ],
+   "run_args": {
+    "order": 24,
+    "p1": 0.3394074123,
+    "p2": 0.536184978,
+    "tau": 3.14541
+   },
+   "theorem": "There is exactly one (p1, p2, tau) in the box such that the solution is periodic with period 2*tau; the motion is collision-free."
+  },
+  "id": "orb-8451aeafa81b",
+  "kind": "orbit",
+  "novelty": "known (Li & Liao 2017 catalogue: I.A1 (same orbit, different starting point))",
+  "payload": {
+   "p1": 0.3394074123,
+   "p2": 0.536184978,
+   "tau": 3.145409
+  },
+  "source": "threebody.py",
+  "statement": "Periodic equal-mass three-body orbit with v = (0.3394074123, 0.5361849780), T \u2248 6.290819, T* \u2248 9.238",
+  "status": "proved",
+  "verifier": "kv-krawczyk"
+ },
+ {
+  "evidence": null,
+  "id": "orb-41389d3a92ee",
+  "kind": "orbit",
+  "novelty": "known (Li & Liao 2017 catalogue: I.B1)",
+  "payload": {
+   "p1": 0.4644451728,
+   "p2": 0.3960600147,
+   "tau": 7.447153
+  },
+  "source": "threebody.py",
+  "statement": "Periodic equal-mass three-body orbit with v = (0.4644451728, 0.3960600147), T \u2248 14.894305, T* \u2248 24.206",
+  "status": "candidate",
+  "verifier": null
+ },
+ {
+  "evidence": null,
+  "id": "orb-6bdb5019f241",
+  "kind": "orbit",
+  "novelty": "not in Li & Liao 2017 catalogue (695 families); newer catalogues (e.g. Hristov et al. 2022\u20132025) not checked \u2014 arXiv unreachable here",
+  "payload": {
+   "p1": 0.1819428805,
+   "p2": 0.5148059977,
+   "tau": 9.070684
+  },
+  "source": "threebody.py",
+  "statement": "Periodic equal-mass three-body orbit with v = (0.1819428805, 0.5148059977), T \u2248 18.141368, T* \u2248 36.909",
+  "status": "candidate",
+  "verifier": null
+ },
+ {
+  "evidence": null,
+  "id": "orb-7b24348bf480",
+  "kind": "orbit",
+  "novelty": "not in Li & Liao 2017 catalogue (695 families); newer catalogues (e.g. Hristov et al. 2022\u20132025) not checked \u2014 arXiv unreachable here",
+  "payload": {
+   "p1": 0.1890048924,
+   "p2": 0.5397624528,
+   "tau": 9.867696
+  },
+  "source": "threebody.py",
+  "statement": "Periodic equal-mass three-body orbit with v = (0.1890048924, 0.5397624528), T \u2248 19.735392, T* \u2248 36.940",
+  "status": "candidate",
+  "verifier": null
+ }
+]
