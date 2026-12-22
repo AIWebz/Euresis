@@ -822,5 +822,73 @@
   "statement": "[AI research: small transformers] changing schedule = linear (learning-rate decay after warm-up) hurts held-out loss (held-out loss +238.1% in screening, recipe 02b1860a09)",
   "status": "verified-numeric",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": null,
+  "id": "ml-2af5656fd867",
+  "kind": "ml",
+  "novelty": "not checked",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 64,
+    "beta2": 0.999,
+    "depth": 2,
+    "grad_clip": 0.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.001,
+    "norm": "post",
+    "schedule": "constant",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "norm": "pre"
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    1086,
+    1087,
+    1088,
+    1089,
+    1090
+   ],
+   "screen": {
+    "base_loss": [
+     0.03963,
+     0.03468,
+     0.03688,
+     0.0393
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -0.6027,
+    "seeds": [
+     1082,
+     1083,
+     1084,
+     1085
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.06419,
+     0.06142,
+     0.05879,
+     0.05677
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (model)",
+  "statement": "[AI research: small transformers] changing norm = pre (layer-normalisation placement (pre-LN, post-LN, none)) hurts held-out loss (held-out loss +60.3% in screening, recipe 02b1860a09)",
+  "status": "candidate",
+  "verifier": null
  }
 ]
