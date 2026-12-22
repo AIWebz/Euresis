@@ -446,7 +446,65 @@
   "verifier": "fresh-seed-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.03746,
+      0.03252,
+      0.03521,
+      0.04076,
+      0.03421
+     ],
+     "improved_in": 5,
+     "of": 5,
+     "relative_change": 0.5833,
+     "seeds": [
+      1047,
+      1048,
+      1049,
+      1050,
+      1051
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.01649,
+      0.01451,
+      0.0145,
+      0.0172,
+      0.01238
+     ]
+    },
+    {
+     "base_loss": [
+      0.01573,
+      0.01514,
+      0.02486,
+      0.02249,
+      0.02596
+     ],
+     "improved_in": 5,
+     "of": 5,
+     "relative_change": 0.4468,
+     "seeds": [
+      1047,
+      1048,
+      1049,
+      1050,
+      1051
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.01019,
+      0.00831,
+      0.02218,
+      0.0082,
+      0.00875
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
   "id": "ml-fc9b0b70f469",
   "kind": "ml",
   "novelty": "not checked",
@@ -510,7 +568,7 @@
   },
   "source": "ml_research (grid)",
   "statement": "[AI research: small transformers] changing batch = 256 (batch size) improves held-out loss (held-out loss -62.4% in screening, recipe 02b1860a09)",
-  "status": "candidate",
-  "verifier": null
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]
