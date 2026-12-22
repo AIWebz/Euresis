@@ -14111,3 +14111,5 @@
 - 2026-12-22 19:56 segment start (budget 30 min; model: Qwen3-8B; 6 discoveries so far)
 - 2026-12-22 19:56 round 12695: insurance and risk
 - 2026-12-22 20:00 round 12696: auction with a reserve price
+- 2026-12-22 20:05 round 12697: two-body decay
+- 2026-12-22 20:07 round 12698: collision
