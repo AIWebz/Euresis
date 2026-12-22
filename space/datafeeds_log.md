@@ -9542,3 +9542,5 @@ gradient
 - 2026-12-20 19:04 FINDING (confirmed on held-out rows): In 'Retrospective Dropout Study in Colombia University Students - Dataset and Source Code' (Zenodo, doi 10.5281/zenodo.23965012): 'materias_reprobadas' is linear in 'creditos_reprobados_calculados' (R² = 0.963 on the discovery half); held-out R² = 0.965 [emp-efed8565f359]
 - 2026-12-20 19:05 FINDING (confirmed on held-out rows): In 'C-NET: Enhanced Temporal Residual Convolution for Carbon Price Forecasting with Explainabl' (Zenodo, doi 10.5281/zenodo.18181659): 'gen_coal' follows a power law in 'emissions_intensity_gco2_per_kwh' (R² = 0.913 on the discovery half); held-out R² = 0.933 [emp-e7ebb3938b92]
 - 2026-12-20 19:05 data feeds: 56704 datasets analysed so far, 8131 confirmed findings
+- 2026-12-22 03:37 data feeds: online
+- 2026-12-22 03:38 data feeds: 56709 datasets analysed so far, 8131 confirmed findings
