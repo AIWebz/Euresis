@@ -403,6 +403,21 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: DisCo-CLIP: A Distributed Contrastive Loss for Memory Efficient CLIP Training (https://arxiv.org/abs/2304.08480v1)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "24d5d2ac45",
+   "change": {
+    "batch": 64
+   },
+   "claim": "ml-d28fd1ef98db",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -0.6119,
+    "hist": -1.0764,
+    "sort": -1.5478
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Small Batch Size Training for Language Models: When Vanilla SGD Works, and Why Gradient Ac (https://arxiv.org/abs/2507.07101v4)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -505,7 +520,7 @@
    "when": "2026-12-22 19:09"
   }
  ],
- "seed_counter": 1543,
+ "seed_counter": 1556,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -1005,6 +1020,14 @@
     "init_scale": 0.5
    },
    "outcome": "improves in screening but did NOT replicate on fresh seeds (held-out loss -54.3% on sort, held-out loss +56.7% on hist)",
+   "source": "model"
+  },
+  {
+   "base_hash": "24d5d2ac45",
+   "change": {
+    "batch": 64
+   },
+   "outcome": "hurts: replicated (held-out loss +154.8% sort, held-out loss +107.6% hist); holds at 2\u00d7 width (held-out loss +61.2%)",
    "source": "model"
   }
  ]
