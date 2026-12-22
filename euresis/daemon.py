@@ -18,6 +18,7 @@ To keep it running on your own computer:
 from __future__ import annotations
 
 import subprocess
+import sys
 import time
 
 from .registry import ROOT
@@ -60,18 +61,37 @@ def _rotation(n: int = 4) -> int:
     return r
 
 
+def _stage_in_child(call: str, minutes: float, log=print):
+    """Run one stage in a fresh process (call is e.g. "physics_discover2.run"). Stages that load datasets or JAX
+    keep several GB that Python never returns, which left too little memory for the 14B model; a child process
+    frees everything when it exits, so the daemon itself stays small. If the physics child is killed (e.g. out of
+    memory while loading the 14B), the daemon carries on and the 14B is marked down for the self-tuning."""
+    mod, fn = call.split(".")
+    r = subprocess.run([sys.executable, "-u", "-c", f"from euresis import {mod}; {mod}.{fn}(minutes={minutes})"],
+                       cwd=ROOT, timeout=minutes * 60 + 1200)
+    if r.returncode != 0:
+        if mod == "physics_discover2" and r.returncode < 0:
+            from . import self_tune
+            from .physics_discover2 import LOG
+            starts = [ln for ln in LOG.read_text().splitlines() if "segment start" in ln] if LOG.exists() else []
+            if starts and "14B" in starts[-1]:
+                self_tune.reward_rate("physics.model", "14b", 0, minutes)
+                log("  physics process was killed while using the 14B model (likely out of memory) — 14B marked down")
+        raise RuntimeError(f"{call} process exited with code {r.returncode}")
+
+
 def run(hours: float | None = None, slice_minutes: float = 30, git_push: bool = False, log=print):
-    from . import datafeeds, local_llm, ml_research, physics_discover2, rank, subjects
+    from . import datafeeds, local_llm, rank
     t_end = time.time() + hours * 3600 if hours else None
     cycle = 0
     log(f"Euresis daemon started ({'forever' if not hours else f'{hours} h'}; slices of {slice_minutes:.0f} min; "
         f"local model {'available' if local_llm.available() else 'not installed'})")
     while True:
         cycle += 1
-        stages = [("data feeds", lambda m: datafeeds.run(minutes=m)),
-                  ("physics + economics", lambda m: physics_discover2.run(minutes=m)),
-                  ("AI research", lambda m: ml_research.run(minutes=m)),
-                  ("music + games", lambda m: subjects.run_segment(minutes=m))]
+        stages = [("data feeds", lambda m: _stage_in_child("datafeeds.run", m, log)),
+                  ("physics + economics", lambda m: _stage_in_child("physics_discover2.run", m, log)),
+                  ("AI research", lambda m: _stage_in_child("ml_research.run", m, log)),
+                  ("music + games", lambda m: _stage_in_child("subjects.run_segment", m, log))]
         if cycle == 1:
             rot = _rotation()                            # each run starts at the next stage, so all get time
         for name, step in stages[rot:] + stages[:rot]:
