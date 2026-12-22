@@ -9777,3 +9777,4 @@ gradient
 - 2026-12-22 21:51 FINDING (confirmed on held-out rows): In 'Data: Avian cultural services peak in tropical wet forests' (Zenodo, doi 10.5061/dryad.pzgmsbcj6): 'BirdwatchingLocal_Mean' grows exponentially in 'AcousticLocal_Mean' (R² = 0.903 on the discovery half); held-out R² = 0.914 [emp-1119e839701d]
 - 2026-12-22 21:51 FINDING (confirmed on held-out rows): In 'Data: Avian cultural services peak in tropical wet forests' (Zenodo, doi 10.5061/dryad.pzgmsbcj6): 'BirdwatchingLocal_IVAR' follows a power law in 'AcousticLocal_IVAR' (R² = 0.965 on the discovery half); held-out R² = 0.958 [emp-add2d4abe5db]
 - 2026-12-22 21:51 data feeds: 58249 datasets analysed so far, 8340 confirmed findings
+- 2026-12-22 22:55 data feeds: online
