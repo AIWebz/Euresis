@@ -320172,10 +320172,15 @@
   "verifier": "held-out-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "doi": "10.5281/zenodo.22096829",
+   "held_out_r2": 0.9031,
+   "held_out_rows": 500,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
   "id": "emp-80ebcd9fb702",
   "kind": "empirical",
-  "novelty": "not checked",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
   "payload": {
    "dataset": "838a07871eb3b5b5.csv",
    "doi": "10.5281/zenodo.22096829",
@@ -320190,7 +320195,385 @@
   },
   "source": "datafeeds.py",
   "statement": "In 'Bibliometric Analysis of Ionizing Radiation for Functional Food Enhancement: Trends, Techn' (Zenodo, doi 10.5281/zenodo.22096829): 'harmonicclosnesscentrality' follows a power law in 'Weighted Degree' (R\u00b2 = 0.909 on the discovery half)",
-  "status": "candidate",
-  "verifier": null
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22096829",
+   "held_out_r2": 0.9514,
+   "held_out_rows": 500,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-203427f44c7a",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "838a07871eb3b5b5.csv",
+   "doi": "10.5281/zenodo.22096829",
+   "form": "power law",
+   "params": [
+    -10.01203459379407,
+    0.5973475786229789
+   ],
+   "seed": 1944008416,
+   "x": "Weighted Degree",
+   "y": "pageranks"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Bibliometric Analysis of Ionizing Radiation for Functional Food Enhancement: Trends, Techn' (Zenodo, doi 10.5281/zenodo.22096829): 'pageranks' follows a power law in 'Weighted Degree' (R\u00b2 = 0.958 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22096829",
+   "held_out_r2": 0.9186,
+   "held_out_rows": 500,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-4992f46099f1",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "838a07871eb3b5b5.csv",
+   "doi": "10.5281/zenodo.22096829",
+   "form": "logarithmic",
+   "params": [
+    -0.5534179280621453,
+    0.15255322020514098
+   ],
+   "seed": 1944008416,
+   "x": "Weighted Degree",
+   "y": "eigencentrality"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Bibliometric Analysis of Ionizing Radiation for Functional Food Enhancement: Trends, Techn' (Zenodo, doi 10.5281/zenodo.22096829): 'eigencentrality' grows logarithmically in 'Weighted Degree' (R\u00b2 = 0.931 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22096829",
+   "held_out_r2": 0.9937,
+   "held_out_rows": 500,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-17406c57a1f9",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "838a07871eb3b5b5.csv",
+   "doi": "10.5281/zenodo.22096829",
+   "form": "logarithmic",
+   "params": [
+    0.008025711468611122,
+    0.011239665764914787
+   ],
+   "seed": 1944008416,
+   "x": "closnesscentrality",
+   "y": "pageranks"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Bibliometric Analysis of Ionizing Radiation for Functional Food Enhancement: Trends, Techn' (Zenodo, doi 10.5281/zenodo.22096829): 'pageranks' grows logarithmically in 'closnesscentrality' (R\u00b2 = 0.994 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22096829",
+   "held_out_r2": 0.9574,
+   "held_out_rows": 500,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-4ac7daf147ff",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "838a07871eb3b5b5.csv",
+   "doi": "10.5281/zenodo.22096829",
+   "form": "logarithmic",
+   "params": [
+    68832.89296575342,
+    101440.31497386964
+   ],
+   "seed": 1944008416,
+   "x": "closnesscentrality",
+   "y": "triangles"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Bibliometric Analysis of Ionizing Radiation for Functional Food Enhancement: Trends, Techn' (Zenodo, doi 10.5281/zenodo.22096829): 'triangles' grows logarithmically in 'closnesscentrality' (R\u00b2 = 0.979 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22096829",
+   "held_out_r2": 0.9161,
+   "held_out_rows": 500,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-bc2ef771bcfd",
+  "kind": "empirical",
+  "novelty": "KNOWN: telescope photometry pipeline quantities (flux, background, centroids \u2014 instrument systematics) \u2014 not a discovery",
+  "payload": {
+   "dataset": "838a07871eb3b5b5.csv",
+   "doi": "10.5281/zenodo.22096829",
+   "form": "logarithmic",
+   "params": [
+    1.3329853181469558,
+    1.821994157372169
+   ],
+   "seed": 1944008416,
+   "x": "closnesscentrality",
+   "y": "eigencentrality"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Bibliometric Analysis of Ionizing Radiation for Functional Food Enhancement: Trends, Techn' (Zenodo, doi 10.5281/zenodo.22096829): 'eigencentrality' grows logarithmically in 'closnesscentrality' (R\u00b2 = 0.923 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22096829",
+   "held_out_r2": 0.958,
+   "held_out_rows": 500,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-5621ed892950",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "838a07871eb3b5b5.csv",
+   "doi": "10.5281/zenodo.22096829",
+   "form": "linear",
+   "params": [
+    -64942.91462490689,
+    124834.95566417968
+   ],
+   "seed": 1944008416,
+   "x": "harmonicclosnesscentrality",
+   "y": "triangles"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Bibliometric Analysis of Ionizing Radiation for Functional Food Enhancement: Trends, Techn' (Zenodo, doi 10.5281/zenodo.22096829): 'triangles' is linear in 'harmonicclosnesscentrality' (R\u00b2 = 0.980 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22096829",
+   "held_out_r2": 0.9538,
+   "held_out_rows": 500,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-0e968faa8c35",
+  "kind": "empirical",
+  "novelty": "KNOWN: telescope photometry pipeline quantities (flux, background, centroids \u2014 instrument systematics) \u2014 not a discovery",
+  "payload": {
+   "dataset": "838a07871eb3b5b5.csv",
+   "doi": "10.5281/zenodo.22096829",
+   "form": "logarithmic",
+   "params": [
+    1.0550794167761777,
+    1.490584996330443
+   ],
+   "seed": 1944008416,
+   "x": "harmonicclosnesscentrality",
+   "y": "eigencentrality"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Bibliometric Analysis of Ionizing Radiation for Functional Food Enhancement: Trends, Techn' (Zenodo, doi 10.5281/zenodo.22096829): 'eigencentrality' grows logarithmically in 'harmonicclosnesscentrality' (R\u00b2 = 0.971 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23159713",
+   "held_out_r2": 0.9832,
+   "held_out_rows": 115,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-11efecfbe64b",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "53ac1d54cc675bdc.csv",
+   "doi": "10.5281/zenodo.23159713",
+   "form": "linear",
+   "params": [
+    -7.497537732024627,
+    0.8922700288711021
+   ],
+   "seed": 275896514,
+   "x": "h",
+   "y": "d"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'RAC Beam Shear-Capacity Dataset for Study-Independent and Uncertainty-Aware Machine Learni' (Zenodo, doi 10.5281/zenodo.23159713): 'd' is linear in 'h' (R\u00b2 = 0.986 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.20323533",
+   "held_out_r2": 0.9268,
+   "held_out_rows": 10000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-2550f489f91c",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "d98ea5caf8d7c09d.csv",
+   "doi": "10.5281/zenodo.20323533",
+   "form": "logarithmic",
+   "params": [
+    13.520287429017225,
+    -5.371072207434646
+   ],
+   "seed": 1376479317,
+   "x": "Line",
+   "y": "Current / A"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Electrochemical Characterization Dataset for Commercial N21700-BAK-CG50 Battery Cell' (Zenodo, doi 10.5281/zenodo.20323533): 'Current / A' grows logarithmically in 'Line' (R\u00b2 = 0.930 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.20323533",
+   "held_out_r2": 0.9457,
+   "held_out_rows": 10000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-1ae8514e85b2",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "d98ea5caf8d7c09d.csv",
+   "doi": "10.5281/zenodo.20323533",
+   "form": "linear",
+   "params": [
+    -20.172700698755516,
+    6.0014345006070196
+   ],
+   "seed": 1376479317,
+   "x": "Voltage / V",
+   "y": "Capacity/ Ah"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Electrochemical Characterization Dataset for Commercial N21700-BAK-CG50 Battery Cell' (Zenodo, doi 10.5281/zenodo.20323533): 'Capacity/ Ah' is linear in 'Voltage / V' (R\u00b2 = 0.943 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.20323533",
+   "held_out_r2": 0.9296,
+   "held_out_rows": 10000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-8c17dc858052",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "d98ea5caf8d7c09d.csv",
+   "doi": "10.5281/zenodo.20323533",
+   "form": "exponential",
+   "params": [
+    3.1869572810542866,
+    0.014110052912692773
+   ],
+   "seed": 1376479317,
+   "x": "Current / A",
+   "y": "Ambient Temperature / \u00b0C"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Electrochemical Characterization Dataset for Commercial N21700-BAK-CG50 Battery Cell' (Zenodo, doi 10.5281/zenodo.20323533): 'Ambient Temperature / \u00b0C' grows exponentially in 'Current / A' (R\u00b2 = 0.932 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.6djh9w0x9",
+   "held_out_r2": 0.9275,
+   "held_out_rows": 5716,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-4aaeb90f3dad",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "48844f9d22f334d8.csv",
+   "doi": "10.5061/dryad.6djh9w0x9",
+   "form": "power law",
+   "params": [
+    -0.7381105155272124,
+    0.9359297786396826
+   ],
+   "seed": 2300534448,
+   "x": "diff_z",
+   "y": "odba_z"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Less is more: on-board lossy compression of accelerometer data increases biologging capaci' (Zenodo, doi 10.5061/dryad.6djh9w0x9): 'odba_z' follows a power law in 'diff_z' (R\u00b2 = 0.921 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.6djh9w0x9",
+   "held_out_r2": 0.9275,
+   "held_out_rows": 5716,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-0f6ac18e6e5b",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "48844f9d22f334d8.csv",
+   "doi": "10.5061/dryad.6djh9w0x9",
+   "form": "power law",
+   "params": [
+    -0.7381105155272124,
+    0.9359297786396826
+   ],
+   "seed": 2300534448,
+   "x": "diff_z",
+   "y": "ODBA"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Less is more: on-board lossy compression of accelerometer data increases biologging capaci' (Zenodo, doi 10.5061/dryad.6djh9w0x9): 'ODBA' follows a power law in 'diff_z' (R\u00b2 = 0.921 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.3389/fspas.2021.639068.s001",
+   "held_out_r2": 0.9367,
+   "held_out_rows": 2519,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-80dd7601cd8b",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "d87624df0ce51d64.csv",
+   "doi": "10.3389/fspas.2021.639068.s001",
+   "form": "power law",
+   "params": [
+    7.165181586469513,
+    0.49600114245763066
+   ],
+   "seed": 2490154890,
+   "x": "Force_Constant",
+   "y": "Anharmonic"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data_Sheet_1_Computational Infrared Spectroscopy of 958 Phosphorus-Bearing Molecules.csv' (Figshare, doi 10.3389/fspas.2021.639068.s001): 'Anharmonic' follows a power law in 'Force_Constant' (R\u00b2 = 0.936 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
