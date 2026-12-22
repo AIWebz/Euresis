@@ -179746,6 +179746,26 @@
    "family": "two-body decay",
    "expr": "sqrt((1 - (a + b)**2)*(1 - (a - b)**2))/((1 + a**2 - b**2) * (1 - a**2 + b**2))",
    "why": "affine combination of known quantities (speed of product 1 / c, speed of product 2 / c)"
+  },
+  {
+   "family": "collision",
+   "expr": "e**2*m**2/(e**2*m**2 + (1 - e**2)*(m + 1)**2) + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, Normalized Kinetic Energy Retention Ratio of Target [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "e**2*m**2/(e**2*m**2 + (1 - e**2)*(m + 1)**2) + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, Normalized Kinetic Energy Retention Ratio of Target [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "e*(m + 1)/sqrt(m**2 + 1) + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, Elasticity Factor [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "e + sqrt(m**2 + 1)",
+   "why": "affine combination of known quantities (target speed / initial speed, Impact Quality Factor [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -194782,7 +194802,31 @@
   "auction with a reserve price|Welfare Reserve Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified]|Bidder Surplus Efficiency with Seller Value and Reserve Ratio [model-proposed; physical meaning unverified]",
   "auction with a reserve price|Bidder Surplus Reserve Efficiency with Seller Value [model-proposed; physical meaning unverified]|Bidder Surplus Efficiency with Seller Value and Reserve Ratio [model-proposed; physical meaning unverified]",
   "auction with a reserve price|Bidder Surplus Reserve Efficiency with Seller Value and Reserve Ratio [model-proposed; physical meaning unverified]|Bidder Surplus Efficiency with Seller Value and Reserve Ratio [model-proposed; physical meaning unverified]",
-  "auction with a reserve price|Expected Revenue to Seller's Value Ratio [model-proposed; physical meaning unverified]|Bidder Surplus Efficiency with Seller Value and Reserve Ratio [model-proposed; physical meaning unverified]"
+  "auction with a reserve price|Expected Revenue to Seller's Value Ratio [model-proposed; physical meaning unverified]|Bidder Surplus Efficiency with Seller Value and Reserve Ratio [model-proposed; physical meaning unverified]",
+  "collision|Fraction of kinetic energy retained by the target relative to the projectile [model-proposed; physical meaning unverified]|Elasticity Factor [model-proposed; physical meaning unverified]",
+  "collision|Fraction of kinetic energy retained by the target relative to the projectile [model-proposed; physical meaning unverified]|Impact Quality Factor [model-proposed; physical meaning unverified]",
+  "collision|Impulse ratio of target to projectile [model-proposed; physical meaning unverified]|Elasticity Factor [model-proposed; physical meaning unverified]",
+  "collision|Impulse ratio of target to projectile [model-proposed; physical meaning unverified]|Impact Quality Factor [model-proposed; physical meaning unverified]",
+  "collision|Fraction of Kinetic Energy Retained by the Target Relative to the System [model-proposed; physical meaning unverified]|Elasticity Factor [model-proposed; physical meaning unverified]",
+  "collision|Fraction of Kinetic Energy Retained by the Target Relative to the System [model-proposed; physical meaning unverified]|Impact Quality Factor [model-proposed; physical meaning unverified]",
+  "collision|Ratio of Kinetic Energy of Target to Kinetic Energy of System [model-proposed; physical meaning unverified]|Elasticity Factor [model-proposed; physical meaning unverified]",
+  "collision|Ratio of Kinetic Energy of Target to Kinetic Energy of System [model-proposed; physical meaning unverified]|Impact Quality Factor [model-proposed; physical meaning unverified]",
+  "collision|Fraction of Kinetic Energy Retained by the Target Relative to the Projectile [model-proposed; physical meaning unverified]|Elasticity Factor [model-proposed; physical meaning unverified]",
+  "collision|Fraction of Kinetic Energy Retained by the Target Relative to the Projectile [model-proposed; physical meaning unverified]|Impact Quality Factor [model-proposed; physical meaning unverified]",
+  "collision|Fraction of Kinetic Energy Retained by the Projectile Relative to the System [model-proposed; physical meaning unverified]|Elasticity Factor [model-proposed; physical meaning unverified]",
+  "collision|Fraction of Kinetic Energy Retained by the Projectile Relative to the System [model-proposed; physical meaning unverified]|Impact Quality Factor [model-proposed; physical meaning unverified]",
+  "collision|Kinetic Energy Ratio of the Target to the System After Collision [model-proposed; physical meaning unverified]|Elasticity Factor [model-proposed; physical meaning unverified]",
+  "collision|Kinetic Energy Ratio of the Target to the System After Collision [model-proposed; physical meaning unverified]|Impact Quality Factor [model-proposed; physical meaning unverified]",
+  "collision|Fraction of kinetic energy retained by projectile relative to initial [model-proposed; physical meaning unverified]|Elasticity Factor [model-proposed; physical meaning unverified]",
+  "collision|Fraction of kinetic energy retained by projectile relative to initial [model-proposed; physical meaning unverified]|Impact Quality Factor [model-proposed; physical meaning unverified]",
+  "collision|Fraction of Kinetic Energy Retained by the Projectile Relative to the Target [model-proposed; physical meaning unverified]|Elasticity Factor [model-proposed; physical meaning unverified]",
+  "collision|Fraction of Kinetic Energy Retained by the Projectile Relative to the Target [model-proposed; physical meaning unverified]|Impact Quality Factor [model-proposed; physical meaning unverified]",
+  "collision|Fraction of Kinetic Energy Retained by Projectile Relative to Target [model-proposed; physical meaning unverified]|Elasticity Factor [model-proposed; physical meaning unverified]",
+  "collision|Fraction of Kinetic Energy Retained by Projectile Relative to Target [model-proposed; physical meaning unverified]|Impact Quality Factor [model-proposed; physical meaning unverified]",
+  "collision|Fraction of kinetic energy retained by the target relative to the system [model-proposed; physical meaning unverified]|Elasticity Factor [model-proposed; physical meaning unverified]",
+  "collision|Fraction of kinetic energy retained by the target relative to the system [model-proposed; physical meaning unverified]|Impact Quality Factor [model-proposed; physical meaning unverified]",
+  "collision|Sum of Mass Ratio and Coefficient of Restitution [model-proposed; physical meaning unverified]|Elasticity Factor [model-proposed; physical meaning unverified]",
+  "collision|Sum of Mass Ratio and Coefficient of Restitution [model-proposed; physical meaning unverified]|Impact Quality Factor [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -218168,7 +218212,7 @@
    "k": "1"
   }
  ],
- "rounds": 12689,
+ "rounds": 12690,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
