@@ -320089,5 +320089,108 @@
   "statement": "In 'Bibliometric Analysis of Ionizing Radiation for Functional Food Enhancement: Trends, Techn' (Zenodo, doi 10.5281/zenodo.22096829): 'closnesscentrality' grows exponentially in 'Degree' (R\u00b2 = 0.990 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22096829",
+   "held_out_r2": 0.958,
+   "held_out_rows": 500,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-4c6bb505f3fd",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "838a07871eb3b5b5.csv",
+   "doi": "10.5281/zenodo.22096829",
+   "form": "linear",
+   "params": [
+    -2526.1499861203106,
+    62.482395125048455
+   ],
+   "seed": 1944008416,
+   "x": "Degree",
+   "y": "triangles"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Bibliometric Analysis of Ionizing Radiation for Functional Food Enhancement: Trends, Techn' (Zenodo, doi 10.5281/zenodo.22096829): 'triangles' is linear in 'Degree' (R\u00b2 = 0.980 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22096829",
+   "held_out_r2": 0.9439,
+   "held_out_rows": 500,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-67f114839f6a",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "838a07871eb3b5b5.csv",
+   "doi": "10.5281/zenodo.22096829",
+   "form": "linear",
+   "params": [
+    0.04869980539279788,
+    0.0011421428552230715
+   ],
+   "seed": 1944008416,
+   "x": "Degree",
+   "y": "eigencentrality"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Bibliometric Analysis of Ionizing Radiation for Functional Food Enhancement: Trends, Techn' (Zenodo, doi 10.5281/zenodo.22096829): 'eigencentrality' is linear in 'Degree' (R\u00b2 = 0.956 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22096829",
+   "held_out_r2": 0.8477,
+   "held_out_rows": 500,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-1b67a7ee411a",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "838a07871eb3b5b5.csv",
+   "doi": "10.5281/zenodo.22096829",
+   "form": "linear",
+   "params": [
+    0.5174671917517478,
+    7.96452721910741e-05
+   ],
+   "seed": 1944008416,
+   "x": "Weighted Degree",
+   "y": "closnesscentrality"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Bibliometric Analysis of Ionizing Radiation for Functional Food Enhancement: Trends, Techn' (Zenodo, doi 10.5281/zenodo.22096829): 'closnesscentrality' is linear in 'Weighted Degree' (R\u00b2 = 0.931 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": null,
+  "id": "emp-80ebcd9fb702",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "838a07871eb3b5b5.csv",
+   "doi": "10.5281/zenodo.22096829",
+   "form": "power law",
+   "params": [
+    -1.065995896571537,
+    0.09968102961239937
+   ],
+   "seed": 1944008416,
+   "x": "Weighted Degree",
+   "y": "harmonicclosnesscentrality"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Bibliometric Analysis of Ionizing Radiation for Functional Food Enhancement: Trends, Techn' (Zenodo, doi 10.5281/zenodo.22096829): 'harmonicclosnesscentrality' follows a power law in 'Weighted Degree' (R\u00b2 = 0.909 on the discovery half)",
+  "status": "candidate",
+  "verifier": null
  }
 ]
