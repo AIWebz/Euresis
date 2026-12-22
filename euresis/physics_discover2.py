@@ -20,6 +20,7 @@ Runs until `data/STOP` exists or the segment's time budget ends.
 from __future__ import annotations
 
 import json
+import os
 import random
 import time
 from fractions import Fraction
@@ -29,7 +30,7 @@ import sympy as sp
 from scipy.optimize import minimize
 
 from .local_llm import info as _llm_info
-from . import gate
+from . import gate, quality, self_tune
 from .physics_discover import parse_items
 from .registry import ROOT, Registry, atomic_write
 
@@ -264,8 +265,19 @@ def validate(fam, expr, known):
 
 
 # ------------------------------------------------------------- proposals
-def propose_llm(fam, st, n=4, echo=print):
+PROPOSER_STYLES = {
+    "textbook": "physicists actually use for this system — real textbook formulas, named precisely —",
+    "research": "appear in research papers on this system or its close relatives (efficiencies, ratios of rates or "
+                "energies, figures of merit), named precisely —",
+    "analogy": "are the counterparts, for this system, of well-known quantities from analogous systems (a quality "
+               "factor, an efficiency, a transmission or reflection coefficient, an elasticity), named precisely —",
+}
+PROPOSER_ARMS = [f"{s}@{t}" for s in PROPOSER_STYLES for t in (0.5, 0.8, 1.1)]
+
+
+def propose_llm(fam, st, n=4, echo=print, arm="textbook@0.8"):
     from . import local_llm
+    style, temp = arm.split("@")
     F = FAMILIES[fam]
     v1, v2 = F["vars"]
     known = st["families"][fam]
@@ -273,8 +285,8 @@ def propose_llm(fam, st, n=4, echo=print):
     msg = (f"Physical system: {fam}. {F['meaning']}. Variables {v1}, {v2}; domain: {', '.join(F['assumptions'])}, "
            f"both positive.\nKnown dimensionless quantities (name: SymPy expression):\n"
            + "\n".join(f"  {k}: {x}" for k, x in known.items())
-           + f"\n\nPropose {n} OTHER dimensionless quantities that physicists actually use for this system — real "
-           f"textbook formulas, named precisely — depending on BOTH {v1} and {v2}. Use only + - * /, integer powers "
+           + f"\n\nPropose {n} OTHER dimensionless quantities that {PROPOSER_STYLES[style]} "
+           f"depending on BOTH {v1} and {v2}. Use only + - * /, integer powers "
            "(**) and sqrt. Each must be positive and finite on the domain and not a simple sum or product of the "
            "known ones.\n"
            + ("Rejected before (reason in brackets):\n" + "\n".join(f"  {r['expr']} [{r['why']}]" for r in rej) + "\n"
@@ -282,7 +294,7 @@ def propose_llm(fam, st, n=4, echo=print):
            + 'Reply with JSON only: [{"name": "...", "expr": "..."}, ...]')
     r = local_llm.complete("You are the physics idea generator of Euresis. You propose; a theorem prover decides "
                            "what is true. Reply with JSON only.", [{"role": "user", "content": msg}],
-                           think=False, max_tokens=800, temperature=0.8, log=echo)
+                           think=False, max_tokens=800, temperature=float(temp), log=echo)
     items = parse_items(r["text"] or r["raw"])
     echo(f"  model proposed {len(items)} quantities for {fam} in {r['seconds']} s")
     if not items:
@@ -413,6 +425,31 @@ def implied(st, fam, fn, gn, k):
 
 
 # ---------------------------------------------------------------- one round
+def literature_check(subj, fam, fn, gn, k=None) -> str:
+    """Search arXiv and OpenAlex for the result. A word-level search can only find papers on the same TOPIC, so the
+    label says that, and calls the bound known only if a paper's title/abstract states its exact constant."""
+    from . import literature
+    clean = [x.split(" [")[0] for x in (fn, gn)]
+    try:
+        nv = literature.novelty(f"{fam} {clean[0]} {clean[1]} inequality bound",
+                                keywords=[subj, fam, "inequality"], n=10)
+    except Exception as e:
+        return f"literature: unchecked ({type(e).__name__}: {str(e)[:60]})"
+    papers = nv.get("closest") or []
+    srcs = ", ".join(k_ for k_, v in (nv.get("sources") or {}).items() if str(v).startswith("ok")) or "none reachable"
+    if k is not None:
+        fr = sp.Rational(str(k))
+        marks = {str(fr), f"{float(fr):.4g}", f"{float(fr):.3f}"}
+        for p in papers:
+            text = f"{p.get('title', '')} {p.get('abstract', '')}"
+            if any(m in text for m in marks):
+                return (f"literature: possibly known — the constant {fr} appears in '{p['title'][:90]}' "
+                        f"({p.get('url', '')})")
+    top = f"; closest by topic: '{papers[0]['title'][:80]}'" if papers else ""
+    return (f"literature: {nv.get('papers_searched', 0)} papers searched ({srcs}); none states this bound — a "
+            f"topic-level search, so not proof of novelty{top}")
+
+
 def run_round(st, reg, use_llm, echo=print, max_pairs=24):
     st["rounds"] += 1
     fams = list(FAMILIES)
@@ -420,8 +457,10 @@ def run_round(st, reg, use_llm, echo=print, max_pairs=24):
     log(f"round {st['rounds']}: {fam}", echo)
     exprs = st["families"][fam]
     new = {}
+    arm = None
     if use_llm:
-        for item in propose_llm(fam, st, echo=echo):
+        arm = self_tune.choose("physics.proposer", PROPOSER_ARMS)
+        for item in propose_llm(fam, st, echo=echo, arm=arm):
             E, why = validate(fam, item["expr"], {**exprs, **new})
             name = str(item.get("name") or item["expr"])[:80] + " [model-proposed; physical meaning unverified]"
             if E is None:
@@ -431,6 +470,10 @@ def run_round(st, reg, use_llm, echo=print, max_pairs=24):
                 new[name] = str(E)
                 echo(f"    accepted: {name} = {E}")
     exprs.update(new)
+    if arm:
+        self_tune.reward("physics.proposer", arm, len(new), max(0, 4 - len(new)))
+        st.setdefault("accepted_this_segment", 0)
+        st["accepted_this_segment"] += len(new)
     s1, s2 = syms(fam)
     loc = {s1.name: s1, s2.name: s2}
     pairs = [(x, y) for x in exprs for y in exprs if x != y and f"{fam}|{x}|{y}" not in st["tried"]]
@@ -459,11 +502,14 @@ def run_round(st, reg, use_llm, echo=print, max_pairs=24):
         where = (f"equality at ({s1}, {s2}) ≈ ({x0:.6g}, {y0:.6g})" if inn
                  else f"tight only at the edge of the domain, near ({x0:.3g}, {y0:.3g})")
         subj = FAMILIES[fam].get("subject", "physics")
-        stmt = f"[{subj}: {fam}] {fn} ≥ {k} × {gn}   on {', '.join(FAMILIES[fam]['assumptions'])} ({where})"
+        dom = quality.positive_domain(FAMILIES[fam]["vars"], FAMILIES[fam]["assumptions"])
+        stmt = f"[{subj}: {fam}] {fn} ≥ {k} × {gn}   on {dom} ({where})"
         cid = reg.add("physics-relation", stmt, payload, source=f"physics_discover2 round {st['rounds']}")
         gate.check(reg, cid, log=lambda *a: None)
         if reg.get(cid)["status"] != "proved":
             continue
+        if arm and (fn in new or gn in new):
+            self_tune.reward("physics.proposer", arm, 1, 0)          # a proposed quantity led to a proved sharp bound
         rs = ratio_samples(fam, f, g)
         known = KNOWN.get((fam, fn, gn))
         chain = implied(st, fam, fn, gn, k)
@@ -490,7 +536,9 @@ def run_round(st, reg, use_llm, echo=print, max_pairs=24):
             caveat = ("; involves a model-proposed quantity whose physical meaning is unverified"
                       if "model-proposed" in fn + gn else "")
             reg.set_novelty(cid, "not a known result in Euresis' knowledge; not implied by proved bounds; "
-                                 "physics literature unchecked (arXiv unreachable from this environment)" + caveat)
+                                 + literature_check(subj, fam, fn, gn, k) + caveat)
+            if arm:
+                self_tune.reward("physics.proposer", arm, 3, 0)      # a discovery is worth more than an acceptance
             rec = {"claim": cid, "statement": stmt, "family": fam, "round": st["rounds"], "ratio": rs,
                    "equality_at": [x0, y0]}
             st["discoveries"].append(rec)
@@ -505,6 +553,16 @@ def run(minutes=100.0, use_llm=None, echo=print):
         use_llm = local_llm.available() and not local_llm.chat_active()
     st, reg = load_state(), Registry()
     t0 = time.time()
+    model_arm, prev_size = None, os.environ.get("EURESIS_LOCAL_SIZE")
+    if use_llm:
+        sizes = [k for k in local_llm.MODELS if local_llm._installed(k)]
+        if len(sizes) > 1:
+            model_arm = self_tune.choose_rate("physics.model", sizes)
+            if model_arm == "14b" and local_llm.mem_available_gb() < local_llm.MODELS["14b"]["size_gb"] + 2.5:
+                model_arm = "8b"                        # not enough free memory for the larger model right now
+            local_llm.unload()
+            os.environ["EURESIS_LOCAL_SIZE"] = model_arm
+    st["accepted_this_segment"] = 0
     log(f"segment start (budget {minutes:.0f} min; model: {_llm_info()['name'] if use_llm else 'none'}; "
         f"{len(st['discoveries'])} discoveries so far)", echo)
     while time.time() - t0 < minutes * 60:
@@ -525,6 +583,14 @@ def run(minutes=100.0, use_llm=None, echo=print):
             log("seed library exhausted and no model to propose new quantities", echo)
             break
     local_llm.unload()                                  # free the memory between segments
+    if model_arm:
+        self_tune.reward_rate("physics.model", model_arm, st.get("accepted_this_segment", 0),
+                              (time.time() - t0) / 60)
+        if prev_size is None:
+            os.environ.pop("EURESIS_LOCAL_SIZE", None)
+        else:
+            os.environ["EURESIS_LOCAL_SIZE"] = prev_size
+    save_state(st)
     log(f"segment end: {st['rounds']} rounds, {len(st['discoveries'])} discoveries, "
         f"{len(st['rediscoveries'])} known laws rediscovered", echo)
     return st

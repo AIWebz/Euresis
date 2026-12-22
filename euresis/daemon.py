@@ -46,17 +46,35 @@ def _git_push(log):
     log("  push failed (offline?) — results are committed locally")
 
 
+def _rotation(n: int = 4) -> int:
+    """Which stage this run starts with; advances by one per run (kept in data/daemon_rotation)."""
+    f = ROOT / "data" / "daemon_rotation"
+    try:
+        r = (int(f.read_text().strip()) + 1) % n
+    except (OSError, ValueError):
+        r = 0
+    try:
+        f.write_text(str(r))
+    except OSError:
+        pass
+    return r
+
+
 def run(hours: float | None = None, slice_minutes: float = 30, git_push: bool = False, log=print):
-    from . import datafeeds, local_llm, physics_discover2, subjects
+    from . import datafeeds, local_llm, ml_research, physics_discover2, rank, subjects
     t_end = time.time() + hours * 3600 if hours else None
     cycle = 0
     log(f"Euresis daemon started ({'forever' if not hours else f'{hours} h'}; slices of {slice_minutes:.0f} min; "
         f"local model {'available' if local_llm.available() else 'not installed'})")
     while True:
         cycle += 1
-        for name, step in (("data feeds", lambda m: datafeeds.run(minutes=m)),
-                           ("physics + economics", lambda m: physics_discover2.run(minutes=m)),
-                           ("music + games", lambda m: subjects.run_segment(minutes=m))):
+        stages = [("data feeds", lambda m: datafeeds.run(minutes=m)),
+                  ("physics + economics", lambda m: physics_discover2.run(minutes=m)),
+                  ("AI research", lambda m: ml_research.run(minutes=m)),
+                  ("music + games", lambda m: subjects.run_segment(minutes=m))]
+        if cycle == 1:
+            rot = _rotation()                            # each run starts at the next stage, so all get time
+        for name, step in stages[rot:] + stages[:rot]:
             if STOP.exists():
                 log("STOP file found — daemon stopping")
                 return
@@ -70,6 +88,10 @@ def run(hours: float | None = None, slice_minutes: float = 30, git_push: bool = 
                 step(m)
             except Exception as e:                       # one engine failing must not stop discovery
                 log(f"  {name} failed: {type(e).__name__}: {e}")
+            try:                                         # lead every report with the results that matter
+                rank.write(log=log)
+            except Exception as e:
+                log(f"  ranking failed: {type(e).__name__}: {e}")
             try:                                         # keep the published chat's results current
                 from .chat import export_site
                 export_site(log=log)

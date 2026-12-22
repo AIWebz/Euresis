@@ -542,6 +542,17 @@ def main(argv=None):
     sj.add_argument("--game-digits", type=int, default=3); sj.add_argument("--game-minutes", type=float, default=30)
     sj.add_argument("--segment", type=float, default=0, help="run one time-boxed segment of the open-ended search")
     sj.set_defaults(fn=cmd_subjects)
+    ai = sub.add_parser("ai-research", help="replicated experiments on small transformers; adopts what works")
+    ai.add_argument("--minutes", type=float, default=20)
+    ai.set_defaults(fn=lambda a: __import__("euresis.ml_research", fromlist=["run"]).run(minutes=a.minutes))
+    sub.add_parser("top", help="rank results by interest → space/top_results.md").set_defaults(
+        fn=lambda a: [print(f"{i}. [{r['category']}, {r['score']}] {r['statement'][:150]}")
+                      for i, r in enumerate(__import__("euresis.rank", fromlist=["write"]).write(), 1)])
+    sub.add_parser("relabel", help="apply the improved quality checks to past results").set_defaults(
+        fn=lambda a: __import__("euresis.relabel", fromlist=["run"]).run())
+    sub.add_parser("self-tuning", help="what Euresis has learned about its own settings").set_defaults(
+        fn=lambda a: print(__import__("json").dumps(__import__("euresis.self_tune", fromlist=["summary"]).summary(),
+                                                    indent=1)))
     dm = sub.add_parser("daemon", help="always-on discovery across every engine, online or offline")
     dm.add_argument("--hours", type=float, default=0, help="stop after this many hours (default: forever)")
     dm.add_argument("--slice", type=float, default=30, help="minutes per engine per cycle")

@@ -28,6 +28,7 @@ from pathlib import Path
 
 import numpy as np
 
+from . import quality
 from .registry import ROOT, Registry, atomic_write
 
 CACHE = ROOT / "data" / "feeds"
@@ -318,6 +319,8 @@ def analyse(path: Path, item: dict, reg: Registry, echo=print) -> list[dict]:
             names = {a_, b_}
             if names & {"se", "sem", "standard error", "std_err", "stderr"} and names & {"n", "sample size", "n_total", "size"}:
                 continue                      # SE = σ/√n: a statistical identity, not a law
+            if quality.trivial_pair(cx, cy):
+                continue                      # true by construction: statistic vs p-value, residual vs source, …
             order = np.arange(len(x))
             if all(abs(np.corrcoef(np.argsort(np.argsort(v)), order)[0, 1]) > 0.98 for v in (x, y)):
                 continue                      # both columns just increase down the table (timestamps, counters)

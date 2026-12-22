@@ -36,7 +36,7 @@ SHARD_SIZE = 20000                              # claims per shard file (~20 MB 
 
 STATUSES = ("candidate", "proved", "verified-numeric", "refuted", "unverified")
 KINDS = ("inequality", "z3", "identity", "constant", "orbit", "lean", "physics-relation", "music", "game",
-         "empirical")
+         "empirical", "ml")
 
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS claims (
@@ -133,6 +133,22 @@ class Registry:
             raise KeyError(cid)
         self._export()
 
+    def set_statement(self, cid: str, statement: str):
+        """Correct a claim's wording (e.g. its stated domain). The payload — and so the id — is unchanged."""
+        with self._conn() as c:
+            c.execute("UPDATE claims SET statement=?, updated=? WHERE id=?", (statement, time.time(), cid))
+        self._export()
+
+    @contextmanager
+    def batch(self):
+        """Many updates, one export at the end (exporting rewrites the shard files)."""
+        self._deferred = True
+        try:
+            yield self
+        finally:
+            self._deferred = False
+            self._export()
+
     def set_novelty(self, cid: str, novelty: str):
         with self._conn() as c:
             c.execute("UPDATE claims SET novelty=?, updated=? WHERE id=?", (novelty, time.time(), cid))
@@ -183,7 +199,7 @@ class Registry:
         return files
 
     def _export(self):
-        if not self.export_path:
+        if not self.export_path or getattr(self, "_deferred", False):
             return
         by_kind: dict[str, list] = {}
         for d in self.claims():                    # ordered by creation, so new claims land in the last shard

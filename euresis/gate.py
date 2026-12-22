@@ -231,8 +231,14 @@ def verify_game(p: dict) -> tuple[str, dict]:
     return verify_claim(p)
 
 
+def verify_ml(p: dict) -> tuple[str, dict]:
+    from .ml_research import verify_claim
+    return verify_claim(p)
+
+
 VERIFIERS = {
     "game": ("guy-smith-periodicity", verify_game),
+    "ml": ("fresh-seed-replication", verify_ml),
     "music": ("exhaustive-z12", verify_music),
     "empirical": ("held-out-replication", verify_empirical),
     "inequality": ("z3+sampling", verify_inequality),
