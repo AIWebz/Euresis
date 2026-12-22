@@ -1,3 +1,5 @@
 - 2026-12-22 07:40 segment start (budget 30 min; 0 findings, 0 adopted so far)
 - 2026-12-22 07:41 recipe progress: sort held-out loss 0.0702 → 0.0702 (+0.0%); hist held-out loss 0.0354 → 0.0354 (+0.0%)
 - 2026-12-22 07:44 segment start (budget 30 min; 0 findings, 0 adopted so far)
+- 2026-12-22 07:46 model proposals not runnable (already tested, unchanged, or off the menu): [{"change": {"setting": 0.002}, "reason": "A higher learning rate may improve convergence speed and exploit the curvature of the loss landscape more effectively."}, {"change": {"setting": "cosine"}, "reason": "Cosine learning rate decay can lead to better generalization by allowing for more gradual 
+- 2026-12-22 07:47 segment start (budget 30 min; 0 findings, 0 adopted so far)
