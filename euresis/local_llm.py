@@ -86,8 +86,8 @@ def download(which: str | None = None, log=print) -> Path:
 
 
 def _cgroup_free_gb() -> float:
-    """Free memory under this container's memory limit (cgroup v2 or v1), counting reclaimable inactive file
-    cache as free; inf if there is no limit. The kernel kills a process when the cgroup limit is hit, even while
+    """Free memory under this container's memory limit (cgroup v2 or v1), counting reclaimable file cache (not
+    pages a running program has mapped) as free; inf if there is no limit. The kernel kills a process when the cgroup limit is hit, even while
     /proc/meminfo still shows memory available, so this is the number that matters."""
     try:
         cg = next((l.split(":", 2)[2] for l in Path("/proc/self/cgroup").read_text().splitlines()
@@ -100,7 +100,12 @@ def _cgroup_free_gb() -> float:
                 if raw == "max" or int(raw) > 1 << 60:
                     return float("inf")
                 stat = dict(l.split() for l in (base / "memory.stat").read_text().splitlines() if " " in l)
-                free = int(raw) - int((base / cur).read_text()) + int(stat.get("inactive_file", 0))
+                # file cache is reclaimable by the kernel (active or inactive), except pages a running program has
+                # mapped (e.g. a loaded model's weights); anonymous memory is what really counts against the limit
+                cache = int(stat.get("total_active_file", stat.get("active_file", 0))) + \
+                    int(stat.get("total_inactive_file", stat.get("inactive_file", 0)))
+                mapped = int(stat.get("total_mapped_file", stat.get("mapped_file", stat.get("file_mapped", 0))))
+                free = int(raw) - int((base / cur).read_text()) + max(0, cache - mapped)
                 return free / 1e9
     except (OSError, ValueError, StopIteration, IndexError):
         pass
