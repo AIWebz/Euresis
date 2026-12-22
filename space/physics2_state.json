@@ -304,7 +304,9 @@
    "Relative Risk Aversion Index Adjusted Squared [model-proposed; physical meaning unverified]": "1/(sqrt(-L*p + 1) - 1 + 1/(p*sqrt(1 - L) - p + 1)) + 1/(1 - L) + (1 - L)**(-2) - 2/sqrt(1 - L)",
    "Insurance Risk Adjustment Ratio Adjusted [model-proposed; physical meaning unverified]": "sqrt(-L*p + 1)/(-p*sqrt(1 - L) + p - sqrt(1 - L) + 1 + 1/(p*sqrt(1 - L) - p + 1))",
    "Insurance Risk Adjustment Ratio Squared Adjusted [model-proposed; physical meaning unverified]": "(-L*p + 1)**2/(-p*sqrt(1 - L) + sqrt(1 - L) - 1 + 2/(p*sqrt(1 - L) - p + 1))**2",
-   "Insurance Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]": "L*p/(-p*sqrt(1 - L) + p + sqrt(1 - L) - sqrt(-L*p + 1) + 1 + 2/(p*sqrt(1 - L) - p + 1))"
+   "Insurance Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]": "L*p/(-p*sqrt(1 - L) + p + sqrt(1 - L) - sqrt(-L*p + 1) + 1 + 2/(p*sqrt(1 - L) - p + 1))",
+   "Insurance Efficiency Ratio [model-proposed; physical meaning unverified]": "sqrt(-L*p + 1)/(p*sqrt(1 - L) - p + 1 + 1/(p*sqrt(1 - L) - p + 1))",
+   "Insurance Quality Factor [model-proposed; physical meaning unverified]": "sqrt(-L*p + 1)/sqrt(L**2*p*(1 - p) + (p*sqrt(1 - L) - p + 1)**2)"
   },
   "auction with a reserve price": {
    "expected revenue": "1/3 + r**2 - 4*r**3/3",
@@ -179786,6 +179788,16 @@
    "family": "Cournot duopoly",
    "expr": "((1 - 2*c1 + c2)**2 + (1 - 2*c2 + c1)**2)/((1 - c1)**2 + (1 - c2)**2)",
    "why": "affine combination of known quantities (output of firm 1, Hirshleifer Index [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(p*(1 - p)*L**2)/(p*sqrt(1 - L) - p + 1)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "L*p/(sqrt(1 - L) - sqrt(-L*p + 1) + 1 + 1/(p*sqrt(1 - L) - p + 1))",
+   "why": "affine combination of known quantities (expected wealth, Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -194942,7 +194954,31 @@
   "Cournot duopoly|Price Deviation Ratio [model-proposed; physical meaning unverified]|Profit Symmetry Index [model-proposed; physical meaning unverified]",
   "Cournot duopoly|Price Deviation Ratio [model-proposed; physical meaning unverified]|Market Price Resilience Index [model-proposed; physical meaning unverified]",
   "Cournot duopoly|Cournot Equilibrium Deviation Ratio [model-proposed; physical meaning unverified]|Profit Symmetry Index [model-proposed; physical meaning unverified]",
-  "Cournot duopoly|Cournot Equilibrium Deviation Ratio [model-proposed; physical meaning unverified]|Market Price Resilience Index [model-proposed; physical meaning unverified]"
+  "Cournot duopoly|Cournot Equilibrium Deviation Ratio [model-proposed; physical meaning unverified]|Market Price Resilience Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|expected wealth|Insurance Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|expected wealth|Insurance Quality Factor [model-proposed; physical meaning unverified]",
+  "insurance and risk|expected utility|Insurance Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|expected utility|Insurance Quality Factor [model-proposed; physical meaning unverified]",
+  "insurance and risk|certainty equivalent|Insurance Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|certainty equivalent|Insurance Quality Factor [model-proposed; physical meaning unverified]",
+  "insurance and risk|risk premium|Insurance Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|risk premium|Insurance Quality Factor [model-proposed; physical meaning unverified]",
+  "insurance and risk|actuarially fair insurance premium|Insurance Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|actuarially fair insurance premium|Insurance Quality Factor [model-proposed; physical meaning unverified]",
+  "insurance and risk|maximum premium the person would pay for full insurance|Insurance Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|maximum premium the person would pay for full insurance|Insurance Quality Factor [model-proposed; physical meaning unverified]",
+  "insurance and risk|variance of wealth|Insurance Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|variance of wealth|Insurance Quality Factor [model-proposed; physical meaning unverified]",
+  "insurance and risk|Risk-adjusted expected utility [model-proposed; physical meaning unverified]|Insurance Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|Risk-adjusted expected utility [model-proposed; physical meaning unverified]|Insurance Quality Factor [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance risk sensitivity [model-proposed; physical meaning unverified]|Insurance Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance risk sensitivity [model-proposed; physical meaning unverified]|Insurance Quality Factor [model-proposed; physical meaning unverified]",
+  "insurance and risk|Coefficient of Risk Aversion [model-proposed; physical meaning unverified]|Insurance Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|Coefficient of Risk Aversion [model-proposed; physical meaning unverified]|Insurance Quality Factor [model-proposed; physical meaning unverified]",
+  "insurance and risk|Relative Risk Aversion [model-proposed; physical meaning unverified]|Insurance Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|Relative Risk Aversion [model-proposed; physical meaning unverified]|Insurance Quality Factor [model-proposed; physical meaning unverified]",
+  "insurance and risk|Expected Utility Deviation [model-proposed; physical meaning unverified]|Insurance Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|Expected Utility Deviation [model-proposed; physical meaning unverified]|Insurance Quality Factor [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -218404,9 +218440,33 @@
    "f": "Scattered photon wavelength shift factor [model-proposed; physical meaning unverified]",
    "g": "Photon energy transfer factor [model-proposed; physical meaning unverified]",
    "k": "2/9"
+  },
+  {
+   "family": "insurance and risk",
+   "f": "expected wealth",
+   "g": "Insurance Efficiency Ratio [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "insurance and risk",
+   "f": "Coefficient of Risk Aversion [model-proposed; physical meaning unverified]",
+   "g": "Insurance Quality Factor [model-proposed; physical meaning unverified]",
+   "k": "1/2"
+  },
+  {
+   "family": "insurance and risk",
+   "f": "Relative Risk Aversion [model-proposed; physical meaning unverified]",
+   "g": "Insurance Efficiency Ratio [model-proposed; physical meaning unverified]",
+   "k": "2"
+  },
+  {
+   "family": "insurance and risk",
+   "f": "Relative Risk Aversion [model-proposed; physical meaning unverified]",
+   "g": "Insurance Quality Factor [model-proposed; physical meaning unverified]",
+   "k": "1"
   }
  ],
- "rounds": 12694,
+ "rounds": 12695,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
@@ -219694,5 +219754,5 @@
    "known": "\u03b3_w = \u03b3_u \u03b3_v (1 + uv)"
   }
  ],
- "accepted_this_segment": 1
+ "accepted_this_segment": 2
 }
