@@ -200,6 +200,21 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Label Noise in Adversarial Training: A Novel Perspective to Study Robust Overfitting (https://arxiv.org/abs/2110.03135v4)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "02b1860a09",
+   "change": {
+    "batch": 256
+   },
+   "claim": "ml-d5a18698d8dd",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -1.9177,
+    "hist": -7.8638,
+    "sort": -6.2425
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Small Batch Size Training for Language Models: When Vanilla SGD Works, and Why Gradient Ac (https://arxiv.org/abs/2507.07101v4)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -260,7 +275,7 @@
    "when": "2026-12-22 09:34"
   }
  ],
- "seed_counter": 1278,
+ "seed_counter": 1295,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -533,6 +548,22 @@
    },
    "outcome": "no consistent effect in screening (3/4 seeds better, held-out loss -21.5%)",
    "source": "grid"
+  },
+  {
+   "base_hash": "02b1860a09",
+   "change": {
+    "weight_decay": 0.3
+   },
+   "outcome": "no consistent effect in screening (1/4 seeds better, held-out loss +6.2%)",
+   "source": "model"
+  },
+  {
+   "base_hash": "02b1860a09",
+   "change": {
+    "batch": 256
+   },
+   "outcome": "hurts: replicated (held-out loss +624.2% sort, held-out loss +786.4% hist); holds at 2\u00d7 width (held-out loss +191.8%)",
+   "source": "model"
   }
  ]
 }
