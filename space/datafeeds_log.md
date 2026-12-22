@@ -9594,3 +9594,4 @@ gradient
 - 2026-12-22 15:29 FINDING (confirmed on held-out rows): In 'Moisture-Dependent Viscoelastic and Mechanical Response of Thermoplastic Polyurethane afte' (Zenodo, doi 10.5281/zenodo.23262871): 'AH75' is linear in 'AW' (R² = 0.974 on the discovery half); held-out R² = 0.970 [emp-aee34a9d5f3f]
 - 2026-12-22 15:29 FINDING (confirmed on held-out rows): In 'Moisture-Dependent Viscoelastic and Mechanical Response of Thermoplastic Polyurethane afte' (Zenodo, doi 10.5281/zenodo.23262871): 'AT20' is linear in 'AW' (R² = 0.984 on the discovery half); held-out R² = 0.982 [emp-58afe7fb2d3d]
 - 2026-12-22 15:32 data feeds: 57027 datasets analysed so far, 8165 confirmed findings
+- 2026-12-22 16:37 data feeds: online
