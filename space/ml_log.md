@@ -11,3 +11,5 @@
 - 2026-12-22 08:17 recipe progress: sort held-out loss 0.0702 → 0.0166 (+76.4%); hist held-out loss 0.0354 → 0.0116 (+67.2%)
 - 2026-12-22 08:31 FINDING (replicated on fresh seeds and a second task): changing schedule = cosine (learning-rate decay after warm-up) hurts held-out loss of small transformers — held-out loss +219.7% on sort, held-out loss +108.4% on hist; holds at 2× width (held-out loss +48.6%); literature: related work exists — read the closest papers before claiming novelty; closest paper: Mapping the Schedule x Bit-Width Boundary in Sub-100M Quantisation-Aware Training (https://arxiv.org/abs/2605.25966v1) [ml-197122d44f9d]
 - 2026-12-22 08:31 segment end: 6 experiments (3 replicated findings, 2 failed to replicate, 1 no effect); 2 changes adopted in total
+- 2026-12-22 09:34 segment start (budget 8 min; 3 findings, 2 adopted so far)
+- 2026-12-22 09:34 recipe progress: sort held-out loss 0.0702 → 0.0457 (+34.8%); hist held-out loss 0.0354 → 0.0215 (+39.4%)
