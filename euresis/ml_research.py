@@ -477,6 +477,8 @@ def run(minutes: float = 20, use_llm: bool | None = None, echo=print) -> dict:
                 except Exception as e:
                     echo(f"  model unavailable for planning ({type(e).__name__}); using the systematic list")
             if not hyps:
+                if src == "model":                       # a planning call with nothing usable counts as a miss
+                    self_tune.reward("ml.hypothesis_source", "model", 0, 1)
                 src = "grid"
                 hyps = grid_hypotheses(st)[:4]
             if not hyps:
