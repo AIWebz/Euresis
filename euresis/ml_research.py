@@ -53,7 +53,7 @@ MENU = {          # every value a hypothesis may set — the model may only choo
 MEANING = {"lr": "peak learning rate (AdamW)", "warmup": "fraction of steps with linear learning-rate warm-up",
            "schedule": "learning-rate decay after warm-up", "init_scale": "multiplier on the initial weight scale",
            "weight_decay": "AdamW decoupled weight decay", "beta2": "AdamW second-moment decay",
-           "grad_clip": "global gradient-norm clipping (0 = off)", "batch": "batch size",
+           "grad_clip": "global gradient-norm clipping (0 = off)", "batch": "batch size (at an equal number of training examples)",
            "depth": "number of transformer blocks", "act": "MLP activation function",
            "label_smoothing": "label smoothing of the cross-entropy target",
            "norm": "layer-normalisation placement (pre-LN, post-LN, none)", "heads": "attention heads"}
@@ -152,7 +152,9 @@ def train(cfg: dict, task: str, seed: int) -> float:
     import optax
     xtr, ytr, xte, yte, V, n_out = make_task(task, seed)
     seq = xtr.shape[1]
-    steps = cfg["steps"]
+    # equal training examples for every batch size: "steps" is counted at batch 64, so a 4x larger batch takes
+    # 4x fewer steps (otherwise a bigger batch would win simply by seeing more data)
+    steps = max(1, round(cfg["steps"] * 64 / cfg["batch"]))
     wu = int(cfg["warmup"] * steps)
     if cfg["schedule"] == "cosine":
         decay = optax.cosine_decay_schedule(cfg["lr"], max(steps - wu, 1))
@@ -406,7 +408,8 @@ def investigate(st, reg, change: dict, source: str, echo=print) -> str:
     st["seed_counter"] += TRANSFER_SEEDS
     tr = paired(base, change, TASKS[0], tseeds, width=2 * base["width"])
     want = direction == "improves"
-    holds = (tr["improved_in"] >= tr["of"] - 1) if want else (tr["improved_in"] <= 1)
+    holds = (tr["improved_in"] >= tr["of"] - 1 and tr["relative_change"] > 0) if want else \
+        (tr["improved_in"] <= 1 and tr["relative_change"] < 0)    # most seeds AND the average must agree
     transfer = (f"holds at 2× width ({pct(tr['relative_change'])})" if holds
                 else f"does NOT hold at 2× width ({pct(tr['relative_change'])}) — may not scale")
     lit = literature_label(change, direction)
