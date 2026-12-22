@@ -14096,3 +14096,5 @@
 - 2026-12-22 12:39 segment end: 12686 rounds, 6 discoveries, 2 known laws rediscovered
 - 2026-12-22 15:32 segment start (budget 30 min; model: Qwen3-14B; 6 discoveries so far)
 - 2026-12-22 15:32 round 12687: insurance and risk
+- 2026-12-22 17:07 segment start (budget 30 min; model: Qwen3-8B; 6 discoveries so far)
+- 2026-12-22 17:07 round 12687: insurance and risk
