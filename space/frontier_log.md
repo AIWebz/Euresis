@@ -9,3 +9,4 @@
 - 2026-12-22 18:25 law did NOT predict the unseen model's best lr (hist -86.3% held-out loss, sort -2.3% held-out loss) [ml-9dbe5162b7a0]
 - 2026-12-22 18:27 follow-up start — recipe diverged on hist at width 256; screening warm-up 10%, pre-LN, pre-LN + warm-up 10%, gradient clipping 1.0 on seeds (401, 402, 403)
 - 2026-12-22 18:30 width 256 screen — recipe: sort 0.00501 (0/3 diverged); hist 1.34447 (3/3 diverged)
+- 2026-12-22 18:32 width 256 screen — warm-up 10%: sort 0.00483 (0/3 diverged); hist 0.05028 (0/3 diverged)
