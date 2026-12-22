@@ -1,3 +1,6 @@
 - 2026-12-22 18:09 frontier study start — recipe norm = post (layer-normalisation placement (pre-LN, post-LN, none)), lr = 0.003 (peak learning rate (AdamW)), schedule = linear (learning-rate decay after warm-up), batch = 32 (batch size (at an equal number of training examples)); 0 runs already stored
 - 2026-12-22 18:10 width 32: held-out loss by lr 0.0005→0.8270, 0.001→0.2714, 0.002→0.0671, 0.004→0.0205, 0.008→0.0110, 0.016→0.0077, 0.032→0.7185; best lr ≈ 0.01191
 - 2026-12-22 18:12 width 64: held-out loss by lr 0.0005→0.1653, 0.001→0.0431, 0.002→0.0142, 0.004→0.0072, 0.008→0.0059, 0.016→0.2408, 0.032→2.9320; best lr ≈ 0.005864
+- 2026-12-22 18:15 width 128: held-out loss by lr 0.0005→0.0337, 0.001→0.0123, 0.002→0.0063, 0.004→0.0035, 0.008→0.4921, 0.016→2.4810, 0.032→3.1150; best lr ≈ 0.003047
+- 2026-12-22 18:15 fitted law: best lr ≈ 0.3562 · width^-0.983 (R² = 0.999 over widths 32, 64, 128); predicted best lr at width 256: 0.001528
+- 2026-12-22 18:15 law proposed [ml-9dbe5162b7a0] — the gate now tests its prediction at width 256 on fresh seeds and both tasks

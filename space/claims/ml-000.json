@@ -3848,5 +3848,50 @@
   "statement": "[AI research: small transformers] changing weight_decay = 0.1 (AdamW decoupled weight decay) hurts held-out loss (held-out loss +21.3% in screening, recipe 2c3176bc87)",
   "status": "refuted",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": null,
+  "id": "ml-9dbe5162b7a0",
+  "kind": "ml",
+  "novelty": "not checked",
+  "payload": {
+   "alpha": -0.9832,
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.999,
+    "depth": 2,
+    "grad_clip": 0.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "fit_best_lr": {
+    "128": 0.003047,
+    "32": 0.011907,
+    "64": 0.005864
+   },
+   "law": "lr_width",
+   "predicted_lr": 0.001528,
+   "prefactor": 0.356214,
+   "r2": 0.9995,
+   "test_seeds": [
+    301,
+    302,
+    303
+   ],
+   "test_width": 256
+  },
+  "source": "frontier (lr scaling law)",
+  "statement": "For small transformers trained with Euresis's recipe (post-LN, AdamW, linear decay, batch 32), the best learning rate scales as width^-0.98 (fitted on widths 32\u2013128, R\u00b2 1.00); predicted best lr at width 256: 0.00153",
+  "status": "candidate",
+  "verifier": null
  }
 ]

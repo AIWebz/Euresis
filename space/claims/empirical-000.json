@@ -317308,5 +317308,86 @@
   "statement": "In 'Data supporting \"California Margin Warming Wets the Western U.S. Southwest but Does Not Cl' (Zenodo, doi 10.5281/zenodo.22802973): 'QDRAI' is linear in 'PmE' (R\u00b2 = 0.965 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22802973",
+   "held_out_r2": 0.9094,
+   "held_out_rows": 46,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-25d5c2370300",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "2169500a23fc14bb.csv",
+   "doi": "10.5281/zenodo.22802973",
+   "form": "linear",
+   "params": [
+    -3.993093964981877,
+    0.644339204345495
+   ],
+   "seed": 3474582731,
+   "x": "QRUNOFF",
+   "y": "QDRAI"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data supporting \"California Margin Warming Wets the Western U.S. Southwest but Does Not Cl' (Zenodo, doi 10.5281/zenodo.22802973): 'QDRAI' is linear in 'QRUNOFF' (R\u00b2 = 0.934 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35231194.v5",
+   "held_out_r2": 0.9858,
+   "held_out_rows": 32,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-19f99e4dce91",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "5dba16a045dcce27.csv",
+   "doi": "10.6084/m9.figshare.35231194.v5",
+   "form": "linear",
+   "params": [
+    -47.832836366794325,
+    0.8858920197937579
+   ],
+   "seed": 4071579190,
+   "x": "n",
+   "y": "n_age"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>Soil physical changes beneath carbon gains in China\u2019s planted forests</b>' (Figshare, doi 10.6084/m9.figshare.35231194.v5): 'n_age' is linear in 'n' (R\u00b2 = 0.985 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35231194.v5",
+   "held_out_r2": 0.9598,
+   "held_out_rows": 32,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-988607ef4dc4",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "5dba16a045dcce27.csv",
+   "doi": "10.6084/m9.figshare.35231194.v5",
+   "form": "linear",
+   "params": [
+    -81.94514279569168,
+    3.2709139483290732
+   ],
+   "seed": 4071579190,
+   "x": "studies",
+   "y": "n_age"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '<b>Soil physical changes beneath carbon gains in China\u2019s planted forests</b>' (Figshare, doi 10.6084/m9.figshare.35231194.v5): 'n_age' is linear in 'studies' (R\u00b2 = 0.971 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
