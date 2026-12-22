@@ -441,7 +441,7 @@ def measure_progress(st, echo=print) -> dict:
     if not st["progress"] or st["progress"][-1]["recipe"] != row["recipe"]:
         st["progress"].append(row)
         log("recipe progress: " + "; ".join(f"{t} held-out loss {row[t]['original']} → {row[t]['current']} "
-                                            f"({row[t]['improvement']:+.1%})" for t in TASKS), echo)
+                                            f"({row[t]['improvement']:.1%} lower)" for t in TASKS), echo)
     return row
 
 
