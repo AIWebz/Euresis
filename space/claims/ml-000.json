@@ -3919,5 +3919,73 @@
   "statement": "For small transformers trained with Euresis's recipe (post-LN, AdamW, linear decay, batch 32), the best learning rate scales as width^-0.98 (fitted on widths 32\u2013128, R\u00b2 1.00); predicted best lr at width 256: 0.00153",
   "status": "refuted",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": null,
+  "id": "ml-5592b1b7ae6f",
+  "kind": "ml",
+  "novelty": "not checked",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.999,
+    "depth": 2,
+    "grad_clip": 0.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "batch": 128
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    1450,
+    1451,
+    1452,
+    1453,
+    1454
+   ],
+   "screen": {
+    "base_loss": [
+     0.01055,
+     0.00809,
+     0.01053,
+     0.0116
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -5.5955,
+    "seeds": [
+     1446,
+     1447,
+     1448,
+     1449
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.06721,
+     0.06889,
+     0.07326,
+     0.05958
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (model)",
+  "statement": "[AI research: small transformers] changing batch = 128 (batch size (at an equal number of training examples)) hurts held-out loss (held-out loss +559.6% in screening, recipe 2c3176bc87)",
+  "status": "candidate",
+  "verifier": null
  }
 ]
