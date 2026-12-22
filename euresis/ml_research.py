@@ -455,7 +455,8 @@ def run(minutes: float = 20, use_llm: bool | None = None, echo=print) -> dict:
     st, reg = load_state(), Registry()
     if use_llm is None:
         use_llm = local_llm.available() and not local_llm.chat_active()
-    log(f"segment start (budget {minutes:.0f} min; {len(st['findings'])} findings, {len(st['adopted'])} adopted so far)",
+    log(f"segment start (budget {minutes:.0f} min; {sum(1 for f in st['findings'] if not f.get('withdrawn'))} findings, "
+        f"{sum(1 for a in st['adopted'] if not a.get('withdrawn'))} adopted so far)",
         echo)
     measure_progress(st, echo=echo)
     save_state(st)
@@ -496,5 +497,5 @@ def run(minutes: float = 20, use_llm: bool | None = None, echo=print) -> dict:
     local_llm.unload()
     save_state(st)
     log(f"segment end: {sum(done.values())} experiments ({done['verified']} replicated findings, {done['refuted']} "
-        f"failed to replicate, {done['null']} no effect); {len(st['adopted'])} changes adopted in total", echo)
+        f"failed to replicate, {done['null']} no effect); {sum(1 for a in st['adopted'] if not a.get('withdrawn'))} changes adopted in total", echo)
     return done
