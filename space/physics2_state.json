@@ -174,7 +174,8 @@
    "Energy-Momentum Ratio [model-proposed; physical meaning unverified]": "sqrt(1 - u**2)*sqrt(1 - v**2) + (u + v)*sqrt(-(u + v)**2/(u*v + 1)**2 + 1)/((u*v + 1)*(sqrt(1 - u**2) + sqrt(1 - v**2)))",
    "Relativistic Kinetic Energy Ratio [model-proposed; physical meaning unverified]": "(sqrt(1 - u**2) + sqrt(1 - v**2) - 2)/(sqrt(-(u + v)**2/(u*v + 1)**2 + 1) - 1)",
    "Relativistic energy-momentum invariant [model-proposed; physical meaning unverified]": "sqrt(1 - u**2)*sqrt(1 - v**2) + (u + v)*sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)/(u*v + 1)",
-   "Relativistic Velocity Addition Factor [model-proposed; physical meaning unverified]": "-(u + v)*sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)/((u*v + 1)*(sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2) + 1)) + (u + v)/(u*v + 1)"
+   "Relativistic Velocity Addition Factor [model-proposed; physical meaning unverified]": "-(u + v)*sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)/((u*v + 1)*(sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2) + 1)) + (u + v)/(u*v + 1)",
+   "Relative Momentum Elasticity [model-proposed; physical meaning unverified]": "sqrt(u**2 + v**2)/sqrt(u*v + 1)"
   },
   "Compton scattering": {
    "scattered photon energy / initial energy": "1/(1 + x*c)",
@@ -179666,6 +179667,21 @@
    "family": "driven oscillator",
    "expr": "r**2/(sqrt(4*r**2*z**2 + (1 - r**2)**2) + 1)",
    "why": "affine combination of known quantities (amplitude / static deflection, resonance amplitude ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 - u**2)*(1 - v**2))/(1 + u*v)",
+   "why": "affine combination of known quantities (composed speed / c, 1/(Lorentz factor of the composed motion))"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "(u + v)/(sqrt(1 - u**2) + sqrt(1 - v**2))",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 + u*v)/(1 - u*v))",
+   "why": "a power or product of known quantities"
   }
  ],
  "tried": [
@@ -194582,7 +194598,31 @@
   "driven oscillator|Peak amplitude ratio [model-proposed; physical meaning unverified]|Energy Transfer Efficiency [model-proposed; physical meaning unverified]",
   "driven oscillator|Peak amplitude ratio [model-proposed; physical meaning unverified]|Dynamic Compliance Factor [model-proposed; physical meaning unverified]",
   "driven oscillator|Resonance frequency ratio (corrected) [model-proposed; physical meaning unverified]|Energy Transfer Efficiency [model-proposed; physical meaning unverified]",
-  "driven oscillator|Resonance frequency ratio (corrected) [model-proposed; physical meaning unverified]|Dynamic Compliance Factor [model-proposed; physical meaning unverified]"
+  "driven oscillator|Resonance frequency ratio (corrected) [model-proposed; physical meaning unverified]|Dynamic Compliance Factor [model-proposed; physical meaning unverified]",
+  "velocity addition|composed speed / c|Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
+  "velocity addition|Galilean sum / c|Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
+  "velocity addition|Lorentz factor of the composed motion|Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
+  "velocity addition|product of the two Lorentz factors|Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
+  "velocity addition|Doppler factor of the composed motion|Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
+  "velocity addition|kinetic energy of the composed motion / mc\u00b2|Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
+  "velocity addition|sum of the two kinetic energies / mc\u00b2|Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic momentum ratio [model-proposed; physical meaning unverified]|Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
+  "velocity addition|Lorentz gamma of the composed motion [model-proposed; physical meaning unverified]|Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
+  "velocity addition|Relative velocity in terms of rapidities [model-proposed; physical meaning unverified]|Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic velocity parameter [model-proposed; physical meaning unverified]|Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
+  "velocity addition|Energy-momentum invariant [model-proposed; physical meaning unverified]|Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
+  "velocity addition|Energy-momentum ratio [model-proposed; physical meaning unverified]|Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
+  "velocity addition|Total relativistic energy / mc\u00b2 [model-proposed; physical meaning unverified]|Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic momentum magnitude ratio [model-proposed; physical meaning unverified]|Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Energy-Momentum Ratio [model-proposed; physical meaning unverified]|Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Energy-Momentum Invariant [model-proposed; physical meaning unverified]|Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Beta Addition [model-proposed; physical meaning unverified]|Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
+  "velocity addition|Total Relativistic Energy Ratio [model-proposed; physical meaning unverified]|Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Momentum Ratio [model-proposed; physical meaning unverified]|Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Velocity Addition [model-proposed; physical meaning unverified]|Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Energy-Momentum Invariant Ratio [model-proposed; physical meaning unverified]|Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
+  "velocity addition|Energy-Momentum Ratio [model-proposed; physical meaning unverified]|Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Kinetic Energy Ratio [model-proposed; physical meaning unverified]|Relative Momentum Elasticity [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -217876,9 +217916,33 @@
    "f": "resonance frequency ratio [model-proposed; physical meaning unverified]",
    "g": "Dynamic Compliance Factor [model-proposed; physical meaning unverified]",
    "k": "2/3"
+  },
+  {
+   "family": "velocity addition",
+   "f": "composed speed / c",
+   "g": "Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "velocity addition",
+   "f": "Galilean sum / c",
+   "g": "Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "velocity addition",
+   "f": "Relative velocity in terms of rapidities [model-proposed; physical meaning unverified]",
+   "g": "Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
+   "k": "1/2"
+  },
+  {
+   "family": "velocity addition",
+   "f": "Relativistic Beta Addition [model-proposed; physical meaning unverified]",
+   "g": "Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
+   "k": "1"
   }
  ],
- "rounds": 12683,
+ "rounds": 12684,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
@@ -219166,5 +219230,5 @@
    "known": "\u03b3_w = \u03b3_u \u03b3_v (1 + uv)"
   }
  ],
- "accepted_this_segment": 2
+ "accepted_this_segment": 3
 }
