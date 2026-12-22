@@ -312,15 +312,34 @@ def _tested(st, change) -> bool:
     return any(t["base_hash"] == h and json.dumps(t["change"], sort_keys=True) == key for t in st["tested"])
 
 
-def grid_hypotheses(st) -> list[dict]:
-    out = []
+def _candidates(st, limit: int = 40) -> list[dict]:
+    """Untested changes to the current recipe: single settings first; once few singles are left, pairs of settings
+    (interactions such as a higher learning rate together with decay), in a reproducible shuffled order."""
+    singles = []
     for k, vals in MENU.items():
         for v in vals:
             c = _valid({k: v}, st["base"])
             if c and not _tested(st, c):
-                out.append(c)
-    random.Random(len(st["tested"])).shuffle(out)
-    return out
+                singles.append(c)
+    rng = random.Random(len(st["tested"]))
+    rng.shuffle(singles)
+    if len(singles) >= 8:
+        return singles[:limit]
+    moves = [{k: v} for k, vals in MENU.items() for v in vals if v != st["base"].get(k)]
+    pairs = []
+    for i, a in enumerate(moves):
+        for b in moves[i + 1:]:
+            if set(a) & set(b):
+                continue
+            c = _valid({**a, **b}, st["base"])
+            if c and len(c) == 2 and not _tested(st, c):
+                pairs.append(c)
+    rng.shuffle(pairs)
+    return (singles + pairs)[:limit]
+
+
+def grid_hypotheses(st) -> list[dict]:
+    return _candidates(st)
 
 
 def llm_hypotheses(st, n=4, echo=print) -> list[dict]:
@@ -328,19 +347,16 @@ def llm_hypotheses(st, n=4, echo=print) -> list[dict]:
     recent = st["tested"][-25:]
     menu = "\n".join(f"  {k}: {MENU[k]}  — {MEANING[k]}" for k in MENU)
     hist = "\n".join(f"  {json.dumps(t['change'])} → {t['outcome']}" for t in recent) or "  (none yet)"
-    untested = [{k: v} for k in MENU for v in MENU[k]
-                if v != st["base"].get(k) and _valid({k: v}, st["base"]) and not _tested(st, {k: v})]
-    options = ", ".join(json.dumps(c)[1:-1] for c in untested) or "(none: combine two settings)"
+    untested = _candidates(st)
+    options = "\n  ".join(f"{i + 1}. {json.dumps(c)[1:-1]}" for i, c in enumerate(untested)) or "(none)"
     msg = (f"You design experiments on small transformers (width {st['base']['width']}, trained with AdamW for "
            f"{st['base']['steps']} steps on sorting and token-counting tasks; score = held-out cross-entropy).\n"
            f"Current recipe: {json.dumps(st['base'])}\n\nYou may change one or two settings, choosing values ONLY from"
            f" this menu:\n{menu}\n\nAlready tested on this line of recipes (outcome) — do NOT propose these again:\n"
-           f"{hist}\n\nSingle changes NOT yet tested (choose from these, alone or two together):\n  {options}\n\n"
-           f"Propose {n} NEW changes most likely to lower held-out loss, each with a one-sentence reason grounded in "
-           'how optimisation or generalisation works. Use the setting names exactly as written in the menu (lr, warmup, '
-           'schedule, init_scale, weight_decay, beta2, grad_clip, batch, depth, act, norm, heads). '
-           'Reply with JSON only, for example: [{"change": {"weight_decay": 0.1}, "reason": "..."}, '
-           '{"change": {"act": "gelu", "warmup": 0.05}, "reason": "..."}]')
+           f"{hist}\n\nChanges NOT yet tested (single settings, or pairs that test how two settings interact), numbered:\n  {options}\n\n"
+           f"Pick the {n} options most likely to lower held-out loss (one option per experiment), each with a "
+           "one-sentence reason grounded in how optimisation or generalisation works. Answer with the option NUMBERS. "
+           'Reply with JSON only, for example: [{"pick": [3], "reason": "..."}, {"pick": [12], "reason": "..."}]')
     r = local_llm.complete("You are the machine-learning research planner of Euresis. You propose; replicated "
                            "experiments decide. Reply with JSON only.", [{"role": "user", "content": msg}],
                            think=False, max_tokens=700, temperature=0.7, log=echo)
@@ -351,6 +367,12 @@ def llm_hypotheses(st, n=4, echo=print) -> list[dict]:
         items = []
     out = []
     for it in items if isinstance(items, list) else []:
+        if isinstance(it, dict) and isinstance(it.get("pick"), list):     # numbered options from the list above
+            merged = {}
+            for k in it["pick"][:1]:
+                if isinstance(k, int) and 1 <= k <= len(untested):
+                    merged.update(untested[k - 1])
+            it = {"change": merged or None}
         c = _valid(it.get("change") if isinstance(it, dict) else None, st["base"])
         if c and not _tested(st, c) and c not in out:
             out.append(c)
@@ -482,7 +504,7 @@ def run(minutes: float = 20, use_llm: bool | None = None, echo=print) -> dict:
                 src = "grid"
                 hyps = grid_hypotheses(st)[:4]
             if not hyps:
-                log("every single change on the menu has been tested against the current recipe", echo)
+                log("every single change and pair on the menu has been tested against the current recipe", echo)
                 break
             queue = [(h, src) for h in hyps]
         change, src = queue.pop(0)
