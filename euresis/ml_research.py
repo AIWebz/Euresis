@@ -327,10 +327,14 @@ def llm_hypotheses(st, n=4, echo=print) -> list[dict]:
     recent = st["tested"][-25:]
     menu = "\n".join(f"  {k}: {MENU[k]}  — {MEANING[k]}" for k in MENU)
     hist = "\n".join(f"  {json.dumps(t['change'])} → {t['outcome']}" for t in recent) or "  (none yet)"
+    untested = [{k: v} for k in MENU for v in MENU[k]
+                if v != st["base"].get(k) and _valid({k: v}, st["base"]) and not _tested(st, {k: v})]
+    options = ", ".join(json.dumps(c)[1:-1] for c in untested) or "(none: combine two settings)"
     msg = (f"You design experiments on small transformers (width {st['base']['width']}, trained with AdamW for "
            f"{st['base']['steps']} steps on sorting and token-counting tasks; score = held-out cross-entropy).\n"
            f"Current recipe: {json.dumps(st['base'])}\n\nYou may change one or two settings, choosing values ONLY from"
-           f" this menu:\n{menu}\n\nAlready tested on this line of recipes (outcome):\n{hist}\n\n"
+           f" this menu:\n{menu}\n\nAlready tested on this line of recipes (outcome) — do NOT propose these again:\n"
+           f"{hist}\n\nSingle changes NOT yet tested (choose from these, alone or two together):\n  {options}\n\n"
            f"Propose {n} NEW changes most likely to lower held-out loss, each with a one-sentence reason grounded in "
            'how optimisation or generalisation works. Use the setting names exactly as written in the menu (lr, warmup, '
            'schedule, init_scale, weight_decay, beta2, grad_clip, batch, depth, act, label_smoothing, norm, heads). '
