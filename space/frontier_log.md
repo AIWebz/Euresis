@@ -1,2 +1,3 @@
 - 2026-12-22 18:09 frontier study start — recipe norm = post (layer-normalisation placement (pre-LN, post-LN, none)), lr = 0.003 (peak learning rate (AdamW)), schedule = linear (learning-rate decay after warm-up), batch = 32 (batch size (at an equal number of training examples)); 0 runs already stored
 - 2026-12-22 18:10 width 32: held-out loss by lr 0.0005→0.8270, 0.001→0.2714, 0.002→0.0671, 0.004→0.0205, 0.008→0.0110, 0.016→0.0077, 0.032→0.7185; best lr ≈ 0.01191
+- 2026-12-22 18:12 width 64: held-out loss by lr 0.0005→0.1653, 0.001→0.0431, 0.002→0.0142, 0.004→0.0072, 0.008→0.0059, 0.016→0.2408, 0.032→2.9320; best lr ≈ 0.005864
