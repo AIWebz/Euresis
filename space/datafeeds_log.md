@@ -9557,3 +9557,8 @@ gradient
 - 2026-12-22 11:39 FINDING (confirmed on held-out rows): In 'The role of climate and population change in global flood exposure and vulnerability' (Figshare, doi 10.6084/m9.figshare.26980498.v1): 'Ptot_base' is linear in 'Psum' (R² = 0.986 on the discovery half); held-out R² = 0.991 [emp-2a5e5aa6b33f]
 - 2026-12-22 11:39 FINDING (confirmed on held-out rows): In 'The role of climate and population change in global flood exposure and vulnerability' (Figshare, doi 10.6084/m9.figshare.26980498.v1): 'Pbs_cntry' is linear in 'GDP_cntry' (R² = 0.978 on the discovery half); held-out R² = 0.978 [emp-797e5d553d10]
 - 2026-12-22 11:39 data feeds: 56755 datasets analysed so far, 8134 confirmed findings
+- 2026-12-22 11:44 data feeds: online
+- 2026-12-22 11:45 FINDING (confirmed on held-out rows): In 'Legacy filtering drives deterministic assembly of soil microbiomes at continental scale' (Zenodo, doi 10.5281/zenodo.21161684): 'Total_OCP_ng_g' follows a power law in 'DDTs..ng.g.' (R² = 0.986 on the discovery half); held-out R² = 0.975 [emp-9f105cf4e12d]
+- 2026-12-22 11:45 FINDING (confirmed on held-out rows): In 'Legacy filtering drives deterministic assembly of soil microbiomes at continental scale' (Zenodo, doi 10.5281/zenodo.21161684): 'Total_OCP_ng_g' follows a power law in 'HCHs..ng.g.' (R² = 0.927 on the discovery half); held-out R² = 0.893 [emp-1f85763edc6b]
+- 2026-12-22 11:46 FINDING (confirmed on held-out rows): In 'Legacy filtering drives deterministic assembly of soil microbiomes at continental scale' (Zenodo, doi 10.5281/zenodo.21161684): 'nat_conn' is linear in 'avg_deg' (R² = 0.951 on the discovery half); held-out R² = 0.947 [emp-94c0c24e41e5]
+- 2026-12-22 11:46 data feeds: 56789 datasets analysed so far, 8137 confirmed findings

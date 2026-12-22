@@ -14073,3 +14073,4 @@
 - 2026-12-22 11:40 14B chosen but only 10.2 GB free (needs 10.5) — using 8B this segment
 - 2026-12-22 11:40 segment start (budget 30 min; model: Qwen3-8B; 6 discoveries so far)
 - 2026-12-22 11:40 round 12677: Compton scattering
+- 2026-12-22 11:45 round 12678: Cournot duopoly
