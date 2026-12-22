@@ -9566,3 +9566,5 @@ gradient
 - 2026-12-22 14:10 data feeds: 56790 datasets analysed so far, 8137 confirmed findings
 - 2026-12-22 15:02 data feeds: online
 - 2026-12-22 15:02 FINDING (confirmed on held-out rows): In 'Context-dependent variability in the population prevalence and individual fitness effects ' (Zenodo, doi 10.5061/dryad.hmgqnk9f5): 'total_plants_in_sbplt' is linear in 'spring_vegetative_recruit_count_per_subplot' (R² = 0.913 on the discovery half); held-out R² = 0.879 [emp-46b2883c6333]
+- 2026-12-22 15:03 FINDING (confirmed on held-out rows): In 'Context-dependent variability in the population prevalence and individual fitness effects ' (Zenodo, doi 10.5061/dryad.hmgqnk9f5): 'total.plants' is linear in 'spring_vegetative_recruit_count_per_subplot' (R² = 0.912 on the discovery half); held-out R² = 0.891 [emp-c9ca41970878]
+- 2026-12-22 15:03 FINDING (confirmed on held-out rows): In 'Context-dependent variability in the population prevalence and individual fitness effects ' (Zenodo, doi 10.5061/dryad.hmgqnk9f5): 'total_unknown' is linear in 'spring_vegetative_recruit_count_per_subplot' (R² = 0.912 on the discovery half); held-out R² = 0.893 [emp-613ec3a1c0c6]
