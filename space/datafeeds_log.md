@@ -9562,3 +9562,4 @@ gradient
 - 2026-12-22 11:45 FINDING (confirmed on held-out rows): In 'Legacy filtering drives deterministic assembly of soil microbiomes at continental scale' (Zenodo, doi 10.5281/zenodo.21161684): 'Total_OCP_ng_g' follows a power law in 'HCHs..ng.g.' (R² = 0.927 on the discovery half); held-out R² = 0.893 [emp-1f85763edc6b]
 - 2026-12-22 11:46 FINDING (confirmed on held-out rows): In 'Legacy filtering drives deterministic assembly of soil microbiomes at continental scale' (Zenodo, doi 10.5281/zenodo.21161684): 'nat_conn' is linear in 'avg_deg' (R² = 0.951 on the discovery half); held-out R² = 0.947 [emp-94c0c24e41e5]
 - 2026-12-22 11:46 data feeds: 56789 datasets analysed so far, 8137 confirmed findings
+- 2026-12-22 13:41 data feeds: online
