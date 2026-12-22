@@ -4137,5 +4137,199 @@
   "statement": "Euresis's self-improved transformer recipe (post-LN, lr 0.003, linear decay, batch 32) diverges on the hist task at width 256; adding warm-up 10% removes the divergence",
   "status": "candidate",
   "verifier": null
+ },
+ {
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.0115,
+      0.00859,
+      0.00882,
+      0.01006,
+      0.00737
+     ],
+     "improved_in": 5,
+     "of": 5,
+     "relative_change": 0.1635,
+     "seeds": [
+      1463,
+      1464,
+      1465,
+      1466,
+      1467
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.00981,
+      0.00755,
+      0.00671,
+      0.00762,
+      0.00706
+     ]
+    },
+    {
+     "base_loss": [
+      0.00825,
+      0.00517,
+      0.00294,
+      0.00693,
+      0.00858
+     ],
+     "improved_in": 3,
+     "of": 5,
+     "relative_change": 0.148,
+     "seeds": [
+      1463,
+      1464,
+      1465,
+      1466,
+      1467
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.0085,
+      0.00392,
+      0.00334,
+      0.00609,
+      0.0053
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
+  "id": "ml-e060026ead24",
+  "kind": "ml",
+  "novelty": "did not replicate \u2014 screening effect was noise or task-specific",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.999,
+    "depth": 2,
+    "grad_clip": 0.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "act": "gelu"
+   },
+   "direction": "improves",
+   "gate_seeds": [
+    1463,
+    1464,
+    1465,
+    1466,
+    1467
+   ],
+   "screen": {
+    "base_loss": [
+     0.01714,
+     0.00883,
+     0.00833,
+     0.0084
+    ],
+    "improved_in": 4,
+    "of": 4,
+    "relative_change": 0.1983,
+    "seeds": [
+     1459,
+     1460,
+     1461,
+     1462
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.01478,
+     0.00706,
+     0.00617,
+     0.00622
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (model)",
+  "statement": "[AI research: small transformers] changing act = gelu (MLP activation function) improves held-out loss (held-out loss -19.8% in screening, recipe 2c3176bc87)",
+  "status": "refuted",
+  "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": null,
+  "id": "ml-fe43143b1702",
+  "kind": "ml",
+  "novelty": "not checked",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.999,
+    "depth": 2,
+    "grad_clip": 0.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "init_scale": 0.5
+   },
+   "direction": "improves",
+   "gate_seeds": [
+    1476,
+    1477,
+    1478,
+    1479,
+    1480
+   ],
+   "screen": {
+    "base_loss": [
+     0.00878,
+     0.0086,
+     0.00638,
+     0.00867
+    ],
+    "improved_in": 4,
+    "of": 4,
+    "relative_change": 0.5129,
+    "seeds": [
+     1472,
+     1473,
+     1474,
+     1475
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.00356,
+     0.00336,
+     0.00409,
+     0.00479
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (model)",
+  "statement": "[AI research: small transformers] changing init_scale = 0.5 (multiplier on the initial weight scale) improves held-out loss (held-out loss -51.3% in screening, recipe 2c3176bc87)",
+  "status": "candidate",
+  "verifier": null
  }
 ]

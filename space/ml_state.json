@@ -454,7 +454,7 @@
    "when": "2026-12-22 15:58"
   }
  ],
- "seed_counter": 1459,
+ "seed_counter": 1472,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -882,6 +882,22 @@
     "batch": 128
    },
    "outcome": "hurts: replicated (held-out loss +546.6% sort, held-out loss +418.2% hist); holds at 2\u00d7 width (held-out loss +321.0%)",
+   "source": "model"
+  },
+  {
+   "base_hash": "2c3176bc87",
+   "change": {
+    "act": "gelu"
+   },
+   "outcome": "improves in screening but did NOT replicate on fresh seeds (held-out loss -16.4% on sort, held-out loss -14.8% on hist)",
+   "source": "model"
+  },
+  {
+   "base_hash": "2c3176bc87",
+   "change": {
+    "warmup": 0.1
+   },
+   "outcome": "no consistent effect in screening (2/4 seeds better, held-out loss +6.3%)",
    "source": "model"
   }
  ]
