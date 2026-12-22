@@ -9631,3 +9631,4 @@ gradient
 - 2026-12-22 17:02 FINDING (confirmed on held-out rows): In 'Data Sheet 1_Contrasting microbial and environmental associations link water availability ' (Figshare, doi 10.3389/fmicb.2026.2000297.s009): 'Q' follows a power law in 'P' (R² = 0.986 on the discovery half); held-out R² = 0.986 [emp-632a82764e64]
 - 2026-12-22 17:07 data feeds: 57400 datasets analysed so far, 8199 confirmed findings
 - 2026-12-22 18:01 data feeds: online
+- 2026-12-22 18:05 FINDING (confirmed on held-out rows): In 'Data from: Do parasites and antioxidant availability affect begging behaviour, growth rate' (Zenodo, doi 10.5061/dryad.m89k18s): 'Hatching date (0=1st of April)' grows logarithmically in 'Offspring ID' (R² = 0.944 on the discovery half); held-out R² = 0.940 [emp-a7fbada3de73]
