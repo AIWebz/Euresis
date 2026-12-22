@@ -4047,10 +4047,43 @@
   "verifier": "fresh-seed-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "results": {
+    "width 256": {
+     "hist": {
+      "fix": 0.070629,
+      "fix_diverged": 0,
+      "recipe": 1.335466,
+      "recipe_diverged": 3
+     },
+     "sort": {
+      "fix": 0.004277,
+      "fix_diverged": 0,
+      "recipe": 0.005737,
+      "recipe_diverged": 0
+     }
+    },
+    "width 64": {
+     "hist": {
+      "fix": 0.007484,
+      "fix_diverged": 0,
+      "recipe": 0.008608,
+      "recipe_diverged": 0
+     },
+     "sort": {
+      "fix": 0.009819,
+      "fix_diverged": 0,
+      "recipe": 0.009049,
+      "recipe_diverged": 0
+     }
+    }
+   },
+   "rule": "fresh seeds [501, 502, 503]: at width 256 the fix beats the recipe on both tasks with no diverged run; adopted only if it costs \u2264 5% at width 64",
+   "small_model_ok": false
+  },
   "id": "ml-ec9e9eb1803e",
   "kind": "ml",
-  "novelty": "not checked",
+  "novelty": "replicated on fresh seeds and two tasks; related work exists \u2014 post-LN transformers are known to need warm-up / be unstable as they grow (Xiong et al. 2020, 'On Layer Normalization in the Transformer Architecture'); a finding about Euresis's own recipe; at width 64 mixed (hist -13%, sort +8.5% held-out loss), so not adopted into the width-64 recipe",
   "payload": {
    "base": {
     "act": "relu",
@@ -4135,8 +4168,8 @@
   },
   "source": "frontier (scale-up stabiliser)",
   "statement": "Euresis's self-improved transformer recipe (post-LN, lr 0.003, linear decay, batch 32) diverges on the hist task at width 256; adding warm-up 10% removes the divergence",
-  "status": "candidate",
-  "verifier": null
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  },
  {
   "evidence": {
@@ -4265,10 +4298,68 @@
   "verifier": "fresh-seed-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.00802,
+      0.0095,
+      0.00742,
+      0.00795,
+      0.00854
+     ],
+     "improved_in": 5,
+     "of": 5,
+     "relative_change": 0.4902,
+     "seeds": [
+      1476,
+      1477,
+      1478,
+      1479,
+      1480
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.00424,
+      0.00555,
+      0.00314,
+      0.00347,
+      0.00474
+     ]
+    },
+    {
+     "base_loss": [
+      0.00697,
+      0.00751,
+      0.00404,
+      0.01015,
+      0.00614
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -0.4881,
+     "seeds": [
+      1476,
+      1477,
+      1478,
+      1479,
+      1480
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.00986,
+      0.01081,
+      0.00823,
+      0.01594,
+      0.00696
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
   "id": "ml-fe43143b1702",
   "kind": "ml",
-  "novelty": "not checked",
+  "novelty": "did not replicate \u2014 screening effect was noise or task-specific",
   "payload": {
    "base": {
     "act": "relu",
@@ -4329,7 +4420,7 @@
   },
   "source": "ml_research (model)",
   "statement": "[AI research: small transformers] changing init_scale = 0.5 (multiplier on the initial weight scale) improves held-out loss (held-out loss -51.3% in screening, recipe 2c3176bc87)",
-  "status": "candidate",
-  "verifier": null
+  "status": "refuted",
+  "verifier": "fresh-seed-replication"
  }
 ]

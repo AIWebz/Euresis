@@ -17,3 +17,6 @@
 - 2026-12-22 18:46 width 256 screen — pre-LN + warm-up 10%: sort 0.00463 (0/3 diverged); hist 0.13042 (0/3 diverged)
 - 2026-12-22 18:49 width 256 screen — gradient clipping 1.0: sort 0.00468 (0/3 diverged); hist 1.33848 (3/3 diverged)
 - 2026-12-22 18:49 best stabiliser on screening seeds: warm-up 10% — the gate re-tests it on fresh seeds (501, 502, 503) at width 256 and checks it does not hurt at width 64 [ml-ec9e9eb1803e]
+- 2026-12-22 18:58 gate width 256: hist recipe 1.33547 (3 diverged) → 0.07063 (0 diverged); sort recipe 0.00574 (0 diverged) → 0.00428 (0 diverged)
+- 2026-12-22 18:58 gate width 64: hist recipe 0.00861 (0 diverged) → 0.00748 (0 diverged); sort recipe 0.00905 (0 diverged) → 0.00982 (0 diverged)
+- 2026-12-22 18:58 FINDING (replicated on fresh seeds and a second task): Euresis's self-improved transformer recipe (post-LN, lr 0.003, linear decay, batch 32) diverges on the hist task at width 256; adding warm-up 10% removes the divergence; but it HURTS at width 64 [ml-ec9e9eb1803e]

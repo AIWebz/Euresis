@@ -240,7 +240,8 @@ def run_fix(minutes: float = 90, echo=print) -> dict:
                              "are known to need warm-up / be unstable as they grow (Xiong et al. 2020, 'On Layer "
                              "Normalization in the Transformer Architecture'); a finding about Euresis's own recipe")
         log(f"FINDING (replicated on fresh seeds and a second task): {statement}; "
-            f"{'no cost' if small_ok else 'but it HURTS'} at width {base['width']} [{cid}]", echo)
+            f"{'no cost' if small_ok else 'but it costs more than 5% on at least one task'} at width "
+            f"{base['width']}, so it is not adopted into the small-model recipe [{cid}]", echo)
         mls = ml.load_state()
         if small_ok and all(mls["base"].get(k) == base.get(k) for k in base):
             mls["base"] = dict(mls["base"], **change)
