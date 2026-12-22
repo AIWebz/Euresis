@@ -39,3 +39,4 @@
 - 2026-12-22 14:31 model proposals not runnable (already tested, unchanged, or off the menu): [{"change": {"schedule": "cosine"}, "reason": "Cosine learning rate decay can lead to better generalization by reducing the learning rate more smoothly during training."}, {"change": {"weight_decay": 0.01}, "reason": "Small weight decay can help regularize the model and prevent overfitting, potentia
 - 2026-12-22 14:31 every single change on the menu has been tested against the current recipe
 - 2026-12-22 14:31 segment end: 6 experiments (3 replicated findings, 0 failed to replicate, 3 no effect); 1 changes adopted in total
+- 2026-12-22 14:31 model proposals not runnable (already tested, unchanged, or off the menu): [{"pick": [1], "reason": "a"}, {"pick": [2, 9], "reason": "b"}, {"pick": [999], "reason": "c"}, {"change": {"act": "gelu"}, "reason": "d"}]
