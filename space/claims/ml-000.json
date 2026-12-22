@@ -3344,5 +3344,73 @@
   "statement": "[AI research: small transformers] changing depth = 3 (number of transformer blocks) improves held-out loss (held-out loss -16.6% in screening, recipe 2c3176bc87)",
   "status": "refuted",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": null,
+  "id": "ml-0a3420b6e4df",
+  "kind": "ml",
+  "novelty": "not checked",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.999,
+    "depth": 2,
+    "grad_clip": 0.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "batch": 64
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    1402,
+    1403,
+    1404,
+    1405,
+    1406
+   ],
+   "screen": {
+    "base_loss": [
+     0.00939,
+     0.01188,
+     0.00761,
+     0.01046
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -1.1477,
+    "seeds": [
+     1398,
+     1399,
+     1400,
+     1401
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.02191,
+     0.02519,
+     0.018,
+     0.01939
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (model)",
+  "statement": "[AI research: small transformers] changing batch = 64 (batch size (at an equal number of training examples)) hurts held-out loss (held-out loss +114.8% in screening, recipe 2c3176bc87)",
+  "status": "candidate",
+  "verifier": null
  }
 ]
