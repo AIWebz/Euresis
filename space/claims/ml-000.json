@@ -824,10 +824,68 @@
   "verifier": "fresh-seed-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.05051,
+      0.04597,
+      0.04257,
+      0.04507,
+      0.04198
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -0.4712,
+     "seeds": [
+      1086,
+      1087,
+      1088,
+      1089,
+      1090
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.06782,
+      0.07166,
+      0.06178,
+      0.06367,
+      0.06769
+     ]
+    },
+    {
+     "base_loss": [
+      0.4607,
+      0.03584,
+      0.02422,
+      0.01305,
+      0.0113
+     ],
+     "improved_in": 2,
+     "of": 5,
+     "relative_change": 0.7721,
+     "seeds": [
+      1086,
+      1087,
+      1088,
+      1089,
+      1090
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.03066,
+      0.0388,
+      0.01305,
+      0.02236,
+      0.01936
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
   "id": "ml-2af5656fd867",
   "kind": "ml",
-  "novelty": "not checked",
+  "novelty": "did not replicate \u2014 screening effect was noise or task-specific",
   "payload": {
    "base": {
     "act": "relu",
@@ -888,7 +946,7 @@
   },
   "source": "ml_research (model)",
   "statement": "[AI research: small transformers] changing norm = pre (layer-normalisation placement (pre-LN, post-LN, none)) hurts held-out loss (held-out loss +60.3% in screening, recipe 02b1860a09)",
-  "status": "candidate",
-  "verifier": null
+  "status": "refuted",
+  "verifier": "fresh-seed-replication"
  }
 ]
