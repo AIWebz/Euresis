@@ -14082,3 +14082,11 @@
 - 2026-12-22 11:47 round 12678: Cournot duopoly
 - 2026-12-22 11:48 segment start (budget 30 min; model: Qwen3-14B; 6 discoveries so far)
 - 2026-12-22 11:48 round 12678: Cournot duopoly
+- 2026-12-22 11:54 round 12679: insurance and risk
+- 2026-12-22 11:57 round 12680: auction with a reserve price
+- 2026-12-22 12:03 round 12681: two-body decay
+- 2026-12-22 12:07 round 12682: collision
+- 2026-12-22 12:07 round failed: ValueError: Requested tokens (4695) exceed context window of 4096
+- 2026-12-22 12:07 round 12683: driven oscillator
+- 2026-12-22 12:08 segment start (budget 30 min; model: Qwen3-14B; 6 discoveries so far)
+- 2026-12-22 12:08 round 12683: driven oscillator

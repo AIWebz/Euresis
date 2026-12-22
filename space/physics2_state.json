@@ -340,7 +340,8 @@
    "Welfare Reserve Elasticity Ratio with Seller Value [model-proposed; physical meaning unverified]": "(-2*r**3/3 + r**2*v + 2/3)/(2*r**3/3 + r**2*v + r**2 + 2/3)",
    "Welfare Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]": "(-2*r**3/3 + r**2*v + 2/3)/(2*r**3/3 + 2*r**2*v + r**2 + 2/3)",
    "Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]": "(2*r**3/3 + r**2*v - r**2 + 1/3)/(2*r**3/3 + 2*r**2*v - 2*r**2 + 4/3)",
-   "Bidder Surplus Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified]": "(2*r**3/3 + r**2*v - r**2 + 1/3)/(-2*r**3/3 + r**2*v + r**2 + 1/3)"
+   "Bidder Surplus Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified]": "(2*r**3/3 + r**2*v - r**2 + 1/3)/(-2*r**3/3 + r**2*v + r**2 + 1/3)",
+   "Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]": "r**2/(r**2*v + 1)"
   }
  },
  "rejected": [
@@ -179578,6 +179579,81 @@
    "family": "Compton scattering",
    "expr": "c/(1 + c + x + x*c)",
    "why": "a power or product of known quantities"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "sqrt((1 - 2*c1 + c2)**2 + (1 - 2*c2 + c1)**2)/((1 - c1)**2 + (1 - c2)**2)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "((1 - c1) * (1 - c2)) / ((1 - 2*c1 + c2) * (1 - 2*c2 + c1))",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "sqrt((-2*c1 + c2 + 1)**2 + (c1 - 2*c2 + 1)**2)/((-c1 - c2 + 1)**2)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "(c1 + c2) / ((1 - 2*c1 + c2) + (1 - 2*c2 + c1))",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(1 - p*L)/sqrt(1 - p*sqrt(1 - L))",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(p*L/(1 - p*sqrt(1 - L)))",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "p*(1 - sqrt(1 - L))/sqrt(1 - L) * (1/(1 - p*L))",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(1 - p*L)/sqrt(1 - p*sqrt(1 - L) - p*L)",
+   "why": "not finite on the whole physical domain"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(2*r**3/3 - r**2 + 1/3)/(4*r**3/3 + r**2*v - r**2 + 1/3)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "v/(1 - r**2)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(2*r**3/3 + r**2*v - r**2 + 1/3)/(4*r**3/3 + r**2*v - r**2 + 1/3)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "two-body decay",
+   "expr": "sqrt((1 - (a + b)**2)*(1 - (a - b)**2))/((1 + a**2 - b**2)*(1 - a**2 + b**2))",
+   "why": "affine combination of known quantities (speed of product 1 / c, speed of product 2 / c)"
+  },
+  {
+   "family": "two-body decay",
+   "expr": "sqrt((1 - (a + b)**2)*(1 - (a - b)**2))/((1 + a**2 - b**2) + (1 - a**2 + b**2))",
+   "why": "affine combination of known quantities (momentum of each product / (Mc))"
+  },
+  {
+   "family": "two-body decay",
+   "expr": "((1 - a)**2 - b**2)/((1 + a**2 - b**2) + (1 - a**2 + b**2))",
+   "why": "affine combination of known quantities (momentum of each product / (Mc), kinetic energy of product 1 / (Mc\u00b2))"
+  },
+  {
+   "family": "two-body decay",
+   "expr": "sqrt((a**2 + b**2 - (a - b)**2)/(-a - b + 1))/sqrt(1 - (a + b)**2)}",
+   "why": "does not parse"
   }
  ],
  "tried": [
@@ -194422,7 +194498,55 @@
   "Compton scattering|Scattered photon wavelength / initial photon wavelength [model-proposed; physical meaning unverified]|Compton scattering efficiency [model-proposed; physical meaning unverified]",
   "Compton scattering|Scattered photon wavelength / initial photon wavelength [model-proposed; physical meaning unverified]|Photon energy transfer factor [model-proposed; physical meaning unverified]",
   "Compton scattering|Scattered photon momentum / initial photon momentum [model-proposed; physical meaning unverified]|Compton scattering efficiency [model-proposed; physical meaning unverified]",
-  "Compton scattering|Scattered photon momentum / initial photon momentum [model-proposed; physical meaning unverified]|Photon energy transfer factor [model-proposed; physical meaning unverified]"
+  "Compton scattering|Scattered photon momentum / initial photon momentum [model-proposed; physical meaning unverified]|Photon energy transfer factor [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared Adjusted [model-proposed; physical meaning unverified]|Expected Utility Adjustment Factor [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared Adjusted [model-proposed; physical meaning unverified]|Insurance Risk Sensitivity Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared Adjusted [model-proposed; physical meaning unverified]|Relative Risk Sensitivity Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared Adjusted [model-proposed; physical meaning unverified]|Insurance Risk Exposure Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared Adjusted [model-proposed; physical meaning unverified]|Risk Sensitivity Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared Adjusted [model-proposed; physical meaning unverified]|Relative Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared Adjusted [model-proposed; physical meaning unverified]|Insurance Risk Adjustment Ratio Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared Adjusted [model-proposed; physical meaning unverified]|Insurance Coverage Ratio Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared Adjusted [model-proposed; physical meaning unverified]|Insurance Coverage Ratio Adjusted Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared Adjusted [model-proposed; physical meaning unverified]|Insurance Risk Sensitivity Ratio Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared Adjusted [model-proposed; physical meaning unverified]|Insurance Risk Exposure Ratio Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared Adjusted [model-proposed; physical meaning unverified]|Relative Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared Adjusted [model-proposed; physical meaning unverified]|Insurance Coverage Sensitivity [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared Adjusted [model-proposed; physical meaning unverified]|Relative Risk Adjustment Index Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared Adjusted [model-proposed; physical meaning unverified]|Relative Risk Aversion Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared Adjusted [model-proposed; physical meaning unverified]|Risk Sensitivity Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared Adjusted [model-proposed; physical meaning unverified]|Risk Adjustment Ratio Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared Adjusted [model-proposed; physical meaning unverified]|Insurance Coverage Sensitivity Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared Adjusted [model-proposed; physical meaning unverified]|Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared Adjusted [model-proposed; physical meaning unverified]|Relative Risk Aversion Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared Adjusted [model-proposed; physical meaning unverified]|Relative Risk Aversion Index Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared Adjusted [model-proposed; physical meaning unverified]|Relative Risk Aversion Index Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared Adjusted [model-proposed; physical meaning unverified]|Insurance Risk Exposure Index Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared Adjusted [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|expected revenue|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|seller's expected payoff|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|probability the item is not sold|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|expected total bidder surplus|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|expected total welfare|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|welfare with the efficient reserve (r = v)|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|probability the seller's value is below reserve [model-proposed; physical meaning unverified]|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|expected bidder surplus ratio [model-proposed; physical meaning unverified]|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|reserve price elasticity of welfare [model-proposed; physical meaning unverified]|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|expected bidder surplus given reserve [model-proposed; physical meaning unverified]|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|reserve price elasticity of bidder surplus [model-proposed; physical meaning unverified]|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|expected bidder surplus given reserve and seller's value [model-proposed; physical meaning unverified]|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Welfare Efficiency Ratio [model-proposed; physical meaning unverified]|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Bidder Surplus Given Reserve and Seller Value Ratio [model-proposed; physical meaning unverified]|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Welfare Reserve Ratio [model-proposed; physical meaning unverified]|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Bidder Surplus Reserve Ratio [model-proposed; physical meaning unverified]|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Welfare Reserve Efficiency Ratio [model-proposed; physical meaning unverified]|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Bidder Surplus Reserve Efficiency Ratio [model-proposed; physical meaning unverified]|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Welfare Reserve Efficiency with Seller Value [model-proposed; physical meaning unverified]|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Bidder Surplus Reserve Ratio with Seller Value [model-proposed; physical meaning unverified]|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Welfare Reserve Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified]|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Bidder Surplus Reserve Efficiency with Seller Value [model-proposed; physical meaning unverified]|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Bidder Surplus Reserve Efficiency with Seller Value and Reserve Ratio [model-proposed; physical meaning unverified]|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Expected Revenue to Seller's Value Ratio [model-proposed; physical meaning unverified]|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -217632,9 +217756,51 @@
    "f": "Compton scattering formula (recoil angle cosine) [model-proposed; physical meaning unverified]",
    "g": "Photon energy transfer factor [model-proposed; physical meaning unverified]",
    "k": "7/12"
+  },
+  {
+   "family": "auction with a reserve price",
+   "f": "probability the item is not sold",
+   "g": "Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "auction with a reserve price",
+   "f": "welfare with the efficient reserve (r = v)",
+   "g": "Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
+   "k": "2/3"
+  },
+  {
+   "family": "auction with a reserve price",
+   "f": "reserve price elasticity of welfare [model-proposed; physical meaning unverified]",
+   "g": "Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "auction with a reserve price",
+   "f": "reserve price elasticity of bidder surplus [model-proposed; physical meaning unverified]",
+   "g": "Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
+   "k": "4"
+  },
+  {
+   "family": "auction with a reserve price",
+   "f": "Welfare Efficiency Ratio [model-proposed; physical meaning unverified]",
+   "g": "Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "auction with a reserve price",
+   "f": "Welfare Reserve Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+   "g": "Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
+   "k": "1/2"
+  },
+  {
+   "family": "auction with a reserve price",
+   "f": "Expected Revenue to Seller's Value Ratio [model-proposed; physical meaning unverified]",
+   "g": "Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
+   "k": "4/3"
   }
  ],
- "rounds": 12677,
+ "rounds": 12682,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
@@ -218922,5 +219088,5 @@
    "known": "\u03b3_w = \u03b3_u \u03b3_v (1 + uv)"
   }
  ],
- "accepted_this_segment": 2
+ "accepted_this_segment": 1
 }
