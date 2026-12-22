@@ -1074,5 +1074,131 @@
   "statement": "[AI research: small transformers] changing schedule = cosine (learning-rate decay after warm-up) hurts held-out loss (held-out loss +251.9% in screening, recipe 02b1860a09)",
   "status": "verified-numeric",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.04041,
+      0.03307,
+      0.02976,
+      0.03606,
+      0.05069
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -27.0339,
+     "seeds": [
+      1108,
+      1109,
+      1110,
+      1111,
+      1112
+     ],
+     "task": "sort",
+     "treated_loss": [
+      1.04746,
+      1.03868,
+      1.05224,
+      1.16846,
+      1.01904
+     ]
+    },
+    {
+     "base_loss": [
+      0.02985,
+      0.02452,
+      0.01684,
+      0.02941,
+      0.0101
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -36.5989,
+     "seeds": [
+      1108,
+      1109,
+      1110,
+      1111,
+      1112
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.5602,
+      0.92942,
+      0.85567,
+      0.85536,
+      0.96222
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
+  "id": "ml-a461165f50d9",
+  "kind": "ml",
+  "novelty": "replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +2664.7%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Training Transformers Together (https://arxiv.org/abs/2207.03481v1)",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 64,
+    "beta2": 0.999,
+    "depth": 2,
+    "grad_clip": 0.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.001,
+    "norm": "post",
+    "schedule": "constant",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "init_scale": 2.0
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    1108,
+    1109,
+    1110,
+    1111,
+    1112
+   ],
+   "screen": {
+    "base_loss": [
+     0.03933,
+     0.04533,
+     0.03007,
+     0.03939
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -27.8222,
+    "seeds": [
+     1104,
+     1105,
+     1106,
+     1107
+    ],
+    "task": "sort",
+    "treated_loss": [
+     1.10067,
+     1.1014,
+     1.07429,
+     1.16536
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (model)",
+  "statement": "[AI research: small transformers] changing init_scale = 2.0 (multiplier on the initial weight scale) hurts held-out loss (held-out loss +2782.2% in screening, recipe 02b1860a09)",
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]
