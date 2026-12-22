@@ -3218,5 +3218,131 @@
   "statement": "[AI research: small transformers] changing batch = 32 (batch size (at an equal number of training examples)) improves held-out loss (held-out loss -55.0% in screening, recipe 2e33c930e2)",
   "status": "verified-numeric",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.00753,
+      0.01063,
+      0.00694,
+      0.01345,
+      0.00732
+     ],
+     "improved_in": 3,
+     "of": 5,
+     "relative_change": 0.2058,
+     "seeds": [
+      1393,
+      1394,
+      1395,
+      1396,
+      1397
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.00551,
+      0.00724,
+      0.00707,
+      0.00924,
+      0.00738
+     ]
+    },
+    {
+     "base_loss": [
+      0.0028,
+      0.00655,
+      0.00685,
+      0.00973,
+      0.00804
+     ],
+     "improved_in": 1,
+     "of": 5,
+     "relative_change": -0.8424,
+     "seeds": [
+      1393,
+      1394,
+      1395,
+      1396,
+      1397
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.00402,
+      0.01106,
+      0.00691,
+      0.00895,
+      0.03161
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
+  "id": "ml-6bd7f3cdcae1",
+  "kind": "ml",
+  "novelty": "did not replicate \u2014 screening effect was noise or task-specific",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.999,
+    "depth": 2,
+    "grad_clip": 0.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "depth": 3
+   },
+   "direction": "improves",
+   "gate_seeds": [
+    1393,
+    1394,
+    1395,
+    1396,
+    1397
+   ],
+   "screen": {
+    "base_loss": [
+     0.00917,
+     0.00708,
+     0.01039,
+     0.01065
+    ],
+    "improved_in": 4,
+    "of": 4,
+    "relative_change": 0.1655,
+    "seeds": [
+     1389,
+     1390,
+     1391,
+     1392
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.0083,
+     0.00603,
+     0.00911,
+     0.00768
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (model)",
+  "statement": "[AI research: small transformers] changing depth = 3 (number of transformer blocks) improves held-out loss (held-out loss -16.6% in screening, recipe 2c3176bc87)",
+  "status": "refuted",
+  "verifier": "fresh-seed-replication"
  }
 ]
