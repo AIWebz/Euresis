@@ -507,7 +507,7 @@
   },
   "id": "ml-fc9b0b70f469",
   "kind": "ml",
-  "novelty": "not checked",
+  "novelty": "replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +5.3%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Small Batch Size Training for Language Models: When Vanilla SGD Works, and Why Gradient Ac (https://arxiv.org/abs/2507.07101v4)",
   "payload": {
    "base": {
     "act": "relu",
@@ -568,6 +568,132 @@
   },
   "source": "ml_research (grid)",
   "statement": "[AI research: small transformers] changing batch = 256 (batch size) improves held-out loss (held-out loss -62.4% in screening, recipe 02b1860a09)",
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.01806,
+      0.01628,
+      0.01913,
+      0.02031,
+      0.01748
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -2.1973,
+     "seeds": [
+      1060,
+      1061,
+      1062,
+      1063,
+      1064
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.0732,
+      0.05054,
+      0.05644,
+      0.06092,
+      0.05066
+     ]
+    },
+    {
+     "base_loss": [
+      0.00711,
+      0.0082,
+      0.01175,
+      0.0089,
+      0.0124
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -1.0841,
+     "seeds": [
+      1060,
+      1061,
+      1062,
+      1063,
+      1064
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.02168,
+      0.01682,
+      0.02201,
+      0.0208,
+      0.0195
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
+  "id": "ml-197122d44f9d",
+  "kind": "ml",
+  "novelty": "not checked",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 256,
+    "beta2": 0.999,
+    "depth": 2,
+    "grad_clip": 0.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.001,
+    "norm": "post",
+    "schedule": "constant",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "schedule": "cosine"
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    1060,
+    1061,
+    1062,
+    1063,
+    1064
+   ],
+   "screen": {
+    "base_loss": [
+     0.01656,
+     0.0138,
+     0.01488,
+     0.01623
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -2.1382,
+    "seeds": [
+     1056,
+     1057,
+     1058,
+     1059
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.04856,
+     0.04532,
+     0.04475,
+     0.05426
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (model)",
+  "statement": "[AI research: small transformers] changing schedule = cosine (learning-rate decay after warm-up) hurts held-out loss (held-out loss +213.8% in screening, recipe 0df7763786)",
   "status": "verified-numeric",
   "verifier": "fresh-seed-replication"
  }

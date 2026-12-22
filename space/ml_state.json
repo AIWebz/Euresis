@@ -6,11 +6,18 @@
    },
    "claim": "ml-9501e249af86",
    "when": "2026-12-22 07:55"
+  },
+  {
+   "change": {
+    "batch": 256
+   },
+   "claim": "ml-fc9b0b70f469",
+   "when": "2026-12-22 08:15"
   }
  ],
  "base": {
   "act": "relu",
-  "batch": 64,
+  "batch": 256,
   "beta2": 0.999,
   "depth": 2,
   "grad_clip": 0.0,
@@ -39,6 +46,21 @@
     "sort": 0.2993
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Consistency Training Along the Transformer Stack (https://openalex.org/W7163714912)",
+   "transfer_holds": true
+  },
+  {
+   "base_hash": "02b1860a09",
+   "change": {
+    "batch": 256
+   },
+   "claim": "ml-fc9b0b70f469",
+   "direction": "improves",
+   "effect": {
+    "2x_width": -0.0532,
+    "hist": 0.4468,
+    "sort": 0.5833
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Small Batch Size Training for Language Models: When Vanilla SGD Works, and Why Gradient Ac (https://arxiv.org/abs/2507.07101v4)",
    "transfer_holds": true
   }
  ],
@@ -70,9 +92,23 @@
     "original": 0.0702
    },
    "when": "2026-12-22 07:55"
+  },
+  {
+   "hist": {
+    "current": 0.0116,
+    "improvement": 0.6715,
+    "original": 0.0354
+   },
+   "recipe": "0df7763786",
+   "sort": {
+    "current": 0.0166,
+    "improvement": 0.7637,
+    "original": 0.0702
+   },
+   "when": "2026-12-22 08:15"
   }
  ],
- "seed_counter": 1043,
+ "seed_counter": 1056,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -120,6 +156,14 @@
     "batch": 128
    },
    "outcome": "improves in screening but did NOT replicate on fresh seeds (held-out loss -42.9% on sort, held-out loss +21.1% on hist)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "02b1860a09",
+   "change": {
+    "batch": 256
+   },
+   "outcome": "improves: replicated (held-out loss -58.3% sort, held-out loss -44.7% hist); holds at 2\u00d7 width (held-out loss +5.3%)",
    "source": "grid"
   }
  ]
