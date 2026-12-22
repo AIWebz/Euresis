@@ -507,7 +507,7 @@
   },
   "id": "ml-fc9b0b70f469",
   "kind": "ml",
-  "novelty": "replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +5.3%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Small Batch Size Training for Language Models: When Vanilla SGD Works, and Why Gradient Ac (https://arxiv.org/abs/2507.07101v4)",
+  "novelty": "WITHDRAWN (confounded): at a fixed number of steps the 4x larger batch saw 4x more training examples, and at 2x width the average loss was worse (+5.3%) \u2014 retest at equal examples. replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +5.3%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Small Batch Size Training for Language Models: When Vanilla SGD Works, and Why Gradient Ac (https://arxiv.org/abs/2507.07101v4)",
   "payload": {
    "base": {
     "act": "relu",
@@ -633,7 +633,7 @@
   },
   "id": "ml-197122d44f9d",
   "kind": "ml",
-  "novelty": "replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +48.6%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Mapping the Schedule x Bit-Width Boundary in Sub-100M Quantisation-Aware Training (https://arxiv.org/abs/2605.25966v1)",
+  "novelty": "PROVISIONAL: measured on the withdrawn batch-256 recipe with short training at a low learning rate; cosine decay usually helps in longer training. replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +48.6%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Mapping the Schedule x Bit-Width Boundary in Sub-100M Quantisation-Aware Training (https://arxiv.org/abs/2605.25966v1)",
   "payload": {
    "base": {
     "act": "relu",
