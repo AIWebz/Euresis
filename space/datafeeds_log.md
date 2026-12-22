@@ -9710,3 +9710,4 @@ gradient
 - 2026-12-22 19:54 FINDING (confirmed on held-out rows): In 'Dataset: Agglutinated Sabellaria reefs as natural traps for anthropogenic pollution: first' (Zenodo, doi 10.5281/zenodo.23080084): 'Nz' is linear in 'Plunge' (R² = 0.966 on the discovery half); held-out R² = 0.956 [emp-2346efdc330c]
 - 2026-12-22 19:54 FINDING (confirmed on held-out rows): In 'Dataset: Agglutinated Sabellaria reefs as natural traps for anthropogenic pollution: first' (Zenodo, doi 10.5281/zenodo.23080084): 'Nmeanz' is linear in 'Plunge' (R² = 0.966 on the discovery half); held-out R² = 0.956 [emp-cff6873233f3]
 - 2026-12-22 19:55 data feeds: 57971 datasets analysed so far, 8275 confirmed findings
+- 2026-12-22 21:28 data feeds: online
