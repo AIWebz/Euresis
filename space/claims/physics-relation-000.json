@@ -107642,5 +107642,356 @@
   "statement": "[economics: auction with a reserve price] Expected Revenue to Seller's Value Ratio [model-proposed; physical meaning unverified] \u2265 1/3 \u00d7 Bidder Surplus Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified]   on r > 0, v > 0, r < 1, v < 1 (tight only at the edge of the domain, near (9.12e-05, 1))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "r < 1",
+    "v < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-2a38e52abbe8",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'Bidder Surplus Reserve Efficiency with Seller Value and Reserve Ratio [model-proposed; physical meaning unverified]'",
+  "payload": {
+   "assumptions": [
+    "r < 1",
+    "v < 1"
+   ],
+   "claim": "(2*r**3/3 + r**2*v - r**2 + 1/3)/(8*r**3/3 - 3*r**2 + 1) >= 1/3*((2*r**3/3 + r**2*v - r**2 + 1/3)/(-2*r**3/3 + r**2*v + r**2 + 1/3))",
+   "symbols": [
+    "r",
+    "v"
+   ]
+  },
+  "source": "physics_discover2 round 12672",
+  "statement": "[economics: auction with a reserve price] Bidder Surplus Reserve Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified] \u2265 1/3 \u00d7 Bidder Surplus Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified]   on r > 0, v > 0, r < 1, v < 1 (tight only at the edge of the domain, near (2.44e-09, 0.000117))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "r < 1",
+    "v < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-f0bceddc03bb",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "r < 1",
+    "v < 1"
+   ],
+   "claim": "(-2*r**3/3 + r**2*v + 2/3)/(-2*r**3/3 + r**2*v + r**2 + 2/3) >= 2/3*((2*r**3/3 + r**2*v - r**2 + 1/3)/(-2*r**3/3 + r**2*v + r**2 + 1/3))",
+   "symbols": [
+    "r",
+    "v"
+   ]
+  },
+  "source": "physics_discover2 round 12672",
+  "statement": "[economics: auction with a reserve price] Welfare Reserve Elasticity Ratio [model-proposed; physical meaning unverified] \u2265 2/3 \u00d7 Bidder Surplus Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified]   on r > 0, v > 0, r < 1, v < 1 (tight only at the edge of the domain, near (1, 2.33e-08))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "r < 1",
+    "v < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-af10c257098b",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'Welfare Reserve Efficiency with Seller Value [model-proposed; physical meaning unverified]'",
+  "payload": {
+   "assumptions": [
+    "r < 1",
+    "v < 1"
+   ],
+   "claim": "(-2*r**3/3 + r**2*v + 2/3)/(2*r**3/3 + r**2*v) >= 1*((2*r**3/3 + r**2*v - r**2 + 1/3)/(-2*r**3/3 + r**2*v + r**2 + 1/3))",
+   "symbols": [
+    "r",
+    "v"
+   ]
+  },
+  "source": "physics_discover2 round 12672",
+  "statement": "[economics: auction with a reserve price] Welfare Reserve Elasticity with Seller Value [model-proposed; physical meaning unverified] \u2265 1 \u00d7 Bidder Surplus Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified]   on r > 0, v > 0, r < 1, v < 1 (tight only at the edge of the domain, near (1, 1))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "r < 1",
+    "v < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-558233d9da18",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "r < 1",
+    "v < 1"
+   ],
+   "claim": "(-2*r**3/3 + r**2*v/3 + 2/3)/(-2*r**3/3 + 4*r**2*v/3 + 2/3) >= 5/12*((2*r**3/3 + r**2*v - r**2 + 1/3)/(-2*r**3/3 + r**2*v + r**2 + 1/3))",
+   "symbols": [
+    "r",
+    "v"
+   ]
+  },
+  "source": "physics_discover2 round 12672",
+  "statement": "[economics: auction with a reserve price] Welfare Efficiency with Seller Value [model-proposed; physical meaning unverified] \u2265 5/12 \u00d7 Bidder Surplus Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified]   on r > 0, v > 0, r < 1, v < 1 (tight only at the edge of the domain, near (1, 1))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "r < 1",
+    "v < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-d1757298c201",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'Welfare Reserve Elasticity Ratio [model-proposed; physical meaning unverified]'",
+  "payload": {
+   "assumptions": [
+    "r < 1",
+    "v < 1"
+   ],
+   "claim": "(-2*r**3/3 + r**2*v + 2/3)/(-2*r**3/3 + r**2*v + 2*r**2 + 2/3) >= 1/3*((2*r**3/3 + r**2*v - r**2 + 1/3)/(-2*r**3/3 + r**2*v + r**2 + 1/3))",
+   "symbols": [
+    "r",
+    "v"
+   ]
+  },
+  "source": "physics_discover2 round 12672",
+  "statement": "[economics: auction with a reserve price] Welfare Efficiency with Seller Value Ratio [model-proposed; physical meaning unverified] \u2265 1/3 \u00d7 Bidder Surplus Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified]   on r > 0, v > 0, r < 1, v < 1 (tight only at the edge of the domain, near (1, 1.31e-08))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "r < 1",
+    "v < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-e28d929a2354",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "r < 1",
+    "v < 1"
+   ],
+   "claim": "(-2*r**3/3 + r**2*v + 2/3)/(4*r**3/3 + 2*r**2*v - r**2 + 1/3) >= 5/8*((2*r**3/3 + r**2*v - r**2 + 1/3)/(-2*r**3/3 + r**2*v + r**2 + 1/3))",
+   "symbols": [
+    "r",
+    "v"
+   ]
+  },
+  "source": "physics_discover2 round 12672",
+  "statement": "[economics: auction with a reserve price] Welfare Reserve Efficiency with Seller Value and Reserve Ratio [model-proposed; physical meaning unverified] \u2265 5/8 \u00d7 Bidder Surplus Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified]   on r > 0, v > 0, r < 1, v < 1 (tight only at the edge of the domain, near (1, 1))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "r < 1",
+    "v < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-84b3d2061783",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'Welfare Reserve Elasticity Ratio [model-proposed; physical meaning unverified]'",
+  "payload": {
+   "assumptions": [
+    "r < 1",
+    "v < 1"
+   ],
+   "claim": "(-2*r**3/3 + r**2*v + 2/3)/(2*r**3/3 + r**2*v + 2*r**2 + 2/3) >= 1/5*((2*r**3/3 + r**2*v - r**2 + 1/3)/(-2*r**3/3 + r**2*v + r**2 + 1/3))",
+   "symbols": [
+    "r",
+    "v"
+   ]
+  },
+  "source": "physics_discover2 round 12672",
+  "statement": "[economics: auction with a reserve price] Welfare Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified] \u2265 1/5 \u00d7 Bidder Surplus Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified]   on r > 0, v > 0, r < 1, v < 1 (tight only at the edge of the domain, near (1, 1.44e-08))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "r < 1",
+    "v < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-2194b1ed6248",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "r < 1",
+    "v < 1"
+   ],
+   "claim": "(2*r**3/3 + r**2*v - r**2 + 1/3)/(2*r**3/3 - r**2*v - r**2 + 4/3) >= 1/4*((2*r**3/3 + r**2*v - r**2 + 1/3)/(-2*r**3/3 + r**2*v + r**2 + 1/3))",
+   "symbols": [
+    "r",
+    "v"
+   ]
+  },
+  "source": "physics_discover2 round 12672",
+  "statement": "[economics: auction with a reserve price] Bidder Surplus Reserve Elasticity with Seller Value [model-proposed; physical meaning unverified] \u2265 1/4 \u00d7 Bidder Surplus Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified]   on r > 0, v > 0, r < 1, v < 1 (tight only at the edge of the domain, near (4.88e-09, 0.000119))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "r < 1",
+    "v < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-0a9558597296",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "r < 1",
+    "v < 1"
+   ],
+   "claim": "(2*r**3/3 + r**2*v - r**2 + 1/3)/(2*r**3/3 + 2*r**2*v - r**2 + 1/3) >= 5/6*((2*r**3/3 + r**2*v - r**2 + 1/3)/(-2*r**3/3 + r**2*v + r**2 + 1/3))",
+   "symbols": [
+    "r",
+    "v"
+   ]
+  },
+  "source": "physics_discover2 round 12672",
+  "statement": "[economics: auction with a reserve price] Bidder Surplus Efficiency Ratio with Seller Value [model-proposed; physical meaning unverified] \u2265 5/6 \u00d7 Bidder Surplus Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified]   on r > 0, v > 0, r < 1, v < 1 (tight only at the edge of the domain, near (1, 1))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "r < 1",
+    "v < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-c847b0b024c9",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'Welfare Reserve Elasticity Ratio [model-proposed; physical meaning unverified]'",
+  "payload": {
+   "assumptions": [
+    "r < 1",
+    "v < 1"
+   ],
+   "claim": "(-2*r**3/3 + r**2*v + 2/3)/(2*r**3/3 + r**2*v + r**2 + 2/3) >= 2/7*((2*r**3/3 + r**2*v - r**2 + 1/3)/(-2*r**3/3 + r**2*v + r**2 + 1/3))",
+   "symbols": [
+    "r",
+    "v"
+   ]
+  },
+  "source": "physics_discover2 round 12672",
+  "statement": "[economics: auction with a reserve price] Welfare Reserve Elasticity Ratio with Seller Value [model-proposed; physical meaning unverified] \u2265 2/7 \u00d7 Bidder Surplus Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified]   on r > 0, v > 0, r < 1, v < 1 (tight only at the edge of the domain, near (1, 1.55e-08))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "r < 1",
+    "v < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-07c85d6cb5c9",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'Welfare Reserve Elasticity Ratio [model-proposed; physical meaning unverified]'",
+  "payload": {
+   "assumptions": [
+    "r < 1",
+    "v < 1"
+   ],
+   "claim": "(-2*r**3/3 + r**2*v + 2/3)/(2*r**3/3 + 2*r**2*v + r**2 + 2/3) >= 2/7*((2*r**3/3 + r**2*v - r**2 + 1/3)/(-2*r**3/3 + r**2*v + r**2 + 1/3))",
+   "symbols": [
+    "r",
+    "v"
+   ]
+  },
+  "source": "physics_discover2 round 12672",
+  "statement": "[economics: auction with a reserve price] Welfare Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified] \u2265 2/7 \u00d7 Bidder Surplus Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified]   on r > 0, v > 0, r < 1, v < 1 (tight only at the edge of the domain, near (1, 2.02e-08))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "r < 1",
+    "v < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-7e19302a3848",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "r < 1",
+    "v < 1"
+   ],
+   "claim": "(2*r**3/3 + r**2*v - r**2 + 1/3)/(2*r**3/3 + 2*r**2*v - 2*r**2 + 4/3) >= 1/4*((2*r**3/3 + r**2*v - r**2 + 1/3)/(-2*r**3/3 + r**2*v + r**2 + 1/3))",
+   "symbols": [
+    "r",
+    "v"
+   ]
+  },
+  "source": "physics_discover2 round 12672",
+  "statement": "[economics: auction with a reserve price] Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified] \u2265 1/4 \u00d7 Bidder Surplus Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified]   on r > 0, v > 0, r < 1, v < 1 (tight only at the edge of the domain, near (4.88e-09, 0.000119))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "r < 1",
+    "v < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-d426b14287bb",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "r < 1",
+    "v < 1"
+   ],
+   "claim": "(2*r**3/3 + r**2*v - r**2 + 1/3)/(-2*r**3/3 + r**2*v + r**2 + 1/3) >= 3/2*(2*r**3/3 - r**2 + 1/3)",
+   "symbols": [
+    "r",
+    "v"
+   ]
+  },
+  "source": "physics_discover2 round 12672",
+  "statement": "[economics: auction with a reserve price] Bidder Surplus Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified] \u2265 3/2 \u00d7 expected total bidder surplus   on r > 0, v > 0, r < 1, v < 1 (tight only at the edge of the domain, near (1, 8.34e-18))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
