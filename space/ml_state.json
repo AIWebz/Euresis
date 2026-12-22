@@ -418,6 +418,21 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Small Batch Size Training for Language Models: When Vanilla SGD Works, and Why Gradient Ac (https://arxiv.org/abs/2507.07101v4)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "24d5d2ac45",
+   "change": {
+    "init_scale": 2.0
+   },
+   "claim": "ml-959eda709ee6",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -64.2943,
+    "hist": -92.773,
+    "sort": -83.6984
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Model Carving: Training Transformers That Optimize Their Own Topology (https://openalex.org/W7238745040)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -520,7 +535,7 @@
    "when": "2026-12-22 19:09"
   }
  ],
- "seed_counter": 1556,
+ "seed_counter": 1577,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -1028,6 +1043,30 @@
     "batch": 64
    },
    "outcome": "hurts: replicated (held-out loss +154.8% sort, held-out loss +107.6% hist); holds at 2\u00d7 width (held-out loss +61.2%)",
+   "source": "model"
+  },
+  {
+   "base_hash": "24d5d2ac45",
+   "change": {
+    "act": "silu"
+   },
+   "outcome": "no consistent effect in screening (3/4 seeds better, held-out loss -7.0%)",
+   "source": "model"
+  },
+  {
+   "base_hash": "24d5d2ac45",
+   "change": {
+    "beta2": 0.98
+   },
+   "outcome": "no consistent effect in screening (3/4 seeds better, held-out loss -9.1%)",
+   "source": "model"
+  },
+  {
+   "base_hash": "24d5d2ac45",
+   "change": {
+    "init_scale": 2.0
+   },
+   "outcome": "hurts: replicated (held-out loss +8369.8% sort, held-out loss +9277.3% hist); holds at 2\u00d7 width (held-out loss +6429.4%)",
    "source": "model"
   }
  ]
