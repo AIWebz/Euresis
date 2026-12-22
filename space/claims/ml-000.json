@@ -5556,5 +5556,131 @@
   "statement": "[AI research: small transformers] changing lr = 0.0003 (peak learning rate (AdamW)) hurts held-out loss (held-out loss +6309.1% in screening, recipe 24d5d2ac45)",
   "status": "verified-numeric",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.00668,
+      0.00915,
+      0.00752,
+      0.00556,
+      0.00539
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -2.6728,
+     "seeds": [
+      1598,
+      1599,
+      1600,
+      1601,
+      1602
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.02135,
+      0.0346,
+      0.02484,
+      0.02045,
+      0.02472
+     ]
+    },
+    {
+     "base_loss": [
+      0.00829,
+      0.00253,
+      0.00462,
+      0.00456,
+      0.00215
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -2.7596,
+     "seeds": [
+      1598,
+      1599,
+      1600,
+      1601,
+      1602
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.02703,
+      0.0204,
+      0.013,
+      0.01212,
+      0.01074
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
+  "id": "ml-e64edde50565",
+  "kind": "ml",
+  "novelty": "replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +69.1%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Finite depth and Jacobson-Bourbaki correspondence (https://arxiv.org/abs/0707.3756v1)",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.999,
+    "depth": 2,
+    "grad_clip": 1.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "depth": 1
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    1598,
+    1599,
+    1600,
+    1601,
+    1602
+   ],
+   "screen": {
+    "base_loss": [
+     0.00628,
+     0.00717,
+     0.00708,
+     0.00683
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -1.9036,
+    "seeds": [
+     1594,
+     1595,
+     1596,
+     1597
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.01737,
+     0.01942,
+     0.02023,
+     0.02239
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (model)",
+  "statement": "[AI research: small transformers] changing depth = 1 (number of transformer blocks) hurts held-out loss (held-out loss +190.4% in screening, recipe 24d5d2ac45)",
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]

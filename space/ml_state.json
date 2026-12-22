@@ -448,6 +448,21 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Training Transformers Together (https://arxiv.org/abs/2207.03481v1)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "24d5d2ac45",
+   "change": {
+    "depth": 1
+   },
+   "claim": "ml-e64edde50565",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -0.6911,
+    "hist": -2.7596,
+    "sort": -2.6728
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Finite depth and Jacobson-Bourbaki correspondence (https://arxiv.org/abs/0707.3756v1)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -550,7 +565,7 @@
    "when": "2026-12-22 19:09"
   }
  ],
- "seed_counter": 1590,
+ "seed_counter": 1607,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -1090,6 +1105,22 @@
     "lr": 0.0003
    },
    "outcome": "hurts: replicated (held-out loss +6293.6% sort, held-out loss +2361.5% hist); holds at 2\u00d7 width (held-out loss +1394.2%)",
+   "source": "model"
+  },
+  {
+   "base_hash": "24d5d2ac45",
+   "change": {
+    "warmup": 0.05
+   },
+   "outcome": "no consistent effect in screening (2/4 seeds better, held-out loss +2.2%)",
+   "source": "model"
+  },
+  {
+   "base_hash": "24d5d2ac45",
+   "change": {
+    "depth": 1
+   },
+   "outcome": "hurts: replicated (held-out loss +267.3% sort, held-out loss +276.0% hist); holds at 2\u00d7 width (held-out loss +69.1%)",
    "source": "model"
   }
  ]
