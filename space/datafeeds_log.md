@@ -9554,3 +9554,6 @@ gradient
 - 2026-12-22 10:13 data feeds: 56711 datasets analysed so far, 8131 confirmed findings
 - 2026-12-22 11:37 data feeds: online
 - 2026-12-22 11:38 FINDING (confirmed on held-out rows): In 'The role of climate and population change in global flood exposure and vulnerability' (Figshare, doi 10.6084/m9.figshare.26980498.v1): 'gdp_fraction_inundated' is linear in 'population_fraction_inundated' (R² = 0.938 on the discovery half); held-out R² = 0.933 [emp-baf7bca246a4]
+- 2026-12-22 11:39 FINDING (confirmed on held-out rows): In 'The role of climate and population change in global flood exposure and vulnerability' (Figshare, doi 10.6084/m9.figshare.26980498.v1): 'Ptot_base' is linear in 'Psum' (R² = 0.986 on the discovery half); held-out R² = 0.991 [emp-2a5e5aa6b33f]
+- 2026-12-22 11:39 FINDING (confirmed on held-out rows): In 'The role of climate and population change in global flood exposure and vulnerability' (Figshare, doi 10.6084/m9.figshare.26980498.v1): 'Pbs_cntry' is linear in 'GDP_cntry' (R² = 0.978 on the discovery half); held-out R² = 0.978 [emp-797e5d553d10]
+- 2026-12-22 11:39 data feeds: 56755 datasets analysed so far, 8134 confirmed findings

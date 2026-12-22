@@ -314176,5 +314176,86 @@
   "statement": "In 'The role of climate and population change in global flood exposure and vulnerability' (Figshare, doi 10.6084/m9.figshare.26980498.v1): 'gdp_fraction_inundated' is linear in 'population_fraction_inundated' (R\u00b2 = 0.938 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.26980498.v1",
+   "held_out_r2": 0.9911,
+   "held_out_rows": 10000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-2a5e5aa6b33f",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "acf5d26b35a0e268.csv",
+   "doi": "10.6084/m9.figshare.26980498.v1",
+   "form": "linear",
+   "params": [
+    6054.956712332917,
+    0.9309774922354905
+   ],
+   "seed": 2826316084,
+   "x": "Psum",
+   "y": "Ptot_base"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The role of climate and population change in global flood exposure and vulnerability' (Figshare, doi 10.6084/m9.figshare.26980498.v1): 'Ptot_base' is linear in 'Psum' (R\u00b2 = 0.986 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.26980498.v1",
+   "held_out_r2": 0.6967,
+   "held_out_rows": 10000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-e15e0ef389ea",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "acf5d26b35a0e268.csv",
+   "doi": "10.6084/m9.figshare.26980498.v1",
+   "form": "linear",
+   "params": [
+    23.386989599922057,
+    1.1663044651791958
+   ],
+   "seed": 2826316084,
+   "x": "GDPsum",
+   "y": "GDP_base"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The role of climate and population change in global flood exposure and vulnerability' (Figshare, doi 10.6084/m9.figshare.26980498.v1): 'GDP_base' is linear in 'GDPsum' (R\u00b2 = 0.971 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.26980498.v1",
+   "held_out_r2": 0.9776,
+   "held_out_rows": 10000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-797e5d553d10",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "acf5d26b35a0e268.csv",
+   "doi": "10.6084/m9.figshare.26980498.v1",
+   "form": "linear",
+   "params": [
+    -47817374.07117654,
+    71.7833400127142
+   ],
+   "seed": 2826316084,
+   "x": "GDP_cntry",
+   "y": "Pbs_cntry"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The role of climate and population change in global flood exposure and vulnerability' (Figshare, doi 10.6084/m9.figshare.26980498.v1): 'Pbs_cntry' is linear in 'GDP_cntry' (R\u00b2 = 0.978 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
