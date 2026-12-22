@@ -14,3 +14,4 @@
 - 2026-12-22 18:38 width 256 screen — recipe: sort 0.00501 (0/3 diverged); hist 1.34447 (3/3 diverged)
 - 2026-12-22 18:38 width 256 screen — warm-up 10%: sort 0.00483 (0/3 diverged); hist 0.05028 (0/3 diverged)
 - 2026-12-22 18:41 width 256 screen — pre-LN: sort 0.66204 (3/3 diverged); hist 0.47655 (1/3 diverged)
+- 2026-12-22 18:46 width 256 screen — pre-LN + warm-up 10%: sort 0.00463 (0/3 diverged); hist 0.13042 (0/3 diverged)
