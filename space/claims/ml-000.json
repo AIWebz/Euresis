@@ -1641,7 +1641,7 @@
   },
   "id": "ml-56dcc7c7bba8",
   "kind": "ml",
-  "novelty": "replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +168.4%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Label Noise in Adversarial Training: A Novel Perspective to Study Robust Overfitting (https://arxiv.org/abs/2110.03135v4)",
+  "novelty": "EXPECTED BY CONSTRUCTION: label smoothing stops the model putting full confidence on the right answer, so cross-entropy against the true labels cannot fall as low; accuracy is the fairer measure here. replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +168.4%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Label Noise in Adversarial Training: A Novel Perspective to Study Robust Overfitting (https://arxiv.org/abs/2110.03135v4)",
   "payload": {
    "base": {
     "act": "relu",
