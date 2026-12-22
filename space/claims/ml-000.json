@@ -1956,5 +1956,131 @@
   "statement": "[AI research: small transformers] changing grad_clip = 0.5 (global gradient-norm clipping (0 = off)) hurts held-out loss (held-out loss +25.1% in screening, recipe 02b1860a09)",
   "status": "verified-numeric",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.03918,
+      0.03951,
+      0.04066,
+      0.04034,
+      0.04527
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -2.8711,
+     "seeds": [
+      1223,
+      1224,
+      1225,
+      1226,
+      1227
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.15244,
+      0.1607,
+      0.15604,
+      0.16203,
+      0.1622
+     ]
+    },
+    {
+     "base_loss": [
+      0.01324,
+      0.0209,
+      0.03136,
+      0.01189,
+      0.01773
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -4.9755,
+     "seeds": [
+      1223,
+      1224,
+      1225,
+      1226,
+      1227
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.10816,
+      0.11945,
+      0.11273,
+      0.10416,
+      0.12393
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
+  "id": "ml-90b5a46d2c9b",
+  "kind": "ml",
+  "novelty": "EXPECTED BY CONSTRUCTION: label smoothing stops the model putting full confidence on the right answer, so cross-entropy against the true labels cannot fall as low; accuracy is the fairer measure here. replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +5.5%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Label Noise in Adversarial Training: A Novel Perspective to Study Robust Overfitting (https://arxiv.org/abs/2110.03135v4)",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 64,
+    "beta2": 0.999,
+    "depth": 2,
+    "grad_clip": 0.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.001,
+    "norm": "post",
+    "schedule": "constant",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "label_smoothing": 0.1
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    1223,
+    1224,
+    1225,
+    1226,
+    1227
+   ],
+   "screen": {
+    "base_loss": [
+     0.03711,
+     0.04042,
+     0.04154,
+     0.03336
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -3.2421,
+    "seeds": [
+     1219,
+     1220,
+     1221,
+     1222
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.17603,
+     0.15945,
+     0.15979,
+     0.15133
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (grid)",
+  "statement": "[AI research: small transformers] changing label_smoothing = 0.1 (label smoothing of the cross-entropy target) hurts held-out loss (held-out loss +324.2% in screening, recipe 02b1860a09)",
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]
