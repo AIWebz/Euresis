@@ -109181,5 +109181,32 @@
   "statement": "[economics: auction with a reserve price] Expected Revenue to Seller's Value Ratio [model-proposed; physical meaning unverified] \u2265 1 \u00d7 Bidder Surplus Efficiency with Seller Value and Reserve Ratio [model-proposed; physical meaning unverified]   on r > 0, v > 0, r < 1, v < 1 (tight only at the edge of the domain, near (9.12e-05, 1))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "r < 2",
+    "z < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-7c20a1a67c74",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "r < 2",
+    "z < 1"
+   ],
+   "claim": "2*r**2*z/(8*r**2*z**2 + (1 - r**2)**2) >= 3/4*(2*r**2*z/(4*r**2*z**2 + 2*r**2*z + (1 - r**2)**2))",
+   "symbols": [
+    "r",
+    "z"
+   ]
+  },
+  "source": "physics_discover2 round 12691",
+  "statement": "[physics: driven oscillator] Normalized power transmission [model-proposed; physical meaning unverified] \u2265 3/4 \u00d7 Energy Transfer Efficiency [model-proposed; physical meaning unverified]   on r > 0, z > 0, r < 2, z < 1 (tight only at the edge of the domain, near (1, 1))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
