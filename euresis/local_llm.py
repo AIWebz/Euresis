@@ -158,7 +158,7 @@ def unload():
         gc.collect()
 
 
-def load(n_ctx: int = 12288, log=print):
+def load(n_ctx: int | None = None, log=print):
     """Load once per process; later calls reuse it.
     Speed-up: a disk cache of evaluated prompts, so the long system prompt with the tool list is not re-read on
     every run."""
@@ -172,6 +172,7 @@ def load(n_ctx: int = 12288, log=print):
         t0 = time.time()
         # (prompt-lookup decoding was tried: in this llama.cpp version it needs logits for every context position,
         #  ~7.5 GB extra at this context length — more than the machine has — so it is not used)
+        n_ctx = n_ctx or int(os.environ.get("EURESIS_LOCAL_CTX", "12288"))
         _LLM = Llama(model_path=str(model_path()), n_ctx=n_ctx, n_threads=os.cpu_count() or 4, n_batch=512,
                      verbose=False)
         if os.environ.get("EURESIS_NO_PROMPT_CACHE") is None:

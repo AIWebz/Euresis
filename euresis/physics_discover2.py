@@ -19,6 +19,7 @@ Runs until `data/STOP` exists or the segment's time budget ends.
 """
 from __future__ import annotations
 
+import gc
 import json
 import os
 import random
@@ -554,14 +555,20 @@ def run(minutes=100.0, use_llm=None, echo=print):
     st, reg = load_state(), Registry()
     t0 = time.time()
     model_arm, prev_size = None, os.environ.get("EURESIS_LOCAL_SIZE")
+    prev_ctx = os.environ.get("EURESIS_LOCAL_CTX")
     if use_llm:
         sizes = [k for k in local_llm.MODELS if local_llm._installed(k)]
         if len(sizes) > 1:
             model_arm = self_tune.choose_rate("physics.model", sizes)
-            if model_arm == "14b" and local_llm.mem_available_gb() < local_llm.MODELS["14b"]["size_gb"] + 2.5:
-                model_arm = "8b"                        # not enough free memory for the larger model right now
-            local_llm.unload()
+            local_llm.unload()                          # free the current model first, then measure
+            gc.collect()
+            if model_arm == "14b":
+                free, need = local_llm.mem_available_gb(), local_llm.MODELS["14b"]["size_gb"] + 1.5
+                if free < need:                         # weights (~9 GB) + a 4k context; otherwise fall back
+                    log(f"14B chosen but only {free:.1f} GB free (needs {need:.1f}) — using 8B this segment", echo)
+                    model_arm = "8b"
             os.environ["EURESIS_LOCAL_SIZE"] = model_arm
+            os.environ["EURESIS_LOCAL_CTX"] = "4096"    # proposer prompts are short; a small context saves ~1.3 GB
     st["accepted_this_segment"] = 0
     log(f"segment start (budget {minutes:.0f} min; model: {_llm_info()['name'] if use_llm else 'none'}; "
         f"{len(st['discoveries'])} discoveries so far)", echo)
@@ -590,6 +597,10 @@ def run(minutes=100.0, use_llm=None, echo=print):
             os.environ.pop("EURESIS_LOCAL_SIZE", None)
         else:
             os.environ["EURESIS_LOCAL_SIZE"] = prev_size
+        if prev_ctx is None:
+            os.environ.pop("EURESIS_LOCAL_CTX", None)
+        else:
+            os.environ["EURESIS_LOCAL_CTX"] = prev_ctx
     save_state(st)
     log(f"segment end: {st['rounds']} rounds, {len(st['discoveries'])} discoveries, "
         f"{len(st['rediscoveries'])} known laws rediscovered", echo)
