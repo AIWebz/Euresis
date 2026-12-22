@@ -46,7 +46,8 @@ MENU = {          # every value a hypothesis may set — the model may only choo
     "batch": [32, 64, 128, 256],
     "depth": [1, 2, 3],
     "act": ["relu", "gelu", "silu"],
-    "label_smoothing": [0.0, 0.05, 0.1],
+    # label smoothing is left out: it raises cross-entropy against the true labels by construction, so the
+    # held-out-loss score cannot judge it fairly (it would need an accuracy score)
     "norm": ["pre", "post", "none"],
     "heads": [1, 2, 4, 8],
 }
@@ -337,7 +338,7 @@ def llm_hypotheses(st, n=4, echo=print) -> list[dict]:
            f"{hist}\n\nSingle changes NOT yet tested (choose from these, alone or two together):\n  {options}\n\n"
            f"Propose {n} NEW changes most likely to lower held-out loss, each with a one-sentence reason grounded in "
            'how optimisation or generalisation works. Use the setting names exactly as written in the menu (lr, warmup, '
-           'schedule, init_scale, weight_decay, beta2, grad_clip, batch, depth, act, label_smoothing, norm, heads). '
+           'schedule, init_scale, weight_decay, beta2, grad_clip, batch, depth, act, norm, heads). '
            'Reply with JSON only, for example: [{"change": {"weight_decay": 0.1}, "reason": "..."}, '
            '{"change": {"act": "gelu", "warmup": 0.05}, "reason": "..."}]')
     r = local_llm.complete("You are the machine-learning research planner of Euresis. You propose; replicated "
