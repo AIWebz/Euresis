@@ -563,12 +563,12 @@ def run(minutes=100.0, use_llm=None, echo=print):
             local_llm.unload()                          # free the current model first, then measure
             gc.collect()
             if model_arm == "14b":
-                free, need = local_llm.mem_available_gb(), local_llm.MODELS["14b"]["size_gb"] + 1.5
-                if free < need:                         # weights (~9 GB) + a 4k context; otherwise fall back
+                free, need = local_llm.mem_available_gb(), local_llm.MODELS["14b"]["size_gb"] + 2.0
+                if free < need:                         # weights (~9 GB) + an 8k context; otherwise fall back
                     log(f"14B chosen but only {free:.1f} GB free (needs {need:.1f}) — using 8B this segment", echo)
                     model_arm = "8b"
             os.environ["EURESIS_LOCAL_SIZE"] = model_arm
-            os.environ["EURESIS_LOCAL_CTX"] = "4096"    # proposer prompts are short; a small context saves ~1.3 GB
+            os.environ["EURESIS_LOCAL_CTX"] = "8192"    # enough for prompt + answer; smaller than the 12k default to save memory
     st["accepted_this_segment"] = 0
     log(f"segment start (budget {minutes:.0f} min; model: {_llm_info()['name'] if use_llm else 'none'}; "
         f"{len(st['discoveries'])} discoveries so far)", echo)
