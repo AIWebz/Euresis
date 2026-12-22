@@ -108614,5 +108614,221 @@
   "statement": "[physics: driven oscillator] amplitude / static deflection \u2265 33/40 \u00d7 Energy Transfer Efficiency [model-proposed; physical meaning unverified]   on r > 0, z > 0, r < 2, z < 1 (tight only at the edge of the domain, near (2, 1))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "r < 2",
+    "z < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-fa6eaa4421e6",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "r < 2",
+    "z < 1"
+   ],
+   "claim": "r/sqrt(4*r**2*z**2 + (1 - r**2)**2) >= 3/2*(2*r**2*z/(4*r**2*z**2 + 2*r**2*z + (1 - r**2)**2))",
+   "symbols": [
+    "r",
+    "z"
+   ]
+  },
+  "source": "physics_discover2 round 12683",
+  "statement": "[physics: driven oscillator] velocity amplitude / (\u03c90 \u00d7 static deflection) \u2265 3/2 \u00d7 Energy Transfer Efficiency [model-proposed; physical meaning unverified]   on r > 0, z > 0, r < 2, z < 1 (tight only at the edge of the domain, near (1, 1))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "r < 2",
+    "z < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-bbaf4bf5fa5a",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "r < 2",
+    "z < 1"
+   ],
+   "claim": "r**2/sqrt(4*r**2*z**2 + (1 - r**2)**2) >= 1/2*(2*r**2*z/(4*r**2*z**2 + 2*r**2*z + (1 - r**2)**2))",
+   "symbols": [
+    "r",
+    "z"
+   ]
+  },
+  "source": "physics_discover2 round 12683",
+  "statement": "[physics: driven oscillator] acceleration amplitude / (\u03c90\u00b2 \u00d7 static deflection) \u2265 1/2 \u00d7 Energy Transfer Efficiency [model-proposed; physical meaning unverified]   on r > 0, z > 0, r < 2, z < 1 (tight only at the edge of the domain, near (0.000182, 1))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "r < 2",
+    "z < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-f258736ae20c",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "r < 2",
+    "z < 1"
+   ],
+   "claim": "2*r**2*z/(4*r**2*z**2 + (1 - r**2)**2) >= 1*(2*r**2*z/(4*r**2*z**2 + 2*r**2*z + (1 - r**2)**2))",
+   "symbols": [
+    "r",
+    "z"
+   ]
+  },
+  "source": "physics_discover2 round 12683",
+  "statement": "[physics: driven oscillator] mean absorbed power (normalised) \u2265 1 \u00d7 Energy Transfer Efficiency [model-proposed; physical meaning unverified]   on r > 0, z > 0, r < 2, z < 1 (tight only at the edge of the domain, near (3.12e-07, 0.000116))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "r < 2",
+    "z < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-c51af9546862",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'velocity amplitude / (\u03c90 \u00d7 static deflection)'",
+  "payload": {
+   "assumptions": [
+    "r < 2",
+    "z < 1"
+   ],
+   "claim": "1/(2*z) >= 3/2*(2*r**2*z/(4*r**2*z**2 + 2*r**2*z + (1 - r**2)**2))",
+   "symbols": [
+    "r",
+    "z"
+   ]
+  },
+  "source": "physics_discover2 round 12683",
+  "statement": "[physics: driven oscillator] quality factor \u2265 3/2 \u00d7 Energy Transfer Efficiency [model-proposed; physical meaning unverified]   on r > 0, z > 0, r < 2, z < 1 (tight only at the edge of the domain, near (1, 1))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "r < 2",
+    "z < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-5eb8d01539ee",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "r < 2",
+    "z < 1"
+   ],
+   "claim": "sqrt(-z**2/(z**2 + 1) + 1) >= 1*(2*r**2*z/(4*r**2*z**2 + 2*r**2*z + (1 - r**2)**2))",
+   "symbols": [
+    "r",
+    "z"
+   ]
+  },
+  "source": "physics_discover2 round 12683",
+  "statement": "[physics: driven oscillator] resonance frequency ratio [model-proposed; physical meaning unverified] \u2265 1 \u00d7 Energy Transfer Efficiency [model-proposed; physical meaning unverified]   on r > 0, z > 0, r < 2, z < 1 (tight only at the edge of the domain, near (1, 1.32e-15))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "r < 2",
+    "z < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-8a184c414380",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "r < 2",
+    "z < 1"
+   ],
+   "claim": "sqrt(-z**2/(z**2 + 1) + 1) >= 2/3*(sqrt(4*r**2*z**2 + (1 - r**2)**2)/(sqrt(4*r**2*z**2 + 1) + 1))",
+   "symbols": [
+    "r",
+    "z"
+   ]
+  },
+  "source": "physics_discover2 round 12683",
+  "statement": "[physics: driven oscillator] resonance frequency ratio [model-proposed; physical meaning unverified] \u2265 2/3 \u00d7 Dynamic Compliance Factor [model-proposed; physical meaning unverified]   on r > 0, z > 0, r < 2, z < 1 (tight only at the edge of the domain, near (2, 9.12e-05))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "u < 1",
+    "v < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-e5e56cddafdc",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "u < 1",
+    "v < 1"
+   ],
+   "claim": "(u + v)/(u*v + 1) >= 1*(sqrt(u**2 + v**2)/sqrt(u*v + 1))",
+   "symbols": [
+    "u",
+    "v"
+   ]
+  },
+  "source": "physics_discover2 round 12684",
+  "statement": "[physics: velocity addition] composed speed / c \u2265 1 \u00d7 Relative Momentum Elasticity [model-proposed; physical meaning unverified]   on u > 0, v > 0, u < 1, v < 1 (tight only at the edge of the domain, near (1.61e-17, 0.966))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "u < 1",
+    "v < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-219e3fac07ed",
+  "kind": "physics-relation",
+  "novelty": "not checked",
+  "payload": {
+   "assumptions": [
+    "u < 1",
+    "v < 1"
+   ],
+   "claim": "u + v >= 1*(sqrt(u**2 + v**2)/sqrt(u*v + 1))",
+   "symbols": [
+    "u",
+    "v"
+   ]
+  },
+  "source": "physics_discover2 round 12684",
+  "statement": "[physics: velocity addition] Galilean sum / c \u2265 1 \u00d7 Relative Momentum Elasticity [model-proposed; physical meaning unverified]   on u > 0, v > 0, u < 1, v < 1 (tight only at the edge of the domain, near (3.85e-17, 0.883))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]

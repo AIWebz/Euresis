@@ -144,7 +144,9 @@
    "Normalized Power Transmission (Corrected) [model-proposed; physical meaning unverified]": "2*r**2*z/(8*r**2*z**2 + (1 - r**2)**2 + 1)",
    "Damping factor ratio [model-proposed; physical meaning unverified]": "sqrt(4*z**2 + 1)/(2*r*z + sqrt(4*r**2*z**2 + (1 - r**2)**2))",
    "Dynamic Magnification Factor [model-proposed; physical meaning unverified]": "sqrt(4*r**2*z**2 + (1 - r**2)**2)/sqrt(4*z**4 - 2*z**2 + 1)",
-   "Acceleration Transmissibility [model-proposed; physical meaning unverified]": "sqrt(r**4 + 4*r**2*z**2 + 1)/sqrt(4*r**2*z**2 + (1 - r**2)**2)"
+   "Acceleration Transmissibility [model-proposed; physical meaning unverified]": "sqrt(r**4 + 4*r**2*z**2 + 1)/sqrt(4*r**2*z**2 + (1 - r**2)**2)",
+   "Energy Transfer Efficiency [model-proposed; physical meaning unverified]": "2*r**2*z/(4*r**2*z**2 + 2*r**2*z + (1 - r**2)**2)",
+   "Dynamic Compliance Factor [model-proposed; physical meaning unverified]": "sqrt(4*r**2*z**2 + (1 - r**2)**2)/(sqrt(4*r**2*z**2 + 1) + 1)"
   },
   "velocity addition": {
    "composed speed / c": "(u + v)/(1 + u*v)",
@@ -179654,6 +179656,16 @@
    "family": "two-body decay",
    "expr": "sqrt((a**2 + b**2 - (a - b)**2)/(-a - b + 1))/sqrt(1 - (a + b)**2)}",
    "why": "does not parse"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "2*z*r/(sqrt((1 - r**2)**2 + (2*z*r)**2))",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "r**2/(sqrt(4*r**2*z**2 + (1 - r**2)**2) + 1)",
+   "why": "affine combination of known quantities (amplitude / static deflection, resonance amplitude ratio [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -194546,7 +194558,31 @@
   "auction with a reserve price|Welfare Reserve Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified]|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
   "auction with a reserve price|Bidder Surplus Reserve Efficiency with Seller Value [model-proposed; physical meaning unverified]|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
   "auction with a reserve price|Bidder Surplus Reserve Efficiency with Seller Value and Reserve Ratio [model-proposed; physical meaning unverified]|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
-  "auction with a reserve price|Expected Revenue to Seller's Value Ratio [model-proposed; physical meaning unverified]|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]"
+  "auction with a reserve price|Expected Revenue to Seller's Value Ratio [model-proposed; physical meaning unverified]|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
+  "driven oscillator|amplitude / static deflection|Energy Transfer Efficiency [model-proposed; physical meaning unverified]",
+  "driven oscillator|amplitude / static deflection|Dynamic Compliance Factor [model-proposed; physical meaning unverified]",
+  "driven oscillator|transmissibility|Energy Transfer Efficiency [model-proposed; physical meaning unverified]",
+  "driven oscillator|transmissibility|Dynamic Compliance Factor [model-proposed; physical meaning unverified]",
+  "driven oscillator|velocity amplitude / (\u03c90 \u00d7 static deflection)|Energy Transfer Efficiency [model-proposed; physical meaning unverified]",
+  "driven oscillator|velocity amplitude / (\u03c90 \u00d7 static deflection)|Dynamic Compliance Factor [model-proposed; physical meaning unverified]",
+  "driven oscillator|acceleration amplitude / (\u03c90\u00b2 \u00d7 static deflection)|Energy Transfer Efficiency [model-proposed; physical meaning unverified]",
+  "driven oscillator|acceleration amplitude / (\u03c90\u00b2 \u00d7 static deflection)|Dynamic Compliance Factor [model-proposed; physical meaning unverified]",
+  "driven oscillator|mean absorbed power (normalised)|Energy Transfer Efficiency [model-proposed; physical meaning unverified]",
+  "driven oscillator|mean absorbed power (normalised)|Dynamic Compliance Factor [model-proposed; physical meaning unverified]",
+  "driven oscillator|quality factor|Energy Transfer Efficiency [model-proposed; physical meaning unverified]",
+  "driven oscillator|quality factor|Dynamic Compliance Factor [model-proposed; physical meaning unverified]",
+  "driven oscillator|log decrement [model-proposed; physical meaning unverified]|Energy Transfer Efficiency [model-proposed; physical meaning unverified]",
+  "driven oscillator|log decrement [model-proposed; physical meaning unverified]|Dynamic Compliance Factor [model-proposed; physical meaning unverified]",
+  "driven oscillator|resonance frequency ratio [model-proposed; physical meaning unverified]|Energy Transfer Efficiency [model-proposed; physical meaning unverified]",
+  "driven oscillator|resonance frequency ratio [model-proposed; physical meaning unverified]|Dynamic Compliance Factor [model-proposed; physical meaning unverified]",
+  "driven oscillator|resonance amplitude ratio [model-proposed; physical meaning unverified]|Energy Transfer Efficiency [model-proposed; physical meaning unverified]",
+  "driven oscillator|resonance amplitude ratio [model-proposed; physical meaning unverified]|Dynamic Compliance Factor [model-proposed; physical meaning unverified]",
+  "driven oscillator|Resonance frequency shift [model-proposed; physical meaning unverified]|Energy Transfer Efficiency [model-proposed; physical meaning unverified]",
+  "driven oscillator|Resonance frequency shift [model-proposed; physical meaning unverified]|Dynamic Compliance Factor [model-proposed; physical meaning unverified]",
+  "driven oscillator|Peak amplitude ratio [model-proposed; physical meaning unverified]|Energy Transfer Efficiency [model-proposed; physical meaning unverified]",
+  "driven oscillator|Peak amplitude ratio [model-proposed; physical meaning unverified]|Dynamic Compliance Factor [model-proposed; physical meaning unverified]",
+  "driven oscillator|Resonance frequency ratio (corrected) [model-proposed; physical meaning unverified]|Energy Transfer Efficiency [model-proposed; physical meaning unverified]",
+  "driven oscillator|Resonance frequency ratio (corrected) [model-proposed; physical meaning unverified]|Dynamic Compliance Factor [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -217798,9 +217834,51 @@
    "f": "Expected Revenue to Seller's Value Ratio [model-proposed; physical meaning unverified]",
    "g": "Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
    "k": "4/3"
+  },
+  {
+   "family": "driven oscillator",
+   "f": "amplitude / static deflection",
+   "g": "Energy Transfer Efficiency [model-proposed; physical meaning unverified]",
+   "k": "33/40"
+  },
+  {
+   "family": "driven oscillator",
+   "f": "velocity amplitude / (\u03c90 \u00d7 static deflection)",
+   "g": "Energy Transfer Efficiency [model-proposed; physical meaning unverified]",
+   "k": "3/2"
+  },
+  {
+   "family": "driven oscillator",
+   "f": "acceleration amplitude / (\u03c90\u00b2 \u00d7 static deflection)",
+   "g": "Energy Transfer Efficiency [model-proposed; physical meaning unverified]",
+   "k": "1/2"
+  },
+  {
+   "family": "driven oscillator",
+   "f": "mean absorbed power (normalised)",
+   "g": "Energy Transfer Efficiency [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "driven oscillator",
+   "f": "quality factor",
+   "g": "Energy Transfer Efficiency [model-proposed; physical meaning unverified]",
+   "k": "3/2"
+  },
+  {
+   "family": "driven oscillator",
+   "f": "resonance frequency ratio [model-proposed; physical meaning unverified]",
+   "g": "Energy Transfer Efficiency [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "driven oscillator",
+   "f": "resonance frequency ratio [model-proposed; physical meaning unverified]",
+   "g": "Dynamic Compliance Factor [model-proposed; physical meaning unverified]",
+   "k": "2/3"
   }
  ],
- "rounds": 12682,
+ "rounds": 12683,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
@@ -219088,5 +219166,5 @@
    "known": "\u03b3_w = \u03b3_u \u03b3_v (1 + uv)"
   }
  ],
- "accepted_this_segment": 1
+ "accepted_this_segment": 2
 }
