@@ -2208,5 +2208,131 @@
   "statement": "[AI research: small transformers] changing warmup = 0.1 (fraction of steps with linear learning-rate warm-up) hurts held-out loss (held-out loss +23.1% in screening, recipe 02b1860a09)",
   "status": "refuted",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.0379,
+      0.03604,
+      0.04691,
+      0.0439,
+      0.0427
+     ],
+     "improved_in": 2,
+     "of": 5,
+     "relative_change": -0.0491,
+     "seeds": [
+      1269,
+      1270,
+      1271,
+      1272,
+      1273
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.04392,
+      0.0412,
+      0.04928,
+      0.04211,
+      0.04113
+     ]
+    },
+    {
+     "base_loss": [
+      0.0325,
+      0.01041,
+      0.04686,
+      0.02078,
+      0.03298
+     ],
+     "improved_in": 3,
+     "of": 5,
+     "relative_change": 0.0264,
+     "seeds": [
+      1269,
+      1270,
+      1271,
+      1272,
+      1273
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.02935,
+      0.01699,
+      0.03739,
+      0.01897,
+      0.03703
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
+  "id": "ml-be68b9a0f8c0",
+  "kind": "ml",
+  "novelty": "did not replicate \u2014 screening effect was noise or task-specific",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 64,
+    "beta2": 0.999,
+    "depth": 2,
+    "grad_clip": 0.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.001,
+    "norm": "post",
+    "schedule": "constant",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "warmup": 0.05
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    1269,
+    1270,
+    1271,
+    1272,
+    1273
+   ],
+   "screen": {
+    "base_loss": [
+     0.04394,
+     0.03998,
+     0.041,
+     0.05858
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -0.115,
+    "seeds": [
+     1265,
+     1266,
+     1267,
+     1268
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.04562,
+     0.04387,
+     0.04311,
+     0.072
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (grid)",
+  "statement": "[AI research: small transformers] changing warmup = 0.05 (fraction of steps with linear learning-rate warm-up) hurts held-out loss (held-out loss +11.5% in screening, recipe 02b1860a09)",
+  "status": "refuted",
+  "verifier": "fresh-seed-replication"
  }
 ]

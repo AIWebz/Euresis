@@ -260,7 +260,7 @@
    "when": "2026-12-22 09:34"
   }
  ],
- "seed_counter": 1253,
+ "seed_counter": 1274,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -492,6 +492,38 @@
     "act": "silu"
    },
    "outcome": "no consistent effect in screening (2/4 seeds better, held-out loss +11.9%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "02b1860a09",
+   "change": {
+    "heads": 1
+   },
+   "outcome": "no consistent effect in screening (1/4 seeds better, held-out loss +20.3%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "02b1860a09",
+   "change": {
+    "beta2": 0.95
+   },
+   "outcome": "no consistent effect in screening (1/4 seeds better, held-out loss +22.1%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "02b1860a09",
+   "change": {
+    "norm": "none"
+   },
+   "outcome": "no consistent effect in screening (2/4 seeds better, held-out loss +14.1%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "02b1860a09",
+   "change": {
+    "warmup": 0.05
+   },
+   "outcome": "hurts in screening but did NOT replicate on fresh seeds (held-out loss +4.9% on sort, held-out loss -2.6% on hist)",
    "source": "grid"
   }
  ]
