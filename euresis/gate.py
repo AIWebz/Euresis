@@ -232,6 +232,9 @@ def verify_game(p: dict) -> tuple[str, dict]:
 
 
 def verify_ml(p: dict) -> tuple[str, dict]:
+    if p.get("law") == "lr_width":
+        from .frontier import verify_law
+        return verify_law(p)
     from .ml_research import verify_claim
     return verify_claim(p)
 

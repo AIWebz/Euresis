@@ -545,6 +545,9 @@ def main(argv=None):
     ai = sub.add_parser("ai-research", help="replicated experiments on small transformers; adopts what works")
     ai.add_argument("--minutes", type=float, default=20)
     ai.set_defaults(fn=lambda a: __import__("euresis.ml_research", fromlist=["run"]).run(minutes=a.minutes))
+    fr = sub.add_parser("frontier", help="learning-rate scaling law for small transformers, tested by prediction")
+    fr.add_argument("--minutes", type=float, default=60)
+    fr.set_defaults(fn=lambda a: __import__("euresis.frontier", fromlist=["run"]).run(minutes=a.minutes))
     sub.add_parser("top", help="rank results by interest → space/top_results.md").set_defaults(
         fn=lambda a: [print(f"{i}. [{r['category']}, {r['score']}] {r['statement'][:150]}")
                       for i, r in enumerate(__import__("euresis.rank", fromlist=["write"]).write(), 1)])
