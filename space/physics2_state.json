@@ -204,7 +204,8 @@
    "Electron kinetic energy to scattered photon energy ratio (alternative) [model-proposed; physical meaning unverified]": "c*x**2/(c*x + 1)**2 + c*x/(c*x + 1)**2",
    "Compton scattering factor squared [model-proposed; physical meaning unverified]": "(-c/(c*x + 1) + 1)**2",
    "Compton scattering efficiency [model-proposed; physical meaning unverified]": "c*x/(c*x**2 + c*x + 1)",
-   "Photon energy transfer factor [model-proposed; physical meaning unverified]": "c*x/(c**2*x**2 + c*x + 1)"
+   "Photon energy transfer factor [model-proposed; physical meaning unverified]": "c*x/(c**2*x**2 + c*x + 1)",
+   "Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]": "(1 - 1/(2*c**2*x**2 + 1)**2)/(1 + (2*c**2*x**2 + 1)**(-2))"
   },
   "Cournot duopoly": {
    "output of firm 1": "(1 - 2*c1 + c2)/3",
@@ -179682,6 +179683,21 @@
    "family": "velocity addition",
    "expr": "sqrt((1 + u*v)/(1 - u*v))",
    "why": "a power or product of known quantities"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "(c*x/(c*x**2 + c*x + 1))**2",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "sqrt(c*x**2/(c*x + 1)**2 + c*x/(c*x + 1))",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "1/(sqrt(c**2*x**2 + 1)/(x*(c*x + 1)))",
+   "why": "affine combination of known quantities (scattered photon energy / initial energy, 1/(Scattered photon momentum / initial photon momentum [model-proposed; physical meaning unverified]))"
   }
  ],
  "tried": [
@@ -194622,7 +194638,31 @@
   "velocity addition|Relativistic Velocity Addition [model-proposed; physical meaning unverified]|Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
   "velocity addition|Relativistic Energy-Momentum Invariant Ratio [model-proposed; physical meaning unverified]|Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
   "velocity addition|Energy-Momentum Ratio [model-proposed; physical meaning unverified]|Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
-  "velocity addition|Relativistic Kinetic Energy Ratio [model-proposed; physical meaning unverified]|Relative Momentum Elasticity [model-proposed; physical meaning unverified]"
+  "velocity addition|Relativistic Kinetic Energy Ratio [model-proposed; physical meaning unverified]|Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
+  "Compton scattering|scattered photon energy / initial energy|Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|electron kinetic energy / photon energy|Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|scattered photon energy / (m_e c\u00b2)|Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|electron kinetic energy / (m_e c\u00b2)|Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|wavelength shift / Compton wavelength|Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|photon energy / (m_e c\u00b2)|Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Recoil electron momentum / (m_e c) [model-proposed; physical meaning unverified]|Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron recoil angle (cosine) [model-proposed; physical meaning unverified]|Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton wavelength shift / (initial photon wavelength) [model-proposed; physical meaning unverified]|Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering formula (recoil angle cosine) [model-proposed; physical meaning unverified]|Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Scattered photon wavelength / initial photon wavelength [model-proposed; physical meaning unverified]|Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Scattered photon momentum / initial photon momentum [model-proposed; physical meaning unverified]|Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Scattered photon wavelength / Compton wavelength [model-proposed; physical meaning unverified]|Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron recoil angle (sine squared) [model-proposed; physical meaning unverified]|Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron momentum fraction [model-proposed; physical meaning unverified]|Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy fraction [model-proposed; physical meaning unverified]|Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy / initial photon energy [model-proposed; physical meaning unverified]|Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering factor [model-proposed; physical meaning unverified]|Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering cross-section factor [model-proposed; physical meaning unverified]|Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy to scattered photon energy ratio [model-proposed; physical meaning unverified]|Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Scattered photon wavelength shift factor [model-proposed; physical meaning unverified]|Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Recoil electron momentum to initial photon momentum ratio [model-proposed; physical meaning unverified]|Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Scattered photon wavelength shift factor (alternative) [model-proposed; physical meaning unverified]|Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy to scattered photon energy ratio (alternative) [model-proposed; physical meaning unverified]|Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -217940,9 +217980,21 @@
    "f": "Relativistic Beta Addition [model-proposed; physical meaning unverified]",
    "g": "Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
    "k": "1"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Electron kinetic energy fraction [model-proposed; physical meaning unverified]",
+   "g": "Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]",
+   "k": "1/4"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Electron kinetic energy to scattered photon energy ratio [model-proposed; physical meaning unverified]",
+   "g": "Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]",
+   "k": "25/32"
   }
  ],
- "rounds": 12684,
+ "rounds": 12685,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
@@ -219230,5 +219282,5 @@
    "known": "\u03b3_w = \u03b3_u \u03b3_v (1 + uv)"
   }
  ],
- "accepted_this_segment": 3
+ "accepted_this_segment": 4
 }
