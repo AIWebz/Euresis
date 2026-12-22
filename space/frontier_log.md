@@ -4,3 +4,6 @@
 - 2026-12-22 18:15 width 128: held-out loss by lr 0.0005→0.0337, 0.001→0.0123, 0.002→0.0063, 0.004→0.0035, 0.008→0.4921, 0.016→2.4810, 0.032→3.1150; best lr ≈ 0.003047
 - 2026-12-22 18:15 fitted law: best lr ≈ 0.3562 · width^-0.983 (R² = 0.999 over widths 32, 64, 128); predicted best lr at width 256: 0.001528
 - 2026-12-22 18:15 law proposed [ml-9dbe5162b7a0] — the gate now tests its prediction at width 256 on fresh seeds and both tasks
+- 2026-12-22 18:25 width 256, hist, fresh seeds: double (lr 0.003056) → 1.34055, half (lr 0.000764) → 0.00927, predicted (lr 0.001528) → 0.18355, recipe (lr 0.003) → 1.34055
+- 2026-12-22 18:25 width 256, sort, fresh seeds: double (lr 0.003056) → 0.00452, half (lr 0.000764) → 0.00806, predicted (lr 0.001528) → 0.00522, recipe (lr 0.003) → 0.00534
+- 2026-12-22 18:25 law did NOT predict the unseen model's best lr (hist -86.3% held-out loss, sort -2.3% held-out loss) [ml-9dbe5162b7a0]

@@ -149,6 +149,7 @@ def run(minutes: float = 60, echo=print) -> dict:
     else:
         reg.set_novelty(cid, "prediction failed at the held-out width — the fitted law does not extrapolate")
         log(f"law did NOT predict the unseen model's best lr ({tail}) [{cid}]", echo)
+    st = _load()          # the gate stored its own runs; reload so they are not overwritten
     st["result"] = {"alpha": alpha, "r2": r2, "predicted": pred, "status": status, "claim": cid}
     _save(st)
     return st["result"]

@@ -3850,10 +3850,36 @@
   "verifier": "fresh-seed-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "arms": {
+    "double": 0.003056,
+    "half": 0.000764,
+    "predicted": 0.001528,
+    "recipe": 0.003
+   },
+   "gain_vs_recipe": {
+    "hist": 0.8631,
+    "sort": 0.0234
+   },
+   "rule": "at width 256, fresh seeds [301, 302, 303], both tasks: predicted lr within 5% of the best of predicted / half / double / recipe lr",
+   "verify": {
+    "hist": {
+     "double": 1.340549,
+     "half": 0.00927,
+     "predicted": 0.183551,
+     "recipe": 1.340546
+    },
+    "sort": {
+     "double": 0.004519,
+     "half": 0.008056,
+     "predicted": 0.005217,
+     "recipe": 0.005342
+    }
+   }
+  },
   "id": "ml-9dbe5162b7a0",
   "kind": "ml",
-  "novelty": "not checked",
+  "novelty": "prediction failed at the held-out width \u2014 the fitted law does not extrapolate",
   "payload": {
    "alpha": -0.9832,
    "base": {
@@ -3891,7 +3917,7 @@
   },
   "source": "frontier (lr scaling law)",
   "statement": "For small transformers trained with Euresis's recipe (post-LN, AdamW, linear decay, batch 32), the best learning rate scales as width^-0.98 (fitted on widths 32\u2013128, R\u00b2 1.00); predicted best lr at width 256: 0.00153",
-  "status": "candidate",
-  "verifier": null
+  "status": "refuted",
+  "verifier": "fresh-seed-replication"
  }
 ]
