@@ -1,6 +1,6 @@
 # Euresis — top 30 results
 
-Ranked by interest (see `euresis/rank.py`), updated 2026-12-22 11:20 UTC. Known results, results implied by other results, and relations that hold by construction are excluded.
+Ranked by interest (see `euresis/rank.py`), updated 2026-12-22 11:36 UTC. Known results, results implied by other results, and relations that hold by construction are excluded.
 
 1. **[AI-research finding, score 14.0]** [AI research: small transformers] changing norm = post (layer-normalisation placement (pre-LN, post-LN, none)) improves held-out loss (held-out loss -36.5% in screening, recipe e16957f2e9)
    - status: verified-numeric; replicated on fresh seeds and a second task; holds at 2× width (held-out loss -74.7%); literature: related work exists — read the closest papers before claiming novelty; closest paper: Consistency Training Along the Transformer Stack (https://openalex.org/W7163714912)  `ml-9501e249af86`
@@ -11,8 +11,8 @@ Ranked by interest (see `euresis/rank.py`), updated 2026-12-22 11:20 UTC. Known 
 3. **[AI-research finding, score 14.0]** [AI research: small transformers] changing init_scale = 2.0 (multiplier on the initial weight scale) hurts held-out loss (held-out loss +2782.2% in screening, recipe 02b1860a09)
    - status: verified-numeric; replicated on fresh seeds and a second task; holds at 2× width (held-out loss +2664.7%); literature: related work exists — read the closest papers before claiming novelty; closest paper: Training Transformers Together (https://arxiv.org/abs/2207.03481v1)  `ml-a461165f50d9`
 
-4. **[AI-research finding, score 11.0]** [AI research: small transformers] changing schedule = cosine (learning-rate decay after warm-up) hurts held-out loss (held-out loss +213.8% in screening, recipe 0df7763786)
-   - status: verified-numeric; PROVISIONAL: measured on the withdrawn batch-256 recipe with short training at a low learning rate; cosine decay usually helps in longer training. replicated on fresh seeds and a second task; holds at 2× width (held-out loss +48.6%); literature: related work exists — read the closest papers before claiming novelty; closest paper: Mapping the Schedule x Bit-Width Boundary in Sub-100M Quantisation-Aware Training (https://arxiv.org/abs/2605.25966v1)  `ml-197122d44f9d`
+4. **[AI-research finding, score 14.0]** [AI research: small transformers] changing label_smoothing = 0.05 (label smoothing of the cross-entropy target) hurts held-out loss (held-out loss +136.9% in screening, recipe 02b1860a09)
+   - status: verified-numeric; EXPECTED BY CONSTRUCTION: label smoothing stops the model putting full confidence on the right answer, so cross-entropy against the true labels cannot fall as low; accuracy is the fairer measure here. replicated on fresh seeds and a second task; holds at 2× width (held-out loss +168.4%); literature: related work exists — read the closest papers before claiming novelty; closest paper: Label Noise in Adversarial Training: A Novel Perspective to Study Robust Overfitting (https://arxiv.org/abs/2110.03135v4)  `ml-56dcc7c7bba8`
 
 5. **[proved discovery, score 10.0]** [relativity] relativistic momentum / (mc) ≥ 4 × classical kinetic energy / mc²   for 0 < b < 1 (equality at b ≈ 0.707127)
    - status: proved; not a known result in Euresis' knowledge; not implied by proved bounds; physics literature unchecked (arXiv unreachable from this environment)  `phy-e72aa596c5f7`
