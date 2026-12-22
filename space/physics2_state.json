@@ -179771,6 +179771,11 @@
    "family": "driven oscillator",
    "expr": "sqrt(4*r**2*z**2 + (1 - r**2)**2)/(sqrt(4*r**2*z**2 + 1) + 1)",
    "why": "affine combination of known quantities (amplitude / static deflection, Dynamic Compliance Factor [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)",
+   "why": "affine combination of known quantities (composed speed / c, Relativistic Beta Addition [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -194855,7 +194860,31 @@
   "driven oscillator|Damping factor ratio [model-proposed; physical meaning unverified]|Energy Transfer Efficiency [model-proposed; physical meaning unverified]",
   "driven oscillator|Damping factor ratio [model-proposed; physical meaning unverified]|Dynamic Compliance Factor [model-proposed; physical meaning unverified]",
   "driven oscillator|Dynamic Magnification Factor [model-proposed; physical meaning unverified]|Energy Transfer Efficiency [model-proposed; physical meaning unverified]",
-  "driven oscillator|Dynamic Magnification Factor [model-proposed; physical meaning unverified]|Dynamic Compliance Factor [model-proposed; physical meaning unverified]"
+  "driven oscillator|Dynamic Magnification Factor [model-proposed; physical meaning unverified]|Dynamic Compliance Factor [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic energy-momentum invariant [model-proposed; physical meaning unverified]|Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Velocity Addition Factor [model-proposed; physical meaning unverified]|Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
+  "velocity addition|Relative Momentum Elasticity [model-proposed; physical meaning unverified]|composed speed / c",
+  "velocity addition|Relative Momentum Elasticity [model-proposed; physical meaning unverified]|Galilean sum / c",
+  "velocity addition|Relative Momentum Elasticity [model-proposed; physical meaning unverified]|Lorentz factor of the composed motion",
+  "velocity addition|Relative Momentum Elasticity [model-proposed; physical meaning unverified]|product of the two Lorentz factors",
+  "velocity addition|Relative Momentum Elasticity [model-proposed; physical meaning unverified]|Doppler factor of the composed motion",
+  "velocity addition|Relative Momentum Elasticity [model-proposed; physical meaning unverified]|kinetic energy of the composed motion / mc\u00b2",
+  "velocity addition|Relative Momentum Elasticity [model-proposed; physical meaning unverified]|sum of the two kinetic energies / mc\u00b2",
+  "velocity addition|Relative Momentum Elasticity [model-proposed; physical meaning unverified]|Relativistic momentum ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relative Momentum Elasticity [model-proposed; physical meaning unverified]|Lorentz gamma of the composed motion [model-proposed; physical meaning unverified]",
+  "velocity addition|Relative Momentum Elasticity [model-proposed; physical meaning unverified]|Relative velocity in terms of rapidities [model-proposed; physical meaning unverified]",
+  "velocity addition|Relative Momentum Elasticity [model-proposed; physical meaning unverified]|Relativistic velocity parameter [model-proposed; physical meaning unverified]",
+  "velocity addition|Relative Momentum Elasticity [model-proposed; physical meaning unverified]|Energy-momentum invariant [model-proposed; physical meaning unverified]",
+  "velocity addition|Relative Momentum Elasticity [model-proposed; physical meaning unverified]|Energy-momentum ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relative Momentum Elasticity [model-proposed; physical meaning unverified]|Total relativistic energy / mc\u00b2 [model-proposed; physical meaning unverified]",
+  "velocity addition|Relative Momentum Elasticity [model-proposed; physical meaning unverified]|Relativistic momentum magnitude ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relative Momentum Elasticity [model-proposed; physical meaning unverified]|Relativistic Energy-Momentum Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relative Momentum Elasticity [model-proposed; physical meaning unverified]|Relativistic Energy-Momentum Invariant [model-proposed; physical meaning unverified]",
+  "velocity addition|Relative Momentum Elasticity [model-proposed; physical meaning unverified]|Relativistic Beta Addition [model-proposed; physical meaning unverified]",
+  "velocity addition|Relative Momentum Elasticity [model-proposed; physical meaning unverified]|Total Relativistic Energy Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relative Momentum Elasticity [model-proposed; physical meaning unverified]|Relativistic Momentum Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relative Momentum Elasticity [model-proposed; physical meaning unverified]|Relativistic Velocity Addition [model-proposed; physical meaning unverified]",
+  "velocity addition|Relative Momentum Elasticity [model-proposed; physical meaning unverified]|Relativistic Energy-Momentum Invariant Ratio [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -218245,9 +218274,21 @@
    "f": "Normalized power transmission [model-proposed; physical meaning unverified]",
    "g": "Energy Transfer Efficiency [model-proposed; physical meaning unverified]",
    "k": "3/4"
+  },
+  {
+   "family": "velocity addition",
+   "f": "Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
+   "g": "Galilean sum / c",
+   "k": "1/2"
+  },
+  {
+   "family": "velocity addition",
+   "f": "Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
+   "g": "Relative velocity in terms of rapidities [model-proposed; physical meaning unverified]",
+   "k": "1"
   }
  ],
- "rounds": 12691,
+ "rounds": 12692,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
