@@ -9544,3 +9544,5 @@ gradient
 - 2026-12-20 19:05 data feeds: 56704 datasets analysed so far, 8131 confirmed findings
 - 2026-12-22 03:37 data feeds: online
 - 2026-12-22 03:38 data feeds: 56709 datasets analysed so far, 8131 confirmed findings
+- 2026-12-22 05:50 data feeds: OFFLINE — using datasets on disk
+- 2026-12-22 05:50 data feeds: 56709 datasets analysed so far, 8131 confirmed findings
