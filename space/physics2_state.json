@@ -179710,6 +179710,11 @@
    "family": "Cournot duopoly",
    "expr": "sqrt((c1 - 2*c2 + 1)**2 + (c2 - 2*c1 + 1)**2)/((1 - c1) + (1 - c2))",
    "why": "a power or product of known quantities"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/(p*sqrt(1 - L) - p + 1)",
+   "why": "affine combination of known quantities (expected wealth, Expected Utility Adjustment Factor [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -194698,7 +194703,31 @@
   "Cournot duopoly|Mark-up Ratio [model-proposed; physical meaning unverified]|Profit Symmetry Index [model-proposed; physical meaning unverified]",
   "Cournot duopoly|Mark-up Ratio [model-proposed; physical meaning unverified]|Market Price Resilience Index [model-proposed; physical meaning unverified]",
   "Cournot duopoly|Price Elasticity of Demand [model-proposed; physical meaning unverified]|Profit Symmetry Index [model-proposed; physical meaning unverified]",
-  "Cournot duopoly|Price Elasticity of Demand [model-proposed; physical meaning unverified]|Market Price Resilience Index [model-proposed; physical meaning unverified]"
+  "Cournot duopoly|Price Elasticity of Demand [model-proposed; physical meaning unverified]|Market Price Resilience Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared Adjusted [model-proposed; physical meaning unverified]|Risk Adjustment Index Adjusted Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared Adjusted [model-proposed; physical meaning unverified]|Relative Risk Aversion Index Adjusted Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared Adjusted [model-proposed; physical meaning unverified]|Insurance Risk Adjustment Ratio Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared Adjusted [model-proposed; physical meaning unverified]|Insurance Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]|expected wealth",
+  "insurance and risk|Insurance Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]|expected utility",
+  "insurance and risk|Insurance Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]|certainty equivalent",
+  "insurance and risk|Insurance Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]|risk premium",
+  "insurance and risk|Insurance Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]|actuarially fair insurance premium",
+  "insurance and risk|Insurance Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]|maximum premium the person would pay for full insurance",
+  "insurance and risk|Insurance Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]|variance of wealth",
+  "insurance and risk|Insurance Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]|Risk-adjusted expected utility [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]|Insurance risk sensitivity [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]|Coefficient of Risk Aversion [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]|Relative Risk Aversion [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]|Expected Utility Deviation [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]|Insurance Coverage Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]|Insurance Risk Adjustment Factor [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]|Insurance Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]|Insurance Risk Sensitivity Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]|Relative Risk Sensitivity [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]|Insurance Risk Adjustment Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]|Insurance Risk Adjustment Factor Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]|Relative Risk Aversion Squared [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -218030,7 +218059,7 @@
    "k": "25/32"
   }
  ],
- "rounds": 12686,
+ "rounds": 12687,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
@@ -219318,5 +219347,5 @@
    "known": "\u03b3_w = \u03b3_u \u03b3_v (1 + uv)"
   }
  ],
- "accepted_this_segment": 6
+ "accepted_this_segment": 0
 }
