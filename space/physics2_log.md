@@ -14037,3 +14037,5 @@
 - 2026-12-22 06:59 round 12650: collision
 - 2026-12-22 07:03 round 12651: driven oscillator
 - 2026-12-22 07:05 round 12652: velocity addition
+- 2026-12-22 07:11 segment start (budget 30 min; model: Qwen3-8B; 6 discoveries so far)
+- 2026-12-22 07:11 round 12652: velocity addition
