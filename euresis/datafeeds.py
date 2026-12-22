@@ -53,14 +53,16 @@ def _get(url: str, timeout=30, limit: int | None = None) -> bytes:
 
 
 def online() -> bool:
-    """True if Zenodo answers. Retries with back-off, so one slow reply doesn't cost a whole stage."""
+    """True if Zenodo or Figshare answers (either source is enough). Retries with back-off, so one slow reply
+    or a single site's outage doesn't cost a whole stage."""
     for wait in (0, 5, 15, 30):
         time.sleep(wait)
-        try:
-            _get("https://zenodo.org/api/records?size=1", timeout=20)
-            return True
-        except Exception:
-            pass
+        for url in ("https://zenodo.org/api/records?size=1", "https://api.figshare.com/v2/articles?page_size=1"):
+            try:
+                _get(url, timeout=20)
+                return True
+            except Exception:
+                pass
     return False
 
 
