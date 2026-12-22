@@ -14068,3 +14068,5 @@
 - 2026-12-22 10:34 round 12673: two-body decay
 - 2026-12-22 10:37 round 12674: collision
 - 2026-12-22 10:41 round 12675: driven oscillator
+- 2026-12-22 10:43 round 12676: velocity addition
+- 2026-12-22 10:45 segment end: 12676 rounds, 6 discoveries, 2 known laws rediscovered
