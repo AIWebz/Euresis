@@ -318209,7 +318209,7 @@
   },
   "id": "emp-4d72267f91c2",
   "kind": "empirical",
-  "novelty": "not checked",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
   "payload": {
    "dataset": "3b071f25932d7031.csv",
    "doi": "10.5281/zenodo.25293684",
@@ -318224,6 +318224,33 @@
   },
   "source": "datafeeds.py",
   "statement": "In 'Data for Publication: From Surface Flux to Seafloor Function: Vertical Carbon Export and B' (Zenodo, doi 10.5281/zenodo.25293684): 'pct_of_wwt' follows a power law in 'C_low' (R\u00b2 = 0.956 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.25293684",
+   "held_out_r2": 0.9501,
+   "held_out_rows": 98,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-fb462d464b61",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "3b071f25932d7031.csv",
+   "doi": "10.5281/zenodo.25293684",
+   "form": "power law",
+   "params": [
+    2.116943802327395,
+    1.0229439145176686
+   ],
+   "seed": 2480708337,
+   "x": "C_low",
+   "y": "pct_of_current"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data for Publication: From Surface Flux to Seafloor Function: Vertical Carbon Export and B' (Zenodo, doi 10.5281/zenodo.25293684): 'pct_of_current' follows a power law in 'C_low' (R\u00b2 = 0.956 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
  }

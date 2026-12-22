@@ -171,3 +171,109 @@ def verify_law(p: dict) -> tuple[str, dict]:
         "arms": arms, "verify": verify, "gain_vs_recipe": gain,
         "rule": f"at width {w}, fresh seeds {p['test_seeds']}, both tasks: predicted lr within {TOLERANCE:.0%} of "
                 f"the best of predicted / half / double / recipe lr"}
+
+
+# ------------------------------------------------------------------ follow-up: make the recipe survive scale-up
+FIX_ARMS = {"warm-up 10%": {"warmup": 0.1}, "pre-LN": {"norm": "pre"},
+            "pre-LN + warm-up 10%": {"norm": "pre", "warmup": 0.1}, "gradient clipping 1.0": {"grad_clip": 1.0}}
+FIX_SCREEN_SEEDS = (401, 402, 403)
+FIX_GATE_SEEDS = (501, 502, 503)
+DIVERGED = 0.5          # held-out cross-entropy above this = training blew up (working runs are ~0.005)
+
+
+def _mean(st, cfg, width, task, seeds):
+    ls = [_loss_cfg(st, cfg, width, task, s) for s in seeds]
+    return sum(ls) / len(ls), ls
+
+
+def _loss_cfg(st, cfg, width, task, seed) -> float:
+    k = "fix|" + json.dumps([cfg, width, task, seed], sort_keys=True)
+    if k not in st["runs"]:
+        st["runs"][k] = round(ml.held_out_loss(dict(cfg, width=width), task, seed), 6)
+        _save(st)
+    return st["runs"][k]
+
+
+def run_fix(minutes: float = 90, echo=print) -> dict:
+    """Which stabiliser lets Euresis's recipe train at width 256 without diverging — and does it cost the small model?"""
+    st = _load()
+    mls = ml.load_state()
+    base = mls["base"]
+    log(f"follow-up start — recipe diverged on hist at width {TEST_WIDTH}; screening "
+        f"{', '.join(FIX_ARMS)} on seeds {FIX_SCREEN_SEEDS}", echo)
+    screen = {}
+    for name, ch in [("recipe", {})] + list(FIX_ARMS.items()):
+        cfg = dict(base, **ch)
+        row = {}
+        for task in ml.TASKS:
+            m, ls = _mean(st, cfg, TEST_WIDTH, task, FIX_SCREEN_SEEDS)
+            row[task] = {"mean": round(m, 5), "diverged": sum(v > DIVERGED for v in ls)}
+        screen[name] = row
+        log(f"width {TEST_WIDTH} screen — {name}: " + "; ".join(
+            f"{t} {r['mean']:.5f} ({r['diverged']}/{len(FIX_SCREEN_SEEDS)} diverged)" for t, r in row.items()), echo)
+    ok = [n for n in FIX_ARMS if all(screen[n][t]["diverged"] == 0 for t in ml.TASKS)]
+    if not ok:
+        log("no stabiliser removed the divergence on the screening seeds", echo)
+        return {"status": "none"}
+    best = min(ok, key=lambda n: sum(screen[n][t]["mean"] / screen["recipe"][t]["mean"] for t in ml.TASKS))
+    change = FIX_ARMS[best]
+    payload = {"law": "scale_fix", "base": base, "change": change, "width": TEST_WIDTH, "small_width": base["width"],
+               "gate_seeds": list(FIX_GATE_SEEDS), "screen": screen}
+    statement = (f"Euresis's self-improved transformer recipe ({base['norm']}-LN, lr {base['lr']:g}, {base['schedule']} "
+                 f"decay, batch {base['batch']}) diverges on the hist task at width {TEST_WIDTH}; adding {best} "
+                 f"removes the divergence")
+    from . import gate
+    from .registry import Registry
+    reg = Registry()
+    cid = reg.add("ml", statement, payload, source="frontier (scale-up stabiliser)")
+    log(f"best stabiliser on screening seeds: {best} — the gate re-tests it on fresh seeds {FIX_GATE_SEEDS} at width "
+        f"{TEST_WIDTH} and checks it does not hurt at width {base['width']} [{cid}]", echo)
+    status = gate.check(reg, cid, log=lambda *x: None)
+    ev = reg.get(cid)["evidence"]
+    ev = json.loads(ev) if isinstance(ev, str) else ev
+    for k, v in ev.get("results", {}).items():
+        log(f"gate {k}: " + "; ".join(f"{t} recipe {r['recipe']:.5f} ({r['recipe_diverged']} diverged) → "
+                                     f"{r['fix']:.5f} ({r['fix_diverged']} diverged)" for t, r in v.items()), echo)
+    small_ok = ev.get("small_model_ok", False)
+    if status == "verified-numeric":
+        reg.set_novelty(cid, "replicated on fresh seeds and two tasks; related work exists — post-LN transformers "
+                             "are known to need warm-up / be unstable as they grow (Xiong et al. 2020, 'On Layer "
+                             "Normalization in the Transformer Architecture'); a finding about Euresis's own recipe")
+        log(f"FINDING (replicated on fresh seeds and a second task): {statement}; "
+            f"{'no cost' if small_ok else 'but it HURTS'} at width {base['width']} [{cid}]", echo)
+        mls = ml.load_state()
+        if small_ok and all(mls["base"].get(k) == base.get(k) for k in base):
+            mls["base"] = dict(mls["base"], **change)
+            mls["adopted"].append({"change": change, "claim": cid,
+                                   "when": time.strftime("%Y-%m-%d %H:%M", time.gmtime())})
+            ml.save_state(mls)
+            log(f"ADOPTED into Euresis' training recipe: {ml.describe(change)} — the recipe now also trains at width "
+                f"{TEST_WIDTH}", echo)
+    else:
+        reg.set_novelty(cid, "did not replicate on fresh seeds")
+        log(f"{best} did NOT hold up on fresh seeds [{cid}]", echo)
+    return {"status": status, "fix": best, "claim": cid}
+
+
+def verify_fix(p: dict) -> tuple[str, dict]:
+    """Gate: on fresh seeds, at the large width the fix has lower mean held-out loss than the recipe on BOTH tasks
+    with no diverged run; also reports (and returns) whether it costs more than 5% at the small width."""
+    st = _load()
+    base, fix = p["base"], dict(p["base"], **p["change"])
+    res, ok, small_ok = {}, True, True
+    for label, w in (("large", p["width"]), ("small", p["small_width"])):
+        res[f"width {w}"] = {}
+        for task in ml.TASKS:
+            mb, lb = _mean(st, base, w, task, p["gate_seeds"])
+            mf, lf = _mean(st, fix, w, task, p["gate_seeds"])
+            res[f"width {w}"][task] = {"recipe": round(mb, 6), "fix": round(mf, 6),
+                                       "recipe_diverged": sum(v > DIVERGED for v in lb),
+                                       "fix_diverged": sum(v > DIVERGED for v in lf)}
+            if label == "large":
+                ok &= mf < mb and not any(v > DIVERGED for v in lf)
+            else:
+                small_ok &= mf <= mb * 1.05
+    return ("verified-numeric" if ok else "refuted"), {
+        "results": res, "small_model_ok": small_ok,
+        "rule": f"fresh seeds {p['gate_seeds']}: at width {p['width']} the fix beats the recipe on both tasks with no "
+                f"diverged run; adopted only if it costs ≤ 5% at width {p['small_width']}"}

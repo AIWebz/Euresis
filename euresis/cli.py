@@ -547,7 +547,9 @@ def main(argv=None):
     ai.set_defaults(fn=lambda a: __import__("euresis.ml_research", fromlist=["run"]).run(minutes=a.minutes))
     fr = sub.add_parser("frontier", help="learning-rate scaling law for small transformers, tested by prediction")
     fr.add_argument("--minutes", type=float, default=60)
-    fr.set_defaults(fn=lambda a: __import__("euresis.frontier", fromlist=["run"]).run(minutes=a.minutes))
+    fr.add_argument("--fix", action="store_true", help="follow-up: find a stabiliser that lets the recipe scale up")
+    fr.set_defaults(fn=lambda a: getattr(__import__("euresis.frontier", fromlist=["run"]),
+                                         "run_fix" if a.fix else "run")(minutes=a.minutes))
     sub.add_parser("top", help="rank results by interest → space/top_results.md").set_defaults(
         fn=lambda a: [print(f"{i}. [{r['category']}, {r['score']}] {r['statement'][:150]}")
                       for i, r in enumerate(__import__("euresis.rank", fromlist=["write"]).write(), 1)])

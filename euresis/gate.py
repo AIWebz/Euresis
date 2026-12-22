@@ -235,6 +235,9 @@ def verify_ml(p: dict) -> tuple[str, dict]:
     if p.get("law") == "lr_width":
         from .frontier import verify_law
         return verify_law(p)
+    if p.get("law") == "scale_fix":
+        from .frontier import verify_fix
+        return verify_fix(p)
     from .ml_research import verify_claim
     return verify_claim(p)
 
