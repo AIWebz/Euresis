@@ -463,6 +463,21 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Finite depth and Jacobson-Bourbaki correspondence (https://arxiv.org/abs/0707.3756v1)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "24d5d2ac45",
+   "change": {
+    "norm": "pre"
+   },
+   "claim": "ml-da11859998f0",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -0.0062,
+    "hist": -0.7862,
+    "sort": -0.6082
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Model Carving: Training Transformers That Optimize Their Own Topology (https://openalex.org/W7238745040)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -565,7 +580,7 @@
    "when": "2026-12-22 19:09"
   }
  ],
- "seed_counter": 1607,
+ "seed_counter": 1629,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -1122,6 +1137,22 @@
    },
    "outcome": "hurts: replicated (held-out loss +267.3% sort, held-out loss +276.0% hist); holds at 2\u00d7 width (held-out loss +69.1%)",
    "source": "model"
+  },
+  {
+   "base_hash": "24d5d2ac45",
+   "change": {
+    "schedule": "cosine"
+   },
+   "outcome": "hurts in screening but did NOT replicate on fresh seeds (held-out loss +11.8% on sort, held-out loss +13.1% on hist)",
+   "source": "model"
+  },
+  {
+   "base_hash": "24d5d2ac45",
+   "change": {
+    "norm": "pre"
+   },
+   "outcome": "hurts: replicated (held-out loss +60.8% sort, held-out loss +78.6% hist); holds at 2\u00d7 width (held-out loss +0.6%)",
+   "source": "grid"
   }
  ]
 }
