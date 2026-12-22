@@ -256,18 +256,46 @@ def _bhash(base: dict) -> str:
     return hashlib.sha256(json.dumps(base, sort_keys=True).encode()).hexdigest()[:10]
 
 
+ALIASES = {"learning_rate": "lr", "learningrate": "lr", "peak_lr": "lr", "warmup_fraction": "warmup",
+           "warmup_frac": "warmup", "warmup_ratio": "warmup", "lr_schedule": "schedule", "decay": "schedule",
+           "init": "init_scale", "initialization_scale": "init_scale", "wd": "weight_decay", "weightdecay": "weight_decay",
+           "adam_beta2": "beta2", "b2": "beta2", "clip": "grad_clip", "gradient_clipping": "grad_clip",
+           "batch_size": "batch", "batchsize": "batch", "layers": "depth", "n_layers": "depth", "num_layers": "depth",
+           "activation": "act", "activation_function": "act", "smoothing": "label_smoothing",
+           "normalization": "norm", "normalisation": "norm", "layer_norm": "norm", "layernorm": "norm",
+           "num_heads": "heads", "n_heads": "heads", "attention_heads": "heads"}
+
+
+def _snap(key, v):
+    """Map a proposed value onto the menu: exact strings, or numbers within 25 % of a menu value."""
+    opts = MENU[key]
+    if isinstance(opts[0], str):
+        v = str(v).strip().lower().replace("-ln", "").replace("_ln", "").replace("layernorm", "").strip() or "pre"
+        v = {"cos": "cosine", "constant_lr": "constant", "linear_decay": "linear", "false": "none", "off": "none",
+             "true": "pre"}.get(v, v)
+        return v if v in opts else None
+    try:
+        x = float(v)
+    except (TypeError, ValueError):
+        return None
+    best = min(opts, key=lambda m: abs(m - x))
+    if best == 0:
+        return best if abs(x) < 1e-12 else None
+    return best if abs(best - x) <= 0.25 * abs(best) else None
+
+
 def _valid(change, base) -> dict | None:
     if not isinstance(change, dict) or not change or len(change) > 2:
         return None
     out = {}
     for k, v in change.items():
+        k = ALIASES.get(str(k).strip().lower(), str(k).strip().lower())
         if k not in MENU:
             return None
-        match = next((m for m in MENU[k] if (m == v if isinstance(m, str) else
-                                               isinstance(v, (int, float)) and abs(m - v) < 1e-12)), None)
-        if match is None:
+        m = _snap(k, v)
+        if m is None:
             return None
-        out[k] = match
+        out[k] = int(m) if k in ("batch", "depth", "heads") else m
     if all(base.get(k) == v for k, v in out.items()):
         return None
     if "heads" in out and base["width"] % out["heads"]:
@@ -318,6 +346,8 @@ def llm_hypotheses(st, n=4, echo=print) -> list[dict]:
         if c and not _tested(st, c) and c not in out:
             out.append(c)
     echo(f"  model proposed {len(items)} experiments, {len(out)} new and runnable ({r['seconds']} s)")
+    if items and not out:
+        log(f"model proposals not runnable (already tested, unchanged, or off the menu): {json.dumps(items)[:300]}", echo)
     return out
 
 
