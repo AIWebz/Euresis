@@ -8,3 +8,4 @@
 - 2026-12-22 18:25 width 256, sort, fresh seeds: double (lr 0.003056) → 0.00452, half (lr 0.000764) → 0.00806, predicted (lr 0.001528) → 0.00522, recipe (lr 0.003) → 0.00534
 - 2026-12-22 18:25 law did NOT predict the unseen model's best lr (hist -86.3% held-out loss, sort -2.3% held-out loss) [ml-9dbe5162b7a0]
 - 2026-12-22 18:27 follow-up start — recipe diverged on hist at width 256; screening warm-up 10%, pre-LN, pre-LN + warm-up 10%, gradient clipping 1.0 on seeds (401, 402, 403)
+- 2026-12-22 18:30 width 256 screen — recipe: sort 0.00501 (0/3 diverged); hist 1.34447 (3/3 diverged)
