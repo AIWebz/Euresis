@@ -366,6 +366,21 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Small Batch Size Training for Language Models: When Vanilla SGD Works, and Why Gradient Ac (https://arxiv.org/abs/2507.07101v4)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "2c3176bc87",
+   "change": {
+    "schedule": "cosine"
+   },
+   "claim": "ml-86ed95761197",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -0.0173,
+    "hist": -0.1979,
+    "sort": -0.0949
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Accelerating Vision Transformer Training via a Patch Sampling Schedule (https://arxiv.org/abs/2208.09520v1)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -454,7 +469,7 @@
    "when": "2026-12-22 15:58"
   }
  ],
- "seed_counter": 1481,
+ "seed_counter": 1494,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -906,6 +921,14 @@
     "init_scale": 0.5
    },
    "outcome": "improves in screening but did NOT replicate on fresh seeds (held-out loss -49.0% on sort, held-out loss +48.8% on hist)",
+   "source": "model"
+  },
+  {
+   "base_hash": "2c3176bc87",
+   "change": {
+    "schedule": "cosine"
+   },
+   "outcome": "hurts: replicated (held-out loss +9.5% sort, held-out loss +19.8% hist); holds at 2\u00d7 width (held-out loss +1.7%)",
    "source": "model"
   }
  ]
