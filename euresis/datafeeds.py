@@ -35,6 +35,8 @@ CACHE = ROOT / "data" / "feeds"
 STATE = ROOT / "space" / "datafeeds_state.json"
 LOG = ROOT / "space" / "datafeeds_log.md"
 MAX_BYTES = 15_000_000
+MAX_COLS = 60            # 60 columns = 1,770 pairs; very wide tables (e.g. matrices) took a whole stage
+MAX_SECONDS_PER_DATASET = 120
 UA = {"User-Agent": "Euresis-discovery/0.2 (research data analysis)"}
 QUERIES = ["measurements", "experimental data", "physics", "chemistry", "ecology", "astronomy", "materials",
            "climate", "biology", "engineering", "economics", "geology", "oceanography", "hydrology", "soil"]
@@ -284,8 +286,15 @@ def analyse(path: Path, item: dict, reg: Registry, echo=print) -> list[dict]:
     seed = int(hashlib.sha1(str(path).encode()).hexdigest()[:8], 16)
     A, B = split(len(T), seed)
     cols = list(T.columns)
+    if len(cols) > MAX_COLS:
+        echo(f"    wide table: {len(cols)} numeric columns, analysing the first {MAX_COLS}")
+        cols = cols[:MAX_COLS]
     found = []
+    t_start = time.time()
     for i, cx in enumerate(cols):
+        if time.time() - t_start > MAX_SECONDS_PER_DATASET:
+            echo(f"    time limit for this dataset reached after {i} of {len(cols)} columns")
+            break
         for cy in cols[i + 1:]:
             x, y = T[cx].values.astype(float), T[cy].values.astype(float)
             # trivial: the same quantity twice (duplicate, rescaled or shifted column)
