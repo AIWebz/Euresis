@@ -155,6 +155,21 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Label Noise in Adversarial Training: A Novel Perspective to Study Robust Overfitting (https://arxiv.org/abs/2110.03135v4)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "02b1860a09",
+   "change": {
+    "lr": 0.0005
+   },
+   "claim": "ml-c8cb07c8ce6d",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -0.785,
+    "hist": -0.9219,
+    "sort": -2.0008
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Training Transformers Together (https://arxiv.org/abs/2207.03481v1)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -215,7 +230,7 @@
    "when": "2026-12-22 09:34"
   }
  ],
- "seed_counter": 1193,
+ "seed_counter": 1206,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -391,6 +406,14 @@
     "lr": 0.005
    },
    "outcome": "no consistent effect in screening (3/4 seeds better, held-out loss +73.4%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "02b1860a09",
+   "change": {
+    "lr": 0.0005
+   },
+   "outcome": "hurts: replicated (held-out loss +200.1% sort, held-out loss +92.2% hist); holds at 2\u00d7 width (held-out loss +78.5%)",
    "source": "grid"
   }
  ]
