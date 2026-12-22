@@ -61,3 +61,4 @@
 - 2026-12-22 19:09 ADOPTED into Euresis' training recipe: grad_clip = 1.0 (global gradient-norm clipping (0 = off)) — later experiments start from the improved recipe 24d5d2ac45
 - 2026-12-22 19:10 recipe progress: sort held-out loss 0.0702 → 0.0073 (89.5% lower); hist held-out loss 0.0354 → 0.004 (88.7% lower)
 - 2026-12-22 19:10 segment end: 6 experiments (3 replicated findings, 2 failed to replicate, 1 no effect); 4 changes adopted in total
+- 2026-12-22 20:26 segment start (budget 30 min; 22 findings, 4 adopted so far)
