@@ -80,6 +80,21 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Mapping the Schedule x Bit-Width Boundary in Sub-100M Quantisation-Aware Training (https://arxiv.org/abs/2605.25966v1)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "02b1860a09",
+   "change": {
+    "schedule": "linear"
+   },
+   "claim": "ml-cc8c427f1fd3",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -0.3389,
+    "hist": -0.2807,
+    "sort": -2.1148
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Accelerating Vision Transformer Training via a Patch Sampling Schedule (https://arxiv.org/abs/2208.09520v1)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -140,7 +155,7 @@
    "when": "2026-12-22 09:34"
   }
  ],
- "seed_counter": 1069,
+ "seed_counter": 1082,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -188,6 +203,14 @@
     "schedule": "cosine"
    },
    "outcome": "hurts: replicated (held-out loss +219.7% sort, held-out loss +108.4% hist); holds at 2\u00d7 width (held-out loss +48.6%)",
+   "source": "model"
+  },
+  {
+   "base_hash": "02b1860a09",
+   "change": {
+    "schedule": "linear"
+   },
+   "outcome": "hurts: replicated (held-out loss +211.5% sort, held-out loss +28.1% hist); holds at 2\u00d7 width (held-out loss +33.9%)",
    "source": "model"
   }
  ]

@@ -698,10 +698,68 @@
   "verifier": "fresh-seed-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.03742,
+      0.03957,
+      0.03885,
+      0.02877,
+      0.03808
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -2.1148,
+     "seeds": [
+      1073,
+      1074,
+      1075,
+      1076,
+      1077
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.12512,
+      0.12228,
+      0.10091,
+      0.10515,
+      0.11558
+     ]
+    },
+    {
+     "base_loss": [
+      0.02238,
+      0.01986,
+      0.06598,
+      0.01631,
+      0.01421
+     ],
+     "improved_in": 1,
+     "of": 5,
+     "relative_change": -0.2807,
+     "seeds": [
+      1073,
+      1074,
+      1075,
+      1076,
+      1077
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.03438,
+      0.03575,
+      0.04711,
+      0.03156,
+      0.02888
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
   "id": "ml-cc8c427f1fd3",
   "kind": "ml",
-  "novelty": "not checked",
+  "novelty": "replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +33.9%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Accelerating Vision Transformer Training via a Patch Sampling Schedule (https://arxiv.org/abs/2208.09520v1)",
   "payload": {
    "base": {
     "act": "relu",
@@ -762,7 +820,7 @@
   },
   "source": "ml_research (model)",
   "statement": "[AI research: small transformers] changing schedule = linear (learning-rate decay after warm-up) hurts held-out loss (held-out loss +238.1% in screening, recipe 02b1860a09)",
-  "status": "candidate",
-  "verifier": null
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]
