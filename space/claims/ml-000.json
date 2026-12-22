@@ -1830,5 +1830,131 @@
   "statement": "[AI research: small transformers] changing lr = 0.0005 (peak learning rate (AdamW)) hurts held-out loss (held-out loss +202.3% in screening, recipe 02b1860a09)",
   "status": "verified-numeric",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.03444,
+      0.03669,
+      0.03759,
+      0.03847,
+      0.03363
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -0.2398,
+     "seeds": [
+      1210,
+      1211,
+      1212,
+      1213,
+      1214
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.04378,
+      0.04463,
+      0.03829,
+      0.04787,
+      0.04961
+     ]
+    },
+    {
+     "base_loss": [
+      0.01039,
+      0.01657,
+      0.01372,
+      0.0162,
+      0.01433
+     ],
+     "improved_in": 1,
+     "of": 5,
+     "relative_change": -0.9692,
+     "seeds": [
+      1210,
+      1211,
+      1212,
+      1213,
+      1214
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.04345,
+      0.0279,
+      0.03574,
+      0.01213,
+      0.02101
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
+  "id": "ml-5a27b3a53b30",
+  "kind": "ml",
+  "novelty": "replicated on fresh seeds and a second task; does NOT hold at 2\u00d7 width (held-out loss -3.1%) \u2014 may not scale; literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: DisCo-CLIP: A Distributed Contrastive Loss for Memory Efficient CLIP Training (https://arxiv.org/abs/2304.08480v1)",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 64,
+    "beta2": 0.999,
+    "depth": 2,
+    "grad_clip": 0.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.001,
+    "norm": "post",
+    "schedule": "constant",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "grad_clip": 0.5
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    1210,
+    1211,
+    1212,
+    1213,
+    1214
+   ],
+   "screen": {
+    "base_loss": [
+     0.0367,
+     0.0363,
+     0.03764,
+     0.04009
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -0.2515,
+    "seeds": [
+     1206,
+     1207,
+     1208,
+     1209
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.04449,
+     0.04831,
+     0.04676,
+     0.04908
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (grid)",
+  "statement": "[AI research: small transformers] changing grad_clip = 0.5 (global gradient-norm clipping (0 = off)) hurts held-out loss (held-out loss +25.1% in screening, recipe 02b1860a09)",
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]
