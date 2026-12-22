@@ -179123,6 +179123,11 @@
    "family": "insurance and risk",
    "expr": "1/(sqrt(-L*p + 1) - 1 + 1/(p*sqrt(1 - L) - p + 1))**2 + 1/(1 - L)**2 + (1 - L)**(-4) - 4/sqrt(1 - L)",
    "why": "not positive on the physical domain"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(2*r**3/3 + r**2*v - r**2 + 1/3)/(-2*r**3/3 + r**2*v + 2/3)",
+   "why": "affine combination of known quantities (Welfare Reserve Ratio [model-proposed; physical meaning unverified], 1/(Welfare Reserve Efficiency with Seller Value [model-proposed; physical meaning unverified]))"
   }
  ],
  "tried": [
@@ -216645,7 +216650,7 @@
    "k": "3"
   }
  ],
- "rounds": 12639,
+ "rounds": 12640,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
