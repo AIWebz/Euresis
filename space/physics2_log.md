@@ -14026,3 +14026,12 @@
 - 2026-12-22 06:35 segment start (budget 30 min; model: Qwen3-8B; 6 discoveries so far)
 - 2026-12-22 06:35 round 12640: auction with a reserve price
 - 2026-12-22 06:37 round 12641: two-body decay
+- 2026-12-22 06:39 round 12642: collision
+- 2026-12-22 06:43 round 12643: driven oscillator
+- 2026-12-22 06:44 round 12644: velocity addition
+- 2026-12-22 06:45 round 12645: Compton scattering
+- 2026-12-22 06:46 round 12646: Cournot duopoly
+- 2026-12-22 06:48 round 12647: insurance and risk
+- 2026-12-22 06:56 round 12648: auction with a reserve price
+- 2026-12-22 06:58 round 12649: two-body decay
+- 2026-12-22 06:59 round 12650: collision
