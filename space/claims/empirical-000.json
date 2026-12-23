@@ -327686,7 +327686,7 @@
   },
   "id": "emp-bdce9bb72e57",
   "kind": "empirical",
-  "novelty": "not checked",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
   "payload": {
    "dataset": "70a91619905ae132.csv",
    "doi": "10.5281/zenodo.25497596",
@@ -327702,6 +327702,87 @@
   "source": "datafeeds.py",
   "statement": "In 'ProQuest: benchmark data, model outputs and evaluation results' (Zenodo, doi 10.5281/zenodo.25497596): 'ec_2level_pct' grows logarithmically in 'coverage_min_median' (R\u00b2 = 0.981 on the discovery half)",
   "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.25497596",
+   "held_out_r2": 0.963,
+   "held_out_rows": 36,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-3a975e35bef4",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "70a91619905ae132.csv",
+   "doi": "10.5281/zenodo.25497596",
+   "form": "logarithmic",
+   "params": [
+    -46.862325392362386,
+    31.261507640137236
+   ],
+   "seed": 2628466497,
+   "x": "coverage_min_median",
+   "y": "ec_1level_pct"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'ProQuest: benchmark data, model outputs and evaluation results' (Zenodo, doi 10.5281/zenodo.25497596): 'ec_1level_pct' grows logarithmically in 'coverage_min_median' (R\u00b2 = 0.992 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.25497596",
+   "held_out_r2": 0.7359,
+   "held_out_rows": 36,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-ece884988ffb",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "70a91619905ae132.csv",
+   "doi": "10.5281/zenodo.25497596",
+   "form": "linear",
+   "params": [
+    -105.11475514806085,
+    196.726748869287
+   ],
+   "seed": 2628466497,
+   "x": "length_ratio_mean",
+   "y": "pfam_identical_pct"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'ProQuest: benchmark data, model outputs and evaluation results' (Zenodo, doi 10.5281/zenodo.25497596): 'pfam_identical_pct' is linear in 'length_ratio_mean' (R\u00b2 = 0.910 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.25497596",
+   "held_out_r2": 0.5544,
+   "held_out_rows": 36,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-6f332ce625a3",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "70a91619905ae132.csv",
+   "doi": "10.5281/zenodo.25497596",
+   "form": "logarithmic",
+   "params": [
+    103.55744234680412,
+    155.95862404884778
+   ],
+   "seed": 2628466497,
+   "x": "length_ratio_mean",
+   "y": "pfam_shared_pct"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'ProQuest: benchmark data, model outputs and evaluation results' (Zenodo, doi 10.5281/zenodo.25497596): 'pfam_shared_pct' grows logarithmically in 'length_ratio_mean' (R\u00b2 = 0.959 on the discovery half)",
+  "status": "refuted",
   "verifier": "held-out-replication"
  }
 ]
