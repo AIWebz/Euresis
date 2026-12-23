@@ -111341,5 +111341,59 @@
   "statement": "[physics: collision] Ratio of Final Velocities of Target to Projectile [model-proposed; physical meaning unverified] \u2265 1/2 \u00d7 Impact Quality Factor [model-proposed; physical meaning unverified]   on m > 0, e > 0, m < 1, e < 1 (tight only at the edge of the domain, near (9.59e-14, 1))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "r < 2",
+    "z < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-1f7e7973d917",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "r < 2",
+    "z < 1"
+   ],
+   "claim": "r**2/sqrt(4*r**2*z**2 + (1 - r**2)**2) >= 1*(2*r**2*z/(4*r**2*z**2 + 2*r**2*z + (1 - r**2)**2 + 1))",
+   "symbols": [
+    "r",
+    "z"
+   ]
+  },
+  "source": "physics_discover2 round 12715",
+  "statement": "[physics: driven oscillator] acceleration amplitude / (\u03c90\u00b2 \u00d7 static deflection) \u2265 1 \u00d7 Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]   on r > 0, z > 0, r < 2, z < 1 (tight only at the edge of the domain, near (0.000182, 1))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "r < 2",
+    "z < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-92c2e87f5db8",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "r < 2",
+    "z < 1"
+   ],
+   "claim": "2*r**2*z/(4*r**2*z**2 + (1 - r**2)**2) >= 10/9*(2*r**2*z/(4*r**2*z**2 + 2*r**2*z + (1 - r**2)**2 + 1))",
+   "symbols": [
+    "r",
+    "z"
+   ]
+  },
+  "source": "physics_discover2 round 12715",
+  "statement": "[physics: driven oscillator] mean absorbed power (normalised) \u2265 10/9 \u00d7 Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]   on r > 0, z > 0, r < 2, z < 1 (tight only at the edge of the domain, near (2, 4.68e-15))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
