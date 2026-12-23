@@ -11114,5 +11114,132 @@
   "statement": "[AI research: small transformers] changing schedule = constant (learning-rate decay after warm-up), beta2 = 0.999 (AdamW second-moment decay) hurts held-out loss (held-out loss +2178.3% in screening, recipe af2baef999)",
   "status": "verified-numeric",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.0044,
+      0.00323,
+      0.00964,
+      0.00415,
+      0.00393
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -0.4919,
+     "seeds": [
+      2210,
+      2211,
+      2212,
+      2213,
+      2214
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.0076,
+      0.00567,
+      0.01233,
+      0.00646,
+      0.00575
+     ]
+    },
+    {
+     "base_loss": [
+      0.00387,
+      0.0031,
+      0.01161,
+      0.00302,
+      0.00166
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -0.4382,
+     "seeds": [
+      2210,
+      2211,
+      2212,
+      2213,
+      2214
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.00737,
+      0.00637,
+      0.01264,
+      0.00403,
+      0.00307
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
+  "id": "ml-8b35b0fe344a",
+  "kind": "ml",
+  "novelty": "replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +18.2%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Multi-head or Single-head? An Empirical Comparison for Transformer Training (https://arxiv.org/abs/2106.09650v1)",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.95,
+    "depth": 2,
+    "grad_clip": 1.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "beta2": 0.999,
+    "heads": 2
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    2210,
+    2211,
+    2212,
+    2213,
+    2214
+   ],
+   "screen": {
+    "base_loss": [
+     0.00496,
+     0.0054,
+     0.0033,
+     0.00417
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -0.4851,
+    "seeds": [
+     2206,
+     2207,
+     2208,
+     2209
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.00868,
+     0.00686,
+     0.00478,
+     0.00614
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (grid)",
+  "statement": "[AI research: small transformers] changing beta2 = 0.999 (AdamW second-moment decay), heads = 2 (attention heads) hurts held-out loss (held-out loss +48.5% in screening, recipe af2baef999)",
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]

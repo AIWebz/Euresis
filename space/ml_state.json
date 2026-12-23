@@ -933,6 +933,22 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Accelerating Vision Transformer Training via a Patch Sampling Schedule (https://arxiv.org/abs/2208.09520v1)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "beta2": 0.999,
+    "heads": 2
+   },
+   "claim": "ml-8b35b0fe344a",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -0.1817,
+    "hist": -0.4382,
+    "sort": -0.4919
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Multi-head or Single-head? An Empirical Comparison for Transformer Training (https://arxiv.org/abs/2106.09650v1)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -1049,7 +1065,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 2206,
+ "seed_counter": 2219,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -2155,6 +2171,15 @@
     "schedule": "constant"
    },
    "outcome": "hurts: replicated (held-out loss +1195.2% sort, held-out loss +1880.7% hist); holds at 2\u00d7 width (held-out loss +2591.8%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "beta2": 0.999,
+    "heads": 2
+   },
+   "outcome": "hurts: replicated (held-out loss +49.2% sort, held-out loss +43.8% hist); holds at 2\u00d7 width (held-out loss +18.2%)",
    "source": "grid"
   }
  ]
