@@ -10188,3 +10188,4 @@ gradient
 - 2026-12-23 14:12 data feeds: online
 - 2026-12-23 14:30 data feeds: 61437 datasets analysed so far, 8736 confirmed findings
 - 2026-12-23 15:36 data feeds: online
+- 2026-12-23 15:37 FINDING (confirmed on held-out rows): In 'Data from: Diversity patterns from sequentially restored grasslands support the 'environme' (Zenodo, doi 10.5061/dryad.tj11c86): 'zNitrate' is linear in 'Nitrate (NO3-N/resin bag)' (R² = 0.916 on the discovery half); held-out R² = 0.869 [emp-99f8e016baf0]
