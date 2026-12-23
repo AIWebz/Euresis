@@ -81,3 +81,4 @@
 - 2026-12-23 04:37 recipe progress: sort held-out loss 0.0702 → 0.0047 (93.3% lower); hist held-out loss 0.0354 → 0.0038 (89.3% lower)
 - 2026-12-23 04:37 segment end: 8 experiments (4 replicated findings, 1 failed to replicate, 3 no effect); 5 changes adopted in total
 - 2026-12-23 05:27 segment start (budget 30 min; 33 findings, 5 adopted so far)
+- 2026-12-23 05:54 FINDING (replicated on fresh seeds and a second task): changing norm = pre (layer-normalisation placement (pre-LN, post-LN, none)) hurts held-out loss of small transformers — held-out loss +105.2% on sort, held-out loss +8.6% on hist; holds at 2× width (held-out loss +72.9%); literature: related work exists — read the closest papers before claiming novelty; closest paper: Loss spikes: Why do they happen in large-model training, and how do QK-norm and z-loss pre (https://openalex.org/W7242294878) [ml-81e774e2b9a9]

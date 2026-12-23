@@ -575,6 +575,21 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Training Transformers Together (https://arxiv.org/abs/2207.03481v1)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "norm": "pre"
+   },
+   "claim": "ml-81e774e2b9a9",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -0.7288,
+    "hist": -0.0861,
+    "sort": -1.0521
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Loss spikes: Why do they happen in large-model training, and how do QK-norm and z-loss pre (https://openalex.org/W7242294878)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -691,7 +706,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 1764,
+ "seed_counter": 1794,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -1375,6 +1390,38 @@
     "init_scale": 0.5
    },
    "outcome": "improves in screening but did NOT replicate on fresh seeds (held-out loss -57.7% on sort, held-out loss +97.1% on hist)",
+   "source": "model"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "depth": 3
+   },
+   "outcome": "improves in screening but did NOT replicate on fresh seeds (held-out loss -24.2% on sort, held-out loss -26.6% on hist)",
+   "source": "model"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "weight_decay": 0.1
+   },
+   "outcome": "no consistent effect in screening (3/4 seeds better, held-out loss -15.1%)",
+   "source": "model"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "warmup": 0.05
+   },
+   "outcome": "no consistent effect in screening (1/4 seeds better, held-out loss +21.3%)",
+   "source": "model"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "norm": "pre"
+   },
+   "outcome": "hurts: replicated (held-out loss +105.2% sort, held-out loss +8.6% hist); holds at 2\u00d7 width (held-out loss +72.9%)",
    "source": "model"
   }
  ]
