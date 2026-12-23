@@ -10186,3 +10186,4 @@ gradient
 - 2026-12-23 11:09 FINDING (confirmed on held-out rows): In 'Replication package for "Generative AI in Education: A Longitudinal Analysis of Student an' (Zenodo, doi 10.5281/zenodo.23789547): 'pct_negative' is linear in 'mean_sentiment' (R² = 0.906 on the discovery half); held-out R² = 0.854 [emp-bc6cca0520da]
 - 2026-12-23 11:12 data feeds: 61222 datasets analysed so far, 8736 confirmed findings
 - 2026-12-23 14:12 data feeds: online
+- 2026-12-23 14:30 data feeds: 61437 datasets analysed so far, 8736 confirmed findings
