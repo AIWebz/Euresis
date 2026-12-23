@@ -112097,5 +112097,53 @@
   "statement": "[physics: driven oscillator] Energy Transfer Efficiency [model-proposed; physical meaning unverified] \u2265 34/33 \u00d7 Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]   on r > 0, z > 0, r < 2, z < 1 (tight only at the edge of the domain, near (2, 1))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-9a6e76fe5e4e",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "claim": "sqrt(-4*(c1 + c2)**2 + (c1 + c2 + 1)**2)/(-c1 - c2 + 1) >= 3*(-2*c1/3 + c2/3 + 1/3)",
+   "symbols": [
+    "c1",
+    "c2"
+   ]
+  },
+  "source": "physics_discover2 round 12726",
+  "statement": "[economics: Cournot duopoly] Market Price Resilience Index [model-proposed; physical meaning unverified] \u2265 3 \u00d7 output of firm 1   on c1 > 0, c2 > 0, c1 < 1/2, c2 < 1/2 (tight only at the edge of the domain, near (6.96e-17, 6.7e-16))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": null,
+  "id": "phy-e358f1a3df13",
+  "kind": "physics-relation",
+  "novelty": "not checked",
+  "payload": {
+   "assumptions": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "claim": "sqrt(-4*(c1 + c2)**2 + (c1 + c2 + 1)**2)/(-c1 - c2 + 1) >= 3*(c1/3 - 2*c2/3 + 1/3)",
+   "symbols": [
+    "c1",
+    "c2"
+   ]
+  },
+  "source": "physics_discover2 round 12726",
+  "statement": "[economics: Cournot duopoly] Market Price Resilience Index [model-proposed; physical meaning unverified] \u2265 3 \u00d7 output of firm 2   on c1 > 0, c2 > 0, c1 < 1/2, c2 < 1/2 (tight only at the edge of the domain, near (6.7e-16, 6.96e-17))",
+  "status": "candidate",
+  "verifier": null
  }
 ]
