@@ -10324,3 +10324,4 @@ gradient
 - 2026-12-23 22:12 FINDING (confirmed on held-out rows): In 'Trinity College Botanic Garden long-term monitoring program' (Zenodo, doi 10.5061/dryad.b8gtht7h7): 'leaf_sensor_rh' grows logarithmically in 'gs' (R² = 0.996 on the discovery half); held-out R² = 0.997 [emp-1c05727b1e3a]
 - 2026-12-23 22:12 FINDING (confirmed on held-out rows): In 'Trinity College Botanic Garden long-term monitoring program' (Zenodo, doi 10.5061/dryad.b8gtht7h7): 'filter_sensor_rh' grows logarithmically in 'gs' (R² = 0.984 on the discovery half); held-out R² = 0.987 [emp-8ddc266ef961]
 - 2026-12-23 22:13 data feeds: 62467 datasets analysed so far, 8865 confirmed findings
+- 2026-12-23 23:16 data feeds: online
