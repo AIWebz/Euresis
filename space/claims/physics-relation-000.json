@@ -113831,5 +113831,59 @@
   "statement": "[physics: two-body decay] Quality Factor [model-proposed; physical meaning unverified] \u2265 2 \u00d7 momentum of each product / (Mc)   on a > 0, b > 0, a < 1, b < 1, a + b < 1 (tight only at the edge of the domain, near (1, 3e-15))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "m < 1",
+    "e < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-935611781832",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'relative speed after / relative speed before'",
+  "payload": {
+   "assumptions": [
+    "m < 1",
+    "e < 1"
+   ],
+   "claim": "e*(m + 1)/sqrt(m**2 + 1) + 1 >= 2*(e**2*m**2/(e**2*m**2 + (1 - e**2)*(m + 1) + (1 - e**2)/(m + 1)))",
+   "symbols": [
+    "m",
+    "e"
+   ]
+  },
+  "source": "physics_discover2 round 12746",
+  "statement": "[physics: collision] Elasticity Factor [model-proposed; physical meaning unverified] \u2265 2 \u00d7 Kinetic Energy Ratio of Target to Projectile Relative to System [model-proposed; physical meaning unverified]   on m > 0, e > 0, m < 1, e < 1 (tight only at the edge of the domain, near (1.34e-05, 1))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "m < 1",
+    "e < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-ce3dbed5f1cd",
+  "kind": "physics-relation",
+  "novelty": "not checked",
+  "payload": {
+   "assumptions": [
+    "m < 1",
+    "e < 1"
+   ],
+   "claim": "e*(m + 1)/sqrt(m**2 + 1) + 1 >= 1/2*(m/(sqrt(e) + 1) + 1)",
+   "symbols": [
+    "m",
+    "e"
+   ]
+  },
+  "source": "physics_discover2 round 12746",
+  "statement": "[physics: collision] Elasticity Factor [model-proposed; physical meaning unverified] \u2265 1/2 \u00d7 Mass Ratio Adjusted by Square Root of Coefficient of Restitution [model-proposed; physical meaning unverified]   on m > 0, e > 0, m < 1, e < 1 (tight only at the edge of the domain, near (1, 1.2e-19))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
