@@ -523,6 +523,21 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Model Carving: Training Transformers That Optimize Their Own Topology (https://openalex.org/W7238745040)",
    "transfer_holds": false
+  },
+  {
+   "base_hash": "24d5d2ac45",
+   "change": {
+    "schedule": "constant"
+   },
+   "claim": "ml-c96b73962102",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -16.2408,
+    "hist": -9.4669,
+    "sort": -10.6301
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Accelerating Vision Transformer Training via a Patch Sampling Schedule (https://arxiv.org/abs/2208.09520v1)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -625,7 +640,7 @@
    "when": "2026-12-22 19:09"
   }
  ],
- "seed_counter": 1685,
+ "seed_counter": 1698,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -1245,6 +1260,14 @@
     "warmup": 0.2
    },
    "outcome": "hurts: replicated (held-out loss +18.4% sort, held-out loss +26.1% hist); does NOT hold at 2\u00d7 width (held-out loss +1.6%) \u2014 may not scale",
+   "source": "model"
+  },
+  {
+   "base_hash": "24d5d2ac45",
+   "change": {
+    "schedule": "constant"
+   },
+   "outcome": "hurts: replicated (held-out loss +1063.0% sort, held-out loss +946.7% hist); holds at 2\u00d7 width (held-out loss +1624.1%)",
    "source": "model"
   }
  ]

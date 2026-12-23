@@ -6438,5 +6438,131 @@
   "statement": "[AI research: small transformers] changing warmup = 0.2 (fraction of steps with linear learning-rate warm-up) hurts held-out loss (held-out loss +14.5% in screening, recipe 24d5d2ac45)",
   "status": "verified-numeric",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.00555,
+      0.00605,
+      0.00768,
+      0.00773,
+      0.00745
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -10.6301,
+     "seeds": [
+      1689,
+      1690,
+      1691,
+      1692,
+      1693
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.04355,
+      0.08351,
+      0.07793,
+      0.1384,
+      0.05749
+     ]
+    },
+    {
+     "base_loss": [
+      0.0092,
+      0.00361,
+      0.00358,
+      0.0046,
+      0.00836
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -9.4669,
+     "seeds": [
+      1689,
+      1690,
+      1691,
+      1692,
+      1693
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.10158,
+      0.06976,
+      0.03396,
+      0.0305,
+      0.07132
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
+  "id": "ml-c96b73962102",
+  "kind": "ml",
+  "novelty": "replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +1624.1%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Accelerating Vision Transformer Training via a Patch Sampling Schedule (https://arxiv.org/abs/2208.09520v1)",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.999,
+    "depth": 2,
+    "grad_clip": 1.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "schedule": "constant"
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    1689,
+    1690,
+    1691,
+    1692,
+    1693
+   ],
+   "screen": {
+    "base_loss": [
+     0.00772,
+     0.00745,
+     0.00616,
+     0.00571
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -7.7705,
+    "seeds": [
+     1685,
+     1686,
+     1687,
+     1688
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.07434,
+     0.0497,
+     0.05269,
+     0.06041
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (model)",
+  "statement": "[AI research: small transformers] changing schedule = constant (learning-rate decay after warm-up) hurts held-out loss (held-out loss +777.1% in screening, recipe 24d5d2ac45)",
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]
