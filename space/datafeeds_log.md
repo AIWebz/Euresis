@@ -9848,3 +9848,4 @@ gradient
 - 2026-12-22 23:24 FINDING (confirmed on held-out rows): In 'Data repository for study on dinoflagellate bioluminescence and toxicity in response to co' (Zenodo, doi 10.5281/zenodo.17494828): 'Log (cell counts)' grows logarithmically in 'Cells/Vial ' (R² = 0.994 on the discovery half); held-out R² = 0.991 [emp-e1ecba6840e5]
 - 2026-12-22 23:24 data feeds: 59017 datasets analysed so far, 8408 confirmed findings
 - 2026-12-23 03:02 data feeds: online
+- 2026-12-23 03:03 FINDING (confirmed on held-out rows): In 'Molecular-scale substrate anisotropy, crowding, and division drive collective behaviors in' (Zenodo, doi 10.25349/D96W58): '359.0949385.1' is linear in '351.0483751' (R² = 0.954 on the discovery half); held-out R² = 0.863 [emp-af86a8108857]
