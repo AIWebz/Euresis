@@ -180893,6 +180893,26 @@
    "family": "driven oscillator",
    "expr": "2*r**2*z/(4*r**2*z**2 + (1 - r**2)**2 + 1)",
    "why": "affine combination of known quantities (amplitude / static deflection, Relative energy loss per cycle [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2) / (sqrt(1 - u**2) + sqrt(1 - v**2))",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt(1 - u**2) + sqrt(1 - v**2) - sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2) / (sqrt(1 - ",
+   "why": "not positive on the physical domain"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt(1 - u**2) + sqrt(1 - v**2) - sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2) / (sqrt(1 - ",
+   "why": "not positive on the physical domain"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2) / (sqrt(1 - u**2) + sqrt(1 - v**2))",
+   "why": "a power or product of known quantities"
   }
  ],
  "tried": [
@@ -197345,7 +197365,31 @@
   "auction with a reserve price|Bidder Surplus Reserve Efficiency with Seller Value and Reserve Ratio [model-proposed; physical meaning unverified]|Welfare Reserve Efficiency with Seller Value and Bidder Surplus [model-proposed; physical meaning unverified]",
   "auction with a reserve price|Expected Revenue to Seller's Value Ratio [model-proposed; physical meaning unverified]|Welfare Reserve Efficiency with Seller Value and Bidder Surplus [model-proposed; physical meaning unverified]",
   "collision|Impact Quality Factor [model-proposed; physical meaning unverified]|Kinetic Energy Ratio of Projectile to Target Relative to System [model-proposed; physical meaning unverified]",
-  "collision|Impact Quality Factor [model-proposed; physical meaning unverified]|Elasticity Factor [model-proposed; physical meaning unverified]"
+  "collision|Impact Quality Factor [model-proposed; physical meaning unverified]|Elasticity Factor [model-proposed; physical meaning unverified]",
+  "velocity addition|Energy-momentum ratio [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency [model-proposed; physical meaning unverified]",
+  "velocity addition|Energy-momentum ratio [model-proposed; physical meaning unverified]|Relativistic Transmission Coefficient [model-proposed; physical meaning unverified]",
+  "velocity addition|Total relativistic energy / mc\u00b2 [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency [model-proposed; physical meaning unverified]",
+  "velocity addition|Total relativistic energy / mc\u00b2 [model-proposed; physical meaning unverified]|Relativistic Transmission Coefficient [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic momentum magnitude ratio [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic momentum magnitude ratio [model-proposed; physical meaning unverified]|Relativistic Transmission Coefficient [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Energy-Momentum Ratio [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Energy-Momentum Ratio [model-proposed; physical meaning unverified]|Relativistic Transmission Coefficient [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Energy-Momentum Invariant [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Energy-Momentum Invariant [model-proposed; physical meaning unverified]|Relativistic Transmission Coefficient [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Beta Addition [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Beta Addition [model-proposed; physical meaning unverified]|Relativistic Transmission Coefficient [model-proposed; physical meaning unverified]",
+  "velocity addition|Total Relativistic Energy Ratio [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency [model-proposed; physical meaning unverified]",
+  "velocity addition|Total Relativistic Energy Ratio [model-proposed; physical meaning unverified]|Relativistic Transmission Coefficient [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Momentum Ratio [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Momentum Ratio [model-proposed; physical meaning unverified]|Relativistic Transmission Coefficient [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Velocity Addition [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Velocity Addition [model-proposed; physical meaning unverified]|Relativistic Transmission Coefficient [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Energy-Momentum Invariant Ratio [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Energy-Momentum Invariant Ratio [model-proposed; physical meaning unverified]|Relativistic Transmission Coefficient [model-proposed; physical meaning unverified]",
+  "velocity addition|Energy-Momentum Ratio [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency [model-proposed; physical meaning unverified]",
+  "velocity addition|Energy-Momentum Ratio [model-proposed; physical meaning unverified]|Relativistic Transmission Coefficient [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Kinetic Energy Ratio [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Kinetic Energy Ratio [model-proposed; physical meaning unverified]|Relativistic Transmission Coefficient [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -222123,7 +222167,7 @@
    "k": "2/3"
   }
  ],
- "rounds": 12779,
+ "rounds": 12780,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
