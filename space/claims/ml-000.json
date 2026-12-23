@@ -6692,10 +6692,68 @@
   "verifier": "fresh-seed-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.00586,
+      0.00518,
+      0.00753,
+      0.00463,
+      0.00548
+     ],
+     "improved_in": 5,
+     "of": 5,
+     "relative_change": 0.3593,
+     "seeds": [
+      1719,
+      1720,
+      1721,
+      1722,
+      1723
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.00423,
+      0.00306,
+      0.00412,
+      0.00348,
+      0.00349
+     ]
+    },
+    {
+     "base_loss": [
+      0.00635,
+      0.00706,
+      0.00418,
+      0.00264,
+      0.00307
+     ],
+     "improved_in": 4,
+     "of": 5,
+     "relative_change": 0.1917,
+     "seeds": [
+      1719,
+      1720,
+      1721,
+      1722,
+      1723
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.00532,
+      0.00544,
+      0.00453,
+      0.00084,
+      0.00269
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
   "id": "ml-1f696d0241be",
   "kind": "ml",
-  "novelty": "not checked",
+  "novelty": "replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss -21.2%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Training Transformers Together (https://arxiv.org/abs/2207.03481v1)",
   "payload": {
    "base": {
     "act": "relu",
@@ -6756,7 +6814,7 @@
   },
   "source": "ml_research (model)",
   "statement": "[AI research: small transformers] changing beta2 = 0.95 (AdamW second-moment decay) improves held-out loss (held-out loss -30.3% in screening, recipe 24d5d2ac45)",
-  "status": "candidate",
-  "verifier": null
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]
