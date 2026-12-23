@@ -180230,6 +180230,21 @@
    "family": "two-body decay",
    "expr": "sqrt((1 - (a + b)**2)*(1 - (a - b)**2)) / (sqrt((1 + a**2 - b**2)**2 + (1 - a**2 + b**2)**2) - sqrt(",
    "why": "undefined (contains a division by zero or an infinity)"
+  },
+  {
+   "family": "collision",
+   "expr": "e**2*m**2/(e**2*m**2 + (1 - e**2)*(m + 1)**2) + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, Normalized Kinetic Energy Retention Ratio of Target [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "e + sqrt(m**2 + 1)",
+   "why": "affine combination of known quantities (target speed / initial speed, Impact Quality Factor [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt(4*r**2*z**2 + (1 - r**2)**2)/sqrt(4*z**2 + 1)",
+   "why": "affine combination of known quantities (amplitude / static deflection, Mechanical Impedance Ratio [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -196080,7 +196095,43 @@
   "two-body decay|Total kinetic energy of the two products / (Mc\u00b2) [model-proposed; physical meaning unverified]|Quality Factor [model-proposed; physical meaning unverified]",
   "two-body decay|Total kinetic energy of the two products / (Mc\u00b2) [model-proposed; physical meaning unverified]|Efficiency Ratio [model-proposed; physical meaning unverified]",
   "two-body decay|Ratio of kinetic energy of product 1 to total kinetic energy [model-proposed; physical meaning unverified]|Quality Factor [model-proposed; physical meaning unverified]",
-  "two-body decay|Ratio of kinetic energy of product 1 to total kinetic energy [model-proposed; physical meaning unverified]|Efficiency Ratio [model-proposed; physical meaning unverified]"
+  "two-body decay|Ratio of kinetic energy of product 1 to total kinetic energy [model-proposed; physical meaning unverified]|Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Fraction of kinetic energy retained by the projectile [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Fraction of kinetic energy transferred to the target [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Fraction of kinetic energy retained by the target [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Fraction of kinetic energy retained by the projectile relative to initial kineti [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Fraction of kinetic energy retained by projectile relative to initial kinetic en [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Fraction of kinetic energy transferred to the target relative to initial kinetic [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Fraction of kinetic energy retained by the system relative to initial kinetic en [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Kinetic energy ratio after collision [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Ratio of kinetic energy transferred to the target over initial kinetic energy [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Fraction of kinetic energy retained by projectile relative to target [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Kinetic energy ratio of the target to the projectile after collision [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Kinetic energy ratio of the target to the system after collision [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Fraction of kinetic energy retained by the target relative to the projectile [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Impulse ratio of target to projectile [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Fraction of Kinetic Energy Retained by the Target Relative to the System [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Ratio of Kinetic Energy of Target to Kinetic Energy of System [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Fraction of Kinetic Energy Retained by the Target Relative to the Projectile [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Fraction of Kinetic Energy Retained by the Projectile Relative to the System [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Kinetic Energy Ratio of the Target to the System After Collision [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Fraction of kinetic energy retained by projectile relative to initial [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Fraction of Kinetic Energy Retained by the Projectile Relative to the Target [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Fraction of Kinetic Energy Retained by Projectile Relative to Target [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Fraction of kinetic energy retained by the target relative to the system [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Sum of Mass Ratio and Coefficient of Restitution [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]|Acceleration transmissibility [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]|Energy Dissipation Ratio [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]|Power Amplification Factor [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]|Power Amplification Ratio [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]|Resonance Width [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]|Mechanical Impedance Ratio [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]|Normalized Power Transmission (Corrected) [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]|Damping factor ratio [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]|Dynamic Magnification Factor [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]|Acceleration Transmissibility [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]|Energy Transfer Efficiency [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]|Dynamic Compliance Factor [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -220202,9 +220253,69 @@
    "f": "speed of product 2 / c",
    "g": "Efficiency Ratio [model-proposed; physical meaning unverified]",
    "k": "3/2"
+  },
+  {
+   "family": "collision",
+   "f": "Elasticity Factor [model-proposed; physical meaning unverified]",
+   "g": "Fraction of kinetic energy retained by the projectile [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "collision",
+   "f": "Elasticity Factor [model-proposed; physical meaning unverified]",
+   "g": "Fraction of kinetic energy retained by the projectile relative to initial kineti [model-proposed; physical meaning unverified]",
+   "k": "2"
+  },
+  {
+   "family": "collision",
+   "f": "Elasticity Factor [model-proposed; physical meaning unverified]",
+   "g": "Fraction of kinetic energy transferred to the target relative to initial kinetic [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "collision",
+   "f": "Elasticity Factor [model-proposed; physical meaning unverified]",
+   "g": "Fraction of kinetic energy retained by the system relative to initial kinetic en [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "collision",
+   "f": "Elasticity Factor [model-proposed; physical meaning unverified]",
+   "g": "Fraction of kinetic energy retained by projectile relative to target [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "collision",
+   "f": "Elasticity Factor [model-proposed; physical meaning unverified]",
+   "g": "Impulse ratio of target to projectile [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "collision",
+   "f": "Elasticity Factor [model-proposed; physical meaning unverified]",
+   "g": "Fraction of Kinetic Energy Retained by the Projectile Relative to the System [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "collision",
+   "f": "Elasticity Factor [model-proposed; physical meaning unverified]",
+   "g": "Fraction of kinetic energy retained by projectile relative to initial [model-proposed; physical meaning unverified]",
+   "k": "2"
+  },
+  {
+   "family": "collision",
+   "f": "Elasticity Factor [model-proposed; physical meaning unverified]",
+   "g": "Fraction of Kinetic Energy Retained by Projectile Relative to Target [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "collision",
+   "f": "Elasticity Factor [model-proposed; physical meaning unverified]",
+   "g": "Sum of Mass Ratio and Coefficient of Restitution [model-proposed; physical meaning unverified]",
+   "k": "1"
   }
  ],
- "rounds": 12729,
+ "rounds": 12731,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
@@ -221492,5 +221603,5 @@
    "known": "\u03b3_w = \u03b3_u \u03b3_v (1 + uv)"
   }
  ],
- "accepted_this_segment": 2
+ "accepted_this_segment": 0
 }
