@@ -312,7 +312,10 @@
    "Insurance Quality Factor Adjusted [model-proposed; physical meaning unverified]": "sqrt(-L*p + 1)/sqrt(L**2*p*(1 - p) + p*sqrt(1 - L) - p + (p*sqrt(1 - L) - p + 1)**2 + 1)",
    "Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]": "sqrt(-L*p + 1)/(p*sqrt(1 - L) - p + 1 + 1/(p*sqrt(1 - L) - p + 1) + (p*sqrt(1 - L) - p + 1)**(-2))",
    "Insurance Transmission Coefficient [model-proposed; physical meaning unverified]": "sqrt(-L*p + 1)/(sqrt(1 - L) + sqrt(-L*p + 1) + 1/(p*sqrt(1 - L) - p + 1))",
-   "Insurance Reflection Coefficient [model-proposed; physical meaning unverified]": "sqrt(-L*p + 1)/sqrt(-L*p - p*sqrt(1 - L) + 1 + 1/(p*sqrt(1 - L) - p + 1))"
+   "Insurance Reflection Coefficient [model-proposed; physical meaning unverified]": "sqrt(-L*p + 1)/sqrt(-L*p - p*sqrt(1 - L) + 1 + 1/(p*sqrt(1 - L) - p + 1))",
+   "Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]": "(-L*p + 1)**2/(L**2*p*(1 - p) + (p*sqrt(1 - L) - p + 1)**2 + 1/(p*sqrt(1 - L) - p + 1))",
+   "Insurance Transmission Coefficient Adjusted [model-proposed; physical meaning unverified]": "sqrt(-L*p + 1)/(sqrt(1 - L) + sqrt(-L*p + 1) + 1/(p*sqrt(1 - L) - p + 1) + (p*sqrt(1 - L) - p + 1)**(-2))",
+   "Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]": "sqrt(-L*p + 1)/sqrt(-L*p - p*sqrt(1 - L) + 1 + 1/(p*sqrt(1 - L) - p + 1) + (p*sqrt(1 - L) - p + 1)**(-2))"
   },
   "auction with a reserve price": {
    "expected revenue": "1/3 + r**2 - 4*r**3/3",
@@ -180085,6 +180088,11 @@
    "family": "Cournot duopoly",
    "expr": "((-c1 - c2 + 1)**2/18)/((1 - c1)**2/4 + (1 - c2)**2/4)",
    "why": "a power or product of known quantities"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "(sqrt(-L*p + 1)/(p*sqrt(1 - L) - p + 1 + 1/(p*sqrt(1 - L) - p + 1) + (p*sqrt(1 - L) - p + 1)**(-2)))",
+   "why": "a power or product of known quantities"
   }
  ],
  "tried": [
@@ -195731,7 +195739,31 @@
   "Cournot duopoly|Profit Symmetry Index [model-proposed; physical meaning unverified]|Cournot Price Index [model-proposed; physical meaning unverified]",
   "Cournot duopoly|Profit Symmetry Index [model-proposed; physical meaning unverified]|Welfare Deviation Index [model-proposed; physical meaning unverified]",
   "Cournot duopoly|Profit Symmetry Index [model-proposed; physical meaning unverified]|Market Price Deviation from Monopoly [model-proposed; physical meaning unverified]",
-  "Cournot duopoly|Profit Symmetry Index [model-proposed; physical meaning unverified]|Lerner Index for Firm 1 (Standard) [model-proposed; physical meaning unverified]"
+  "Cournot duopoly|Profit Symmetry Index [model-proposed; physical meaning unverified]|Lerner Index for Firm 1 (Standard) [model-proposed; physical meaning unverified]",
+  "insurance and risk|expected wealth|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|expected wealth|Insurance Transmission Coefficient Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|expected wealth|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|expected utility|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|expected utility|Insurance Transmission Coefficient Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|expected utility|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|certainty equivalent|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|certainty equivalent|Insurance Transmission Coefficient Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|certainty equivalent|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|risk premium|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|risk premium|Insurance Transmission Coefficient Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|risk premium|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|actuarially fair insurance premium|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|actuarially fair insurance premium|Insurance Transmission Coefficient Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|actuarially fair insurance premium|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|maximum premium the person would pay for full insurance|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|maximum premium the person would pay for full insurance|Insurance Transmission Coefficient Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|maximum premium the person would pay for full insurance|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|variance of wealth|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|variance of wealth|Insurance Transmission Coefficient Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|variance of wealth|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Risk-adjusted expected utility [model-proposed; physical meaning unverified]|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|Risk-adjusted expected utility [model-proposed; physical meaning unverified]|Insurance Transmission Coefficient Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Risk-adjusted expected utility [model-proposed; physical meaning unverified]|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -219637,9 +219669,21 @@
    "f": "Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]",
    "g": "Electron recoil angle (sine squared) [model-proposed; physical meaning unverified]",
    "k": "1/2"
+  },
+  {
+   "family": "insurance and risk",
+   "f": "expected wealth",
+   "g": "Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]",
+   "k": "2"
+  },
+  {
+   "family": "insurance and risk",
+   "f": "expected utility",
+   "g": "Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]",
+   "k": "2"
   }
  ],
- "rounds": 12718,
+ "rounds": 12719,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
@@ -220927,5 +220971,5 @@
    "known": "\u03b3_w = \u03b3_u \u03b3_v (1 + uv)"
   }
  ],
- "accepted_this_segment": 0
+ "accepted_this_segment": 3
 }
