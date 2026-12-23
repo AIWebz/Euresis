@@ -10098,5 +10098,132 @@
   "statement": "[AI research: small transformers] changing lr = 0.01 (peak learning rate (AdamW)), batch = 256 (batch size (at an equal number of training examples)) hurts held-out loss (held-out loss +1136.6% in screening, recipe af2baef999)",
   "status": "verified-numeric",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.00416,
+      0.00378,
+      0.00329,
+      0.00548,
+      0.00352
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -42.2583,
+     "seeds": [
+      2090,
+      2091,
+      2092,
+      2093,
+      2094
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.19364,
+      0.17249,
+      0.16442,
+      0.14303,
+      0.2015
+     ]
+    },
+    {
+     "base_loss": [
+      0.00337,
+      0.00639,
+      0.00173,
+      0.00195,
+      0.00553
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -15.7675,
+     "seeds": [
+      2090,
+      2091,
+      2092,
+      2093,
+      2094
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.06352,
+      0.06979,
+      0.05338,
+      0.05596,
+      0.07533
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
+  "id": "ml-90880c87492d",
+  "kind": "ml",
+  "novelty": "replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +989.6%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Small Batch Size Training for Language Models: When Vanilla SGD Works, and Why Gradient Ac (https://arxiv.org/abs/2507.07101v4)",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.95,
+    "depth": 2,
+    "grad_clip": 1.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "batch": 256,
+    "grad_clip": 0.5
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    2090,
+    2091,
+    2092,
+    2093,
+    2094
+   ],
+   "screen": {
+    "base_loss": [
+     0.00446,
+     0.00609,
+     0.00559,
+     0.0046
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -38.0355,
+    "seeds": [
+     2086,
+     2087,
+     2088,
+     2089
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.16692,
+     0.20234,
+     0.22275,
+     0.21731
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (grid)",
+  "statement": "[AI research: small transformers] changing grad_clip = 0.5 (global gradient-norm clipping (0 = off)), batch = 256 (batch size (at an equal number of training examples)) hurts held-out loss (held-out loss +3803.5% in screening, recipe af2baef999)",
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]
