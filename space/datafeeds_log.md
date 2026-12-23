@@ -9847,3 +9847,4 @@ gradient
 - 2026-12-22 23:24 FINDING (confirmed on held-out rows): In 'Data repository for study on dinoflagellate bioluminescence and toxicity in response to co' (Zenodo, doi 10.5281/zenodo.17494828): 'Log (cell counts)' grows logarithmically in 'Cell_counts (cells/vial)' (R² = 0.986 on the discovery half); held-out R² = 0.987 [emp-ee096bebb05d]
 - 2026-12-22 23:24 FINDING (confirmed on held-out rows): In 'Data repository for study on dinoflagellate bioluminescence and toxicity in response to co' (Zenodo, doi 10.5281/zenodo.17494828): 'Log (cell counts)' grows logarithmically in 'Cells/Vial ' (R² = 0.994 on the discovery half); held-out R² = 0.991 [emp-e1ecba6840e5]
 - 2026-12-22 23:24 data feeds: 59017 datasets analysed so far, 8408 confirmed findings
+- 2026-12-23 03:02 data feeds: online
