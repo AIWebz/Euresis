@@ -10151,3 +10151,4 @@ gradient
 - 2026-12-23 09:44 FINDING (confirmed on held-out rows): In 'Data and code for: Little directional change in the timing of Arctic spring phenology over' (Zenodo, doi 10.5281/zenodo.8022886): 'Median' is linear in 'Mean' (R² = 0.932 on the discovery half); held-out R² = 0.952 [emp-32e705770819]
 - 2026-12-23 09:45 FINDING (confirmed on held-out rows): In 'Probability of occurrence and phenology of pine wilt disease transmission by insect vector' (Zenodo, doi 10.5061/dryad.sn02v6x32): 'mocl' is linear in 'total' (R² = 0.929 on the discovery half); held-out R² = 0.924 [emp-b089068f71cd]
 - 2026-12-23 09:47 data feeds: 60735 datasets analysed so far, 8704 confirmed findings
+- 2026-12-23 10:41 data feeds: online
