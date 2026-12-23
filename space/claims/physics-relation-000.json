@@ -112126,10 +112126,16 @@
   "verifier": "z3-sqrt"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "domain": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "z3": "proved"
+  },
   "id": "phy-e358f1a3df13",
   "kind": "physics-relation",
-  "novelty": "not checked",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
   "payload": {
    "assumptions": [
     "c1 < 1/2",
@@ -112143,7 +112149,196 @@
   },
   "source": "physics_discover2 round 12726",
   "statement": "[economics: Cournot duopoly] Market Price Resilience Index [model-proposed; physical meaning unverified] \u2265 3 \u00d7 output of firm 2   on c1 > 0, c2 > 0, c1 < 1/2, c2 < 1/2 (tight only at the edge of the domain, near (6.7e-16, 6.96e-17))",
-  "status": "candidate",
-  "verifier": null
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-e267c777f3bb",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "claim": "sqrt(-4*(c1 + c2)**2 + (c1 + c2 + 1)**2)/(-c1 - c2 + 1) >= 3*(c1/3 + c2/3 + 1/3)",
+   "symbols": [
+    "c1",
+    "c2"
+   ]
+  },
+  "source": "physics_discover2 round 12726",
+  "statement": "[economics: Cournot duopoly] Market Price Resilience Index [model-proposed; physical meaning unverified] \u2265 3 \u00d7 market price   on c1 > 0, c2 > 0, c1 < 1/2, c2 < 1/2 (tight only at the edge of the domain, near (1.29e-15, 1.36e-15))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-652045de3e82",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'market price'",
+  "payload": {
+   "assumptions": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "claim": "sqrt(-4*(c1 + c2)**2 + (c1 + c2 + 1)**2)/(-c1 - c2 + 1) >= 9/2*((-c1 - c2 + 2)**2/18)",
+   "symbols": [
+    "c1",
+    "c2"
+   ]
+  },
+  "source": "physics_discover2 round 12726",
+  "statement": "[economics: Cournot duopoly] Market Price Resilience Index [model-proposed; physical meaning unverified] \u2265 9/2 \u00d7 consumer surplus   on c1 > 0, c2 > 0, c1 < 1/2, c2 < 1/2 (tight only at the edge of the domain, near (1.29e-15, 1.36e-15))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-57bbf0044ba9",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'market price'",
+  "payload": {
+   "assumptions": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "claim": "sqrt(-4*(c1 + c2)**2 + (c1 + c2 + 1)**2)/(-c1 - c2 + 1) >= 9/2*((-2*c1 + c2 + 1)**2/9 + (c1 - 2*c2 + 1)**2/9)",
+   "symbols": [
+    "c1",
+    "c2"
+   ]
+  },
+  "source": "physics_discover2 round 12726",
+  "statement": "[economics: Cournot duopoly] Market Price Resilience Index [model-proposed; physical meaning unverified] \u2265 9/2 \u00d7 total industry profit   on c1 > 0, c2 > 0, c1 < 1/2, c2 < 1/2 (tight only at the edge of the domain, near (4.81e-17, 1.1e-15))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-8b5af33784b1",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'market price'",
+  "payload": {
+   "assumptions": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "claim": "sqrt(-4*(c1 + c2)**2 + (c1 + c2 + 1)**2)/(-c1 - c2 + 1) >= 4*((1 - c1)**2/4)",
+   "symbols": [
+    "c1",
+    "c2"
+   ]
+  },
+  "source": "physics_discover2 round 12726",
+  "statement": "[economics: Cournot duopoly] Market Price Resilience Index [model-proposed; physical meaning unverified] \u2265 4 \u00d7 firm 1's profit as a monopolist   on c1 > 0, c2 > 0, c1 < 1/2, c2 < 1/2 (tight only at the edge of the domain, near (2.34e-16, 1.59e-15))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-2f69354877e8",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "claim": "sqrt(-4*(c1 + c2)**2 + (c1 + c2 + 1)**2)/(-c1 - c2 + 1) >= 1*(((-2*c1 + c2 + 1)**2 + (c1 - 2*c2 + 1)**2)/((1 - c1)**2 + (1 - c2)**2))",
+   "symbols": [
+    "c1",
+    "c2"
+   ]
+  },
+  "source": "physics_discover2 round 12726",
+  "statement": "[economics: Cournot duopoly] Market Price Resilience Index [model-proposed; physical meaning unverified] \u2265 1 \u00d7 Hirshleifer Index [model-proposed; physical meaning unverified]   on c1 > 0, c2 > 0, c1 < 1/2, c2 < 1/2 (tight only at the edge of the domain, near (1.13e-14, 5.16e-15))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-9b0a6147e4a4",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "claim": "sqrt(-4*(c1 + c2)**2 + (c1 + c2 + 1)**2)/(-c1 - c2 + 1) >= 1/12*((c1/3 + c2/3 - (1 - c1)**2/4 + 1/3)/(c1/3 + c2/3 - (1 - c2)**2/4 + 1/3)**2)",
+   "symbols": [
+    "c1",
+    "c2"
+   ]
+  },
+  "source": "physics_discover2 round 12726",
+  "statement": "[economics: Cournot duopoly] Market Price Resilience Index [model-proposed; physical meaning unverified] \u2265 1/12 \u00d7 Price Deviation Index [model-proposed; physical meaning unverified]   on c1 > 0, c2 > 0, c1 < 1/2, c2 < 1/2 (tight only at the edge of the domain, near (2.08e-09, 1.24e-17))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "p < 1",
+    "L < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-606899e93ec0",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'expected wealth'",
+  "payload": {
+   "assumptions": [
+    "p < 1",
+    "L < 1"
+   ],
+   "claim": "1/sqrt(1 - L) >= 2*((-L*p + 1)**2/(L**2*p*(1 - p) + (p*sqrt(1 - L) - p + 1)**2 + 1/(p*sqrt(1 - L) - p + 1)))",
+   "symbols": [
+    "p",
+    "L"
+   ]
+  },
+  "source": "physics_discover2 round 12727",
+  "statement": "[economics: insurance and risk] Relative Risk Aversion [model-proposed; physical meaning unverified] \u2265 2 \u00d7 Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]   on p > 0, L > 0, p < 1, L < 1 (tight only at the edge of the domain, near (0.000117, 2.41e-16))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
