@@ -538,6 +538,21 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Accelerating Vision Transformer Training via a Patch Sampling Schedule (https://arxiv.org/abs/2208.09520v1)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "24d5d2ac45",
+   "change": {
+    "weight_decay": 0.3
+   },
+   "claim": "ml-c2027700a65e",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -1.1303,
+    "hist": -0.4753,
+    "sort": -0.6597
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Optimal Learning Rate Schedules under Functional Scaling Laws: Power Decay and Warmup-Stab (https://arxiv.org/abs/2602.06797v3)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -640,7 +655,7 @@
    "when": "2026-12-22 19:09"
   }
  ],
- "seed_counter": 1698,
+ "seed_counter": 1711,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -1268,6 +1283,14 @@
     "schedule": "constant"
    },
    "outcome": "hurts: replicated (held-out loss +1063.0% sort, held-out loss +946.7% hist); holds at 2\u00d7 width (held-out loss +1624.1%)",
+   "source": "model"
+  },
+  {
+   "base_hash": "24d5d2ac45",
+   "change": {
+    "weight_decay": 0.3
+   },
+   "outcome": "hurts: replicated (held-out loss +66.0% sort, held-out loss +47.5% hist); holds at 2\u00d7 width (held-out loss +113.0%)",
    "source": "model"
   }
  ]
