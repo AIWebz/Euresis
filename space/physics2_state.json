@@ -180128,6 +180128,41 @@
    "family": "collision",
    "expr": "e*(m + 1)/sqrt(m**2 + 1) + 1",
    "why": "affine combination of known quantities (target speed / initial speed, Elasticity Factor [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "2*r**2*z/(4*r**2*z**2 + 2*r**2*z + (1 - r**2)**2 + 1)",
+   "why": "affine combination of known quantities (amplitude / static deflection, Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt(4*r**2*z**2 + 1)*sqrt(4*r**2*z**2 + (1 - r**2)**2)/(2*r*z*(sqrt(4*r**2*z**2 + 1) + sqrt(4*r**2*",
+   "why": "affine combination of known quantities (quality factor, Power Amplification Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt(4*r**2*z**2 + 1)/(2*r*z*sqrt(4*r**2*z**2 + (1 - r**2)**2))",
+   "why": "affine combination of known quantities (amplitude / static deflection, Power Amplification Factor [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "2*r**2*z/(4*r**2*z**2 + (1 - r**2)**2 + 1)",
+   "why": "affine combination of known quantities (amplitude / static deflection, Relative energy loss per cycle [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt(1 - u**2) * sqrt(1 - v**2) / (sqrt(1 - u**2) + sqrt(1 - v**2))",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt(1 - u**2) * sqrt(1 - v**2) / (u/sqrt(1 - u**2) + v/sqrt(1 - v**2))",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2) / (sqrt(1 - u**2) + sqrt(1 - v**2))",
+   "why": "a power or product of known quantities"
   }
  ],
  "tried": [
@@ -195846,7 +195881,31 @@
   "collision|Elasticity Factor [model-proposed; physical meaning unverified]|relative velocity after collision divided by initial velocity of projectile [model-proposed; physical meaning unverified]",
   "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Fraction of kinetic energy retained by projectile [model-proposed; physical meaning unverified]",
   "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Fraction of kinetic energy retained by target [model-proposed; physical meaning unverified]",
-  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Fraction of kinetic energy retained by the system [model-proposed; physical meaning unverified]"
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Fraction of kinetic energy retained by the system [model-proposed; physical meaning unverified]",
+  "driven oscillator|Acceleration Transmissibility [model-proposed; physical meaning unverified]|Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency [model-proposed; physical meaning unverified]|Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "driven oscillator|Dynamic Compliance Factor [model-proposed; physical meaning unverified]|Mechanical Impedance Ratio [model-proposed; physical meaning unverified]",
+  "driven oscillator|Dynamic Compliance Factor [model-proposed; physical meaning unverified]|Normalized Power Transmission (Corrected) [model-proposed; physical meaning unverified]",
+  "driven oscillator|Dynamic Compliance Factor [model-proposed; physical meaning unverified]|Damping factor ratio [model-proposed; physical meaning unverified]",
+  "driven oscillator|Dynamic Compliance Factor [model-proposed; physical meaning unverified]|Dynamic Magnification Factor [model-proposed; physical meaning unverified]",
+  "driven oscillator|Dynamic Compliance Factor [model-proposed; physical meaning unverified]|Acceleration Transmissibility [model-proposed; physical meaning unverified]",
+  "driven oscillator|Dynamic Compliance Factor [model-proposed; physical meaning unverified]|Energy Transfer Efficiency [model-proposed; physical meaning unverified]",
+  "driven oscillator|Dynamic Compliance Factor [model-proposed; physical meaning unverified]|Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]|amplitude / static deflection",
+  "driven oscillator|Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]|transmissibility",
+  "driven oscillator|Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]|velocity amplitude / (\u03c90 \u00d7 static deflection)",
+  "driven oscillator|Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]|acceleration amplitude / (\u03c90\u00b2 \u00d7 static deflection)",
+  "driven oscillator|Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]|mean absorbed power (normalised)",
+  "driven oscillator|Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]|quality factor",
+  "driven oscillator|Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]|log decrement [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]|resonance frequency ratio [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]|resonance amplitude ratio [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]|Resonance frequency shift [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]|Peak amplitude ratio [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]|Resonance frequency ratio (corrected) [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]|Relative energy loss per cycle [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]|Normalized power transmission [model-proposed; physical meaning unverified]",
+  "driven oscillator|Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]|Velocity transmissibility [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -219872,9 +219931,15 @@
    "f": "Elasticity Factor [model-proposed; physical meaning unverified]",
    "g": "Fraction of kinetic energy retained by the system [model-proposed; physical meaning unverified]",
    "k": "1"
+  },
+  {
+   "family": "driven oscillator",
+   "f": "Energy Transfer Efficiency [model-proposed; physical meaning unverified]",
+   "g": "Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]",
+   "k": "34/33"
   }
  ],
- "rounds": 12722,
+ "rounds": 12724,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
@@ -221162,5 +221227,5 @@
    "known": "\u03b3_w = \u03b3_u \u03b3_v (1 + uv)"
   }
  ],
- "accepted_this_segment": 3
+ "accepted_this_segment": 0
 }
