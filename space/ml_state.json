@@ -1061,6 +1061,22 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Small Batch Size Training for Language Models: When Vanilla SGD Works, and Why Gradient Ac (https://arxiv.org/abs/2507.07101v4)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "batch": 64,
+    "weight_decay": 0.3
+   },
+   "claim": "ml-f71a4605456d",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -0.148,
+    "hist": -0.5153,
+    "sort": -0.7212
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Small Batch Size Training for Language Models: When Vanilla SGD Works, and Why Gradient Ac (https://arxiv.org/abs/2507.07101v4)",
+   "transfer_holds": false
   }
  ],
  "progress": [
@@ -1177,7 +1193,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 2396,
+ "seed_counter": 2431,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -2482,6 +2498,42 @@
    },
    "outcome": "no consistent effect in screening (3/4 seeds better, held-out loss -14.2%)",
    "source": "model"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "warmup": 0.05,
+    "weight_decay": 0.01
+   },
+   "outcome": "improves in screening but did NOT replicate on fresh seeds (held-out loss -5.7% on sort, held-out loss -10.0% on hist)",
+   "source": "model"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "heads": 2,
+    "lr": 0.01
+   },
+   "outcome": "no consistent effect in screening (3/4 seeds better, held-out loss -7.6%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "lr": 0.002,
+    "weight_decay": 0.01
+   },
+   "outcome": "hurts in screening but did NOT replicate on fresh seeds (held-out loss +39.5% on sort, held-out loss +7.4% on hist)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "batch": 64,
+    "weight_decay": 0.3
+   },
+   "outcome": "hurts: replicated (held-out loss +72.1% sort, held-out loss +51.5% hist); does NOT hold at 2\u00d7 width (held-out loss +14.8%) \u2014 may not scale",
+   "source": "grid"
   }
  ]
 }
