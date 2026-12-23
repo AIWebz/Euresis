@@ -180315,6 +180315,11 @@
    "family": "auction with a reserve price",
    "expr": "(-2*r**3/3 + r**2*v + 2/3)/(2*r**3/3 + r**2*v + 2*r**2 + 2/3)",
    "why": "affine combination of known quantities (expected revenue, Welfare Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "two-body decay",
+   "expr": "sqrt((1 - (a + b)**2)*(1 - (a - b)**2)) / (sqrt((1 + a**2 - b**2)**2 + (1 - a**2 + b**2)**2) - 1)",
+   "why": "affine combination of known quantities (momentum of each product / (Mc), Quality Factor [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -196273,7 +196278,31 @@
   "auction with a reserve price|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]|Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
   "auction with a reserve price|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]|Bidder Surplus Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified]",
   "auction with a reserve price|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]|Bidder Surplus Efficiency with Seller Value and Reserve Ratio [model-proposed; physical meaning unverified]",
-  "auction with a reserve price|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]|Bidder Surplus Efficiency Ratio with Seller Value and Reserve [model-proposed; physical meaning unverified]"
+  "auction with a reserve price|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]|Bidder Surplus Efficiency Ratio with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+  "two-body decay|Invariant mass squared of the system [model-proposed; physical meaning unverified]|Quality Factor [model-proposed; physical meaning unverified]",
+  "two-body decay|Invariant mass squared of the system [model-proposed; physical meaning unverified]|Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "two-body decay|Relative velocity squared of products [model-proposed; physical meaning unverified]|Quality Factor [model-proposed; physical meaning unverified]",
+  "two-body decay|Relative velocity squared of products [model-proposed; physical meaning unverified]|Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "two-body decay|Invariant mass of product 1 [model-proposed; physical meaning unverified]|Quality Factor [model-proposed; physical meaning unverified]",
+  "two-body decay|Invariant mass of product 1 [model-proposed; physical meaning unverified]|Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "two-body decay|Invariant mass of product 2 [model-proposed; physical meaning unverified]|Quality Factor [model-proposed; physical meaning unverified]",
+  "two-body decay|Invariant mass of product 2 [model-proposed; physical meaning unverified]|Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "two-body decay|Gamma factor of product 1 [model-proposed; physical meaning unverified]|Quality Factor [model-proposed; physical meaning unverified]",
+  "two-body decay|Gamma factor of product 1 [model-proposed; physical meaning unverified]|Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "two-body decay|Ratio of kinetic energy of product 1 to product 2 [model-proposed; physical meaning unverified]|Quality Factor [model-proposed; physical meaning unverified]",
+  "two-body decay|Ratio of kinetic energy of product 1 to product 2 [model-proposed; physical meaning unverified]|Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "two-body decay|Boost factor of the system [model-proposed; physical meaning unverified]|Quality Factor [model-proposed; physical meaning unverified]",
+  "two-body decay|Boost factor of the system [model-proposed; physical meaning unverified]|Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "two-body decay|Kinetic Energy Ratio of Products [model-proposed; physical meaning unverified]|Quality Factor [model-proposed; physical meaning unverified]",
+  "two-body decay|Kinetic Energy Ratio of Products [model-proposed; physical meaning unverified]|Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "two-body decay|Lorentz Factor Ratio of Products [model-proposed; physical meaning unverified]|Quality Factor [model-proposed; physical meaning unverified]",
+  "two-body decay|Lorentz Factor Ratio of Products [model-proposed; physical meaning unverified]|Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "two-body decay|Invariant Mass Ratio of Products [model-proposed; physical meaning unverified]|Quality Factor [model-proposed; physical meaning unverified]",
+  "two-body decay|Invariant Mass Ratio of Products [model-proposed; physical meaning unverified]|Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "two-body decay|Relative Kinetic Energy Ratio [model-proposed; physical meaning unverified]|Quality Factor [model-proposed; physical meaning unverified]",
+  "two-body decay|Relative Kinetic Energy Ratio [model-proposed; physical meaning unverified]|Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "two-body decay|Relativistic Doppler Shift Factor for Product 1 [model-proposed; physical meaning unverified]|Quality Factor [model-proposed; physical meaning unverified]",
+  "two-body decay|Relativistic Doppler Shift Factor for Product 1 [model-proposed; physical meaning unverified]|Efficiency Ratio [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -220547,7 +220576,7 @@
    "k": "3/2"
   }
  ],
- "rounds": 12736,
+ "rounds": 12737,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
