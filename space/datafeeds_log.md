@@ -10217,3 +10217,4 @@ gradient
 - 2026-12-23 16:02 FINDING (confirmed on held-out rows): In 'Data from: Associative nitrogen fixation (ANF) in switchgrass (Panicum virgatum) across a ' (Zenodo, doi 10.5061/dryad.60bn81v): 'pct_Ndfa' is linear in 'd15N.L' (R² = 0.980 on the discovery half); held-out R² = 0.986 [emp-9f0266eb5b2f]
 - 2026-12-23 16:02 FINDING (confirmed on held-out rows): In 'Data from: Associative nitrogen fixation (ANF) in switchgrass (Panicum virgatum) across a ' (Zenodo, doi 10.5061/dryad.60bn81v): 'pct_Ndfa' is linear in 'AEsoil' (R² = 0.980 on the discovery half); held-out R² = 0.986 [emp-5a54a687b7d1]
 - 2026-12-23 16:07 data feeds: 61681 datasets analysed so far, 8764 confirmed findings
+- 2026-12-23 17:00 data feeds: online
