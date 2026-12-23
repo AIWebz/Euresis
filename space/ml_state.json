@@ -1093,6 +1093,22 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Balancing Early Performance Sacrifices with Long-Term Gains: Scaling Learning-Rate Warmup  (https://arxiv.org/abs/2609.33041v1)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "batch": 128,
+    "beta2": 0.98
+   },
+   "claim": "ml-2b6ef7ef6b40",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -1.6885,
+    "hist": -4.3307,
+    "sort": -8.3056
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Small Batch Size Training for Language Models: When Vanilla SGD Works, and Why Gradient Ac (https://arxiv.org/abs/2507.07101v4)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -1209,7 +1225,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 2500,
+ "seed_counter": 2526,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -2640,6 +2656,33 @@
    },
    "outcome": "no consistent effect in screening (3/4 seeds better, held-out loss -2.5%)",
    "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "beta2": 0.999,
+    "heads": 8
+   },
+   "outcome": "hurts in screening but did NOT replicate on fresh seeds (held-out loss +73.0% on sort, held-out loss -8.0% on hist)",
+   "source": "model"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "heads": 8,
+    "warmup": 0.05
+   },
+   "outcome": "no consistent effect in screening (2/4 seeds better, held-out loss +0.9%)",
+   "source": "model"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "batch": 128,
+    "beta2": 0.98
+   },
+   "outcome": "hurts: replicated (held-out loss +830.6% sort, held-out loss +433.1% hist); holds at 2\u00d7 width (held-out loss +168.8%)",
+   "source": "model"
   }
  ]
 }

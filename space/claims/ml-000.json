@@ -13910,10 +13910,68 @@
   "verifier": "fresh-seed-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.00385,
+      0.00457,
+      0.00558,
+      0.00408,
+      0.00389
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -0.7299,
+     "seeds": [
+      2504,
+      2505,
+      2506,
+      2507,
+      2508
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.00729,
+      0.00809,
+      0.00771,
+      0.00659,
+      0.00831
+     ]
+    },
+    {
+     "base_loss": [
+      0.00176,
+      0.00104,
+      0.01567,
+      0.01095,
+      0.004
+     ],
+     "improved_in": 2,
+     "of": 5,
+     "relative_change": 0.0799,
+     "seeds": [
+      2504,
+      2505,
+      2506,
+      2507,
+      2508
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.00262,
+      0.00185,
+      0.0156,
+      0.00633,
+      0.00437
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
   "id": "ml-0b8b3fea6a01",
   "kind": "ml",
-  "novelty": "not checked",
+  "novelty": "did not replicate \u2014 screening effect was noise or task-specific",
   "payload": {
    "base": {
     "act": "relu",
@@ -13975,7 +14033,134 @@
   },
   "source": "ml_research (model)",
   "statement": "[AI research: small transformers] changing beta2 = 0.999 (AdamW second-moment decay), heads = 8 (attention heads) hurts held-out loss (held-out loss +53.4% in screening, recipe af2baef999)",
-  "status": "candidate",
-  "verifier": null
+  "status": "refuted",
+  "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.00355,
+      0.00611,
+      0.00396,
+      0.00351,
+      0.00648
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -8.3056,
+     "seeds": [
+      2517,
+      2518,
+      2519,
+      2520,
+      2521
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.04574,
+      0.03944,
+      0.04443,
+      0.04096,
+      0.04917
+     ]
+    },
+    {
+     "base_loss": [
+      0.00086,
+      0.00051,
+      0.00346,
+      0.0037,
+      0.00386
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -4.3307,
+     "seeds": [
+      2517,
+      2518,
+      2519,
+      2520,
+      2521
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.00725,
+      0.01111,
+      0.01706,
+      0.01395,
+      0.0167
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
+  "id": "ml-2b6ef7ef6b40",
+  "kind": "ml",
+  "novelty": "replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +168.8%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Small Batch Size Training for Language Models: When Vanilla SGD Works, and Why Gradient Ac (https://arxiv.org/abs/2507.07101v4)",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.95,
+    "depth": 2,
+    "grad_clip": 1.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "batch": 128,
+    "beta2": 0.98
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    2517,
+    2518,
+    2519,
+    2520,
+    2521
+   ],
+   "screen": {
+    "base_loss": [
+     0.00638,
+     0.00325,
+     0.00339,
+     0.00404
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -9.295,
+    "seeds": [
+     2513,
+     2514,
+     2515,
+     2516
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.04404,
+     0.04679,
+     0.04115,
+     0.0436
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (model)",
+  "statement": "[AI research: small transformers] changing beta2 = 0.98 (AdamW second-moment decay), batch = 128 (batch size (at an equal number of training examples)) hurts held-out loss (held-out loss +929.5% in screening, recipe af2baef999)",
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]
