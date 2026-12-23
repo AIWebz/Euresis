@@ -180420,6 +180420,31 @@
    "family": "two-body decay",
    "expr": "sqrt((1 - (a + b)**2)*(1 - (a - b)**2)) / (sqrt((a**2 - b**2 + 1)**2 + (-a**2 + b**2 + 1)**2) - 1)",
    "why": "affine combination of known quantities (momentum of each product / (Mc), Quality Factor [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "e**2*m**2/(e**2*m**2 + (1 - e**2)*(m + 1)**2) + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, Normalized Kinetic Energy Retention Ratio of Target [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "e**2*m**2/(e**2*m**2 + (1 - e**2)*(m + 1)**2) + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, Normalized Kinetic Energy Retention Ratio of Target [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "e**2*m**2/(e**2*m**2 + (1 - e**2)*(m + 1)**2) + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, Normalized Kinetic Energy Retention Ratio of Target [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "(-e**2*m**2/(m + 1)**2 - e**2*m/(m + 1) - (1 - e**2)/(m + 1) + 1)",
+   "why": "affine combination of known quantities (fraction of kinetic energy lost, Fraction of kinetic energy retained by the target [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt(4*r**2*z**2 + (1 - r**2)**2)/sqrt(4*z**2 + 1)",
+   "why": "affine combination of known quantities (amplitude / static deflection, Mechanical Impedance Ratio [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -196500,7 +196525,31 @@
   "two-body decay|Relative Momentum Magnitude [model-proposed; physical meaning unverified]|Quality Factor [model-proposed; physical meaning unverified]",
   "two-body decay|Relative Momentum Magnitude [model-proposed; physical meaning unverified]|Efficiency Ratio [model-proposed; physical meaning unverified]",
   "two-body decay|Quality Factor [model-proposed; physical meaning unverified]|momentum of each product / (Mc)",
-  "two-body decay|Quality Factor [model-proposed; physical meaning unverified]|energy of product 1 / (Mc\u00b2)"
+  "two-body decay|Quality Factor [model-proposed; physical meaning unverified]|energy of product 1 / (Mc\u00b2)",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Kinetic Energy Ratio of Target to Projectile Relative to System [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Kinetic Energy Ratio of Target to System Adjusted by Mass [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Square Root of Kinetic Energy Ratio of Target to Projectile [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Mass Ratio Adjusted by Square Root of Coefficient of Restitution [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Mass Ratio Squared Plus Reciprocal of Coefficient of Restitution [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Coefficient of Restitution Adjusted by Mass Ratio [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Velocity Ratio of Target to Projectile After Collision [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Normalized Kinetic Energy Retention Ratio of Target [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Square Root of Coefficient of Restitution Plus Reciprocal of Mass Ratio [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Ratio of Final Velocities of Target to Projectile [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Normalized Kinetic Energy Ratio of Projectile to Target [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Relative Kinetic Energy Gain of Target [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Normalized Kinetic Energy Gain Ratio of Target [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Coefficient of Restitution Adjusted by Mass Ratio Squared [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Fraction of Kinetic Energy Retained by the Projectile [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Fraction of Kinetic Energy Transferred to the Target Relative to Initial [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Kinetic Energy Ratio of Projectile to Target Relative to System [model-proposed; physical meaning unverified]",
+  "collision|Elasticity Factor [model-proposed; physical meaning unverified]|Impact Quality Factor [model-proposed; physical meaning unverified]",
+  "collision|Impact Quality Factor [model-proposed; physical meaning unverified]|target speed / initial speed",
+  "collision|Impact Quality Factor [model-proposed; physical meaning unverified]|momentum transferred / initial momentum",
+  "collision|Impact Quality Factor [model-proposed; physical meaning unverified]|fraction of kinetic energy lost",
+  "collision|Impact Quality Factor [model-proposed; physical meaning unverified]|fraction of kinetic energy given to the target",
+  "collision|Impact Quality Factor [model-proposed; physical meaning unverified]|speed of the centre of mass / initial speed"
  ],
  "edges": [
   {
@@ -220916,9 +220965,81 @@
    "f": "Quality Factor [model-proposed; physical meaning unverified]",
    "g": "momentum of each product / (Mc)",
    "k": "2"
+  },
+  {
+   "family": "collision",
+   "f": "Elasticity Factor [model-proposed; physical meaning unverified]",
+   "g": "Kinetic Energy Ratio of Target to Projectile Relative to System [model-proposed; physical meaning unverified]",
+   "k": "2"
+  },
+  {
+   "family": "collision",
+   "f": "Elasticity Factor [model-proposed; physical meaning unverified]",
+   "g": "Mass Ratio Adjusted by Square Root of Coefficient of Restitution [model-proposed; physical meaning unverified]",
+   "k": "1/2"
+  },
+  {
+   "family": "collision",
+   "f": "Elasticity Factor [model-proposed; physical meaning unverified]",
+   "g": "Coefficient of Restitution Adjusted by Mass Ratio [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "collision",
+   "f": "Elasticity Factor [model-proposed; physical meaning unverified]",
+   "g": "Velocity Ratio of Target to Projectile After Collision [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "collision",
+   "f": "Elasticity Factor [model-proposed; physical meaning unverified]",
+   "g": "Normalized Kinetic Energy Retention Ratio of Target [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "collision",
+   "f": "Elasticity Factor [model-proposed; physical meaning unverified]",
+   "g": "Ratio of Final Velocities of Target to Projectile [model-proposed; physical meaning unverified]",
+   "k": "2/3"
+  },
+  {
+   "family": "collision",
+   "f": "Elasticity Factor [model-proposed; physical meaning unverified]",
+   "g": "Normalized Kinetic Energy Ratio of Projectile to Target [model-proposed; physical meaning unverified]",
+   "k": "2/3"
+  },
+  {
+   "family": "collision",
+   "f": "Elasticity Factor [model-proposed; physical meaning unverified]",
+   "g": "Coefficient of Restitution Adjusted by Mass Ratio Squared [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "collision",
+   "f": "Elasticity Factor [model-proposed; physical meaning unverified]",
+   "g": "Fraction of Kinetic Energy Retained by the Projectile [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "collision",
+   "f": "Elasticity Factor [model-proposed; physical meaning unverified]",
+   "g": "Fraction of Kinetic Energy Transferred to the Target Relative to Initial [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "collision",
+   "f": "Impact Quality Factor [model-proposed; physical meaning unverified]",
+   "g": "momentum transferred / initial momentum",
+   "k": "1"
+  },
+  {
+   "family": "collision",
+   "f": "Impact Quality Factor [model-proposed; physical meaning unverified]",
+   "g": "fraction of kinetic energy lost",
+   "k": "1"
   }
  ],
- "rounds": 12745,
+ "rounds": 12747,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
