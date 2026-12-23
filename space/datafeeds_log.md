@@ -9963,3 +9963,6 @@ gradient
 - 2026-12-23 03:32 FINDING (confirmed on held-out rows): In 'Monthly climate, 1991-2020 normals and degree days by city' (Zenodo, doi 10.5281/zenodo.24187715): 'cdd_18' is linear in 'summer_days' (R² = 0.917 on the discovery half); held-out R² = 0.947 [emp-1771afd866a5]
 - 2026-12-23 03:32 data feeds: 59479 datasets analysed so far, 8521 confirmed findings
 - 2026-12-23 06:33 data feeds: online
+- 2026-12-23 06:34 FINDING (confirmed on held-out rows): In 'Data from: Genome-wide transcriptional signatures of migratory flight activity in a global' (Zenodo, doi 10.5061/dryad.bp7j7): 'DF1' is linear in 'AY1' (R² = 0.914 on the discovery half); held-out R² = 0.911 [emp-adca37710b2c]
+- 2026-12-23 06:34 FINDING (confirmed on held-out rows): In 'Data from: Genome-wide transcriptional signatures of migratory flight activity in a global' (Zenodo, doi 10.5061/dryad.bp7j7): 'DF1' is linear in 'AY2' (R² = 0.937 on the discovery half); held-out R² = 0.911 [emp-eb0a41c92f2c]
+- 2026-12-23 06:34 FINDING (confirmed on held-out rows): In 'Data from: Genome-wide transcriptional signatures of migratory flight activity in a global' (Zenodo, doi 10.5061/dryad.bp7j7): 'B2' is linear in 'A2' (R² = 0.944 on the discovery half); held-out R² = 0.896 [emp-2691954d89c1]
