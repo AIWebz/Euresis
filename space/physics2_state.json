@@ -180625,6 +180625,26 @@
    "family": "two-body decay",
    "expr": "sqrt((1 - (a + b)**2)*(1 - (a - b)**2)) / (sqrt((a**2 - b**2 + 1)**2 + (-a**2 + b**2 + 1)**2) + 1)",
    "why": "affine combination of known quantities (momentum of each product / (Mc), Efficiency Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "e**2*m**2/(e**2*m**2 + (1 - e**2)*(m + 1)**2) + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, Normalized Kinetic Energy Retention Ratio of Target [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "e**2*m**2/(e**2*m**2 + (1 - e**2)*(m + 1)**2) + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, Normalized Kinetic Energy Retention Ratio of Target [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "e*(m + 1)/sqrt(m**2 + 1) + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, Elasticity Factor [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "1 - (1 - e**2)/(1 + m)",
+   "why": "affine combination of known quantities (target speed / initial speed, fraction of kinetic energy lost)"
   }
  ],
  "tried": [
@@ -196897,7 +196917,31 @@
   "two-body decay|Efficiency Ratio [model-proposed; physical meaning unverified]|Total kinetic energy of the two products / (Mc\u00b2) [model-proposed; physical meaning unverified]",
   "two-body decay|Efficiency Ratio [model-proposed; physical meaning unverified]|Ratio of kinetic energy of product 1 to total kinetic energy [model-proposed; physical meaning unverified]",
   "two-body decay|Efficiency Ratio [model-proposed; physical meaning unverified]|Invariant mass squared of the system [model-proposed; physical meaning unverified]",
-  "two-body decay|Efficiency Ratio [model-proposed; physical meaning unverified]|Relative velocity squared of products [model-proposed; physical meaning unverified]"
+  "two-body decay|Efficiency Ratio [model-proposed; physical meaning unverified]|Relative velocity squared of products [model-proposed; physical meaning unverified]",
+  "collision|Impact Quality Factor [model-proposed; physical meaning unverified]|Fraction of Kinetic Energy Retained by the Projectile Relative to the System [model-proposed; physical meaning unverified]",
+  "collision|Impact Quality Factor [model-proposed; physical meaning unverified]|Kinetic Energy Ratio of the Target to the System After Collision [model-proposed; physical meaning unverified]",
+  "collision|Impact Quality Factor [model-proposed; physical meaning unverified]|Fraction of kinetic energy retained by projectile relative to initial [model-proposed; physical meaning unverified]",
+  "collision|Impact Quality Factor [model-proposed; physical meaning unverified]|Fraction of Kinetic Energy Retained by the Projectile Relative to the Target [model-proposed; physical meaning unverified]",
+  "collision|Impact Quality Factor [model-proposed; physical meaning unverified]|Fraction of Kinetic Energy Retained by Projectile Relative to Target [model-proposed; physical meaning unverified]",
+  "collision|Impact Quality Factor [model-proposed; physical meaning unverified]|Fraction of kinetic energy retained by the target relative to the system [model-proposed; physical meaning unverified]",
+  "collision|Impact Quality Factor [model-proposed; physical meaning unverified]|Sum of Mass Ratio and Coefficient of Restitution [model-proposed; physical meaning unverified]",
+  "collision|Impact Quality Factor [model-proposed; physical meaning unverified]|Sum of Squares of Mass Ratio and Coefficient of Restitution [model-proposed; physical meaning unverified]",
+  "collision|Impact Quality Factor [model-proposed; physical meaning unverified]|Mass ratio squared plus coefficient of restitution [model-proposed; physical meaning unverified]",
+  "collision|Impact Quality Factor [model-proposed; physical meaning unverified]|Mass Ratio Squared Plus Reciprocal [model-proposed; physical meaning unverified]",
+  "collision|Impact Quality Factor [model-proposed; physical meaning unverified]|Sum of Square Roots of Mass Ratio and Coefficient of Restitution [model-proposed; physical meaning unverified]",
+  "collision|Impact Quality Factor [model-proposed; physical meaning unverified]|Square Root of Mass Ratio Plus Coefficient of Restitution [model-proposed; physical meaning unverified]",
+  "collision|Impact Quality Factor [model-proposed; physical meaning unverified]|Ratio of Kinetic Energy of Target to System After Collision [model-proposed; physical meaning unverified]",
+  "collision|Impact Quality Factor [model-proposed; physical meaning unverified]|Square Root of Coefficient of Restitution Plus Mass Ratio [model-proposed; physical meaning unverified]",
+  "collision|Impact Quality Factor [model-proposed; physical meaning unverified]|Ratio of Kinetic Energy of Projectile to Kinetic Energy of System After Collisio [model-proposed; physical meaning unverified]",
+  "collision|Impact Quality Factor [model-proposed; physical meaning unverified]|Square Root of Mass Ratio Plus Reciprocal of Coefficient of Restitution [model-proposed; physical meaning unverified]",
+  "collision|Impact Quality Factor [model-proposed; physical meaning unverified]|Kinetic Energy Ratio of Projectile to Target After Collision [model-proposed; physical meaning unverified]",
+  "collision|Impact Quality Factor [model-proposed; physical meaning unverified]|Mass Ratio Adjusted by Restitution [model-proposed; physical meaning unverified]",
+  "collision|Impact Quality Factor [model-proposed; physical meaning unverified]|Kinetic Energy Ratio of Target to Projectile After Collision [model-proposed; physical meaning unverified]",
+  "collision|Impact Quality Factor [model-proposed; physical meaning unverified]|Fraction of Kinetic Energy Retained by Target Relative to Projectile [model-proposed; physical meaning unverified]",
+  "collision|Impact Quality Factor [model-proposed; physical meaning unverified]|Kinetic Energy Ratio of the Projectile to the Target [model-proposed; physical meaning unverified]",
+  "collision|Impact Quality Factor [model-proposed; physical meaning unverified]|Relative Kinetic Energy Ratio After Collision [model-proposed; physical meaning unverified]",
+  "collision|Impact Quality Factor [model-proposed; physical meaning unverified]|Relative Kinetic Energy Ratio of Target to Projectile [model-proposed; physical meaning unverified]",
+  "collision|Impact Quality Factor [model-proposed; physical meaning unverified]|Normalized Kinetic Energy Transfer to Target [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -221529,9 +221573,39 @@
    "f": "Efficiency Ratio [model-proposed; physical meaning unverified]",
    "g": "kinetic energy of product 1 / (Mc\u00b2)",
    "k": "2/3"
+  },
+  {
+   "family": "collision",
+   "f": "Impact Quality Factor [model-proposed; physical meaning unverified]",
+   "g": "Fraction of Kinetic Energy Retained by the Projectile Relative to the System [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "collision",
+   "f": "Impact Quality Factor [model-proposed; physical meaning unverified]",
+   "g": "Fraction of kinetic energy retained by projectile relative to initial [model-proposed; physical meaning unverified]",
+   "k": "2"
+  },
+  {
+   "family": "collision",
+   "f": "Impact Quality Factor [model-proposed; physical meaning unverified]",
+   "g": "Fraction of Kinetic Energy Retained by Projectile Relative to Target [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "collision",
+   "f": "Impact Quality Factor [model-proposed; physical meaning unverified]",
+   "g": "Kinetic Energy Ratio of Target to Projectile After Collision [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "collision",
+   "f": "Impact Quality Factor [model-proposed; physical meaning unverified]",
+   "g": "Relative Kinetic Energy Ratio After Collision [model-proposed; physical meaning unverified]",
+   "k": "2"
   }
  ],
- "rounds": 12761,
+ "rounds": 12762,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
