@@ -180275,6 +180275,46 @@
    "family": "Cournot duopoly",
    "expr": "sqrt((-2*c1 + c2 + 1)**2 + (c1 - 2*c2 + 1)**2)/((1 - c1)**2 + (1 - c2)**2)",
    "why": "a power or product of known quantities"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "(-L*p + 1)**2/(L**2*p*(1 - p) + (p*sqrt(1 - L) - p + 1)**2 + 1/(p*sqrt(1 - L) - p + 1))",
+   "why": "affine combination of known quantities (expected wealth, Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/(sqrt(1 - L) + sqrt(-L*p + 1) + 1/(p*sqrt(1 - L) - p + 1) + (p*sqrt(1 - L) - p + 1)**",
+   "why": "affine combination of known quantities (expected wealth, Insurance Transmission Coefficient Adjusted [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/sqrt(-L*p - p*sqrt(1 - L) + 1 + 1/(p*sqrt(1 - L) - p + 1) + (p*sqrt(1 - L) - p + 1)**",
+   "why": "affine combination of known quantities (expected wealth, Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/(p*sqrt(1 - L) - p + 1 + 1/(p*sqrt(1 - L) - p + 1) + (p*sqrt(1 - L) - p + 1)**(-2))",
+   "why": "affine combination of known quantities (expected wealth, Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(2*r**3/3 + r**2*v - r**2 + 1/3)/(2*r**3/3 + r**2*v - r**2 + 1)",
+   "why": "affine combination of known quantities (expected revenue, Bidder Surplus Efficiency Ratio with Seller Value and Reserve [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(-2*r**3/3 + r**2*v + 2/3)/(2*r**3/3 + 2*r**2*v + r**2 + 2/3)",
+   "why": "affine combination of known quantities (expected revenue, Welfare Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(2*r**3/3 + r**2*v - r**2 + 1/3)/(2*r**3/3 - r**2*v - r**2 + 4/3)",
+   "why": "affine combination of known quantities (expected revenue, Bidder Surplus Reserve Elasticity with Seller Value [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(-2*r**3/3 + r**2*v + 2/3)/(2*r**3/3 + r**2*v + 2*r**2 + 2/3)",
+   "why": "affine combination of known quantities (expected revenue, Welfare Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -196185,7 +196225,55 @@
   "Cournot duopoly|Market Price Resilience Index [model-proposed; physical meaning unverified]|Consumer Surplus Efficiency Index [model-proposed; physical meaning unverified]",
   "Cournot duopoly|Market Price Resilience Index [model-proposed; physical meaning unverified]|Price Competition Ratio [model-proposed; physical meaning unverified]",
   "Cournot duopoly|Market Price Resilience Index [model-proposed; physical meaning unverified]|Cournot Price Deviation Ratio [model-proposed; physical meaning unverified]",
-  "Cournot duopoly|Market Price Resilience Index [model-proposed; physical meaning unverified]|Market Price Deviation Ratio [model-proposed; physical meaning unverified]"
+  "Cournot duopoly|Market Price Resilience Index [model-proposed; physical meaning unverified]|Market Price Deviation Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Factor [model-proposed; physical meaning unverified]|Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Factor [model-proposed; physical meaning unverified]|Insurance Transmission Coefficient [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Factor [model-proposed; physical meaning unverified]|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Factor [model-proposed; physical meaning unverified]|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Factor [model-proposed; physical meaning unverified]|Insurance Transmission Coefficient Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Factor [model-proposed; physical meaning unverified]|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Index [model-proposed; physical meaning unverified]|Insurance Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Index [model-proposed; physical meaning unverified]|Insurance Quality Factor [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Index [model-proposed; physical meaning unverified]|Insurance Quality Factor Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Index [model-proposed; physical meaning unverified]|Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Index [model-proposed; physical meaning unverified]|Insurance Transmission Coefficient [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Index [model-proposed; physical meaning unverified]|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Index [model-proposed; physical meaning unverified]|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Index [model-proposed; physical meaning unverified]|Insurance Transmission Coefficient Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Index [model-proposed; physical meaning unverified]|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Sensitivity Ratio [model-proposed; physical meaning unverified]|Insurance Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Sensitivity Ratio [model-proposed; physical meaning unverified]|Insurance Quality Factor [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Sensitivity Ratio [model-proposed; physical meaning unverified]|Insurance Quality Factor Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Sensitivity Ratio [model-proposed; physical meaning unverified]|Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Sensitivity Ratio [model-proposed; physical meaning unverified]|Insurance Transmission Coefficient [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Sensitivity Ratio [model-proposed; physical meaning unverified]|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Sensitivity Ratio [model-proposed; physical meaning unverified]|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Sensitivity Ratio [model-proposed; physical meaning unverified]|Insurance Transmission Coefficient Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Sensitivity Ratio [model-proposed; physical meaning unverified]|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]|Welfare Reserve Efficiency with Seller Value [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]|Bidder Surplus Reserve Ratio with Seller Value [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]|Welfare Reserve Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]|Bidder Surplus Reserve Efficiency with Seller Value [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]|Bidder Surplus Reserve Efficiency with Seller Value and Reserve Ratio [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]|Expected Revenue to Seller's Value Ratio [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]|Bidder Surplus Reserve Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]|Welfare Reserve Elasticity Ratio [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]|Welfare Reserve Elasticity with Seller Value [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]|Welfare Reserve Efficiency with Seller Value Ratio [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]|Welfare Efficiency with Seller Value [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]|Bidder Surplus Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]|Welfare Efficiency with Seller Value Ratio [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]|Welfare Reserve Efficiency with Seller Value and Reserve Ratio [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]|Welfare Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]|Bidder Surplus Reserve Elasticity with Seller Value [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]|Bidder Surplus Efficiency with Seller Value [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]|Bidder Surplus Efficiency Ratio with Seller Value [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]|Welfare Reserve Elasticity Ratio with Seller Value [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]|Welfare Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]|Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]|Bidder Surplus Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]|Bidder Surplus Efficiency with Seller Value and Reserve Ratio [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]|Bidder Surplus Efficiency Ratio with Seller Value and Reserve [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -220421,9 +220509,45 @@
    "f": "Market Price Resilience Index [model-proposed; physical meaning unverified]",
    "g": "Price Competition Ratio [model-proposed; physical meaning unverified]",
    "k": "1"
+  },
+  {
+   "family": "insurance and risk",
+   "f": "Insurance Risk Adjustment Factor [model-proposed; physical meaning unverified]",
+   "g": "Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]",
+   "k": "3"
+  },
+  {
+   "family": "insurance and risk",
+   "f": "Insurance Risk Adjustment Factor [model-proposed; physical meaning unverified]",
+   "g": "Insurance Transmission Coefficient [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "insurance and risk",
+   "f": "Insurance Risk Adjustment Factor [model-proposed; physical meaning unverified]",
+   "g": "Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]",
+   "k": "2"
+  },
+  {
+   "family": "insurance and risk",
+   "f": "Insurance Risk Adjustment Index [model-proposed; physical meaning unverified]",
+   "g": "Insurance Efficiency Ratio [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "insurance and risk",
+   "f": "Insurance Risk Adjustment Index [model-proposed; physical meaning unverified]",
+   "g": "Insurance Quality Factor [model-proposed; physical meaning unverified]",
+   "k": "1/2"
+  },
+  {
+   "family": "insurance and risk",
+   "f": "Insurance Risk Adjustment Index [model-proposed; physical meaning unverified]",
+   "g": "Insurance Transmission Coefficient [model-proposed; physical meaning unverified]",
+   "k": "3/2"
   }
  ],
- "rounds": 12734,
+ "rounds": 12736,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
