@@ -14128,3 +14128,5 @@
 - 2026-12-22 23:46 segment end: 12708 rounds, 6 discoveries, 2 known laws rediscovered
 - 2026-12-23 03:33 segment start (budget 30 min; model: Qwen3-8B; 6 discoveries so far)
 - 2026-12-23 03:33 round 12709: Compton scattering
+- 2026-12-23 03:38 round 12710: Cournot duopoly
+- 2026-12-23 03:40 round 12711: insurance and risk
