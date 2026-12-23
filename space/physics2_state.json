@@ -180645,6 +180645,11 @@
    "family": "collision",
    "expr": "1 - (1 - e**2)/(1 + m)",
    "why": "affine combination of known quantities (target speed / initial speed, fraction of kinetic energy lost)"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt((1 - r**2)**2 + (2*z*r)**2)/sqrt(1 + (2*z*r)**2)",
+   "why": "affine combination of known quantities (amplitude / static deflection, 1/(transmissibility))"
   }
  ],
  "tried": [
@@ -221605,7 +221610,7 @@
    "k": "2"
   }
  ],
- "rounds": 12762,
+ "rounds": 12763,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
