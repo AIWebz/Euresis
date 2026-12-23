@@ -180832,6 +180832,26 @@
    "family": "Cournot duopoly",
    "expr": "((1 - 2*c1 + c2)**2 + (1 - 2*c2 + c1)**2)/((1 - c1)**2 + (1 - c2)**2 + (-c1 - c2 + 1)**2)",
    "why": "a power or product of known quantities"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "(-L*p + 1)**2/(L**2*p*(1 - p) + (p*sqrt(1 - L) - p + 1)**2 + 1/(p*sqrt(1 - L) - p + 1))",
+   "why": "affine combination of known quantities (expected wealth, Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/(sqrt(1 - L) + sqrt(-L*p + 1) + 1/(p*sqrt(1 - L) - p + 1) + (p*sqrt(1 - L) - p + 1)**",
+   "why": "affine combination of known quantities (expected wealth, Insurance Transmission Coefficient Adjusted [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/sqrt(-L*p - p*sqrt(1 - L) + 1 + 1/(p*sqrt(1 - L) - p + 1) + (p*sqrt(1 - L) - p + 1)**",
+   "why": "affine combination of known quantities (expected wealth, Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/(p*sqrt(1 - L) - p + 1 + 1/(p*sqrt(1 - L) - p + 1) + (p*sqrt(1 - L) - p + 1)**(-2))",
+   "why": "affine combination of known quantities (expected wealth, Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -197234,7 +197254,31 @@
   "velocity addition|Relativistic velocity parameter [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency [model-proposed; physical meaning unverified]",
   "velocity addition|Relativistic velocity parameter [model-proposed; physical meaning unverified]|Relativistic Transmission Coefficient [model-proposed; physical meaning unverified]",
   "velocity addition|Energy-momentum invariant [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency [model-proposed; physical meaning unverified]",
-  "velocity addition|Energy-momentum invariant [model-proposed; physical meaning unverified]|Relativistic Transmission Coefficient [model-proposed; physical meaning unverified]"
+  "velocity addition|Energy-momentum invariant [model-proposed; physical meaning unverified]|Relativistic Transmission Coefficient [model-proposed; physical meaning unverified]",
+  "insurance and risk|Risk Sensitivity Ratio [model-proposed; physical meaning unverified]|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|Risk Sensitivity Ratio [model-proposed; physical meaning unverified]|Insurance Transmission Coefficient Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Risk Sensitivity Ratio [model-proposed; physical meaning unverified]|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Relative Risk Adjustment Index [model-proposed; physical meaning unverified]|Insurance Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|Relative Risk Adjustment Index [model-proposed; physical meaning unverified]|Insurance Quality Factor [model-proposed; physical meaning unverified]",
+  "insurance and risk|Relative Risk Adjustment Index [model-proposed; physical meaning unverified]|Insurance Quality Factor Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Relative Risk Adjustment Index [model-proposed; physical meaning unverified]|Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Relative Risk Adjustment Index [model-proposed; physical meaning unverified]|Insurance Transmission Coefficient [model-proposed; physical meaning unverified]",
+  "insurance and risk|Relative Risk Adjustment Index [model-proposed; physical meaning unverified]|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]",
+  "insurance and risk|Relative Risk Adjustment Index [model-proposed; physical meaning unverified]|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|Relative Risk Adjustment Index [model-proposed; physical meaning unverified]|Insurance Transmission Coefficient Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Relative Risk Adjustment Index [model-proposed; physical meaning unverified]|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared [model-proposed; physical meaning unverified]|Insurance Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared [model-proposed; physical meaning unverified]|Insurance Quality Factor [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared [model-proposed; physical meaning unverified]|Insurance Quality Factor Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared [model-proposed; physical meaning unverified]|Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared [model-proposed; physical meaning unverified]|Insurance Transmission Coefficient [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared [model-proposed; physical meaning unverified]|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared [model-proposed; physical meaning unverified]|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared [model-proposed; physical meaning unverified]|Insurance Transmission Coefficient Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared [model-proposed; physical meaning unverified]|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Coverage Ratio Adjusted [model-proposed; physical meaning unverified]|Insurance Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Coverage Ratio Adjusted [model-proposed; physical meaning unverified]|Insurance Quality Factor [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Coverage Ratio Adjusted [model-proposed; physical meaning unverified]|Insurance Quality Factor Adjusted [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -221962,9 +222006,27 @@
    "f": "Impact Quality Factor [model-proposed; physical meaning unverified]",
    "g": "Fraction of Kinetic Energy Retained by the Projectile [model-proposed; physical meaning unverified]",
    "k": "1"
+  },
+  {
+   "family": "insurance and risk",
+   "f": "Relative Risk Adjustment Index [model-proposed; physical meaning unverified]",
+   "g": "Insurance Efficiency Ratio [model-proposed; physical meaning unverified]",
+   "k": "2"
+  },
+  {
+   "family": "insurance and risk",
+   "f": "Relative Risk Adjustment Index [model-proposed; physical meaning unverified]",
+   "g": "Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]",
+   "k": "3"
+  },
+  {
+   "family": "insurance and risk",
+   "f": "Insurance Coverage Ratio Adjusted [model-proposed; physical meaning unverified]",
+   "g": "Insurance Efficiency Ratio [model-proposed; physical meaning unverified]",
+   "k": "1"
   }
  ],
- "rounds": 12774,
+ "rounds": 12775,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
