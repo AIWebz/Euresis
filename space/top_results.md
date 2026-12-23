@@ -1,6 +1,6 @@
 # Euresis — top 30 results
 
-Ranked by interest (see `euresis/rank.py`), updated 2026-12-23 13:07 UTC. Known results, results implied by other results, and relations that hold by construction are excluded.
+Ranked by interest (see `euresis/rank.py`), updated 2026-12-23 13:41 UTC. Known results, results implied by other results, and relations that hold by construction are excluded.
 
 1. **[AI-research finding, score 14.0]** [AI research: small transformers] changing norm = post (layer-normalisation placement (pre-LN, post-LN, none)) improves held-out loss (held-out loss -36.5% in screening, recipe e16957f2e9)
    - status: verified-numeric; replicated on fresh seeds and a second task; holds at 2× width (held-out loss -74.7%); literature: related work exists — read the closest papers before claiming novelty; closest paper: Consistency Training Along the Transformer Stack (https://openalex.org/W7163714912)  `ml-9501e249af86`
