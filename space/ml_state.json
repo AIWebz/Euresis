@@ -590,6 +590,21 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Loss spikes: Why do they happen in large-model training, and how do QK-norm and z-loss pre (https://openalex.org/W7242294878)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "schedule": "constant"
+   },
+   "claim": "ml-f6aa4ed2d044",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -21.7056,
+    "hist": -8.6721,
+    "sort": -14.6521
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Accelerating Vision Transformer Training via a Patch Sampling Schedule (https://arxiv.org/abs/2208.09520v1)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -706,7 +721,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 1794,
+ "seed_counter": 1816,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -1423,6 +1438,22 @@
    },
    "outcome": "hurts: replicated (held-out loss +105.2% sort, held-out loss +8.6% hist); holds at 2\u00d7 width (held-out loss +72.9%)",
    "source": "model"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "schedule": "cosine"
+   },
+   "outcome": "hurts in screening but did NOT replicate on fresh seeds (held-out loss -1.3% on sort, held-out loss -0.0% on hist)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "schedule": "constant"
+   },
+   "outcome": "hurts: replicated (held-out loss +1465.2% sort, held-out loss +867.2% hist); holds at 2\u00d7 width (held-out loss +2170.6%)",
+   "source": "grid"
   }
  ]
 }
