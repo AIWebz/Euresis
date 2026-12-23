@@ -9084,5 +9084,131 @@
   "statement": "[AI research: small transformers] changing batch = 256 (batch size (at an equal number of training examples)) hurts held-out loss (held-out loss +3290.5% in screening, recipe af2baef999)",
   "status": "verified-numeric",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.00416,
+      0.00422,
+      0.00429,
+      0.00361,
+      0.00387
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -1.0765,
+     "seeds": [
+      1970,
+      1971,
+      1972,
+      1973,
+      1974
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.00974,
+      0.00907,
+      0.00883,
+      0.00843,
+      0.00578
+     ]
+    },
+    {
+     "base_loss": [
+      0.00472,
+      0.00386,
+      0.00828,
+      0.00363,
+      0.0023
+     ],
+     "improved_in": 1,
+     "of": 5,
+     "relative_change": -0.2265,
+     "seeds": [
+      1970,
+      1971,
+      1972,
+      1973,
+      1974
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.00488,
+      0.00585,
+      0.00771,
+      0.00452,
+      0.00498
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
+  "id": "ml-779c2c73d80b",
+  "kind": "ml",
+  "novelty": "replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +63.2%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Small Batch Size Training for Language Models: When Vanilla SGD Works, and Why Gradient Ac (https://arxiv.org/abs/2507.07101v4)",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.95,
+    "depth": 2,
+    "grad_clip": 1.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "batch": 64
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    1970,
+    1971,
+    1972,
+    1973,
+    1974
+   ],
+   "screen": {
+    "base_loss": [
+     0.00472,
+     0.00558,
+     0.00594,
+     0.00502
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -0.9258,
+    "seeds": [
+     1966,
+     1967,
+     1968,
+     1969
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.01138,
+     0.01038,
+     0.00916,
+     0.01001
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (grid)",
+  "statement": "[AI research: small transformers] changing batch = 64 (batch size (at an equal number of training examples)) hurts held-out loss (held-out loss +92.6% in screening, recipe af2baef999)",
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]
