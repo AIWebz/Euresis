@@ -112477,5 +112477,34 @@
   "statement": "[physics: two-body decay] speed of product 1 / c \u2265 3/2 \u00d7 Efficiency Ratio [model-proposed; physical meaning unverified]   on a > 0, b > 0, a < 1, b < 1, a + b < 1 (tight only at the edge of the domain, near (1, 2.13e-15))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "a < 1",
+    "b < 1",
+    "a + b < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-a0b408db5d83",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "a < 1",
+    "b < 1",
+    "a + b < 1"
+   ],
+   "claim": "sqrt((1 - (a - b)**2)*(1 - (a + b)**2))/(-a**2 + b**2 + 1) >= 3/2*(sqrt((1 - (a - b)**2)*(1 - (a + b)**2))/(sqrt((-a**2 + b**2 + 1)**2 + (a**2 - b**2 + 1)**2) + 1))",
+   "symbols": [
+    "a",
+    "b"
+   ]
+  },
+  "source": "physics_discover2 round 12729",
+  "statement": "[physics: two-body decay] speed of product 2 / c \u2265 3/2 \u00d7 Efficiency Ratio [model-proposed; physical meaning unverified]   on a > 0, b > 0, a < 1, b < 1, a + b < 1 (tight only at the edge of the domain, near (2.13e-15, 1))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
