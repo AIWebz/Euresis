@@ -113019,5 +113019,32 @@
   "statement": "[economics: Cournot duopoly] Market Price Resilience Index [model-proposed; physical meaning unverified] \u2265 1 \u00d7 Price Competition Ratio [model-proposed; physical meaning unverified]   on c1 > 0, c2 > 0, c1 < 1/2, c2 < 1/2 (tight only at the edge of the domain, near (1.9e-15, 3.78e-15))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "p < 1",
+    "L < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-47488fd12b9c",
+  "kind": "physics-relation",
+  "novelty": "not checked",
+  "payload": {
+   "assumptions": [
+    "p < 1",
+    "L < 1"
+   ],
+   "claim": "sqrt(-L*p + 1)/(sqrt(1 - L) - 1 + 1/(p*sqrt(1 - L) - p + 1)) >= 3*(sqrt(-L*p + 1)/(p*sqrt(1 - L) - p + 1 + 1/(p*sqrt(1 - L) - p + 1) + (p*sqrt(1 - L) - p + 1)**(-2)))",
+   "symbols": [
+    "p",
+    "L"
+   ]
+  },
+  "source": "physics_discover2 round 12735",
+  "statement": "[economics: insurance and risk] Insurance Risk Adjustment Factor [model-proposed; physical meaning unverified] \u2265 3 \u00d7 Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]   on p > 0, L > 0, p < 1, L < 1 (tight only at the edge of the domain, near (0.944, 1.97e-16))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
