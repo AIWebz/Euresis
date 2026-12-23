@@ -10250,3 +10250,4 @@ gradient
 - 2026-12-23 17:31 FINDING (confirmed on held-out rows): In 'Data from: Extreme heat events and the vulnerability of endemic montane fishes to climate ' (Zenodo, doi 10.5061/dryad.55s9h5r): 'WT_extreme.mean.rcp45' follows a power law in 'WT_acclim.mean.rcp85' (R² = 0.960 on the discovery half); held-out R² = 0.960 [emp-d2ea6e464294]
 - 2026-12-23 17:31 FINDING (confirmed on held-out rows): In 'Data from: Extreme heat events and the vulnerability of endemic montane fishes to climate ' (Zenodo, doi 10.5061/dryad.55s9h5r): 'WT_extreme.mean.rcp85' follows a power law in 'WT_acclim.mean.rcp85' (R² = 0.962 on the discovery half); held-out R² = 0.963 [emp-8582c391ac74]
 - 2026-12-23 17:31 data feeds: 61970 datasets analysed so far, 8795 confirmed findings
+- 2026-12-23 18:24 data feeds: online
