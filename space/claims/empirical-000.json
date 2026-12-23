@@ -334399,5 +334399,32 @@
   "statement": "In 'Island Biogeography' (Zenodo, doi 10.5281/zenodo.24063686): 'Beak.Length_Nares' is linear in 'Beak.Length_Culmen' (R\u00b2 = 0.948 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23789547",
+   "held_out_r2": 0.8543,
+   "held_out_rows": 84,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-bc6cca0520da",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "e4edf135e19078a8.csv",
+   "doi": "10.5281/zenodo.23789547",
+   "form": "linear",
+   "params": [
+    0.26116069898798017,
+    -0.7481273146520286
+   ],
+   "seed": 568507446,
+   "x": "mean_sentiment",
+   "y": "pct_negative"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Replication package for \"Generative AI in Education: A Longitudinal Analysis of Student an' (Zenodo, doi 10.5281/zenodo.23789547): 'pct_negative' is linear in 'mean_sentiment' (R\u00b2 = 0.906 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
