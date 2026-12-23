@@ -112776,5 +112776,32 @@
   "statement": "[physics: collision] Elasticity Factor [model-proposed; physical meaning unverified] \u2265 1 \u00d7 Sum of Mass Ratio and Coefficient of Restitution [model-proposed; physical meaning unverified]   on m > 0, e > 0, m < 1, e < 1 (tight only at the edge of the domain, near (1, 1.42e-14))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-e1fd57c122d0",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'market price'",
+  "payload": {
+   "assumptions": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "claim": "sqrt(-4*(c1 + c2)**2 + (c1 + c2 + 1)**2)/(-c1 - c2 + 1) >= 18/5*((-2*c1 + c2 + 1)**2/9 + (-c1 - c2 + 1)**2/18 + (c1 - 2*c2 + 1)**2/9)",
+   "symbols": [
+    "c1",
+    "c2"
+   ]
+  },
+  "source": "physics_discover2 round 12734",
+  "statement": "[economics: Cournot duopoly] Market Price Resilience Index [model-proposed; physical meaning unverified] \u2265 18/5 \u00d7 Total Welfare Index [model-proposed; physical meaning unverified]   on c1 > 0, c2 > 0, c1 < 1/2, c2 < 1/2 (tight only at the edge of the domain, near (3.73e-15, 2.79e-16))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
