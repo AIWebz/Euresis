@@ -14157,3 +14157,4 @@
 - 2026-12-23 09:47 round 12730: collision
 - 2026-12-23 09:52 round 12731: driven oscillator
 - 2026-12-23 09:53 round 12732: velocity addition
+- 2026-12-23 09:55 round 12733: Compton scattering
