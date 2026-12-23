@@ -6690,5 +6690,73 @@
   "statement": "[AI research: small transformers] changing weight_decay = 0.3 (AdamW decoupled weight decay) hurts held-out loss (held-out loss +79.7% in screening, recipe 24d5d2ac45)",
   "status": "verified-numeric",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": null,
+  "id": "ml-1f696d0241be",
+  "kind": "ml",
+  "novelty": "not checked",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.999,
+    "depth": 2,
+    "grad_clip": 1.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "beta2": 0.95
+   },
+   "direction": "improves",
+   "gate_seeds": [
+    1719,
+    1720,
+    1721,
+    1722,
+    1723
+   ],
+   "screen": {
+    "base_loss": [
+     0.00787,
+     0.00642,
+     0.00759,
+     0.00611
+    ],
+    "improved_in": 4,
+    "of": 4,
+    "relative_change": 0.3026,
+    "seeds": [
+     1715,
+     1716,
+     1717,
+     1718
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.00642,
+     0.00411,
+     0.00444,
+     0.00455
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (model)",
+  "statement": "[AI research: small transformers] changing beta2 = 0.95 (AdamW second-moment decay) improves held-out loss (held-out loss -30.3% in screening, recipe 24d5d2ac45)",
+  "status": "candidate",
+  "verifier": null
  }
 ]
