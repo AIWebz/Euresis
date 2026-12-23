@@ -757,6 +757,22 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Optimal Learning Rate Schedules under Functional Scaling Laws: Power Decay and Warmup-Stab (https://arxiv.org/abs/2602.06797v3)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "batch": 128,
+    "warmup": 0.2
+   },
+   "claim": "ml-a55b3adab9f0",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -2.1132,
+    "hist": -3.9783,
+    "sort": -7.7463
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Analyzing & Reducing the Need for Learning Rate Warmup in GPT Training (https://arxiv.org/abs/2410.23922v1)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -873,7 +889,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 2026,
+ "seed_counter": 2039,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -1809,6 +1825,15 @@
    },
    "outcome": "hurts: replicated (held-out loss +3916.8% sort, held-out loss +714.1% hist); holds at 2\u00d7 width (held-out loss +394.9%)",
    "source": "model"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "batch": 128,
+    "warmup": 0.2
+   },
+   "outcome": "hurts: replicated (held-out loss +774.6% sort, held-out loss +397.8% hist); holds at 2\u00d7 width (held-out loss +211.3%)",
+   "source": "grid"
   }
  ]
 }
