@@ -12765,5 +12765,132 @@
   "statement": "[AI research: small transformers] changing lr = 0.002 (peak learning rate (AdamW)), batch = 128 (batch size (at an equal number of training examples)) hurts held-out loss (held-out loss +1954.4% in screening, recipe af2baef999)",
   "status": "verified-numeric",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.00538,
+      0.00829,
+      0.00557,
+      0.00459,
+      0.00366
+     ],
+     "improved_in": 4,
+     "of": 5,
+     "relative_change": 0.0122,
+     "seeds": [
+      2387,
+      2388,
+      2389,
+      2390,
+      2391
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.00538,
+      0.00945,
+      0.00479,
+      0.00398,
+      0.00355
+     ]
+    },
+    {
+     "base_loss": [
+      0.00233,
+      0.0042,
+      0.00414,
+      0.0009,
+      0.00242
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -0.2941,
+     "seeds": [
+      2387,
+      2388,
+      2389,
+      2390,
+      2391
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.00417,
+      0.00513,
+      0.00481,
+      0.00125,
+      0.00274
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
+  "id": "ml-ea57c312ac78",
+  "kind": "ml",
+  "novelty": "did not replicate \u2014 screening effect was noise or task-specific",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.95,
+    "depth": 2,
+    "grad_clip": 1.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "heads": 2,
+    "schedule": "cosine"
+   },
+   "direction": "improves",
+   "gate_seeds": [
+    2387,
+    2388,
+    2389,
+    2390,
+    2391
+   ],
+   "screen": {
+    "base_loss": [
+     0.00822,
+     0.00505,
+     0.00548,
+     0.00643
+    ],
+    "improved_in": 4,
+    "of": 4,
+    "relative_change": 0.1377,
+    "seeds": [
+     2383,
+     2384,
+     2385,
+     2386
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.0065,
+     0.005,
+     0.00411,
+     0.0061
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (model)",
+  "statement": "[AI research: small transformers] changing schedule = cosine (learning-rate decay after warm-up), heads = 2 (attention heads) improves held-out loss (held-out loss -13.8% in screening, recipe af2baef999)",
+  "status": "refuted",
+  "verifier": "fresh-seed-replication"
  }
 ]
