@@ -9962,3 +9962,4 @@ gradient
 - 2026-12-23 03:32 FINDING (confirmed on held-out rows): In 'Monthly climate, 1991-2020 normals and degree days by city' (Zenodo, doi 10.5281/zenodo.24187715): 'hdd_18' is linear in 'tmax_c' (R² = 0.982 on the discovery half); held-out R² = 0.983 [emp-2c0300beb989]
 - 2026-12-23 03:32 FINDING (confirmed on held-out rows): In 'Monthly climate, 1991-2020 normals and degree days by city' (Zenodo, doi 10.5281/zenodo.24187715): 'cdd_18' is linear in 'summer_days' (R² = 0.917 on the discovery half); held-out R² = 0.947 [emp-1771afd866a5]
 - 2026-12-23 03:32 data feeds: 59479 datasets analysed so far, 8521 confirmed findings
+- 2026-12-23 06:33 data feeds: online
