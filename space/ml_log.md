@@ -80,3 +80,4 @@
 - 2026-12-23 04:36 ADOPTED into Euresis' training recipe: beta2 = 0.95 (AdamW second-moment decay) — later experiments start from the improved recipe af2baef999
 - 2026-12-23 04:37 recipe progress: sort held-out loss 0.0702 → 0.0047 (93.3% lower); hist held-out loss 0.0354 → 0.0038 (89.3% lower)
 - 2026-12-23 04:37 segment end: 8 experiments (4 replicated findings, 1 failed to replicate, 3 no effect); 5 changes adopted in total
+- 2026-12-23 05:27 segment start (budget 30 min; 33 findings, 5 adopted so far)
