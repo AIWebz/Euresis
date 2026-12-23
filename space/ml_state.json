@@ -710,6 +710,21 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Small Batch Size Training for Language Models: When Vanilla SGD Works, and Why Gradient Ac (https://arxiv.org/abs/2507.07101v4)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "beta2": 0.999
+   },
+   "claim": "ml-610ae6cb747b",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -0.2171,
+    "hist": -0.1603,
+    "sort": -0.5344
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Training Transformers Together (https://arxiv.org/abs/2207.03481v1)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -826,7 +841,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 1983,
+ "seed_counter": 1996,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -1727,6 +1742,14 @@
    },
    "outcome": "no consistent effect in screening (3/4 seeds better, held-out loss -11.8%)",
    "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "beta2": 0.999
+   },
+   "outcome": "hurts: replicated (held-out loss +53.4% sort, held-out loss +16.0% hist); holds at 2\u00d7 width (held-out loss +21.7%)",
+   "source": "model"
   }
  ]
 }

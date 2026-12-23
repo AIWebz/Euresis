@@ -9210,5 +9210,131 @@
   "statement": "[AI research: small transformers] changing batch = 64 (batch size (at an equal number of training examples)) hurts held-out loss (held-out loss +92.6% in screening, recipe af2baef999)",
   "status": "verified-numeric",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.00517,
+      0.00669,
+      0.00428,
+      0.00388,
+      0.00615
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -0.5344,
+     "seeds": [
+      1987,
+      1988,
+      1989,
+      1990,
+      1991
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.00643,
+      0.00825,
+      0.00798,
+      0.0077,
+      0.0098
+     ]
+    },
+    {
+     "base_loss": [
+      0.00261,
+      0.00897,
+      0.00404,
+      0.00223,
+      0.00301
+     ],
+     "improved_in": 1,
+     "of": 5,
+     "relative_change": -0.1603,
+     "seeds": [
+      1987,
+      1988,
+      1989,
+      1990,
+      1991
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.00316,
+      0.01035,
+      0.00353,
+      0.00412,
+      0.00303
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
+  "id": "ml-610ae6cb747b",
+  "kind": "ml",
+  "novelty": "replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +21.7%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Training Transformers Together (https://arxiv.org/abs/2207.03481v1)",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.95,
+    "depth": 2,
+    "grad_clip": 1.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "beta2": 0.999
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    1987,
+    1988,
+    1989,
+    1990,
+    1991
+   ],
+   "screen": {
+    "base_loss": [
+     0.00689,
+     0.00568,
+     0.00426,
+     0.00573
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -0.3939,
+    "seeds": [
+     1983,
+     1984,
+     1985,
+     1986
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.0087,
+     0.0078,
+     0.00726,
+     0.00769
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (model)",
+  "statement": "[AI research: small transformers] changing beta2 = 0.999 (AdamW second-moment decay) hurts held-out loss (held-out loss +39.4% in screening, recipe af2baef999)",
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]
