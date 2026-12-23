@@ -179,7 +179,9 @@
    "Relativistic energy-momentum invariant [model-proposed; physical meaning unverified]": "sqrt(1 - u**2)*sqrt(1 - v**2) + (u + v)*sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)/(u*v + 1)",
    "Relativistic Velocity Addition Factor [model-proposed; physical meaning unverified]": "-(u + v)*sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)/((u*v + 1)*(sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2) + 1)) + (u + v)/(u*v + 1)",
    "Relative Momentum Elasticity [model-proposed; physical meaning unverified]": "sqrt(u**2 + v**2)/sqrt(u*v + 1)",
-   "Relativistic Elasticity Factor [model-proposed; physical meaning unverified]": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)/(sqrt((1 - u**2)*(1 - v**2)) + (u + v)/(u*v + 1))"
+   "Relativistic Elasticity Factor [model-proposed; physical meaning unverified]": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)/(sqrt((1 - u**2)*(1 - v**2)) + (u + v)/(u*v + 1))",
+   "Relativistic Energy Efficiency [model-proposed; physical meaning unverified]": "sqrt(1 - u**2) + sqrt(1 - v**2) - sqrt(-(u + v)**2/(u*v + 1)**2 + 1)/(sqrt(1 - u**2) + sqrt(1 - v**2))",
+   "Relativistic Transmission Coefficient [model-proposed; physical meaning unverified]": "sqrt(1 - u**2) + sqrt(1 - v**2)/sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2) + 1"
   },
   "Compton scattering": {
    "scattered photon energy / initial energy": "1/(1 + x*c)",
@@ -180780,6 +180782,36 @@
    "family": "driven oscillator",
    "expr": "2*r**2*z/(4*r**2*z**2 + 2*r**2*z + (1 - r**2)**2 + 1)",
    "why": "affine combination of known quantities (amplitude / static deflection, Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt(1 - u**2) + sqrt(1 - v**2) - sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2) / (sqrt(1 - ",
+   "why": "not positive on the physical domain"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2) / (sqrt(1 - u**2) + sqrt(1 - v**2))",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "c*x/(c*x**2 + c*x + 1)**2",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "c*x/(c**2*x**2 + c*x + 1)**2",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "c*x**2/(c*x + 1)**4 + c*x/(c*x + 1)**4",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "sqrt(c**2*x**2 + 1)/(x*(c*x + 1))",
+   "why": "affine combination of known quantities (scattered photon energy / initial energy, Scattered photon momentum / initial photon momentum [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -197158,7 +197190,31 @@
   "collision|Impact Quality Factor [model-proposed; physical meaning unverified]|Coefficient of Restitution Adjusted by Mass Ratio Squared [model-proposed; physical meaning unverified]",
   "collision|Impact Quality Factor [model-proposed; physical meaning unverified]|Fraction of Kinetic Energy Retained by the Projectile [model-proposed; physical meaning unverified]",
   "collision|Impact Quality Factor [model-proposed; physical meaning unverified]|Fraction of Kinetic Energy Retained by System Relative to Initial [model-proposed; physical meaning unverified]",
-  "collision|Impact Quality Factor [model-proposed; physical meaning unverified]|Fraction of Kinetic Energy Transferred to the Target Relative to Initial [model-proposed; physical meaning unverified]"
+  "collision|Impact Quality Factor [model-proposed; physical meaning unverified]|Fraction of Kinetic Energy Transferred to the Target Relative to Initial [model-proposed; physical meaning unverified]",
+  "velocity addition|composed speed / c|Relativistic Energy Efficiency [model-proposed; physical meaning unverified]",
+  "velocity addition|composed speed / c|Relativistic Transmission Coefficient [model-proposed; physical meaning unverified]",
+  "velocity addition|Galilean sum / c|Relativistic Energy Efficiency [model-proposed; physical meaning unverified]",
+  "velocity addition|Galilean sum / c|Relativistic Transmission Coefficient [model-proposed; physical meaning unverified]",
+  "velocity addition|Lorentz factor of the composed motion|Relativistic Energy Efficiency [model-proposed; physical meaning unverified]",
+  "velocity addition|Lorentz factor of the composed motion|Relativistic Transmission Coefficient [model-proposed; physical meaning unverified]",
+  "velocity addition|product of the two Lorentz factors|Relativistic Energy Efficiency [model-proposed; physical meaning unverified]",
+  "velocity addition|product of the two Lorentz factors|Relativistic Transmission Coefficient [model-proposed; physical meaning unverified]",
+  "velocity addition|Doppler factor of the composed motion|Relativistic Energy Efficiency [model-proposed; physical meaning unverified]",
+  "velocity addition|Doppler factor of the composed motion|Relativistic Transmission Coefficient [model-proposed; physical meaning unverified]",
+  "velocity addition|kinetic energy of the composed motion / mc\u00b2|Relativistic Energy Efficiency [model-proposed; physical meaning unverified]",
+  "velocity addition|kinetic energy of the composed motion / mc\u00b2|Relativistic Transmission Coefficient [model-proposed; physical meaning unverified]",
+  "velocity addition|sum of the two kinetic energies / mc\u00b2|Relativistic Energy Efficiency [model-proposed; physical meaning unverified]",
+  "velocity addition|sum of the two kinetic energies / mc\u00b2|Relativistic Transmission Coefficient [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic momentum ratio [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic momentum ratio [model-proposed; physical meaning unverified]|Relativistic Transmission Coefficient [model-proposed; physical meaning unverified]",
+  "velocity addition|Lorentz gamma of the composed motion [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency [model-proposed; physical meaning unverified]",
+  "velocity addition|Lorentz gamma of the composed motion [model-proposed; physical meaning unverified]|Relativistic Transmission Coefficient [model-proposed; physical meaning unverified]",
+  "velocity addition|Relative velocity in terms of rapidities [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency [model-proposed; physical meaning unverified]",
+  "velocity addition|Relative velocity in terms of rapidities [model-proposed; physical meaning unverified]|Relativistic Transmission Coefficient [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic velocity parameter [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic velocity parameter [model-proposed; physical meaning unverified]|Relativistic Transmission Coefficient [model-proposed; physical meaning unverified]",
+  "velocity addition|Energy-momentum invariant [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency [model-proposed; physical meaning unverified]",
+  "velocity addition|Energy-momentum invariant [model-proposed; physical meaning unverified]|Relativistic Transmission Coefficient [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -221888,7 +221944,7 @@
    "k": "1"
   }
  ],
- "rounds": 12771,
+ "rounds": 12773,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
@@ -223176,5 +223232,5 @@
    "known": "\u03b3_w = \u03b3_u \u03b3_v (1 + uv)"
   }
  ],
- "accepted_this_segment": 0
+ "accepted_this_segment": 2
 }
