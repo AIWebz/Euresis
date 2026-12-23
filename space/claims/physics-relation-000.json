@@ -111692,5 +111692,59 @@
   "statement": "[economics: auction with a reserve price] Bidder Surplus Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified] \u2265 3/2 \u00d7 Bidder Surplus Efficiency Ratio [model-proposed; physical meaning unverified]   on r > 0, v > 0, r < 1, v < 1 (tight only at the edge of the domain, near (1, 5.27e-17))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "m < 1",
+    "e < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-c14af5862ad8",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'Normalized Kinetic Energy Retention Ratio of Target [model-proposed; physical meaning unverified]'",
+  "payload": {
+   "assumptions": [
+    "m < 1",
+    "e < 1"
+   ],
+   "claim": "e**2*m**2/(e**2*m**2/(m + 1)**2 + (1 - e**2)*(m + 1)**2) + 1 >= 1/2*(e*(m + 1)/sqrt(m**2 + 1) + 1)",
+   "symbols": [
+    "m",
+    "e"
+   ]
+  },
+  "source": "physics_discover2 round 12722",
+  "statement": "[physics: collision] Normalized Kinetic Energy Gain Ratio of Target [model-proposed; physical meaning unverified] \u2265 1/2 \u00d7 Elasticity Factor [model-proposed; physical meaning unverified]   on m > 0, e > 0, m < 1, e < 1 (tight only at the edge of the domain, near (5.09e-14, 1))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "m < 1",
+    "e < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-bfddeb7c32ea",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'Normalized Kinetic Energy Ratio of Target to System [model-proposed; physical meaning unverified]'",
+  "payload": {
+   "assumptions": [
+    "m < 1",
+    "e < 1"
+   ],
+   "claim": "e**2*m**2/(e**2*m**2/(m + 1)**2 + (1 - e**2)*(m + 1)**2) + 1 >= 1/2*(e + sqrt(m**2 + 1))",
+   "symbols": [
+    "m",
+    "e"
+   ]
+  },
+  "source": "physics_discover2 round 12722",
+  "statement": "[physics: collision] Normalized Kinetic Energy Gain Ratio of Target [model-proposed; physical meaning unverified] \u2265 1/2 \u00d7 Impact Quality Factor [model-proposed; physical meaning unverified]   on m > 0, e > 0, m < 1, e < 1 (tight only at the edge of the domain, near (5.6e-15, 1))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
