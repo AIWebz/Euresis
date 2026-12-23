@@ -8078,10 +8078,68 @@
   "verifier": "fresh-seed-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.00549,
+      0.00365,
+      0.00448,
+      0.00327,
+      0.00571
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -2.3928,
+     "seeds": [
+      1850,
+      1851,
+      1852,
+      1853,
+      1854
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.01774,
+      0.01694,
+      0.01688,
+      0.00806,
+      0.01702
+     ]
+    },
+    {
+     "base_loss": [
+      0.00194,
+      0.00198,
+      0.00981,
+      0.00475,
+      0.00638
+     ],
+     "improved_in": 1,
+     "of": 5,
+     "relative_change": -1.2798,
+     "seeds": [
+      1850,
+      1851,
+      1852,
+      1853,
+      1854
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.00597,
+      0.00799,
+      0.02803,
+      0.00421,
+      0.0105
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
   "id": "ml-ca6c91689d45",
   "kind": "ml",
-  "novelty": "not checked",
+  "novelty": "replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +72.6%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Finite depth and Jacobson-Bourbaki correspondence (https://arxiv.org/abs/0707.3756v1)",
   "payload": {
    "base": {
     "act": "relu",
@@ -8142,7 +8200,7 @@
   },
   "source": "ml_research (grid)",
   "statement": "[AI research: small transformers] changing depth = 1 (number of transformer blocks) hurts held-out loss (held-out loss +266.2% in screening, recipe af2baef999)",
-  "status": "candidate",
-  "verifier": null
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]

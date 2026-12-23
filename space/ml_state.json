@@ -620,6 +620,21 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Training Transformers Together (https://arxiv.org/abs/2207.03481v1)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "depth": 1
+   },
+   "claim": "ml-ca6c91689d45",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -0.7259,
+    "hist": -1.2798,
+    "sort": -2.3928
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Finite depth and Jacobson-Bourbaki correspondence (https://arxiv.org/abs/0707.3756v1)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -736,7 +751,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 1846,
+ "seed_counter": 1859,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -1500,6 +1515,14 @@
     "lr": 0.0003
    },
    "outcome": "hurts: replicated (held-out loss +8340.2% sort, held-out loss +2109.1% hist); holds at 2\u00d7 width (held-out loss +1720.7%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "depth": 1
+   },
+   "outcome": "hurts: replicated (held-out loss +239.3% sort, held-out loss +128.0% hist); holds at 2\u00d7 width (held-out loss +72.6%)",
    "source": "grid"
   }
  ]
