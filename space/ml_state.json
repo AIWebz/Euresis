@@ -36,12 +36,19 @@
    },
    "claim": "ml-05144ae30b9d",
    "when": "2026-12-22 19:09"
+  },
+  {
+   "change": {
+    "beta2": 0.95
+   },
+   "claim": "ml-1f696d0241be",
+   "when": "2026-12-23 04:36"
   }
  ],
  "base": {
   "act": "relu",
   "batch": 32,
-  "beta2": 0.999,
+  "beta2": 0.95,
   "depth": 2,
   "grad_clip": 1.0,
   "heads": 4,
@@ -553,6 +560,21 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Optimal Learning Rate Schedules under Functional Scaling Laws: Power Decay and Warmup-Stab (https://arxiv.org/abs/2602.06797v3)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "24d5d2ac45",
+   "change": {
+    "beta2": 0.95
+   },
+   "claim": "ml-1f696d0241be",
+   "direction": "improves",
+   "effect": {
+    "2x_width": 0.212,
+    "hist": 0.1917,
+    "sort": 0.3593
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Training Transformers Together (https://arxiv.org/abs/2207.03481v1)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -653,9 +675,23 @@
     "original": 0.0702
    },
    "when": "2026-12-22 19:09"
+  },
+  {
+   "hist": {
+    "current": 0.0038,
+    "improvement": 0.8934,
+    "original": 0.0354
+   },
+   "recipe": "af2baef999",
+   "sort": {
+    "current": 0.0047,
+    "improvement": 0.933,
+    "original": 0.0702
+   },
+   "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 1715,
+ "seed_counter": 1728,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -1299,6 +1335,14 @@
     "heads": 2
    },
    "outcome": "no consistent effect in screening (1/4 seeds better, held-out loss +14.8%)",
+   "source": "model"
+  },
+  {
+   "base_hash": "24d5d2ac45",
+   "change": {
+    "beta2": 0.95
+   },
+   "outcome": "improves: replicated (held-out loss -35.9% sort, held-out loss -19.2% hist); holds at 2\u00d7 width (held-out loss -21.2%)",
    "source": "model"
   }
  ]
