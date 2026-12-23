@@ -10606,5 +10606,74 @@
   "statement": "[AI research: small transformers] changing lr = 0.002 (peak learning rate (AdamW)), heads = 2 (attention heads) hurts held-out loss (held-out loss +63.3% in screening, recipe af2baef999)",
   "status": "verified-numeric",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": null,
+  "id": "ml-db3734b1ee73",
+  "kind": "ml",
+  "novelty": "not checked",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.95,
+    "depth": 2,
+    "grad_clip": 1.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "lr": 0.002,
+    "schedule": "constant"
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    2142,
+    2143,
+    2144,
+    2145,
+    2146
+   ],
+   "screen": {
+    "base_loss": [
+     0.00444,
+     0.00279,
+     0.00481,
+     0.00414
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -20.6781,
+    "seeds": [
+     2138,
+     2139,
+     2140,
+     2141
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.07414,
+     0.12626,
+     0.06275,
+     0.08753
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (grid)",
+  "statement": "[AI research: small transformers] changing lr = 0.002 (peak learning rate (AdamW)), schedule = constant (learning-rate decay after warm-up) hurts held-out loss (held-out loss +2067.8% in screening, recipe af2baef999)",
+  "status": "candidate",
+  "verifier": null
  }
 ]
