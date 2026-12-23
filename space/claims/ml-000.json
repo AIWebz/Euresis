@@ -8454,5 +8454,131 @@
   "statement": "[AI research: small transformers] changing batch = 128 (batch size (at an equal number of training examples)) hurts held-out loss (held-out loss +697.5% in screening, recipe af2baef999)",
   "status": "verified-numeric",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.00482,
+      0.00547,
+      0.00365,
+      0.00325,
+      0.0034
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -36.9031,
+     "seeds": [
+      1897,
+      1898,
+      1899,
+      1900,
+      1901
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.16509,
+      0.17374,
+      0.18733,
+      0.1324,
+      0.12177
+     ]
+    },
+    {
+     "base_loss": [
+      0.00406,
+      0.00707,
+      0.00222,
+      0.00226,
+      0.01591
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -3.7182,
+     "seeds": [
+      1897,
+      1898,
+      1899,
+      1900,
+      1901
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.02252,
+      0.03005,
+      0.02409,
+      0.03245,
+      0.0396
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
+  "id": "ml-c96180b763a1",
+  "kind": "ml",
+  "novelty": "replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +208.2%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Training Transformers Together (https://arxiv.org/abs/2207.03481v1)",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.95,
+    "depth": 2,
+    "grad_clip": 1.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "lr": 0.0005
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    1897,
+    1898,
+    1899,
+    1900,
+    1901
+   ],
+   "screen": {
+    "base_loss": [
+     0.00674,
+     0.00474,
+     0.00382,
+     0.00385
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -34.7864,
+    "seeds": [
+     1893,
+     1894,
+     1895,
+     1896
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.16657,
+     0.20218,
+     0.13416,
+     0.18232
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (model)",
+  "statement": "[AI research: small transformers] changing lr = 0.0005 (peak learning rate (AdamW)) hurts held-out loss (held-out loss +3478.6% in screening, recipe af2baef999)",
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]
