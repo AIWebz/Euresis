@@ -14138,3 +14138,4 @@
 - 2026-12-23 04:56 segment start (budget 30 min; model: Qwen3-8B; 6 discoveries so far)
 - 2026-12-23 04:56 round 12716: velocity addition
 - 2026-12-23 05:00 round 12717: Compton scattering
+- 2026-12-23 05:02 round 12718: Cournot duopoly

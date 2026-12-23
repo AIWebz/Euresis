@@ -111487,7 +111487,7 @@
   },
   "id": "phy-3910e3d75ebc",
   "kind": "physics-relation",
-  "novelty": "not checked",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
   "payload": {
    "assumptions": [
     "x < 2",
@@ -111501,6 +111501,33 @@
   },
   "source": "physics_discover2 round 12717",
   "statement": "[physics: Compton scattering] Photon energy transfer factor [model-proposed; physical meaning unverified] \u2265 13/21 \u00d7 Compton scattering efficiency [model-proposed; physical meaning unverified]   on x > 0, c > 0, x < 2, c < 2 (tight only at the edge of the domain, near (2, 2))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "x < 2",
+    "c < 2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-47f7c8cfe821",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "x < 2",
+    "c < 2"
+   ],
+   "claim": "(1 - 1/(2*c**2*x**2 + 1)**2)/(1 + (2*c**2*x**2 + 1)**(-2)) >= 1/2*(1 - 1/(2*c**2*x**2 + 1)**2)",
+   "symbols": [
+    "x",
+    "c"
+   ]
+  },
+  "source": "physics_discover2 round 12717",
+  "statement": "[physics: Compton scattering] Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified] \u2265 1/2 \u00d7 Electron recoil angle (sine squared) [model-proposed; physical meaning unverified]   on x > 0, c > 0, x < 2, c < 2 (tight only at the edge of the domain, near (0.000123, 2.19e-05))",
   "status": "proved",
   "verifier": "z3-sqrt"
  }
