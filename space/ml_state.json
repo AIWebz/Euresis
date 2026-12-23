@@ -949,6 +949,22 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Multi-head or Single-head? An Empirical Comparison for Transformer Training (https://arxiv.org/abs/2106.09650v1)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "lr": 0.002,
+    "norm": "pre"
+   },
+   "claim": "ml-d37eaa081b78",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -0.7051,
+    "hist": -0.7527,
+    "sort": -1.7126
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Loss spikes: Why do they happen in large-model training, and how do QK-norm and z-loss pre (https://openalex.org/W7242294878)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -1065,7 +1081,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 2219,
+ "seed_counter": 2232,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -2180,6 +2196,15 @@
     "heads": 2
    },
    "outcome": "hurts: replicated (held-out loss +49.2% sort, held-out loss +43.8% hist); holds at 2\u00d7 width (held-out loss +18.2%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "lr": 0.002,
+    "norm": "pre"
+   },
+   "outcome": "hurts: replicated (held-out loss +171.3% sort, held-out loss +75.3% hist); holds at 2\u00d7 width (held-out loss +70.5%)",
    "source": "grid"
   }
  ]
