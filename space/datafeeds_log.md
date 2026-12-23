@@ -10296,3 +10296,4 @@ gradient
 - 2026-12-23 18:53 FINDING (confirmed on held-out rows): In 'Data from: Widespread cultural change in declining populations of Amazon parrots' (Zenodo, doi 10.5061/dryad.m905qfv6j): 'kurt' follows a power law in 'skew' (R² = 0.977 on the discovery half); held-out R² = 0.971 [emp-3838258ed744]
 - 2026-12-23 18:54 FINDING (confirmed on held-out rows): In 'Effect of operating conditions on food waste fermentation to enhance VFA production and pr' (Zenodo, doi 10.5281/zenodo.13933077): 'TotalVFA' follows a power law in 'Acetate' (R² = 0.924 on the discovery half); held-out R² = 0.895 [emp-c16604cd249c]
 - 2026-12-23 18:55 data feeds: 62184 datasets analysed so far, 8839 confirmed findings
+- 2026-12-23 21:58 data feeds: online
