@@ -338856,10 +338856,15 @@
   "verifier": "held-out-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "doi": "10.5281/zenodo.15616045",
+   "held_out_r2": 0.9596,
+   "held_out_rows": 693,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
   "id": "emp-2a85a11356f4",
   "kind": "empirical",
-  "novelty": "not checked",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
   "payload": {
    "dataset": "16163ca5a11710b7.csv",
    "doi": "10.5281/zenodo.15616045",
@@ -338874,7 +338879,61 @@
   },
   "source": "datafeeds.py",
   "statement": "In 'Restriction times on the rise: mechanistic modelling of activity time of grassland vipers ' (Zenodo, doi 10.5281/zenodo.15616045): 'hr.ipsl_ssp585' is linear in 'hr.cur' (R\u00b2 = 0.970 on the discovery half)",
-  "status": "candidate",
-  "verifier": null
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.15616045",
+   "held_out_r2": 0.98,
+   "held_out_rows": 693,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-ae955da413a9",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "16163ca5a11710b7.csv",
+   "doi": "10.5281/zenodo.15616045",
+   "form": "linear",
+   "params": [
+    285.9520560031552,
+    0.9309571692199136
+   ],
+   "seed": 2657913316,
+   "x": "hr.cur",
+   "y": "hr.miro_ssp126"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Restriction times on the rise: mechanistic modelling of activity time of grassland vipers ' (Zenodo, doi 10.5281/zenodo.15616045): 'hr.miro_ssp126' is linear in 'hr.cur' (R\u00b2 = 0.980 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.15616045",
+   "held_out_r2": 0.9414,
+   "held_out_rows": 693,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-7ed59aecd661",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "16163ca5a11710b7.csv",
+   "doi": "10.5281/zenodo.15616045",
+   "form": "linear",
+   "params": [
+    660.3303215771215,
+    0.8820415087420511
+   ],
+   "seed": 2657913316,
+   "x": "hr.cur",
+   "y": "hr.miro_ssp585"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Restriction times on the rise: mechanistic modelling of activity time of grassland vipers ' (Zenodo, doi 10.5281/zenodo.15616045): 'hr.miro_ssp585' is linear in 'hr.cur' (R\u00b2 = 0.944 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
