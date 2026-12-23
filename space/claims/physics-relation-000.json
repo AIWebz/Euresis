@@ -112396,10 +112396,16 @@
   "verifier": "z3-sqrt"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "domain": [
+    "r < 1",
+    "v < 1"
+   ],
+   "z3": "proved"
+  },
   "id": "phy-d377380958d9",
   "kind": "physics-relation",
-  "novelty": "not checked",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
   "payload": {
    "assumptions": [
     "r < 1",
@@ -112413,7 +112419,63 @@
   },
   "source": "physics_discover2 round 12728",
   "statement": "[economics: auction with a reserve price] Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified] \u2265 1/2 \u00d7 probability the item is not sold   on r > 0, v > 0, r < 1, v < 1 (tight only at the edge of the domain, near (1, 1))",
-  "status": "candidate",
-  "verifier": null
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "r < 1",
+    "v < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-c556354382b3",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "r < 1",
+    "v < 1"
+   ],
+   "claim": "r**2/(r**2*v + 1) >= 1/3*(r**2*v/(-4*r**3/3 + r**2*v + r**2 + 1/3))",
+   "symbols": [
+    "r",
+    "v"
+   ]
+  },
+  "source": "physics_discover2 round 12728",
+  "statement": "[economics: auction with a reserve price] Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified] \u2265 1/3 \u00d7 probability the seller's value is below reserve [model-proposed; physical meaning unverified]   on r > 0, v > 0, r < 1, v < 1 (tight only at the edge of the domain, near (9.12e-05, 1))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "a < 1",
+    "b < 1",
+    "a + b < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-bcfafdd53d11",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "a < 1",
+    "b < 1",
+    "a + b < 1"
+   ],
+   "claim": "sqrt((1 - (a - b)**2)*(1 - (a + b)**2))/(a**2 - b**2 + 1) >= 3/2*(sqrt((1 - (a - b)**2)*(1 - (a + b)**2))/(sqrt((-a**2 + b**2 + 1)**2 + (a**2 - b**2 + 1)**2) + 1))",
+   "symbols": [
+    "a",
+    "b"
+   ]
+  },
+  "source": "physics_discover2 round 12729",
+  "statement": "[physics: two-body decay] speed of product 1 / c \u2265 3/2 \u00d7 Efficiency Ratio [model-proposed; physical meaning unverified]   on a > 0, b > 0, a < 1, b < 1, a + b < 1 (tight only at the edge of the domain, near (1, 2.13e-15))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
