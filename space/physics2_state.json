@@ -180065,6 +180065,26 @@
    "family": "Compton scattering",
    "expr": "1 - c*x/(c*x + 1)",
    "why": "affine combination of known quantities (scattered photon energy / initial energy)"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "((1 - c1 - c2)**2)/((1 - 2*c1 + c2)**2 + (1 - 2*c2 + c1)**2)",
+   "why": "affine combination of known quantities (Price Elasticity of Demand [model-proposed; physical meaning unverified], Total Welfare Deviation Index [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "((1 - c1)**2/4 + (1 - c2)**2/4)/((1 - 2*c1 + c2)**2/9 + (1 - 2*c2 + c1)**2/9)",
+   "why": "affine combination of known quantities (output of firm 1, 1/(Hirshleifer Index [model-proposed; physical meaning unverified]))"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "((1 - c1 - c2)**2)/((1 - 2*c1 + c2)**2 + (1 - 2*c2 + c1)**2)",
+   "why": "affine combination of known quantities (Price Elasticity of Demand [model-proposed; physical meaning unverified], Total Welfare Deviation Index [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "((-c1 - c2 + 1)**2/18)/((1 - c1)**2/4 + (1 - c2)**2/4)",
+   "why": "a power or product of known quantities"
   }
  ],
  "tried": [
@@ -195687,7 +195707,31 @@
   "Compton scattering|Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]|Scattered photon momentum / initial photon momentum [model-proposed; physical meaning unverified]",
   "Compton scattering|Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]|Scattered photon wavelength / Compton wavelength [model-proposed; physical meaning unverified]",
   "Compton scattering|Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]|Electron recoil angle (sine squared) [model-proposed; physical meaning unverified]",
-  "Compton scattering|Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]|Electron momentum fraction [model-proposed; physical meaning unverified]"
+  "Compton scattering|Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]|Electron momentum fraction [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Profit Symmetry Index [model-proposed; physical meaning unverified]|Market Price to Marginal Cost Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Profit Symmetry Index [model-proposed; physical meaning unverified]|Price to Marginal Cost Ratio for Firm 2 [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Profit Symmetry Index [model-proposed; physical meaning unverified]|Price Deviation Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Profit Symmetry Index [model-proposed; physical meaning unverified]|Price Deviation from Monopoly Price [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Profit Symmetry Index [model-proposed; physical meaning unverified]|Market Price Variance Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Profit Symmetry Index [model-proposed; physical meaning unverified]|Total Welfare Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Profit Symmetry Index [model-proposed; physical meaning unverified]|Welfare Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Profit Symmetry Index [model-proposed; physical meaning unverified]|Total Welfare Deviation Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Profit Symmetry Index [model-proposed; physical meaning unverified]|Market Price Variance [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Profit Symmetry Index [model-proposed; physical meaning unverified]|Total Welfare Efficiency Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Profit Symmetry Index [model-proposed; physical meaning unverified]|Price Deviation Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Profit Symmetry Index [model-proposed; physical meaning unverified]|Cournot Equilibrium Deviation Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Profit Symmetry Index [model-proposed; physical meaning unverified]|Consumer Surplus to Total Welfare Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Profit Symmetry Index [model-proposed; physical meaning unverified]|Consumer Surplus Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Profit Symmetry Index [model-proposed; physical meaning unverified]|Cournot Price Deviation Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Profit Symmetry Index [model-proposed; physical meaning unverified]|Cournot Price Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Profit Symmetry Index [model-proposed; physical meaning unverified]|Price Competition Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Profit Symmetry Index [model-proposed; physical meaning unverified]|Total Welfare Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Profit Symmetry Index [model-proposed; physical meaning unverified]|Output Deviation Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Profit Symmetry Index [model-proposed; physical meaning unverified]|Total Welfare Deviation Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Profit Symmetry Index [model-proposed; physical meaning unverified]|Cournot Price Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Profit Symmetry Index [model-proposed; physical meaning unverified]|Welfare Deviation Index [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Profit Symmetry Index [model-proposed; physical meaning unverified]|Market Price Deviation from Monopoly [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Profit Symmetry Index [model-proposed; physical meaning unverified]|Lerner Index for Firm 1 (Standard) [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -219595,7 +219639,7 @@
    "k": "1/2"
   }
  ],
- "rounds": 12717,
+ "rounds": 12718,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
