@@ -119,3 +119,4 @@
 - 2026-12-23 15:05 segment end: 10 experiments (6 replicated findings, 0 failed to replicate, 4 no effect); 5 changes adopted in total
 - 2026-12-23 18:05 segment start (budget 19 min; 58 findings, 5 adopted so far)
 - 2026-12-23 18:12 FINDING (replicated on fresh seeds and a second task): changing schedule = constant (learning-rate decay after warm-up), norm = pre (layer-normalisation placement (pre-LN, post-LN, none)) hurts held-out loss of small transformers — held-out loss +1361.5% on sort, held-out loss +2212.7% on hist; holds at 2× width (held-out loss +2030.9%); literature: related work exists — read the closest papers before claiming novelty; closest paper: Accelerating Vision Transformer Training via a Patch Sampling Schedule (https://arxiv.org/abs/2208.09520v1) [ml-265170d2dd5f]
+- 2026-12-23 18:24 segment end: 5 experiments (1 replicated findings, 2 failed to replicate, 2 no effect); 5 changes adopted in total
