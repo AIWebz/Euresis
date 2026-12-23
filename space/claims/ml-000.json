@@ -12005,10 +12005,68 @@
   "verifier": "fresh-seed-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.00392,
+      0.00287,
+      0.00708,
+      0.0068,
+      0.00365
+     ],
+     "improved_in": 4,
+     "of": 5,
+     "relative_change": 0.1292,
+     "seeds": [
+      2297,
+      2298,
+      2299,
+      2300,
+      2301
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.00309,
+      0.00213,
+      0.0058,
+      0.006,
+      0.00416
+     ]
+    },
+    {
+     "base_loss": [
+      0.00309,
+      0.00557,
+      0.00086,
+      0.00708,
+      0.00683
+     ],
+     "improved_in": 1,
+     "of": 5,
+     "relative_change": -0.733,
+     "seeds": [
+      2297,
+      2298,
+      2299,
+      2300,
+      2301
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.00409,
+      0.00556,
+      0.00214,
+      0.01631,
+      0.01249
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
   "id": "ml-20adee48e0f2",
   "kind": "ml",
-  "novelty": "not checked",
+  "novelty": "did not replicate \u2014 screening effect was noise or task-specific",
   "payload": {
    "base": {
     "act": "relu",
@@ -12070,7 +12128,134 @@
   },
   "source": "ml_research (grid)",
   "statement": "[AI research: small transformers] changing lr = 0.005 (peak learning rate (AdamW)), schedule = cosine (learning-rate decay after warm-up) improves held-out loss (held-out loss -30.6% in screening, recipe af2baef999)",
-  "status": "candidate",
-  "verifier": null
+  "status": "refuted",
+  "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.0052,
+      0.00556,
+      0.00703,
+      0.00531,
+      0.00549
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -5.2771,
+     "seeds": [
+      2306,
+      2307,
+      2308,
+      2309,
+      2310
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.0413,
+      0.03126,
+      0.02787,
+      0.04083,
+      0.03814
+     ]
+    },
+    {
+     "base_loss": [
+      0.00306,
+      0.00922,
+      0.0085,
+      0.00472,
+      0.00974
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -1.8226,
+     "seeds": [
+      2306,
+      2307,
+      2308,
+      2309,
+      2310
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.01062,
+      0.02147,
+      0.02658,
+      0.01782,
+      0.02298
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
+  "id": "ml-02379bf36806",
+  "kind": "ml",
+  "novelty": "replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +146.7%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Finite depth and Jacobson-Bourbaki correspondence (https://arxiv.org/abs/0707.3756v1)",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.95,
+    "depth": 2,
+    "grad_clip": 1.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "depth": 1,
+    "lr": 0.002
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    2306,
+    2307,
+    2308,
+    2309,
+    2310
+   ],
+   "screen": {
+    "base_loss": [
+     0.00452,
+     0.00621,
+     0.00325,
+     0.00455
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -5.4349,
+    "seeds": [
+     2302,
+     2303,
+     2304,
+     2305
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.03036,
+     0.03791,
+     0.02402,
+     0.02696
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (grid)",
+  "statement": "[AI research: small transformers] changing lr = 0.002 (peak learning rate (AdamW)), depth = 1 (number of transformer blocks) hurts held-out loss (held-out loss +543.5% in screening, recipe af2baef999)",
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]
