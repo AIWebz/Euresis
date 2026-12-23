@@ -741,6 +741,22 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Small Batch Size Training for Language Models: When Vanilla SGD Works, and Why Gradient Ac (https://arxiv.org/abs/2507.07101v4)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "lr": 0.0005,
+    "weight_decay": 0.3
+   },
+   "claim": "ml-83f44d5e63dc",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -3.9486,
+    "hist": -7.1413,
+    "sort": -39.1678
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Optimal Learning Rate Schedules under Functional Scaling Laws: Power Decay and Warmup-Stab (https://arxiv.org/abs/2602.06797v3)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -857,7 +873,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 2009,
+ "seed_counter": 2026,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -1774,6 +1790,24 @@
     "batch": 256
    },
    "outcome": "hurts: replicated (held-out loss +3205.3% sort, held-out loss +986.6% hist); holds at 2\u00d7 width (held-out loss +608.5%)",
+   "source": "model"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "act": "silu",
+    "grad_clip": 0.0
+   },
+   "outcome": "no consistent effect in screening (3/4 seeds better, held-out loss -4.8%)",
+   "source": "model"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "lr": 0.0005,
+    "weight_decay": 0.3
+   },
+   "outcome": "hurts: replicated (held-out loss +3916.8% sort, held-out loss +714.1% hist); holds at 2\u00d7 width (held-out loss +394.9%)",
    "source": "model"
   }
  ]
