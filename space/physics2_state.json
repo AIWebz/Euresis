@@ -180540,6 +180540,26 @@
    "family": "driven oscillator",
    "expr": "sqrt(4*r**2*z**2 + (1 - r**2)**2)/(sqrt(4*r**2*z**2 + 1) + 1)",
    "why": "affine combination of known quantities (amplitude / static deflection, Dynamic Compliance Factor [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2) / (sqrt(1 - u**2) + sqrt(1 - v**2))",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 - u**2)*(1 - v**2)) / (sqrt(1 - u**2) + sqrt(1 - v**2))",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt(1 - u**2)*sqrt(1 - v**2) / (sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2))",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2) / (sqrt(1 - u**2) + sqrt(1 - v**2))",
+   "why": "a power or product of known quantities"
   }
  ],
  "tried": [
@@ -221326,7 +221346,7 @@
    "k": "1"
   }
  ],
- "rounds": 12755,
+ "rounds": 12756,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
