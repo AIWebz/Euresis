@@ -180040,6 +180040,26 @@
    "family": "collision",
    "expr": "e*m/(e*m + 1)",
    "why": "affine combination of known quantities (target speed / initial speed, velocity ratio of projectile to target after collision [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt(1 - u**2)*sqrt(1 - v**2) / (sqrt(1 - u**2) + sqrt(1 - v**2))",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "(sqrt(1 - u**2) + sqrt(1 - v**2) - 2) / (sqrt(1 - u**2) + sqrt(1 - v**2) - 2 + 1/(sqrt(1 - u**2)*sqr",
+   "why": "not positive on the physical domain"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt(u**2 + v**2) / sqrt(u*v + 1) * sqrt(1 - u**2)*sqrt(1 - v**2) / (sqrt(1 - u**2) + sqrt(1 - v**2)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2) / (sqrt(1 - u**2) + sqrt(1 - v**2))",
+   "why": "a power or product of known quantities"
   }
  ],
  "tried": [
@@ -195628,7 +195648,17 @@
   "driven oscillator|Mechanical Impedance Ratio [model-proposed; physical meaning unverified]|Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]",
   "driven oscillator|Normalized Power Transmission (Corrected) [model-proposed; physical meaning unverified]|Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]",
   "driven oscillator|Damping factor ratio [model-proposed; physical meaning unverified]|Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]",
-  "driven oscillator|Dynamic Magnification Factor [model-proposed; physical meaning unverified]|Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]"
+  "driven oscillator|Dynamic Magnification Factor [model-proposed; physical meaning unverified]|Energy Transfer Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Elasticity Factor [model-proposed; physical meaning unverified]|Relativistic Beta Addition [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Elasticity Factor [model-proposed; physical meaning unverified]|Total Relativistic Energy Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Elasticity Factor [model-proposed; physical meaning unverified]|Relativistic Momentum Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Elasticity Factor [model-proposed; physical meaning unverified]|Relativistic Velocity Addition [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Elasticity Factor [model-proposed; physical meaning unverified]|Relativistic Energy-Momentum Invariant Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Elasticity Factor [model-proposed; physical meaning unverified]|Energy-Momentum Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Elasticity Factor [model-proposed; physical meaning unverified]|Relativistic Kinetic Energy Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Elasticity Factor [model-proposed; physical meaning unverified]|Relativistic energy-momentum invariant [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Elasticity Factor [model-proposed; physical meaning unverified]|Relativistic Velocity Addition Factor [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Elasticity Factor [model-proposed; physical meaning unverified]|Relative Momentum Elasticity [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -219518,7 +219548,7 @@
    "k": "1"
   }
  ],
- "rounds": 12715,
+ "rounds": 12716,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
@@ -220806,5 +220836,5 @@
    "known": "\u03b3_w = \u03b3_u \u03b3_v (1 + uv)"
   }
  ],
- "accepted_this_segment": 1
+ "accepted_this_segment": 0
 }
