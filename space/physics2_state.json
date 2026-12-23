@@ -180998,6 +180998,11 @@
    "family": "collision",
    "expr": "e*(m + 1)/sqrt(m**2 + 1) + 1",
    "why": "affine combination of known quantities (target speed / initial speed, Elasticity Factor [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt(4*r**2*z**2 + (1 - r**2)**2)/sqrt(4*z**2 + 1)",
+   "why": "affine combination of known quantities (amplitude / static deflection, Mechanical Impedance Ratio [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -222390,7 +222395,7 @@
    "k": "1/2"
   }
  ],
- "rounds": 12786,
+ "rounds": 12787,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
