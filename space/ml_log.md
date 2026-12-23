@@ -94,3 +94,4 @@
 - 2026-12-23 10:24 segment start (budget 17 min; 40 findings, 5 adopted so far)
 - 2026-12-23 10:41 segment end: 7 experiments (0 replicated findings, 3 failed to replicate, 4 no effect); 5 changes adopted in total
 - 2026-12-23 11:44 segment start (budget 30 min; 40 findings, 5 adopted so far)
+- 2026-12-23 11:49 FINDING (replicated on fresh seeds and a second task): changing batch = 256 (batch size (at an equal number of training examples)) hurts held-out loss of small transformers — held-out loss +3832.2% on sort, held-out loss +2092.1% on hist; holds at 2× width (held-out loss +1549.7%); literature: related work exists — read the closest papers before claiming novelty; closest paper: Small Batch Size Training for Language Models: When Vanilla SGD Works, and Why Gradient Ac (https://arxiv.org/abs/2507.07101v4) [ml-eba9bbcacbb9]
