@@ -14237,3 +14237,5 @@
 - 2026-12-24 01:19 round 12794: collision
 - 2026-12-24 01:22 round 12795: driven oscillator
 - 2026-12-24 01:23 round 12796: velocity addition
+- 2026-12-24 01:30 round 12797: Compton scattering
+- 2026-12-24 01:31 round 12798: Cournot duopoly
