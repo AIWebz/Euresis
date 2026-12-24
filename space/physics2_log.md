@@ -14313,3 +14313,4 @@
 - 2026-12-24 12:10 round 12858: collision
 - 2026-12-24 12:14 round 12859: driven oscillator
 - 2026-12-24 12:15 round 12860: velocity addition
+- 2026-12-24 12:17 segment end: 12860 rounds, 6 discoveries, 2 known laws rediscovered
