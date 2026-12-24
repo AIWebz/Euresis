@@ -18353,5 +18353,74 @@
   "statement": "[AI research: small transformers] changing depth = 1 (number of transformer blocks), heads = 1 (attention heads) hurts held-out loss (held-out loss +651.7% in screening, recipe af2baef999)",
   "status": "verified-numeric",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": null,
+  "id": "ml-8579386d839a",
+  "kind": "ml",
+  "novelty": "not checked",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.95,
+    "depth": 2,
+    "grad_clip": 1.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "grad_clip": 0.0,
+    "init_scale": 0.25
+   },
+   "direction": "improves",
+   "gate_seeds": [
+    2963,
+    2964,
+    2965,
+    2966,
+    2967
+   ],
+   "screen": {
+    "base_loss": [
+     0.004,
+     0.0051,
+     0.00382,
+     0.00357
+    ],
+    "improved_in": 4,
+    "of": 4,
+    "relative_change": 0.4792,
+    "seeds": [
+     2959,
+     2960,
+     2961,
+     2962
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.00195,
+     0.00198,
+     0.00307,
+     0.00158
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (grid)",
+  "statement": "[AI research: small transformers] changing init_scale = 0.25 (multiplier on the initial weight scale), grad_clip = 0.0 (global gradient-norm clipping (0 = off)) improves held-out loss (held-out loss -47.9% in screening, recipe af2baef999)",
+  "status": "candidate",
+  "verifier": null
  }
 ]
