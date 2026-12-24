@@ -1749,6 +1749,70 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Accelerating Vision Transformer Training via a Patch Sampling Schedule (https://arxiv.org/abs/2208.09520v1)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "lr": 0.0003,
+    "weight_decay": 0.01
+   },
+   "claim": "ml-ca459aaa6fd8",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -13.0104,
+    "hist": -21.7628,
+    "sort": -94.2
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Optimal Learning Rate Schedules under Functional Scaling Laws: Power Decay and Warmup-Stab (https://arxiv.org/abs/2602.06797v3)",
+   "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "act": "silu",
+    "batch": 256
+   },
+   "claim": "ml-3ab6785f1761",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -6.5923,
+    "hist": -26.7346,
+    "sort": -32.5307
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Small Batch Size Training for Language Models: When Vanilla SGD Works, and Why Gradient Ac (https://arxiv.org/abs/2507.07101v4)",
+   "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "init_scale": 0.5,
+    "schedule": "constant"
+   },
+   "claim": "ml-7e103f619cdb",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -22.1874,
+    "hist": -9.998,
+    "sort": -14.3426
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Your LR Schedule May Not Be Principled: Effective Learning Rate Scheduling in Weight-Norma (https://arxiv.org/abs/2610.40362v2)",
+   "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "depth": 1,
+    "schedule": "cosine"
+   },
+   "claim": "ml-d6679d7af1d6",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -1.2024,
+    "hist": -1.9291,
+    "sort": -2.0739
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Your LR Schedule May Not Be Principled: Effective Learning Rate Scheduling in Weight-Norma (https://arxiv.org/abs/2610.40362v2)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -1865,7 +1929,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 3298,
+ "seed_counter": 3362,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -4069,6 +4133,69 @@
     "schedule": "constant"
    },
    "outcome": "hurts: replicated (held-out loss +2989.9% sort, held-out loss +44475.8% hist); holds at 2\u00d7 width (held-out loss +49540.1%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "depth": 3,
+    "weight_decay": 0.01
+   },
+   "outcome": "no consistent effect in screening (2/4 seeds better, held-out loss -3.0%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "lr": 0.0003,
+    "weight_decay": 0.01
+   },
+   "outcome": "hurts: replicated (held-out loss +9420.0% sort, held-out loss +2176.3% hist); holds at 2\u00d7 width (held-out loss +1301.0%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "act": "silu",
+    "batch": 256
+   },
+   "outcome": "hurts: replicated (held-out loss +3253.1% sort, held-out loss +2673.5% hist); holds at 2\u00d7 width (held-out loss +659.2%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "lr": 0.01,
+    "weight_decay": 0.1
+   },
+   "outcome": "no consistent effect in screening (2/4 seeds better, held-out loss -10.8%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "init_scale": 0.5,
+    "schedule": "constant"
+   },
+   "outcome": "hurts: replicated (held-out loss +1434.3% sort, held-out loss +999.8% hist); holds at 2\u00d7 width (held-out loss +2218.7%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "depth": 3,
+    "schedule": "cosine"
+   },
+   "outcome": "no consistent effect in screening (3/4 seeds better, held-out loss -20.4%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "depth": 1,
+    "schedule": "cosine"
+   },
+   "outcome": "hurts: replicated (held-out loss +207.4% sort, held-out loss +192.9% hist); holds at 2\u00d7 width (held-out loss +120.2%)",
    "source": "grid"
   }
  ]
