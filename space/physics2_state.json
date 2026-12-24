@@ -181089,6 +181089,11 @@
    "family": "two-body decay",
    "expr": "sqrt((1 - (a + b)**2)*(1 - (a - b)**2)) / (sqrt((a**2 - b**2 + 1)**2 + (-a**2 + b**2 + 1)**2) + 1)",
    "why": "affine combination of known quantities (momentum of each product / (Mc), Efficiency Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "sqrt(e**2 + m**2 + 2*m*e)",
+   "why": "affine combination of known quantities (target speed / initial speed, Sum of Mass Ratio and Coefficient of Restitution [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -222601,7 +222606,7 @@
    "k": "1/2"
   }
  ],
- "rounds": 12793,
+ "rounds": 12794,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
