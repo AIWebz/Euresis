@@ -1173,6 +1173,70 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Training Transformers Together (https://arxiv.org/abs/2207.03481v1)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "beta2": 0.999,
+    "depth": 1
+   },
+   "claim": "ml-7961e670e80f",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -1.7514,
+    "hist": -3.3396,
+    "sort": -3.4093
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Finite depth and Jacobson-Bourbaki correspondence (https://arxiv.org/abs/0707.3756v1)",
+   "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "grad_clip": 0.5,
+    "lr": 0.0005
+   },
+   "claim": "ml-8f585c9039e9",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -3.7642,
+    "hist": -4.4978,
+    "sort": -33.9921
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: DisCo-CLIP: A Distributed Contrastive Loss for Memory Efficient CLIP Training (https://arxiv.org/abs/2304.08480v1)",
+   "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "act": "gelu",
+    "lr": 0.0003
+   },
+   "claim": "ml-fe56509836bc",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -14.121,
+    "hist": -23.9599,
+    "sort": -102.0071
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Training Transformers Together (https://arxiv.org/abs/2207.03481v1)",
+   "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "depth": 3,
+    "lr": 0.0003
+   },
+   "claim": "ml-32763bdc2639",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -8.7819,
+    "hist": -3.89,
+    "sort": -53.1912
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Finite depth and Jacobson-Bourbaki correspondence (https://arxiv.org/abs/0707.3756v1)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -1289,7 +1353,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 2591,
+ "seed_counter": 2678,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -2801,6 +2865,87 @@
    },
    "outcome": "improves in screening but did NOT replicate on fresh seeds (held-out loss -39.0% on sort, held-out loss +59.8% on hist)",
    "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "act": "silu",
+    "grad_clip": 0.5
+   },
+   "outcome": "no consistent effect in screening (1/4 seeds better, held-out loss +14.3%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "schedule": "cosine",
+    "warmup": 0.05
+   },
+   "outcome": "no consistent effect in screening (3/4 seeds better, held-out loss +1.4%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "heads": 2,
+    "init_scale": 0.25
+   },
+   "outcome": "improves in screening but did NOT replicate on fresh seeds (held-out loss -55.2% on sort, held-out loss +10845.8% on hist)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "heads": 2,
+    "init_scale": 0.5
+   },
+   "outcome": "improves in screening but did NOT replicate on fresh seeds (held-out loss -25.6% on sort, held-out loss +327.0% on hist)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "beta2": 0.999,
+    "depth": 1
+   },
+   "outcome": "hurts: replicated (held-out loss +340.9% sort, held-out loss +334.0% hist); holds at 2\u00d7 width (held-out loss +175.1%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "init_scale": 0.25,
+    "lr": 0.01
+   },
+   "outcome": "improves in screening but did NOT replicate on fresh seeds (held-out loss -56.8% on sort, held-out loss +28514.7% on hist)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "grad_clip": 0.5,
+    "lr": 0.0005
+   },
+   "outcome": "hurts: replicated (held-out loss +3399.2% sort, held-out loss +449.8% hist); holds at 2\u00d7 width (held-out loss +376.4%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "act": "gelu",
+    "lr": 0.0003
+   },
+   "outcome": "hurts: replicated (held-out loss +10200.7% sort, held-out loss +2396.0% hist); holds at 2\u00d7 width (held-out loss +1412.1%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "depth": 3,
+    "lr": 0.0003
+   },
+   "outcome": "hurts: replicated (held-out loss +5319.1% sort, held-out loss +389.0% hist); holds at 2\u00d7 width (held-out loss +878.2%)",
+   "source": "model"
   }
  ]
 }
