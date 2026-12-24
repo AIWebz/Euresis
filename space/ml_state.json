@@ -1541,6 +1541,22 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: DisCo-CLIP: A Distributed Contrastive Loss for Memory Efficient CLIP Training (https://arxiv.org/abs/2304.08480v1)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "norm": "none",
+    "warmup": 0.2
+   },
+   "claim": "ml-0b87ee891140",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -0.1137,
+    "hist": -0.6872,
+    "sort": -0.2734
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Analyzing & Reducing the Need for Learning Rate Warmup in GPT Training (https://arxiv.org/abs/2410.23922v1)",
+   "transfer_holds": false
   }
  ],
  "progress": [
@@ -1657,7 +1673,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 3054,
+ "seed_counter": 3067,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -3609,6 +3625,15 @@
     "lr": 0.0003
    },
    "outcome": "hurts: replicated (held-out loss +8423.3% sort, held-out loss +3042.9% hist); holds at 2\u00d7 width (held-out loss +1970.4%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "norm": "none",
+    "warmup": 0.2
+   },
+   "outcome": "hurts: replicated (held-out loss +27.3% sort, held-out loss +68.7% hist); does NOT hold at 2\u00d7 width (held-out loss +11.4%) \u2014 may not scale",
    "source": "grid"
   }
  ]
