@@ -116321,5 +116321,59 @@
   "statement": "[economics: insurance and risk] Risk Adjustment Ratio Adjusted [model-proposed; physical meaning unverified] \u2265 1 \u00d7 Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]   on p > 0, L > 0, p < 1, L < 1 (tight only at the edge of the domain, near (0.000113, 4.23e-13))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "r < 1",
+    "v < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-d53f54834d18",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "r < 1",
+    "v < 1"
+   ],
+   "claim": "-2*r**3/3 + r**2*v + 2/3 >= 10/27*((-2*r**3/3 + r**2*v + 2/3)/(2*r**3 + r**2*v - 2*r**2 + 2/3))",
+   "symbols": [
+    "r",
+    "v"
+   ]
+  },
+  "source": "physics_discover2 round 12816",
+  "statement": "[economics: auction with a reserve price] expected total welfare \u2265 10/27 \u00d7 Welfare Reserve Efficiency with Seller Value and Bidder Surplus Ratio [model-proposed; physical meaning unverified]   on r > 0, v > 0, r < 1, v < 1 (tight only at the edge of the domain, near (0.667, 3.68e-17))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "r < 1",
+    "v < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-679f541cce0f",
+  "kind": "physics-relation",
+  "novelty": "not checked",
+  "payload": {
+   "assumptions": [
+    "r < 1",
+    "v < 1"
+   ],
+   "claim": "(-2*r**3/3 + r**2*v + 2/3)/(-2*r**3 + 2*r**2) >= 5/4*((-2*r**3/3 + r**2*v + 2/3)/(2*r**3 + r**2*v - 2*r**2 + 2/3))",
+   "symbols": [
+    "r",
+    "v"
+   ]
+  },
+  "source": "physics_discover2 round 12816",
+  "statement": "[economics: auction with a reserve price] reserve price elasticity of welfare [model-proposed; physical meaning unverified] \u2265 5/4 \u00d7 Welfare Reserve Efficiency with Seller Value and Bidder Surplus Ratio [model-proposed; physical meaning unverified]   on r > 0, v > 0, r < 1, v < 1 (tight only at the edge of the domain, near (0.667, 3.38e-16))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
