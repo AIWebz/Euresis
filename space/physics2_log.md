@@ -14330,3 +14330,5 @@
 - 2026-12-24 16:50 round 12871: insurance and risk
 - 2026-12-24 16:59 round 12872: auction with a reserve price
 - 2026-12-24 17:03 round 12873: two-body decay
+- 2026-12-24 17:07 round 12874: collision
+- 2026-12-24 17:11 segment end: 12874 rounds, 6 discoveries, 2 known laws rediscovered
