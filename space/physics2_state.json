@@ -213,7 +213,8 @@
    "Compton scattering efficiency [model-proposed; physical meaning unverified]": "c*x/(c*x**2 + c*x + 1)",
    "Photon energy transfer factor [model-proposed; physical meaning unverified]": "c*x/(c**2*x**2 + c*x + 1)",
    "Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]": "(1 - 1/(2*c**2*x**2 + 1)**2)/(1 + (2*c**2*x**2 + 1)**(-2))",
-   "Compton scattering efficiency squared [model-proposed; physical meaning unverified]": "(c*x + 1)**(-2) + (c*x + 1)**(-4)"
+   "Compton scattering efficiency squared [model-proposed; physical meaning unverified]": "(c*x + 1)**(-2) + (c*x + 1)**(-4)",
+   "Photon energy transfer efficiency [model-proposed; physical meaning unverified]": "c*x**2/(c*x**2 + c*x + 1) + 1/(c*x**2 + c*x + 1) - 1/(c*x**2 + c*x + 1)**2"
   },
   "Cournot duopoly": {
    "output of firm 1": "(1 - 2*c1 + c2)/3",
@@ -181937,6 +181938,16 @@
    "family": "velocity addition",
    "expr": "sqrt(1 - u**2) + sqrt(1 - v**2) - sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)",
    "why": "not positive on the physical domain"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "c*x**2/(x + 1) + c*x - 1/(x + 1)",
+   "why": "not positive on the physical domain"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "sqrt((-2*c1 + c2 + 1)**2 + (c1 - 2*c2 + 1)**2)/((1 - c1)**2 + (1 - c2)**2)",
+   "why": "a power or product of known quantities"
   }
  ],
  "tried": [
@@ -199041,7 +199052,31 @@
   "auction with a reserve price|Welfare Efficiency with Seller Value and Reserve Ratio [model-proposed; physical meaning unverified]|expected bidder surplus ratio [model-proposed; physical meaning unverified]",
   "auction with a reserve price|Welfare Efficiency with Seller Value and Reserve Ratio [model-proposed; physical meaning unverified]|reserve price elasticity of welfare [model-proposed; physical meaning unverified]",
   "auction with a reserve price|Welfare Efficiency with Seller Value and Reserve Ratio [model-proposed; physical meaning unverified]|expected bidder surplus given reserve [model-proposed; physical meaning unverified]",
-  "auction with a reserve price|Welfare Efficiency with Seller Value and Reserve Ratio [model-proposed; physical meaning unverified]|reserve price elasticity of bidder surplus [model-proposed; physical meaning unverified]"
+  "auction with a reserve price|Welfare Efficiency with Seller Value and Reserve Ratio [model-proposed; physical meaning unverified]|reserve price elasticity of bidder surplus [model-proposed; physical meaning unverified]",
+  "Compton scattering|scattered photon energy / initial energy|Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|electron kinetic energy / photon energy|Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|scattered photon energy / (m_e c\u00b2)|Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|electron kinetic energy / (m_e c\u00b2)|Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|wavelength shift / Compton wavelength|Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|photon energy / (m_e c\u00b2)|Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|Recoil electron momentum / (m_e c) [model-proposed; physical meaning unverified]|Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron recoil angle (cosine) [model-proposed; physical meaning unverified]|Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton wavelength shift / (initial photon wavelength) [model-proposed; physical meaning unverified]|Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering formula (recoil angle cosine) [model-proposed; physical meaning unverified]|Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|Scattered photon wavelength / initial photon wavelength [model-proposed; physical meaning unverified]|Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|Scattered photon momentum / initial photon momentum [model-proposed; physical meaning unverified]|Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|Scattered photon wavelength / Compton wavelength [model-proposed; physical meaning unverified]|Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron recoil angle (sine squared) [model-proposed; physical meaning unverified]|Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron momentum fraction [model-proposed; physical meaning unverified]|Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy fraction [model-proposed; physical meaning unverified]|Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy / initial photon energy [model-proposed; physical meaning unverified]|Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering factor [model-proposed; physical meaning unverified]|Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering cross-section factor [model-proposed; physical meaning unverified]|Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy to scattered photon energy ratio [model-proposed; physical meaning unverified]|Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|Scattered photon wavelength shift factor [model-proposed; physical meaning unverified]|Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|Recoil electron momentum to initial photon momentum ratio [model-proposed; physical meaning unverified]|Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|Scattered photon wavelength shift factor (alternative) [model-proposed; physical meaning unverified]|Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy to scattered photon energy ratio (alternative) [model-proposed; physical meaning unverified]|Photon energy transfer efficiency [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -224357,9 +224392,63 @@
    "f": "Welfare Efficiency with Seller Value and Reserve Ratio [model-proposed; physical meaning unverified]",
    "g": "expected bidder surplus given reserve [model-proposed; physical meaning unverified]",
    "k": "3"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "electron kinetic energy / photon energy",
+   "g": "Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+   "k": "1/5"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "scattered photon energy / (m_e c\u00b2)",
+   "g": "Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+   "k": "1/2"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "wavelength shift / Compton wavelength",
+   "g": "Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+   "k": "1/10"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "photon energy / (m_e c\u00b2)",
+   "g": "Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+   "k": "1/2"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Electron kinetic energy / initial photon energy [model-proposed; physical meaning unverified]",
+   "g": "Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+   "k": "1/3"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Compton scattering factor [model-proposed; physical meaning unverified]",
+   "g": "Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Electron kinetic energy to scattered photon energy ratio [model-proposed; physical meaning unverified]",
+   "g": "Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+   "k": "3/5"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Scattered photon wavelength shift factor [model-proposed; physical meaning unverified]",
+   "g": "Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+   "k": "2/45"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Electron kinetic energy to scattered photon energy ratio (alternative) [model-proposed; physical meaning unverified]",
+   "g": "Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+   "k": "3/5"
   }
  ],
- "rounds": 12860,
+ "rounds": 12862,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
@@ -225647,5 +225736,5 @@
    "known": "\u03b3_w = \u03b3_u \u03b3_v (1 + uv)"
   }
  ],
- "accepted_this_segment": 0
+ "accepted_this_segment": 1
 }
