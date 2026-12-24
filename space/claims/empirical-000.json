@@ -359590,5 +359590,32 @@
   "statement": "In 'Measures and models of visual acuity in epipelagic and mesopelagic teleosts and elasmobran' (Zenodo, doi 10.25349/D9K330): 'Optimal_Res' is linear in 'Beta' (R\u00b2 = 0.935 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.25349/D9K330",
+   "held_out_r2": 0.9462,
+   "held_out_rows": 42,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-45d93b141812",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "b026821e3147aa27.csv",
+   "doi": "10.25349/D9K330",
+   "form": "exponential",
+   "params": [
+    -3.1145018884552216,
+    0.6344100129793796
+   ],
+   "seed": 3758820140,
+   "x": "Log_Beta",
+   "y": "Optimal_Res"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Measures and models of visual acuity in epipelagic and mesopelagic teleosts and elasmobran' (Zenodo, doi 10.25349/D9K330): 'Optimal_Res' grows exponentially in 'Log_Beta' (R\u00b2 = 0.916 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
