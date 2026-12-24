@@ -10864,3 +10864,4 @@ gradient
 - 2026-12-24 10:21 FINDING (confirmed on held-out rows): In 'A time-lagged association between the gut microbiome, nestling weight and nestling surviva' (Zenodo, doi 10.5061/dryad.bk3j9kd9g): 'invsimpson' grows exponentially in 'shannon' (R² = 0.928 on the discovery half); held-out R² = 0.908 [emp-cf3d08e4586d]
 - 2026-12-24 10:21 FINDING (confirmed on held-out rows): In 'Data from: Human presence and infrastructure impact wildlife nocturnality differently acro' (Zenodo, doi 10.5061/dryad.w3r2280v7): 'HIKER.n.day' is linear in 'HOMO.n.day' (R² = 0.990 on the discovery half); held-out R² = 0.980 [emp-7aba2500f3b2]
 - 2026-12-24 10:21 data feeds: 65264 datasets analysed so far, 9391 confirmed findings
+- 2026-12-24 13:22 data feeds: online
