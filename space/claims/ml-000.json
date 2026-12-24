@@ -18355,10 +18355,68 @@
   "verifier": "fresh-seed-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.00433,
+      0.00398,
+      0.00619,
+      0.00371,
+      0.0048
+     ],
+     "improved_in": 5,
+     "of": 5,
+     "relative_change": 0.5101,
+     "seeds": [
+      2963,
+      2964,
+      2965,
+      2966,
+      2967
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.00197,
+      0.00132,
+      0.00208,
+      0.00159,
+      0.00431
+     ]
+    },
+    {
+     "base_loss": [
+      0.00369,
+      0.00148,
+      0.00178,
+      0.00635,
+      0.00587
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -193.953,
+     "seeds": [
+      2963,
+      2964,
+      2965,
+      2966,
+      2967
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.93702,
+      0.90591,
+      0.00843,
+      0.89897,
+      0.98644
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
   "id": "ml-8579386d839a",
   "kind": "ml",
-  "novelty": "not checked",
+  "novelty": "did not replicate \u2014 screening effect was noise or task-specific",
   "payload": {
    "base": {
     "act": "relu",
@@ -18420,7 +18478,134 @@
   },
   "source": "ml_research (grid)",
   "statement": "[AI research: small transformers] changing init_scale = 0.25 (multiplier on the initial weight scale), grad_clip = 0.0 (global gradient-norm clipping (0 = off)) improves held-out loss (held-out loss -47.9% in screening, recipe af2baef999)",
-  "status": "candidate",
-  "verifier": null
+  "status": "refuted",
+  "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.00463,
+      0.00311,
+      0.00523,
+      0.00375,
+      0.00935
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -0.7706,
+     "seeds": [
+      2972,
+      2973,
+      2974,
+      2975,
+      2976
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.00907,
+      0.00803,
+      0.00757,
+      0.00798,
+      0.01353
+     ]
+    },
+    {
+     "base_loss": [
+      0.00548,
+      0.00588,
+      0.00498,
+      0.00181,
+      0.00236
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -0.5223,
+     "seeds": [
+      2972,
+      2973,
+      2974,
+      2975,
+      2976
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.00586,
+      0.00767,
+      0.00829,
+      0.00485,
+      0.00455
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
+  "id": "ml-ccb07201b816",
+  "kind": "ml",
+  "novelty": "replicated on fresh seeds and a second task; does NOT hold at 2\u00d7 width (held-out loss +2.6%) \u2014 may not scale; literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Small Batch Size Training for Language Models: When Vanilla SGD Works, and Why Gradient Ac (https://arxiv.org/abs/2507.07101v4)",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.95,
+    "depth": 2,
+    "grad_clip": 1.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "batch": 64,
+    "grad_clip": 0.5
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    2972,
+    2973,
+    2974,
+    2975,
+    2976
+   ],
+   "screen": {
+    "base_loss": [
+     0.00941,
+     0.0032,
+     0.00812,
+     0.00392
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -0.6839,
+    "seeds": [
+     2968,
+     2969,
+     2970,
+     2971
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.01471,
+     0.00674,
+     0.01223,
+     0.00783
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (grid)",
+  "statement": "[AI research: small transformers] changing grad_clip = 0.5 (global gradient-norm clipping (0 = off)), batch = 64 (batch size (at an equal number of training examples)) hurts held-out loss (held-out loss +68.4% in screening, recipe af2baef999)",
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]
