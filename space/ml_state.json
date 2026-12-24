@@ -1333,6 +1333,22 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Accelerating Vision Transformer Training via a Patch Sampling Schedule (https://arxiv.org/abs/2208.09520v1)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "init_scale": 2.0,
+    "schedule": "cosine"
+   },
+   "claim": "ml-d2ef5e0ba545",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -40.0299,
+    "hist": -124.4731,
+    "sort": -109.5067
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Your LR Schedule May Not Be Principled: Effective Learning Rate Scheduling in Weight-Norma (https://arxiv.org/abs/2610.40362v2)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -1449,7 +1465,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 2794,
+ "seed_counter": 2807,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -3158,6 +3174,15 @@
     "schedule": "constant"
    },
    "outcome": "hurts: replicated (held-out loss +821.7% sort, held-out loss +1186.8% hist); holds at 2\u00d7 width (held-out loss +2548.4%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "init_scale": 2.0,
+    "schedule": "cosine"
+   },
+   "outcome": "hurts: replicated (held-out loss +10950.7% sort, held-out loss +12447.3% hist); holds at 2\u00d7 width (held-out loss +4003.0%)",
    "source": "grid"
   }
  ]
