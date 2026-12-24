@@ -117563,5 +117563,59 @@
   "statement": "[economics: insurance and risk] Insurance Efficiency Ratio [model-proposed; physical meaning unverified] \u2265 1/2 \u00d7 certainty equivalent   on p > 0, L > 0, p < 1, L < 1 (tight only at the edge of the domain, near (0.000113, 6.75e-13))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "r < 1",
+    "v < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-e8bd2222eddc",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'Welfare Reserve Efficiency with Seller Value [model-proposed; physical meaning unverified]'",
+  "payload": {
+   "assumptions": [
+    "r < 1",
+    "v < 1"
+   ],
+   "claim": "(-2*r**3/3 + r**2*v + 2/3)/(2*r**3 + r**2*v - 2*r**2 + 2/3) >= 1*((-2*r**3/3 + r**2*v + 2/3)/(2*r**3/3 + r**2*v + 2*r**2 + 2/3))",
+   "symbols": [
+    "r",
+    "v"
+   ]
+  },
+  "source": "physics_discover2 round 12856",
+  "statement": "[economics: auction with a reserve price] Welfare Reserve Efficiency with Seller Value and Bidder Surplus Ratio [model-proposed; physical meaning unverified] \u2265 1 \u00d7 Welfare Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified]   on r > 0, v > 0, r < 1, v < 1 (tight only at the edge of the domain, near (7.8e-11, 0.883))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "r < 1",
+    "v < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-2ecfc0be782f",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'Welfare Reserve Efficiency with Seller Value [model-proposed; physical meaning unverified]'",
+  "payload": {
+   "assumptions": [
+    "r < 1",
+    "v < 1"
+   ],
+   "claim": "(-2*r**3/3 + r**2*v + 2/3)/(2*r**3 + r**2*v - 2*r**2 + 2/3) >= 1*((-2*r**3/3 + r**2*v + 2/3)/(2*r**3/3 + r**2*v + r**2 + 2/3))",
+   "symbols": [
+    "r",
+    "v"
+   ]
+  },
+  "source": "physics_discover2 round 12856",
+  "statement": "[economics: auction with a reserve price] Welfare Reserve Efficiency with Seller Value and Bidder Surplus Ratio [model-proposed; physical meaning unverified] \u2265 1 \u00d7 Welfare Reserve Elasticity Ratio with Seller Value [model-proposed; physical meaning unverified]   on r > 0, v > 0, r < 1, v < 1 (tight only at the edge of the domain, near (3.2e-09, 0.97))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
