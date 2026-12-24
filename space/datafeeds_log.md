@@ -10796,3 +10796,4 @@ gradient
 - 2026-12-24 08:52 FINDING (confirmed on held-out rows): In 'Ecogeography of group size suggests differences in drivers of sociality among cooperativel' (Zenodo, doi 10.5061/dryad.1c59zw40g): 'PC1_long' is linear in 'short_rainfall_total' (R² = 0.954 on the discovery half); held-out R² = 0.957 [emp-8b9d1d1107b2]
 - 2026-12-24 08:52 FINDING (confirmed on held-out rows): In 'Ecogeography of group size suggests differences in drivers of sociality among cooperativel' (Zenodo, doi 10.5061/dryad.1c59zw40g): 'short_var_rainfall_total' grows exponentially in 'short_lt_rainfall_total' (R² = 0.938 on the discovery half); held-out R² = 0.944 [emp-2da606752bf0]
 - 2026-12-24 08:52 data feeds: 64996 datasets analysed so far, 9325 confirmed findings
+- 2026-12-24 09:51 data feeds: online
