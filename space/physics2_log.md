@@ -14281,3 +14281,5 @@
 - 2026-12-24 08:53 round 12830: Cournot duopoly
 - 2026-12-24 08:55 round 12831: insurance and risk
 - 2026-12-24 09:08 round 12832: auction with a reserve price
+- 2026-12-24 09:12 round 12833: two-body decay
+- 2026-12-24 09:13 round 12834: collision
