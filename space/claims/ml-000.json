@@ -19369,5 +19369,132 @@
   "statement": "[AI research: small transformers] changing warmup = 0.2 (fraction of steps with linear learning-rate warm-up), norm = none (layer-normalisation placement (pre-LN, post-LN, none)) hurts held-out loss (held-out loss +58.3% in screening, recipe af2baef999)",
   "status": "verified-numeric",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.004,
+      0.00258,
+      0.00345,
+      0.00389,
+      0.00535
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -2.6508,
+     "seeds": [
+      3071,
+      3072,
+      3073,
+      3074,
+      3075
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.01012,
+      0.0137,
+      0.02026,
+      0.01093,
+      0.01537
+     ]
+    },
+    {
+     "base_loss": [
+      0.00279,
+      0.00304,
+      0.00322,
+      0.00245,
+      0.00368
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -2.1363,
+     "seeds": [
+      3071,
+      3072,
+      3073,
+      3074,
+      3075
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.0077,
+      0.009,
+      0.01033,
+      0.00781,
+      0.01275
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
+  "id": "ml-7ec7489efd3b",
+  "kind": "ml",
+  "novelty": "not checked",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.95,
+    "depth": 2,
+    "grad_clip": 1.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "act": "gelu",
+    "depth": 1
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    3071,
+    3072,
+    3073,
+    3074,
+    3075
+   ],
+   "screen": {
+    "base_loss": [
+     0.0052,
+     0.00675,
+     0.00457,
+     0.00329
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -3.3079,
+    "seeds": [
+     3067,
+     3068,
+     3069,
+     3070
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.02281,
+     0.02621,
+     0.02448,
+     0.01181
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (grid)",
+  "statement": "[AI research: small transformers] changing depth = 1 (number of transformer blocks), act = gelu (MLP activation function) hurts held-out loss (held-out loss +330.8% in screening, recipe af2baef999)",
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]
