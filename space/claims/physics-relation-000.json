@@ -119450,5 +119450,63 @@
   "statement": "[economics: insurance and risk] Insurance Quality Factor [model-proposed; physical meaning unverified] \u2265 1 \u00d7 Risk Adjustment Ratio [model-proposed; physical meaning unverified]   on p > 0, L > 0, p < 1, L < 1 (tight only at the edge of the domain, near (4.23e-13, 0.000113))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "a < 1",
+    "b < 1",
+    "a + b < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-675512e80de8",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'momentum of each product / (Mc)'",
+  "payload": {
+   "assumptions": [
+    "a < 1",
+    "b < 1",
+    "a + b < 1"
+   ],
+   "claim": "(-a**2/2 - b**2 + (1 - a)**2/2 + 1/2)/(-a**2/2 - b**2 + (1 - a)**2 + 1/2) >= 2/3*((-b**2 + (1 - a)**2)/(-a**2 + a - b**2 + b + (1 - a)**2))",
+   "symbols": [
+    "a",
+    "b"
+   ]
+  },
+  "source": "physics_discover2 round 12881",
+  "statement": "[physics: two-body decay] Total Kinetic Energy Ratio [model-proposed; physical meaning unverified] \u2265 2/3 \u00d7 Kinetic Energy Efficiency Ratio [model-proposed; physical meaning unverified]   on a > 0, b > 0, a < 1, b < 1, a + b < 1 (tight only at the edge of the domain, near (7.73e-15, 5.45e-16))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "a < 1",
+    "b < 1",
+    "a + b < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-6a05cca531e9",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'momentum of each product / (Mc)'",
+  "payload": {
+   "assumptions": [
+    "a < 1",
+    "b < 1",
+    "a + b < 1"
+   ],
+   "claim": "sqrt((1 - (a - b)**2)*(1 - (a + b)**2)/4 + (-a**2 + b**2 + 1)**2 + (a**2 - b**2 + 1)**2) >= 3/2*((-b**2 + (1 - a)**2)/(-a**2 + a - b**2 + b + (1 - a)**2))",
+   "symbols": [
+    "a",
+    "b"
+   ]
+  },
+  "source": "physics_discover2 round 12881",
+  "statement": "[physics: two-body decay] Lorentz Factor of the System [model-proposed; physical meaning unverified] \u2265 3/2 \u00d7 Kinetic Energy Efficiency Ratio [model-proposed; physical meaning unverified]   on a > 0, b > 0, a < 1, b < 1, a + b < 1 (tight only at the edge of the domain, near (1.03e-14, 2.26e-14))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
