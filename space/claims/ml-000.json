@@ -18734,5 +18734,132 @@
   "statement": "[AI research: small transformers] changing warmup = 0.05 (fraction of steps with linear learning-rate warm-up), batch = 128 (batch size (at an equal number of training examples)) hurts held-out loss (held-out loss +618.9% in screening, recipe af2baef999)",
   "status": "verified-numeric",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.0041,
+      0.00468,
+      0.00501,
+      0.00751,
+      0.00407
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -14.8517,
+     "seeds": [
+      3002,
+      3003,
+      3004,
+      3005,
+      3006
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.07631,
+      0.09338,
+      0.07305,
+      0.06272,
+      0.09683
+     ]
+    },
+    {
+     "base_loss": [
+      0.00411,
+      0.00323,
+      0.00369,
+      0.00739,
+      0.00311
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -11.5591,
+     "seeds": [
+      3002,
+      3003,
+      3004,
+      3005,
+      3006
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.03455,
+      0.05131,
+      0.04089,
+      0.10644,
+      0.03713
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
+  "id": "ml-898f01cd3b85",
+  "kind": "ml",
+  "novelty": "replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +3097.5%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Accelerating Vision Transformer Training via a Patch Sampling Schedule (https://arxiv.org/abs/2208.09520v1)",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.95,
+    "depth": 2,
+    "grad_clip": 1.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "beta2": 0.98,
+    "schedule": "constant"
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    3002,
+    3003,
+    3004,
+    3005,
+    3006
+   ],
+   "screen": {
+    "base_loss": [
+     0.00324,
+     0.00876,
+     0.00466,
+     0.00254
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -15.2433,
+    "seeds": [
+     2998,
+     2999,
+     3000,
+     3001
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.06689,
+     0.12159,
+     0.07202,
+     0.05145
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (grid)",
+  "statement": "[AI research: small transformers] changing schedule = constant (learning-rate decay after warm-up), beta2 = 0.98 (AdamW second-moment decay) hurts held-out loss (held-out loss +1524.3% in screening, recipe af2baef999)",
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]

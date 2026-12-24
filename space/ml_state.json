@@ -1493,6 +1493,22 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Analyzing & Reducing the Need for Learning Rate Warmup in GPT Training (https://arxiv.org/abs/2410.23922v1)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "beta2": 0.98,
+    "schedule": "constant"
+   },
+   "claim": "ml-898f01cd3b85",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -30.9751,
+    "hist": -11.5591,
+    "sort": -14.8517
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Accelerating Vision Transformer Training via a Patch Sampling Schedule (https://arxiv.org/abs/2208.09520v1)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -1609,7 +1625,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 2998,
+ "seed_counter": 3011,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -3507,6 +3523,15 @@
     "warmup": 0.05
    },
    "outcome": "hurts: replicated (held-out loss +472.1% sort, held-out loss +304.2% hist); holds at 2\u00d7 width (held-out loss +140.4%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "beta2": 0.98,
+    "schedule": "constant"
+   },
+   "outcome": "hurts: replicated (held-out loss +1485.2% sort, held-out loss +1155.9% hist); holds at 2\u00d7 width (held-out loss +3097.5%)",
    "source": "grid"
   }
  ]
