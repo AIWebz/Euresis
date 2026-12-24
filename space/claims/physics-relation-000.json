@@ -117887,5 +117887,32 @@
   "statement": "[economics: auction with a reserve price] Welfare Efficiency with Seller Value and Reserve Ratio [model-proposed; physical meaning unverified] \u2265 3 \u00d7 expected bidder surplus given reserve [model-proposed; physical meaning unverified]   on r > 0, v > 0, r < 1, v < 1 (tight only at the edge of the domain, near (7.8e-11, 0.874))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "x < 2",
+    "c < 2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-bad394924a9b",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "x < 2",
+    "c < 2"
+   ],
+   "claim": "c*x/(c*x + 1) >= 1/5*(c*x**2/(c*x**2 + c*x + 1) + 1/(c*x**2 + c*x + 1) - 1/(c*x**2 + c*x + 1)**2)",
+   "symbols": [
+    "x",
+    "c"
+   ]
+  },
+  "source": "physics_discover2 round 12861",
+  "statement": "[physics: Compton scattering] electron kinetic energy / photon energy \u2265 1/5 \u00d7 Photon energy transfer efficiency [model-proposed; physical meaning unverified]   on x > 0, c > 0, x < 2, c < 2 (tight only at the edge of the domain, near (2, 1.07e-09))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
