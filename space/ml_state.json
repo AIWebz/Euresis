@@ -1269,6 +1269,22 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Small Batch Size Training for Language Models: When Vanilla SGD Works, and Why Gradient Ac (https://arxiv.org/abs/2507.07101v4)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "batch": 64,
+    "heads": 1
+   },
+   "claim": "ml-5fce737fcd32",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -0.4153,
+    "hist": -1.6916,
+    "sort": -1.3873
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Small Batch Size Training for Language Models: When Vanilla SGD Works, and Why Gradient Ac (https://arxiv.org/abs/2507.07101v4)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -1385,7 +1401,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 2730,
+ "seed_counter": 2751,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -3031,6 +3047,33 @@
     "init_scale": 0.5
    },
    "outcome": "hurts: replicated (held-out loss +279.3% sort, held-out loss +13150.8% hist); holds at 2\u00d7 width (held-out loss +79.6%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "depth": 3,
+    "grad_clip": 0.0
+   },
+   "outcome": "no consistent effect in screening (1/4 seeds better, held-out loss +4.5%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "schedule": "cosine",
+    "warmup": 0.1
+   },
+   "outcome": "no consistent effect in screening (1/4 seeds better, held-out loss +4.1%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "batch": 64,
+    "heads": 1
+   },
+   "outcome": "hurts: replicated (held-out loss +138.7% sort, held-out loss +169.2% hist); holds at 2\u00d7 width (held-out loss +41.5%)",
    "source": "grid"
   }
  ]
