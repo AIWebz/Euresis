@@ -14259,3 +14259,4 @@
 - 2026-12-24 04:01 segment start (budget 30 min; model: Qwen3-8B; 6 discoveries so far)
 - 2026-12-24 04:01 round 12813: Compton scattering
 - 2026-12-24 04:03 round 12814: Cournot duopoly
+- 2026-12-24 04:06 round 12815: insurance and risk
