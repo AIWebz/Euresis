@@ -351087,10 +351087,15 @@
   "verifier": "held-out-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "doi": "10.5061/dryad.9w0vt4bbf",
+   "held_out_r2": 0.9492,
+   "held_out_rows": 267,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
   "id": "emp-a579e8099143",
   "kind": "empirical",
-  "novelty": "not checked",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
   "payload": {
    "dataset": "73b3db0ee8cf81f0.csv",
    "doi": "10.5061/dryad.9w0vt4bbf",
@@ -351105,6 +351110,82 @@
   },
   "source": "datafeeds.py",
   "statement": "In 'Drivers and dynamics of a massive adaptive radiation in cichlid fishes' (Zenodo, doi 10.5061/dryad.9w0vt4bbf): 'complete' is linear in 'fragmented' (R\u00b2 = 0.943 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.9w0vt4bbf",
+   "held_out_r2": 0.9484,
+   "held_out_rows": 267,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-8d03fff5d8ec",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "73b3db0ee8cf81f0.csv",
+   "doi": "10.5061/dryad.9w0vt4bbf",
+   "form": "linear",
+   "params": [
+    4611.180519661573,
+    -1.83849397334319
+   ],
+   "seed": 2279872193,
+   "x": "fragmented",
+   "y": "complete_single_copy"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Drivers and dynamics of a massive adaptive radiation in cichlid fishes' (Zenodo, doi 10.5061/dryad.9w0vt4bbf): 'complete_single_copy' is linear in 'fragmented' (R\u00b2 = 0.941 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.9w0vt4bbf",
+   "held_out_r2": 0.9618,
+   "held_out_rows": 267,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-abb8b004a48a",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "73b3db0ee8cf81f0.csv",
+   "doi": "10.5061/dryad.9w0vt4bbf",
+   "form": "logarithmic",
+   "params": [
+    12864.01794311637,
+    -1522.8079073836736
+   ],
+   "seed": 2279872193,
+   "x": "complete",
+   "y": "missing"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Drivers and dynamics of a massive adaptive radiation in cichlid fishes' (Zenodo, doi 10.5061/dryad.9w0vt4bbf): 'missing' grows logarithmically in 'complete' (R\u00b2 = 0.967 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": null,
+  "id": "emp-e7e41dc9df86",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "73b3db0ee8cf81f0.csv",
+   "doi": "10.5061/dryad.9w0vt4bbf",
+   "form": "exponential",
+   "params": [
+    8.414992852208757,
+    -0.0006285376331492233
+   ],
+   "seed": 2279872193,
+   "x": "missing",
+   "y": "complete_single_copy"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Drivers and dynamics of a massive adaptive radiation in cichlid fishes' (Zenodo, doi 10.5061/dryad.9w0vt4bbf): 'complete_single_copy' grows exponentially in 'missing' (R\u00b2 = 0.966 on the discovery half)",
   "status": "candidate",
   "verifier": null
  }
