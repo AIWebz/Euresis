@@ -356271,10 +356271,15 @@
   "verifier": "held-out-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "doi": "10.6084/m9.figshare.27115516.v1",
+   "held_out_r2": 0.9748,
+   "held_out_rows": 234,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
   "id": "emp-430b2b68f181",
   "kind": "empirical",
-  "novelty": "not checked",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
   "payload": {
    "dataset": "1b030b712576aadf.csv",
    "doi": "10.6084/m9.figshare.27115516.v1",
@@ -356289,7 +356294,1114 @@
   },
   "source": "datafeeds.py",
   "statement": "In 'Data and code associtated with, \"Experimental coral reef communities transform yet persist' (Figshare, doi 10.6084/m9.figshare.27115516.v1): 'B Alk out (mmol/kgSW)' follows a power law in 'pH out' (R\u00b2 = 0.970 on the discovery half)",
-  "status": "candidate",
-  "verifier": null
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.27115516.v1",
+   "held_out_r2": 0.9497,
+   "held_out_rows": 234,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-ccc07ef2c462",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "1b030b712576aadf.csv",
+   "doi": "10.6084/m9.figshare.27115516.v1",
+   "form": "exponential",
+   "params": [
+    10.653202733542795,
+    -1.0446270938677573
+   ],
+   "seed": 1072421341,
+   "x": "pH out",
+   "y": "Revelle out"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data and code associtated with, \"Experimental coral reef communities transform yet persist' (Figshare, doi 10.6084/m9.figshare.27115516.v1): 'Revelle out' grows exponentially in 'pH out' (R\u00b2 = 0.942 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.27115516.v1",
+   "held_out_r2": 0.9584,
+   "held_out_rows": 234,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-27a053051a6d",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "1b030b712576aadf.csv",
+   "doi": "10.6084/m9.figshare.27115516.v1",
+   "form": "exponential",
+   "params": [
+    -13.193493281744136,
+    1.8390524250631712
+   ],
+   "seed": 1072421341,
+   "x": "pH out",
+   "y": "WCa out"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data and code associtated with, \"Experimental coral reef communities transform yet persist' (Figshare, doi 10.6084/m9.figshare.27115516.v1): 'WCa out' grows exponentially in 'pH out' (R\u00b2 = 0.949 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.27115516.v1",
+   "held_out_r2": 0.9509,
+   "held_out_rows": 234,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-8c132ef6395d",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "1b030b712576aadf.csv",
+   "doi": "10.6084/m9.figshare.27115516.v1",
+   "form": "exponential",
+   "params": [
+    -13.543507686863142,
+    1.8308330321068549
+   ],
+   "seed": 1072421341,
+   "x": "pH out",
+   "y": "WAr out"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data and code associtated with, \"Experimental coral reef communities transform yet persist' (Figshare, doi 10.6084/m9.figshare.27115516.v1): 'WAr out' grows exponentially in 'pH out' (R\u00b2 = 0.939 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.27115516.v1",
+   "held_out_r2": 0.9492,
+   "held_out_rows": 234,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-32eb0bb36347",
+  "kind": "empirical",
+  "novelty": "KNOWN: seawater carbonate chemistry (CO2SYS-type calculations) \u2014 not a discovery",
+  "payload": {
+   "dataset": "1b030b712576aadf.csv",
+   "doi": "10.6084/m9.figshare.27115516.v1",
+   "form": "power law",
+   "params": [
+    9.366816073958123,
+    -0.6813415899313819
+   ],
+   "seed": 1072421341,
+   "x": "fCO2 out (uatm)",
+   "y": "CO3 out (mmol/kgSW)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data and code associtated with, \"Experimental coral reef communities transform yet persist' (Figshare, doi 10.6084/m9.figshare.27115516.v1): 'CO3 out (mmol/kgSW)' follows a power law in 'fCO2 out (uatm)' (R\u00b2 = 0.942 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.27115516.v1",
+   "held_out_r2": 0.9878,
+   "held_out_rows": 234,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-dd8683d6554b",
+  "kind": "empirical",
+  "novelty": "KNOWN: seawater carbonate chemistry (CO2SYS-type calculations) \u2014 not a discovery",
+  "payload": {
+   "dataset": "1b030b712576aadf.csv",
+   "doi": "10.6084/m9.figshare.27115516.v1",
+   "form": "power law",
+   "params": [
+    -3.4421828580789047,
+    0.9778150308042572
+   ],
+   "seed": 1072421341,
+   "x": "fCO2 out (uatm)",
+   "y": "CO2 out (mmol/kgSW)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data and code associtated with, \"Experimental coral reef communities transform yet persist' (Figshare, doi 10.6084/m9.figshare.27115516.v1): 'CO2 out (mmol/kgSW)' follows a power law in 'fCO2 out (uatm)' (R\u00b2 = 0.985 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.27115516.v1",
+   "held_out_r2": 0.9741,
+   "held_out_rows": 234,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-3c23e46d2f85",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "1b030b712576aadf.csv",
+   "doi": "10.6084/m9.figshare.27115516.v1",
+   "form": "power law",
+   "params": [
+    8.606706270712323,
+    -0.6913150450975228
+   ],
+   "seed": 1072421341,
+   "x": "fCO2 out (uatm)",
+   "y": "B Alk out (mmol/kgSW)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data and code associtated with, \"Experimental coral reef communities transform yet persist' (Figshare, doi 10.6084/m9.figshare.27115516.v1): 'B Alk out (mmol/kgSW)' follows a power law in 'fCO2 out (uatm)' (R\u00b2 = 0.969 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.27115516.v1",
+   "held_out_r2": 0.9574,
+   "held_out_rows": 234,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-c4cda7287f7b",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "1b030b712576aadf.csv",
+   "doi": "10.6084/m9.figshare.27115516.v1",
+   "form": "power law",
+   "params": [
+    -0.06548296019903004,
+    0.38956501623289813
+   ],
+   "seed": 1072421341,
+   "x": "fCO2 out (uatm)",
+   "y": "Revelle out"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data and code associtated with, \"Experimental coral reef communities transform yet persist' (Figshare, doi 10.6084/m9.figshare.27115516.v1): 'Revelle out' follows a power law in 'fCO2 out (uatm)' (R\u00b2 = 0.948 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.27115516.v1",
+   "held_out_r2": 0.947,
+   "held_out_rows": 234,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-397c9d24028f",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "1b030b712576aadf.csv",
+   "doi": "10.6084/m9.figshare.27115516.v1",
+   "form": "power law",
+   "params": [
+    5.638223675267639,
+    -0.6798041047361074
+   ],
+   "seed": 1072421341,
+   "x": "fCO2 out (uatm)",
+   "y": "WCa out"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data and code associtated with, \"Experimental coral reef communities transform yet persist' (Figshare, doi 10.6084/m9.figshare.27115516.v1): 'WCa out' follows a power law in 'fCO2 out (uatm)' (R\u00b2 = 0.939 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.27115516.v1",
+   "held_out_r2": 0.9401,
+   "held_out_rows": 234,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-57cf6d0ebb4f",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "1b030b712576aadf.csv",
+   "doi": "10.6084/m9.figshare.27115516.v1",
+   "form": "power law",
+   "params": [
+    5.205078236220126,
+    -0.6769280751310832
+   ],
+   "seed": 1072421341,
+   "x": "fCO2 out (uatm)",
+   "y": "WAr out"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data and code associtated with, \"Experimental coral reef communities transform yet persist' (Figshare, doi 10.6084/m9.figshare.27115516.v1): 'WAr out' follows a power law in 'fCO2 out (uatm)' (R\u00b2 = 0.930 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.7554537",
+   "held_out_r2": 0.8692,
+   "held_out_rows": 63,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-e0c0a8f45aeb",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ccea677ed2d82ace.csv",
+   "doi": "10.5281/zenodo.7554537",
+   "form": "power law",
+   "params": [
+    -0.10104780677086386,
+    0.8334521402954882
+   ],
+   "seed": 2387321829,
+   "x": "LAI Sphagnum (m\u00b2.m-\u00b2)",
+   "y": "LAI Herbaceous (m\u00b2.m-\u00b2)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Sentinel-2 derived Sphagnum and herbaceous CI, GCC, NDVI, MSI, SL2P10 LAI, and hourly temp' (Zenodo, doi 10.5281/zenodo.7554537): 'LAI Herbaceous (m\u00b2.m-\u00b2)' follows a power law in 'LAI Sphagnum (m\u00b2.m-\u00b2)' (R\u00b2 = 0.934 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.4hv2b38",
+   "held_out_r2": -12.8266,
+   "held_out_rows": 7921,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-53988f9ff47d",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "172e059eb33b22d1.csv",
+   "doi": "10.5061/dryad.4hv2b38",
+   "form": "linear",
+   "params": [
+    -11.656299752552616,
+    2.2631515335277506
+   ],
+   "seed": 1037467438,
+   "x": "BCIGP3",
+   "y": "BCVZP3"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Locality or habitat? Exploring predictors of biodiversity in Amazonia' (Zenodo, doi 10.5061/dryad.4hv2b38): 'BCVZP3' is linear in 'BCIGP3' (R\u00b2 = 0.964 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.4hv2b38",
+   "held_out_r2": -4.158,
+   "held_out_rows": 7921,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-0118c7e46e70",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "172e059eb33b22d1.csv",
+   "doi": "10.5061/dryad.4hv2b38",
+   "form": "linear",
+   "params": [
+    -4.14987984775435,
+    1.2773617165941618
+   ],
+   "seed": 1037467438,
+   "x": "BCTFP3",
+   "y": "BCVZP2"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Locality or habitat? Exploring predictors of biodiversity in Amazonia' (Zenodo, doi 10.5061/dryad.4hv2b38): 'BCVZP2' is linear in 'BCTFP3' (R\u00b2 = 0.900 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.fbg79cnxp",
+   "held_out_r2": 0.8807,
+   "held_out_rows": 352,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-54ccc2da5bb2",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "4bab762f24ce4b41.csv",
+   "doi": "10.5061/dryad.fbg79cnxp",
+   "form": "power law",
+   "params": [
+    -0.6892398171263884,
+    1.559700708722395
+   ],
+   "seed": 9319672,
+   "x": "shoot weight (g)",
+   "y": "root weight (g)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Plant-litter-soil feedbacks in common grass species are slightly negative and o' (Zenodo, doi 10.5061/dryad.fbg79cnxp): 'root weight (g)' follows a power law in 'shoot weight (g)' (R\u00b2 = 0.901 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.fbg79cnxp",
+   "held_out_r2": 0.7297,
+   "held_out_rows": 36,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-5f2ebb64a5ef",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "31a1c542855b8ef7.csv",
+   "doi": "10.5061/dryad.fbg79cnxp",
+   "form": "power law",
+   "params": [
+    0.8727259120596549,
+    0.9014982896107046
+   ],
+   "seed": 1862082299,
+   "x": "Fe (mg per kg dry root matter)",
+   "y": "Al (mg per kg dry root matter)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Plant-litter-soil feedbacks in common grass species are slightly negative and o' (Zenodo, doi 10.5061/dryad.fbg79cnxp): 'Al (mg per kg dry root matter)' follows a power law in 'Fe (mg per kg dry root matter)' (R\u00b2 = 0.977 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10635736",
+   "held_out_r2": 0.8727,
+   "held_out_rows": 658,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-875e32e86b24",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "930931afe3499ac4.csv",
+   "doi": "10.5281/zenodo.10635736",
+   "form": "linear",
+   "params": [
+    -0.05370032859334779,
+    0.9670036309963251
+   ],
+   "seed": 779283949,
+   "x": "GLY_BL",
+   "y": "GLY_BRR"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Engineering multi-degrading bacterial communities to bioremediate soils contaminated with ' (Zenodo, doi 10.5281/zenodo.10635736): 'GLY_BRR' is linear in 'GLY_BL' (R\u00b2 = 0.900 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10635736",
+   "held_out_r2": 0.9791,
+   "held_out_rows": 122,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-7bfce7b0763f",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "501cada71673a3c7.csv",
+   "doi": "10.5281/zenodo.10635736",
+   "form": "power law",
+   "params": [
+    2.444130701599744,
+    1.0331721199043071
+   ],
+   "seed": 1886486231,
+   "x": "PD",
+   "y": "Simps_Rec"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Engineering multi-degrading bacterial communities to bioremediate soils contaminated with ' (Zenodo, doi 10.5281/zenodo.10635736): 'Simps_Rec' follows a power law in 'PD' (R\u00b2 = 0.986 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.21821391",
+   "held_out_r2": 0.9614,
+   "held_out_rows": 167,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-b9680efa236e",
+  "kind": "empirical",
+  "novelty": "KNOWN: equation of state of a simulated fluid (pressure, density, temperature, chemical potential, kinetic energy) \u2014 not a discovery",
+  "payload": {
+   "dataset": "52ddef24a8addde5.csv",
+   "doi": "10.5281/zenodo.21821391",
+   "form": "logarithmic",
+   "params": [
+    -746.0305490734471,
+    101.31447901191362
+   ],
+   "seed": 3016688195,
+   "x": "disc_dry_density_kgm3",
+   "y": "density_deviation_pct"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Dataset \"Spatial variation of ultrasonic velocity and attenuation of segregated lightweigh' (Zenodo, doi 10.5281/zenodo.21821391): 'density_deviation_pct' grows logarithmically in 'disc_dry_density_kgm3' (R\u00b2 = 0.965 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.21821391",
+   "held_out_r2": 0.9227,
+   "held_out_rows": 167,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-277f5170d66a",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "52ddef24a8addde5.csv",
+   "doi": "10.5281/zenodo.21821391",
+   "form": "power law",
+   "params": [
+    -2.2020777120464237,
+    1.6284011290809308
+   ],
+   "seed": 3016688195,
+   "x": "disc_dry_density_kgm3",
+   "y": "dynamic_modulus_MPa"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Dataset \"Spatial variation of ultrasonic velocity and attenuation of segregated lightweigh' (Zenodo, doi 10.5281/zenodo.21821391): 'dynamic_modulus_MPa' follows a power law in 'disc_dry_density_kgm3' (R\u00b2 = 0.946 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.21821391",
+   "held_out_r2": 0.8823,
+   "held_out_rows": 167,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-7652b8a614d3",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "52ddef24a8addde5.csv",
+   "doi": "10.5281/zenodo.21821391",
+   "form": "exponential",
+   "params": [
+    9.789992295696328,
+    0.015461141952961537
+   ],
+   "seed": 3016688195,
+   "x": "density_deviation_pct",
+   "y": "dynamic_modulus_MPa"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Dataset \"Spatial variation of ultrasonic velocity and attenuation of segregated lightweigh' (Zenodo, doi 10.5281/zenodo.21821391): 'dynamic_modulus_MPa' grows exponentially in 'density_deviation_pct' (R\u00b2 = 0.906 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.21821391",
+   "held_out_r2": 0.9857,
+   "held_out_rows": 167,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-30cb52f30f48",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "52ddef24a8addde5.csv",
+   "doi": "10.5281/zenodo.21821391",
+   "form": "logarithmic",
+   "params": [
+    -0.2225249792976936,
+    0.8608759217344093
+   ],
+   "seed": 3016688195,
+   "x": "Vp_Vs",
+   "y": "dynamic_poisson_ratio"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Dataset \"Spatial variation of ultrasonic velocity and attenuation of segregated lightweigh' (Zenodo, doi 10.5281/zenodo.21821391): 'dynamic_poisson_ratio' grows logarithmically in 'Vp_Vs' (R\u00b2 = 0.988 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.7291/D18H4S",
+   "held_out_r2": 0.8846,
+   "held_out_rows": 205,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-84e6b2f03201",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "7949cf21ff0499c9.csv",
+   "doi": "10.7291/D18H4S",
+   "form": "linear",
+   "params": [
+    0.0011751648835647576,
+    1.0043746553882769
+   ],
+   "seed": 1110832936,
+   "x": "1",
+   "y": "mean"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Flexible drought deciduousness in a neotropical understory herb' (Zenodo, doi 10.7291/D18H4S): 'mean' is linear in '1' (R\u00b2 = 0.967 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.7291/D18H4S",
+   "held_out_r2": 0.8846,
+   "held_out_rows": 205,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-f84438d04fec",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "7949cf21ff0499c9.csv",
+   "doi": "10.7291/D18H4S",
+   "form": "linear",
+   "params": [
+    2.411884436182102,
+    2061.358054155802
+   ],
+   "seed": 1110832936,
+   "x": "1",
+   "y": "mean_g_m2"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Flexible drought deciduousness in a neotropical understory herb' (Zenodo, doi 10.7291/D18H4S): 'mean_g_m2' is linear in '1' (R\u00b2 = 0.967 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.7291/D18H4S",
+   "held_out_r2": 0.9383,
+   "held_out_rows": 205,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-96b90a877267",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "7949cf21ff0499c9.csv",
+   "doi": "10.7291/D18H4S",
+   "form": "linear",
+   "params": [
+    0.0007946660639634707,
+    0.9832513873110418
+   ],
+   "seed": 1110832936,
+   "x": "2",
+   "y": "mean"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Flexible drought deciduousness in a neotropical understory herb' (Zenodo, doi 10.7291/D18H4S): 'mean' is linear in '2' (R\u00b2 = 0.987 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.7291/D18H4S",
+   "held_out_r2": 0.9383,
+   "held_out_rows": 205,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-58c8281c20c0",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "7949cf21ff0499c9.csv",
+   "doi": "10.7291/D18H4S",
+   "form": "linear",
+   "params": [
+    1.6309564205763991,
+    2018.005089663167
+   ],
+   "seed": 1110832936,
+   "x": "2",
+   "y": "mean_g_m2"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Flexible drought deciduousness in a neotropical understory herb' (Zenodo, doi 10.7291/D18H4S): 'mean_g_m2' is linear in '2' (R\u00b2 = 0.987 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.7291/D18H4S",
+   "held_out_r2": 0.9734,
+   "held_out_rows": 205,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-e0667e75ac6e",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "7949cf21ff0499c9.csv",
+   "doi": "10.7291/D18H4S",
+   "form": "linear",
+   "params": [
+    -2.058856898252658e-05,
+    0.9793649179186236
+   ],
+   "seed": 1110832936,
+   "x": "3",
+   "y": "mean"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Flexible drought deciduousness in a neotropical understory herb' (Zenodo, doi 10.7291/D18H4S): 'mean' is linear in '3' (R\u00b2 = 0.984 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.7291/D18H4S",
+   "held_out_r2": 0.9734,
+   "held_out_rows": 205,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-e70506bef9c5",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "7949cf21ff0499c9.csv",
+   "doi": "10.7291/D18H4S",
+   "form": "linear",
+   "params": [
+    -0.042255557486589566,
+    2010.0285791653935
+   ],
+   "seed": 1110832936,
+   "x": "3",
+   "y": "mean_g_m2"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Flexible drought deciduousness in a neotropical understory herb' (Zenodo, doi 10.7291/D18H4S): 'mean_g_m2' is linear in '3' (R\u00b2 = 0.984 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.7291/D18H4S",
+   "held_out_r2": 0.8236,
+   "held_out_rows": 205,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-bfec986c5996",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "7949cf21ff0499c9.csv",
+   "doi": "10.7291/D18H4S",
+   "form": "linear",
+   "params": [
+    -0.00019736308320759063,
+    0.9508301018842966
+   ],
+   "seed": 1110832936,
+   "x": "4",
+   "y": "mean"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Flexible drought deciduousness in a neotropical understory herb' (Zenodo, doi 10.7291/D18H4S): 'mean' is linear in '4' (R\u00b2 = 0.978 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.7291/D18H4S",
+   "held_out_r2": 0.8236,
+   "held_out_rows": 205,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-dda5ebae5812",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "7949cf21ff0499c9.csv",
+   "doi": "10.7291/D18H4S",
+   "form": "linear",
+   "params": [
+    -0.40506396445491394,
+    1951.4643048295247
+   ],
+   "seed": 1110832936,
+   "x": "4",
+   "y": "mean_g_m2"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Flexible drought deciduousness in a neotropical understory herb' (Zenodo, doi 10.7291/D18H4S): 'mean_g_m2' is linear in '4' (R\u00b2 = 0.978 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.7382905",
+   "held_out_r2": 0.9478,
+   "held_out_rows": 10000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-a3ca9801062f",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "25e187482a19aee4.csv",
+   "doi": "10.5281/zenodo.7382905",
+   "form": "linear",
+   "params": [
+    2.193576933916807,
+    -0.022069306924403054
+   ],
+   "seed": 3006033912,
+   "x": "Relative Humidity (%) SLF 1",
+   "y": "mfs SLF 1"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data for:  Luo et al., Expiratory aerosol pH: the overlooked driver of airborne virus inac' (Zenodo, doi 10.5281/zenodo.7382905): 'mfs SLF 1' is linear in 'Relative Humidity (%) SLF 1' (R\u00b2 = 0.946 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24136801",
+   "held_out_r2": 0.9902,
+   "held_out_rows": 680,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-0b9da158cff5",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "43bd31be09049d73.csv",
+   "doi": "10.5281/zenodo.24136801",
+   "form": "power law",
+   "params": [
+    -0.05576189573891458,
+    1.018154141924698
+   ],
+   "seed": 3331773956,
+   "x": "Observed",
+   "y": "Chao1"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Microeukaryotic indicators of freshwater ecosystem condition from a national river monitor' (Zenodo, doi 10.5281/zenodo.24136801): 'Chao1' follows a power law in 'Observed' (R\u00b2 = 0.990 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24136801",
+   "held_out_r2": 0.9787,
+   "held_out_rows": 680,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-3f89f8bae67a",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "43bd31be09049d73.csv",
+   "doi": "10.5281/zenodo.24136801",
+   "form": "power law",
+   "params": [
+    -0.6969095318406293,
+    0.4980302167785609
+   ],
+   "seed": 3331773956,
+   "x": "Observed",
+   "y": "se.ACE"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Microeukaryotic indicators of freshwater ecosystem condition from a national river monitor' (Zenodo, doi 10.5281/zenodo.24136801): 'se.ACE' follows a power law in 'Observed' (R\u00b2 = 0.975 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24136801",
+   "held_out_r2": 0.9772,
+   "held_out_rows": 680,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-62dc5c13e443",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "43bd31be09049d73.csv",
+   "doi": "10.5281/zenodo.24136801",
+   "form": "power law",
+   "params": [
+    -0.6542275892585065,
+    0.48643719721599665
+   ],
+   "seed": 3331773956,
+   "x": "Chao1",
+   "y": "se.ACE"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Microeukaryotic indicators of freshwater ecosystem condition from a national river monitor' (Zenodo, doi 10.5281/zenodo.24136801): 'se.ACE' follows a power law in 'Chao1' (R\u00b2 = 0.974 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24136801",
+   "held_out_r2": 0.9901,
+   "held_out_rows": 680,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-f42a468f42c6",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "43bd31be09049d73.csv",
+   "doi": "10.5281/zenodo.24136801",
+   "form": "power law",
+   "params": [
+    -2.8155239646158905,
+    1.1967467831218492
+   ],
+   "seed": 3331773956,
+   "x": "Chao1",
+   "y": "Fisher"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Microeukaryotic indicators of freshwater ecosystem condition from a national river monitor' (Zenodo, doi 10.5281/zenodo.24136801): 'Fisher' follows a power law in 'Chao1' (R\u00b2 = 0.990 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24136801",
+   "held_out_r2": 0.9921,
+   "held_out_rows": 680,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-b0ef2aa74c72",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "43bd31be09049d73.csv",
+   "doi": "10.5281/zenodo.24136801",
+   "form": "power law",
+   "params": [
+    -2.8540277541522148,
+    1.2039727887586855
+   ],
+   "seed": 3331773956,
+   "x": "ACE",
+   "y": "Fisher"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Microeukaryotic indicators of freshwater ecosystem condition from a national river monitor' (Zenodo, doi 10.5281/zenodo.24136801): 'Fisher' follows a power law in 'ACE' (R\u00b2 = 0.992 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24136801",
+   "held_out_r2": 0.9777,
+   "held_out_rows": 680,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-be36f3cd42b0",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "43bd31be09049d73.csv",
+   "doi": "10.5281/zenodo.24136801",
+   "form": "power law",
+   "params": [
+    -1.0989101177108895,
+    2.409442383960752
+   ],
+   "seed": 3331773956,
+   "x": "se.ACE",
+   "y": "Fisher"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Microeukaryotic indicators of freshwater ecosystem condition from a national river monitor' (Zenodo, doi 10.5281/zenodo.24136801): 'Fisher' follows a power law in 'se.ACE' (R\u00b2 = 0.974 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24136801",
+   "held_out_r2": 0.9167,
+   "held_out_rows": 680,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-584fdfdcba62",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "43bd31be09049d73.csv",
+   "doi": "10.5281/zenodo.24136801",
+   "form": "exponential",
+   "params": [
+    -1.366760285124911,
+    1.0584990125337308
+   ],
+   "seed": 3331773956,
+   "x": "Shannon",
+   "y": "InvSimpson"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Microeukaryotic indicators of freshwater ecosystem condition from a national river monitor' (Zenodo, doi 10.5281/zenodo.24136801): 'InvSimpson' grows exponentially in 'Shannon' (R\u00b2 = 0.916 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24136801",
+   "held_out_r2": 0.9698,
+   "held_out_rows": 690,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-123810532836",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ff6d3147fb80b05c.csv",
+   "doi": "10.5281/zenodo.24136801",
+   "form": "power law",
+   "params": [
+    0.14179603510437008,
+    0.9607089237157176
+   ],
+   "seed": 1971584265,
+   "x": "zenv.cp",
+   "y": "Q50"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Microeukaryotic indicators of freshwater ecosystem condition from a national river monitor' (Zenodo, doi 10.5281/zenodo.24136801): 'Q50' follows a power law in 'zenv.cp' (R\u00b2 = 0.960 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.n5tb2rc0j",
+   "held_out_r2": 0.148,
+   "held_out_rows": 40,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-03fbd03f9566",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "a93e79e57af06abf.csv",
+   "doi": "10.5061/dryad.n5tb2rc0j",
+   "form": "linear",
+   "params": [
+    -0.0415224677076117,
+    0.918811755833293
+   ],
+   "seed": 396240891,
+   "x": "acres",
+   "y": "site.acerage.estimate"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Where should they come from? Where should they go? Several measures of seed source localit' (Zenodo, doi 10.5061/dryad.n5tb2rc0j): 'site.acerage.estimate' is linear in 'acres' (R\u00b2 = 0.938 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23512088",
+   "held_out_r2": 0.9176,
+   "held_out_rows": 31,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-129e3d14ae0a",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "0a8117c3a3003f82.csv",
+   "doi": "10.5281/zenodo.23512088",
+   "form": "logarithmic",
+   "params": [
+    -55.86380680251577,
+    28.145323377717197
+   ],
+   "seed": 2429880661,
+   "x": "N15_Air",
+   "y": "S34_VCDT"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Dataset for \"A possible contribution of species-specific gut microbiota to trophic niche d' (Zenodo, doi 10.5281/zenodo.23512088): 'S34_VCDT' grows logarithmically in 'N15_Air' (R\u00b2 = 0.907 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.bk3j9kd9g",
+   "held_out_r2": 0.9078,
+   "held_out_rows": 123,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-cf3d08e4586d",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "19d018a52c0e58d6.csv",
+   "doi": "10.5061/dryad.bk3j9kd9g",
+   "form": "exponential",
+   "params": [
+    -0.25871730095053674,
+    0.7329042484104238
+   ],
+   "seed": 1424769397,
+   "x": "shannon",
+   "y": "invsimpson"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'A time-lagged association between the gut microbiome, nestling weight and nestling surviva' (Zenodo, doi 10.5061/dryad.bk3j9kd9g): 'invsimpson' grows exponentially in 'shannon' (R\u00b2 = 0.928 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.w3r2280v7",
+   "held_out_r2": 0.9798,
+   "held_out_rows": 956,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-7aba2500f3b2",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "616d72c3cd62595c.csv",
+   "doi": "10.5061/dryad.w3r2280v7",
+   "form": "linear",
+   "params": [
+    -0.15115946379618173,
+    0.9776338742803833
+   ],
+   "seed": 1720377778,
+   "x": "HOMO.n.day",
+   "y": "HIKER.n.day"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Human presence and infrastructure impact wildlife nocturnality differently acro' (Zenodo, doi 10.5061/dryad.w3r2280v7): 'HIKER.n.day' is linear in 'HOMO.n.day' (R\u00b2 = 0.990 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
