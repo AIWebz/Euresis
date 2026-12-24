@@ -181164,6 +181164,16 @@
    "family": "insurance and risk",
    "expr": "sqrt(-L*p + 1)/(p*sqrt(1 - L) - p + 1 + 1/(p*sqrt(1 - L) - p + 1) + (p*sqrt(1 - L) - p + 1)**(-2))",
    "why": "affine combination of known quantities (expected wealth, Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(-2*r**3/3 + r**2*v + 2/3)/(2*r**3/3 + r**2*v - r**2 + 4/3)",
+   "why": "affine combination of known quantities (expected revenue, Welfare Reserve Efficiency with Seller Value and Bidder Surplus [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "two-body decay",
+   "expr": "sqrt((1 - (a + b)**2)*(1 - (a - b)**2)) / (sqrt((a**2 - b**2 + 1)**2 + (-a**2 + b**2 + 1)**2) - 1)",
+   "why": "affine combination of known quantities (momentum of each product / (Mc), Quality Factor [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -197808,7 +197818,21 @@
   "insurance and risk|Relative Risk Aversion Ratio [model-proposed; physical meaning unverified]|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]",
   "insurance and risk|Risk Sensitivity Index [model-proposed; physical meaning unverified]|Insurance Efficiency Ratio [model-proposed; physical meaning unverified]",
   "insurance and risk|Risk Sensitivity Index [model-proposed; physical meaning unverified]|Insurance Quality Factor [model-proposed; physical meaning unverified]",
-  "insurance and risk|Risk Sensitivity Index [model-proposed; physical meaning unverified]|Insurance Quality Factor Adjusted [model-proposed; physical meaning unverified]"
+  "insurance and risk|Risk Sensitivity Index [model-proposed; physical meaning unverified]|Insurance Quality Factor Adjusted [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Welfare Reserve Efficiency with Seller Value and Bidder Surplus [model-proposed; physical meaning unverified]|Bidder Surplus Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Welfare Reserve Efficiency with Seller Value and Bidder Surplus [model-proposed; physical meaning unverified]|Welfare Efficiency with Seller Value Ratio [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Welfare Reserve Efficiency with Seller Value and Bidder Surplus [model-proposed; physical meaning unverified]|Welfare Reserve Efficiency with Seller Value and Reserve Ratio [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Welfare Reserve Efficiency with Seller Value and Bidder Surplus [model-proposed; physical meaning unverified]|Welfare Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Welfare Reserve Efficiency with Seller Value and Bidder Surplus [model-proposed; physical meaning unverified]|Bidder Surplus Reserve Elasticity with Seller Value [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Welfare Reserve Efficiency with Seller Value and Bidder Surplus [model-proposed; physical meaning unverified]|Bidder Surplus Efficiency with Seller Value [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Welfare Reserve Efficiency with Seller Value and Bidder Surplus [model-proposed; physical meaning unverified]|Bidder Surplus Efficiency Ratio with Seller Value [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Welfare Reserve Efficiency with Seller Value and Bidder Surplus [model-proposed; physical meaning unverified]|Welfare Reserve Elasticity Ratio with Seller Value [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Welfare Reserve Efficiency with Seller Value and Bidder Surplus [model-proposed; physical meaning unverified]|Welfare Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Welfare Reserve Efficiency with Seller Value and Bidder Surplus [model-proposed; physical meaning unverified]|Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Welfare Reserve Efficiency with Seller Value and Bidder Surplus [model-proposed; physical meaning unverified]|Bidder Surplus Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Welfare Reserve Efficiency with Seller Value and Bidder Surplus [model-proposed; physical meaning unverified]|Reserve Price Adjustment with Seller Value [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Welfare Reserve Efficiency with Seller Value and Bidder Surplus [model-proposed; physical meaning unverified]|Bidder Surplus Efficiency with Seller Value and Reserve Ratio [model-proposed; physical meaning unverified]",
+  "auction with a reserve price|Welfare Reserve Efficiency with Seller Value and Bidder Surplus [model-proposed; physical meaning unverified]|Bidder Surplus Efficiency Ratio with Seller Value and Reserve [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -222728,9 +222752,51 @@
    "f": "Relative Risk Adjustment Index Adjusted [model-proposed; physical meaning unverified]",
    "g": "Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]",
    "k": "3/2"
+  },
+  {
+   "family": "auction with a reserve price",
+   "f": "Welfare Reserve Efficiency with Seller Value and Bidder Surplus [model-proposed; physical meaning unverified]",
+   "g": "Bidder Surplus Efficiency Ratio [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "auction with a reserve price",
+   "f": "Welfare Reserve Efficiency with Seller Value and Bidder Surplus [model-proposed; physical meaning unverified]",
+   "g": "Welfare Efficiency with Seller Value Ratio [model-proposed; physical meaning unverified]",
+   "k": "1/2"
+  },
+  {
+   "family": "auction with a reserve price",
+   "f": "Welfare Reserve Efficiency with Seller Value and Bidder Surplus [model-proposed; physical meaning unverified]",
+   "g": "Welfare Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+   "k": "1/2"
+  },
+  {
+   "family": "auction with a reserve price",
+   "f": "Welfare Reserve Efficiency with Seller Value and Bidder Surplus [model-proposed; physical meaning unverified]",
+   "g": "Welfare Reserve Elasticity Ratio with Seller Value [model-proposed; physical meaning unverified]",
+   "k": "1/2"
+  },
+  {
+   "family": "auction with a reserve price",
+   "f": "Welfare Reserve Efficiency with Seller Value and Bidder Surplus [model-proposed; physical meaning unverified]",
+   "g": "Welfare Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+   "k": "1/2"
+  },
+  {
+   "family": "auction with a reserve price",
+   "f": "Welfare Reserve Efficiency with Seller Value and Bidder Surplus [model-proposed; physical meaning unverified]",
+   "g": "Bidder Surplus Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+   "k": "1/2"
+  },
+  {
+   "family": "auction with a reserve price",
+   "f": "Welfare Reserve Efficiency with Seller Value and Bidder Surplus [model-proposed; physical meaning unverified]",
+   "g": "Bidder Surplus Efficiency Ratio with Seller Value and Reserve [model-proposed; physical meaning unverified]",
+   "k": "2/3"
   }
  ],
- "rounds": 12799,
+ "rounds": 12801,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
