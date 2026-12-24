@@ -342607,5 +342607,2894 @@
   "statement": "In 'Large-scale reforestation can increase water yield and reduce drought risk for water-insec' (Zenodo, doi 10.5061/dryad.5mkkwh78k): 'r_refor' is linear in 'r_base' (R\u00b2 = 0.977 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18991175",
+   "held_out_r2": 0.6665,
+   "held_out_rows": 121,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-8cfd4beed623",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "f29ddb0a66106126.csv",
+   "doi": "10.5281/zenodo.18991175",
+   "form": "linear",
+   "params": [
+    570.2789701331426,
+    1.0310196586209601
+   ],
+   "seed": 3153459237,
+   "x": "n_naive",
+   "y": "n_expert"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Aquatic Flow Cytometry Inter-Laboratory Calibration' (Zenodo, doi 10.5281/zenodo.18991175): 'n_expert' is linear in 'n_naive' (R\u00b2 = 0.979 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18991175",
+   "held_out_r2": 0.988,
+   "held_out_rows": 121,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-8d0db1590225",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "f29ddb0a66106126.csv",
+   "doi": "10.5281/zenodo.18991175",
+   "form": "power law",
+   "params": [
+    0.18055637635585803,
+    0.9743560432103259
+   ],
+   "seed": 3153459237,
+   "x": "abundance_expert",
+   "y": "abundance_naive"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Aquatic Flow Cytometry Inter-Laboratory Calibration' (Zenodo, doi 10.5281/zenodo.18991175): 'abundance_naive' follows a power law in 'abundance_expert' (R\u00b2 = 0.988 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18991175",
+   "held_out_r2": 0.9632,
+   "held_out_rows": 1650,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-ef6c2921d2d4",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "18ec5ab0e10791a6.csv",
+   "doi": "10.5281/zenodo.18991175",
+   "form": "power law",
+   "params": [
+    0.19035536831878092,
+    0.993446811723392
+   ],
+   "seed": 411388970,
+   "x": "geom",
+   "y": "mean"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Aquatic Flow Cytometry Inter-Laboratory Calibration' (Zenodo, doi 10.5281/zenodo.18991175): 'mean' follows a power law in 'geom' (R\u00b2 = 0.947 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.12686296",
+   "held_out_r2": 0.9681,
+   "held_out_rows": 139,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-53a974f2382b",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "60d9e5a24633c2ef.csv",
+   "doi": "10.5281/zenodo.12686296",
+   "form": "exponential",
+   "params": [
+    15.51861382453989,
+    -0.0006010435165320579
+   ],
+   "seed": 1765148147,
+   "x": "Elevation",
+   "y": "RW_Grid"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data and RCode used in Andraczek et al. \"Causal inference methods reveal weak reciprocal r' (Zenodo, doi 10.5281/zenodo.12686296): 'RW_Grid' grows exponentially in 'Elevation' (R\u00b2 = 0.977 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.12686296",
+   "held_out_r2": 0.976,
+   "held_out_rows": 139,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-bcab5740a8da",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "60d9e5a24633c2ef.csv",
+   "doi": "10.5281/zenodo.12686296",
+   "form": "linear",
+   "params": [
+    5911944.121507447,
+    -730.2603268812893
+   ],
+   "seed": 1765148147,
+   "x": "Elevation",
+   "y": "HW_Grid"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data and RCode used in Andraczek et al. \"Causal inference methods reveal weak reciprocal r' (Zenodo, doi 10.5281/zenodo.12686296): 'HW_Grid' is linear in 'Elevation' (R\u00b2 = 0.982 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.12686296",
+   "held_out_r2": 0.9888,
+   "held_out_rows": 139,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-722fd55543db",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "60d9e5a24633c2ef.csv",
+   "doi": "10.5281/zenodo.12686296",
+   "form": "logarithmic",
+   "params": [
+    -12785580.964847438,
+    1204701.7776300302
+   ],
+   "seed": 1765148147,
+   "x": "RW_Grid",
+   "y": "HW_Grid"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data and RCode used in Andraczek et al. \"Causal inference methods reveal weak reciprocal r' (Zenodo, doi 10.5281/zenodo.12686296): 'HW_Grid' grows logarithmically in 'RW_Grid' (R\u00b2 = 0.989 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24559239",
+   "held_out_r2": 0.9171,
+   "held_out_rows": 33,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-4f95bae7c02e",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "b9e630566ede76e6.csv",
+   "doi": "10.5281/zenodo.24559239",
+   "form": "logarithmic",
+   "params": [
+    0.5143204382993218,
+    -0.05621783678450528
+   ],
+   "seed": 433153220,
+   "x": "t_s",
+   "y": "shape1"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Scripts and derived tables for \"The Information Content of Battery Rest Relaxation: First ' (Zenodo, doi 10.5281/zenodo.24559239): 'shape1' grows logarithmically in 't_s' (R\u00b2 = 0.919 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.17970104",
+   "held_out_r2": 0.9393,
+   "held_out_rows": 5012,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-d85ac7b648e1",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "91ae442179291ce3.csv",
+   "doi": "10.5281/zenodo.17970104",
+   "form": "power law",
+   "params": [
+    -0.399927407934339,
+    0.9772603384053649
+   ],
+   "seed": 4013953118,
+   "x": "max",
+   "y": "mean"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'AGIcam Dataset: In-Field IoT Sensor Data for Wheat Phenotyping and Yield Prediction' (Zenodo, doi 10.5281/zenodo.17970104): 'mean' follows a power law in 'max' (R\u00b2 = 0.939 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.17970104",
+   "held_out_r2": 0.9377,
+   "held_out_rows": 5012,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-a2a11993387d",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "91ae442179291ce3.csv",
+   "doi": "10.5281/zenodo.17970104",
+   "form": "power law",
+   "params": [
+    -0.40028662875403714,
+    0.9758673078331473
+   ],
+   "seed": 4013953118,
+   "x": "max",
+   "y": "median"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'AGIcam Dataset: In-Field IoT Sensor Data for Wheat Phenotyping and Yield Prediction' (Zenodo, doi 10.5281/zenodo.17970104): 'median' follows a power law in 'max' (R\u00b2 = 0.938 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.17970104",
+   "held_out_r2": 0.9757,
+   "held_out_rows": 5012,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-71cf48d09e29",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "91ae442179291ce3.csv",
+   "doi": "10.5281/zenodo.17970104",
+   "form": "power law",
+   "params": [
+    -0.25491306137646663,
+    0.978446431609833
+   ],
+   "seed": 4013953118,
+   "x": "max",
+   "y": "p95"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'AGIcam Dataset: In-Field IoT Sensor Data for Wheat Phenotyping and Yield Prediction' (Zenodo, doi 10.5281/zenodo.17970104): 'p95' follows a power law in 'max' (R\u00b2 = 0.975 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.17970104",
+   "held_out_r2": 0.968,
+   "held_out_rows": 5012,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-7a4264639826",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "91ae442179291ce3.csv",
+   "doi": "10.5281/zenodo.17970104",
+   "form": "power law",
+   "params": [
+    -0.2881357217531201,
+    0.9778210097445501
+   ],
+   "seed": 4013953118,
+   "x": "max",
+   "y": "p90"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'AGIcam Dataset: In-Field IoT Sensor Data for Wheat Phenotyping and Yield Prediction' (Zenodo, doi 10.5281/zenodo.17970104): 'p90' follows a power law in 'max' (R\u00b2 = 0.968 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.17970104",
+   "held_out_r2": 0.9628,
+   "held_out_rows": 5012,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-fb39f025ce8b",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "91ae442179291ce3.csv",
+   "doi": "10.5281/zenodo.17970104",
+   "form": "power law",
+   "params": [
+    -0.30931055398785995,
+    0.9771679519351097
+   ],
+   "seed": 4013953118,
+   "x": "max",
+   "y": "p85"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'AGIcam Dataset: In-Field IoT Sensor Data for Wheat Phenotyping and Yield Prediction' (Zenodo, doi 10.5281/zenodo.17970104): 'p85' follows a power law in 'max' (R\u00b2 = 0.963 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.17970104",
+   "held_out_r2": 0.9883,
+   "held_out_rows": 5012,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-e7526344876e",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "91ae442179291ce3.csv",
+   "doi": "10.5281/zenodo.17970104",
+   "form": "power law",
+   "params": [
+    0.14302571562106728,
+    0.976914276235499
+   ],
+   "seed": 4013953118,
+   "x": "mean",
+   "y": "p95"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'AGIcam Dataset: In-Field IoT Sensor Data for Wheat Phenotyping and Yield Prediction' (Zenodo, doi 10.5281/zenodo.17970104): 'p95' follows a power law in 'mean' (R\u00b2 = 0.988 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.17970104",
+   "held_out_r2": 0.9873,
+   "held_out_rows": 5012,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-bf9dc827eac6",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "91ae442179291ce3.csv",
+   "doi": "10.5281/zenodo.17970104",
+   "form": "power law",
+   "params": [
+    0.14382130507980595,
+    0.9772020731009249
+   ],
+   "seed": 4013953118,
+   "x": "median",
+   "y": "p95"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'AGIcam Dataset: In-Field IoT Sensor Data for Wheat Phenotyping and Yield Prediction' (Zenodo, doi 10.5281/zenodo.17970104): 'p95' follows a power law in 'median' (R\u00b2 = 0.988 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.wh70rxwrb",
+   "held_out_r2": 0.9857,
+   "held_out_rows": 32,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-23e7304b737c",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "63c0609aeb0bc61b.csv",
+   "doi": "10.5061/dryad.wh70rxwrb",
+   "form": "linear",
+   "params": [
+    1.2919106209140168,
+    0.9393206627294207
+   ],
+   "seed": 3725938358,
+   "x": "t_median",
+   "y": "t_med_corr"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data and analysis from: Body mass, temperature, and depth shape the maximum intrinsic rate' (Zenodo, doi 10.5061/dryad.wh70rxwrb): 't_med_corr' is linear in 't_median' (R\u00b2 = 0.981 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.wh70rxwrb",
+   "held_out_r2": 0.9847,
+   "held_out_rows": 32,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-daf9ce313c0f",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "63c0609aeb0bc61b.csv",
+   "doi": "10.5061/dryad.wh70rxwrb",
+   "form": "exponential",
+   "params": [
+    3.7431056654832013,
+    -0.0032333181696814406
+   ],
+   "seed": 3725938358,
+   "x": "t_median",
+   "y": "invtemp"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data and analysis from: Body mass, temperature, and depth shape the maximum intrinsic rate' (Zenodo, doi 10.5061/dryad.wh70rxwrb): 'invtemp' grows exponentially in 't_median' (R\u00b2 = 0.981 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35019643.v1",
+   "held_out_r2": 0.9819,
+   "held_out_rows": 45,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-7ba56cc0a217",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "0e85716d00b71213.csv",
+   "doi": "10.6084/m9.figshare.35019643.v1",
+   "form": "power law",
+   "params": [
+    0.14380000618558306,
+    1.6333099467692513
+   ],
+   "seed": 2761071775,
+   "x": "XLZ121",
+   "y": "XLK141"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Transcriptome atlas of three tobacco (Nicotiana tabacum) cultivars across developmental st' (Figshare, doi 10.6084/m9.figshare.35019643.v1): 'XLK141' follows a power law in 'XLZ121' (R\u00b2 = 0.966 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35019643.v1",
+   "held_out_r2": 0.9759,
+   "held_out_rows": 45,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-649535101830",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "0e85716d00b71213.csv",
+   "doi": "10.6084/m9.figshare.35019643.v1",
+   "form": "power law",
+   "params": [
+    0.20091565183231302,
+    1.774278787173332
+   ],
+   "seed": 2761071775,
+   "x": "XLZ121",
+   "y": "XLK142"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Transcriptome atlas of three tobacco (Nicotiana tabacum) cultivars across developmental st' (Figshare, doi 10.6084/m9.figshare.35019643.v1): 'XLK142' follows a power law in 'XLZ121' (R\u00b2 = 0.966 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35019643.v1",
+   "held_out_r2": 0.9843,
+   "held_out_rows": 45,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-b2d64fa3402c",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "0e85716d00b71213.csv",
+   "doi": "10.6084/m9.figshare.35019643.v1",
+   "form": "power law",
+   "params": [
+    0.13270859684260852,
+    1.5239158636850034
+   ],
+   "seed": 2761071775,
+   "x": "XLZ121",
+   "y": "XLK143"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Transcriptome atlas of three tobacco (Nicotiana tabacum) cultivars across developmental st' (Figshare, doi 10.6084/m9.figshare.35019643.v1): 'XLK143' follows a power law in 'XLZ121' (R\u00b2 = 0.971 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35019643.v1",
+   "held_out_r2": 0.9701,
+   "held_out_rows": 45,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-4e9676b26178",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "0e85716d00b71213.csv",
+   "doi": "10.6084/m9.figshare.35019643.v1",
+   "form": "power law",
+   "params": [
+    0.12836376371554037,
+    1.5006456399228714
+   ],
+   "seed": 2761071775,
+   "x": "XLZ121",
+   "y": "XLY161"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Transcriptome atlas of three tobacco (Nicotiana tabacum) cultivars across developmental st' (Figshare, doi 10.6084/m9.figshare.35019643.v1): 'XLY161' follows a power law in 'XLZ121' (R\u00b2 = 0.971 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35019643.v1",
+   "held_out_r2": 0.9723,
+   "held_out_rows": 45,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-7cecab9374df",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "0e85716d00b71213.csv",
+   "doi": "10.6084/m9.figshare.35019643.v1",
+   "form": "power law",
+   "params": [
+    0.16803869437577512,
+    1.6610003622018519
+   ],
+   "seed": 2761071775,
+   "x": "XLZ121",
+   "y": "XLY162"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Transcriptome atlas of three tobacco (Nicotiana tabacum) cultivars across developmental st' (Figshare, doi 10.6084/m9.figshare.35019643.v1): 'XLY162' follows a power law in 'XLZ121' (R\u00b2 = 0.968 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35019643.v1",
+   "held_out_r2": 0.9712,
+   "held_out_rows": 45,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-99eb8a4dd4f5",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "0e85716d00b71213.csv",
+   "doi": "10.6084/m9.figshare.35019643.v1",
+   "form": "linear",
+   "params": [
+    -0.18715137655574257,
+    1.2213132633885273
+   ],
+   "seed": 2761071775,
+   "x": "XLZ121",
+   "y": "XLY163"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Transcriptome atlas of three tobacco (Nicotiana tabacum) cultivars across developmental st' (Figshare, doi 10.6084/m9.figshare.35019643.v1): 'XLY163' is linear in 'XLZ121' (R\u00b2 = 0.968 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35019643.v1",
+   "held_out_r2": 0.9381,
+   "held_out_rows": 45,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-dbe078215c80",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "0e85716d00b71213.csv",
+   "doi": "10.6084/m9.figshare.35019643.v1",
+   "form": "power law",
+   "params": [
+    0.22146292649168378,
+    2.0944570402309526
+   ],
+   "seed": 2761071775,
+   "x": "XLZ121",
+   "y": "XLK83"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Transcriptome atlas of three tobacco (Nicotiana tabacum) cultivars across developmental st' (Figshare, doi 10.6084/m9.figshare.35019643.v1): 'XLK83' follows a power law in 'XLZ121' (R\u00b2 = 0.922 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35019643.v1",
+   "held_out_r2": 0.9818,
+   "held_out_rows": 45,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-4b0ead4d7d82",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "0e85716d00b71213.csv",
+   "doi": "10.6084/m9.figshare.35019643.v1",
+   "form": "power law",
+   "params": [
+    0.017376465457924317,
+    1.0066314267031378
+   ],
+   "seed": 2761071775,
+   "x": "XLZ122",
+   "y": "XLY161"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Transcriptome atlas of three tobacco (Nicotiana tabacum) cultivars across developmental st' (Figshare, doi 10.6084/m9.figshare.35019643.v1): 'XLY161' follows a power law in 'XLZ122' (R\u00b2 = 0.987 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35019643.v1",
+   "held_out_r2": 0.98,
+   "held_out_rows": 45,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-f8f8cdce3de2",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "0e85716d00b71213.csv",
+   "doi": "10.6084/m9.figshare.35019643.v1",
+   "form": "power law",
+   "params": [
+    0.044492911142498814,
+    1.1129720006067196
+   ],
+   "seed": 2761071775,
+   "x": "XLZ122",
+   "y": "XLY162"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Transcriptome atlas of three tobacco (Nicotiana tabacum) cultivars across developmental st' (Figshare, doi 10.6084/m9.figshare.35019643.v1): 'XLY162' follows a power law in 'XLZ122' (R\u00b2 = 0.981 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35019643.v1",
+   "held_out_r2": 0.9807,
+   "held_out_rows": 45,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-b290f8916b4e",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "0e85716d00b71213.csv",
+   "doi": "10.6084/m9.figshare.35019643.v1",
+   "form": "power law",
+   "params": [
+    0.030311017174449846,
+    1.1098144829626881
+   ],
+   "seed": 2761071775,
+   "x": "XLZ122",
+   "y": "XLY163"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Transcriptome atlas of three tobacco (Nicotiana tabacum) cultivars across developmental st' (Figshare, doi 10.6084/m9.figshare.35019643.v1): 'XLY163' follows a power law in 'XLZ122' (R\u00b2 = 0.975 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35019643.v1",
+   "held_out_r2": 0.9575,
+   "held_out_rows": 45,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-b6e915335b89",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "0e85716d00b71213.csv",
+   "doi": "10.6084/m9.figshare.35019643.v1",
+   "form": "power law",
+   "params": [
+    0.08563535944674767,
+    1.4384132241208363
+   ],
+   "seed": 2761071775,
+   "x": "XLZ122",
+   "y": "XLK83"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Transcriptome atlas of three tobacco (Nicotiana tabacum) cultivars across developmental st' (Figshare, doi 10.6084/m9.figshare.35019643.v1): 'XLK83' follows a power law in 'XLZ122' (R\u00b2 = 0.981 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35019643.v1",
+   "held_out_r2": 0.9856,
+   "held_out_rows": 45,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-dfcfe2bd341e",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "0e85716d00b71213.csv",
+   "doi": "10.6084/m9.figshare.35019643.v1",
+   "form": "power law",
+   "params": [
+    0.027148813607578315,
+    1.0250769993896505
+   ],
+   "seed": 2761071775,
+   "x": "XLZ123",
+   "y": "XLY161"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Transcriptome atlas of three tobacco (Nicotiana tabacum) cultivars across developmental st' (Figshare, doi 10.6084/m9.figshare.35019643.v1): 'XLY161' follows a power law in 'XLZ123' (R\u00b2 = 0.986 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35019643.v1",
+   "held_out_r2": 0.9807,
+   "held_out_rows": 45,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-ba686e929719",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "0e85716d00b71213.csv",
+   "doi": "10.6084/m9.figshare.35019643.v1",
+   "form": "power law",
+   "params": [
+    0.05413786708097337,
+    1.1313299062119302
+   ],
+   "seed": 2761071775,
+   "x": "XLZ123",
+   "y": "XLY162"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Transcriptome atlas of three tobacco (Nicotiana tabacum) cultivars across developmental st' (Figshare, doi 10.6084/m9.figshare.35019643.v1): 'XLY162' follows a power law in 'XLZ123' (R\u00b2 = 0.977 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35019643.v1",
+   "held_out_r2": 0.9803,
+   "held_out_rows": 45,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-de25e69444fd",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "0e85716d00b71213.csv",
+   "doi": "10.6084/m9.figshare.35019643.v1",
+   "form": "power law",
+   "params": [
+    0.03923581099752181,
+    1.1269039016527906
+   ],
+   "seed": 2761071775,
+   "x": "XLZ123",
+   "y": "XLY163"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Transcriptome atlas of three tobacco (Nicotiana tabacum) cultivars across developmental st' (Figshare, doi 10.6084/m9.figshare.35019643.v1): 'XLY163' follows a power law in 'XLZ123' (R\u00b2 = 0.968 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35019643.v1",
+   "held_out_r2": 0.945,
+   "held_out_rows": 45,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-8fc40bfcf01d",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "0e85716d00b71213.csv",
+   "doi": "10.6084/m9.figshare.35019643.v1",
+   "form": "linear",
+   "params": [
+    -0.19501539236999338,
+    1.1935143816792189
+   ],
+   "seed": 2761071775,
+   "x": "XLZ123",
+   "y": "XLK82"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Transcriptome atlas of three tobacco (Nicotiana tabacum) cultivars across developmental st' (Figshare, doi 10.6084/m9.figshare.35019643.v1): 'XLK82' is linear in 'XLZ123' (R\u00b2 = 0.902 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35019643.v1",
+   "held_out_r2": 0.9566,
+   "held_out_rows": 45,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-a5e7766fa467",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "0e85716d00b71213.csv",
+   "doi": "10.6084/m9.figshare.35019643.v1",
+   "form": "power law",
+   "params": [
+    0.09960232211251908,
+    1.4647758650058924
+   ],
+   "seed": 2761071775,
+   "x": "XLZ123",
+   "y": "XLK83"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Transcriptome atlas of three tobacco (Nicotiana tabacum) cultivars across developmental st' (Figshare, doi 10.6084/m9.figshare.35019643.v1): 'XLK83' follows a power law in 'XLZ123' (R\u00b2 = 0.981 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35019643.v1",
+   "held_out_r2": 0.8919,
+   "held_out_rows": 1419,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-43820a0e9e7c",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "1c3134855a105b70.csv",
+   "doi": "10.6084/m9.figshare.35019643.v1",
+   "form": "power law",
+   "params": [
+    0.32110737115702487,
+    0.5223361560091611
+   ],
+   "seed": 3074973872,
+   "x": "pvalue",
+   "y": "p.adjust"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Transcriptome atlas of three tobacco (Nicotiana tabacum) cultivars across developmental st' (Figshare, doi 10.6084/m9.figshare.35019643.v1): 'p.adjust' follows a power law in 'pvalue' (R\u00b2 = 0.923 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35019643.v1",
+   "held_out_r2": 0.955,
+   "held_out_rows": 206,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-31d79ef81c60",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "05061dbba5992246.csv",
+   "doi": "10.6084/m9.figshare.35019643.v1",
+   "form": "linear",
+   "params": [
+    0.008781165752817562,
+    2.9934481014158716
+   ],
+   "seed": 2401858729,
+   "x": "enrichmentScore",
+   "y": "NES"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Transcriptome atlas of three tobacco (Nicotiana tabacum) cultivars across developmental st' (Figshare, doi 10.6084/m9.figshare.35019643.v1): 'NES' is linear in 'enrichmentScore' (R\u00b2 = 0.950 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "held_out_r2": 0.9633,
+   "held_out_rows": 78,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-c6e1cce6e07e",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "6935b2b56490070d.csv",
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "form": "linear",
+   "params": [
+    0.005662863969340088,
+    0.028528771352858147
+   ],
+   "seed": 3075387454,
+   "x": "Mass (kg)",
+   "y": "8.0 mm (kg)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Gravel transport from impact plates in Goodwin Creek Experimental Watershed, Pa' (Figshare, doi 10.15482/USDA.ADC/28019993.v1): '8.0 mm (kg)' is linear in 'Mass (kg)' (R\u00b2 = 0.959 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "held_out_r2": 0.9875,
+   "held_out_rows": 78,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-88e788bfaeee",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "6935b2b56490070d.csv",
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "form": "linear",
+   "params": [
+    0.022008757082379996,
+    0.16379544587429584
+   ],
+   "seed": 3075387454,
+   "x": "Mass (kg)",
+   "y": "9.5 mm (kg)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Gravel transport from impact plates in Goodwin Creek Experimental Watershed, Pa' (Figshare, doi 10.15482/USDA.ADC/28019993.v1): '9.5 mm (kg)' is linear in 'Mass (kg)' (R\u00b2 = 0.984 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "held_out_r2": 0.9428,
+   "held_out_rows": 78,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-b4e1149c794d",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "6935b2b56490070d.csv",
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "form": "linear",
+   "params": [
+    -0.010039469108310002,
+    0.079231059360316
+   ],
+   "seed": 3075387454,
+   "x": "Mass (kg)",
+   "y": "22.6 mm (kg)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Gravel transport from impact plates in Goodwin Creek Experimental Watershed, Pa' (Figshare, doi 10.15482/USDA.ADC/28019993.v1): '22.6 mm (kg)' is linear in 'Mass (kg)' (R\u00b2 = 0.944 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "held_out_r2": 0.9388,
+   "held_out_rows": 78,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-27c0917f1a93",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "6935b2b56490070d.csv",
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "form": "linear",
+   "params": [
+    -0.006313938723901009,
+    0.04973812454027701
+   ],
+   "seed": 3075387454,
+   "x": "Mass (kg)",
+   "y": "26.9 mm (kg)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Gravel transport from impact plates in Goodwin Creek Experimental Watershed, Pa' (Figshare, doi 10.15482/USDA.ADC/28019993.v1): '26.9 mm (kg)' is linear in 'Mass (kg)' (R\u00b2 = 0.930 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "held_out_r2": 0.7942,
+   "held_out_rows": 78,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-987677f081f4",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "6935b2b56490070d.csv",
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "form": "linear",
+   "params": [
+    -0.009821118405006194,
+    0.03933355426451958
+   ],
+   "seed": 3075387454,
+   "x": "Mass (kg)",
+   "y": "32 mm (kg)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Gravel transport from impact plates in Goodwin Creek Experimental Watershed, Pa' (Figshare, doi 10.15482/USDA.ADC/28019993.v1): '32 mm (kg)' is linear in 'Mass (kg)' (R\u00b2 = 0.939 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "held_out_r2": 0.9633,
+   "held_out_rows": 78,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-8432d8d0dc59",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "6935b2b56490070d.csv",
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "form": "linear",
+   "params": [
+    0.00566286396934028,
+    8.558631405857433
+   ],
+   "seed": 3075387454,
+   "x": "Rate (kg/s)",
+   "y": "8.0 mm (kg)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Gravel transport from impact plates in Goodwin Creek Experimental Watershed, Pa' (Figshare, doi 10.15482/USDA.ADC/28019993.v1): '8.0 mm (kg)' is linear in 'Rate (kg/s)' (R\u00b2 = 0.959 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "held_out_r2": 0.9875,
+   "held_out_rows": 78,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-301a05d50224",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "6935b2b56490070d.csv",
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "form": "linear",
+   "params": [
+    0.02200875708238122,
+    49.13863376228869
+   ],
+   "seed": 3075387454,
+   "x": "Rate (kg/s)",
+   "y": "9.5 mm (kg)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Gravel transport from impact plates in Goodwin Creek Experimental Watershed, Pa' (Figshare, doi 10.15482/USDA.ADC/28019993.v1): '9.5 mm (kg)' is linear in 'Rate (kg/s)' (R\u00b2 = 0.984 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "held_out_r2": 0.9428,
+   "held_out_rows": 78,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-a639c32957c9",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "6935b2b56490070d.csv",
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "form": "linear",
+   "params": [
+    -0.01003946910830936,
+    23.769317808094776
+   ],
+   "seed": 3075387454,
+   "x": "Rate (kg/s)",
+   "y": "22.6 mm (kg)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Gravel transport from impact plates in Goodwin Creek Experimental Watershed, Pa' (Figshare, doi 10.15482/USDA.ADC/28019993.v1): '22.6 mm (kg)' is linear in 'Rate (kg/s)' (R\u00b2 = 0.944 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "held_out_r2": 0.9388,
+   "held_out_rows": 78,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-98e50e9cb81e",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "6935b2b56490070d.csv",
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "form": "linear",
+   "params": [
+    -0.006313938723900703,
+    14.921437362083086
+   ],
+   "seed": 3075387454,
+   "x": "Rate (kg/s)",
+   "y": "26.9 mm (kg)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Gravel transport from impact plates in Goodwin Creek Experimental Watershed, Pa' (Figshare, doi 10.15482/USDA.ADC/28019993.v1): '26.9 mm (kg)' is linear in 'Rate (kg/s)' (R\u00b2 = 0.930 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "held_out_r2": 0.7942,
+   "held_out_rows": 78,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-3aa7d21b2d30",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "6935b2b56490070d.csv",
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "form": "linear",
+   "params": [
+    -0.009821118405005902,
+    11.800066279355859
+   ],
+   "seed": 3075387454,
+   "x": "Rate (kg/s)",
+   "y": "32 mm (kg)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Gravel transport from impact plates in Goodwin Creek Experimental Watershed, Pa' (Figshare, doi 10.15482/USDA.ADC/28019993.v1): '32 mm (kg)' is linear in 'Rate (kg/s)' (R\u00b2 = 0.939 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "held_out_r2": 0.9073,
+   "held_out_rows": 205,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-c960e2d85775",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "2113f218a362c36f.csv",
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "form": "linear",
+   "params": [
+    0.16286815387926615,
+    0.16518147847043618
+   ],
+   "seed": 1380426300,
+   "x": "Mass (kg)",
+   "y": "11.3 mm (kg)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Gravel transport from impact plates in Goodwin Creek Experimental Watershed, Pa' (Figshare, doi 10.15482/USDA.ADC/28019993.v1): '11.3 mm (kg)' is linear in 'Mass (kg)' (R\u00b2 = 0.911 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "held_out_r2": 0.9821,
+   "held_out_rows": 205,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-22da7b244125",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "2113f218a362c36f.csv",
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "form": "linear",
+   "params": [
+    -0.11176445344228784,
+    0.18944378739856207
+   ],
+   "seed": 1380426300,
+   "x": "Mass (kg)",
+   "y": "16 mm (kg)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Gravel transport from impact plates in Goodwin Creek Experimental Watershed, Pa' (Figshare, doi 10.15482/USDA.ADC/28019993.v1): '16 mm (kg)' is linear in 'Mass (kg)' (R\u00b2 = 0.983 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "held_out_r2": 0.9722,
+   "held_out_rows": 205,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-2c6799f92c33",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "2113f218a362c36f.csv",
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "form": "linear",
+   "params": [
+    -0.08856142668694439,
+    0.1410007319892657
+   ],
+   "seed": 1380426300,
+   "x": "Mass (kg)",
+   "y": "19 mm (kg)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Gravel transport from impact plates in Goodwin Creek Experimental Watershed, Pa' (Figshare, doi 10.15482/USDA.ADC/28019993.v1): '19 mm (kg)' is linear in 'Mass (kg)' (R\u00b2 = 0.979 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "held_out_r2": 0.9073,
+   "held_out_rows": 205,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-7a55c2484996",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "2113f218a362c36f.csv",
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "form": "linear",
+   "params": [
+    0.16286815387926631,
+    49.55444354113087
+   ],
+   "seed": 1380426300,
+   "x": "Rate (kg/s)",
+   "y": "11.3 mm (kg)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Gravel transport from impact plates in Goodwin Creek Experimental Watershed, Pa' (Figshare, doi 10.15482/USDA.ADC/28019993.v1): '11.3 mm (kg)' is linear in 'Rate (kg/s)' (R\u00b2 = 0.911 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "held_out_r2": 0.9821,
+   "held_out_rows": 205,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-475fd3a84292",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "2113f218a362c36f.csv",
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "form": "linear",
+   "params": [
+    -0.11176445344228857,
+    56.83313621956868
+   ],
+   "seed": 1380426300,
+   "x": "Rate (kg/s)",
+   "y": "16 mm (kg)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Gravel transport from impact plates in Goodwin Creek Experimental Watershed, Pa' (Figshare, doi 10.15482/USDA.ADC/28019993.v1): '16 mm (kg)' is linear in 'Rate (kg/s)' (R\u00b2 = 0.983 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "held_out_r2": 0.9722,
+   "held_out_rows": 205,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-c63459bcaf25",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "2113f218a362c36f.csv",
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "form": "linear",
+   "params": [
+    -0.08856142668694394,
+    42.300219596779726
+   ],
+   "seed": 1380426300,
+   "x": "Rate (kg/s)",
+   "y": "19 mm (kg)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Gravel transport from impact plates in Goodwin Creek Experimental Watershed, Pa' (Figshare, doi 10.15482/USDA.ADC/28019993.v1): '19 mm (kg)' is linear in 'Rate (kg/s)' (R\u00b2 = 0.979 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "held_out_r2": 0.9195,
+   "held_out_rows": 100,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-b5ce8c42beee",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ae17d4db5d661529.csv",
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "form": "linear",
+   "params": [
+    -0.0002675298244703745,
+    0.1810329371028579
+   ],
+   "seed": 2603505758,
+   "x": "Mass (kg)",
+   "y": "13.5 mm (kg)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Gravel transport from impact plates in Goodwin Creek Experimental Watershed, Pa' (Figshare, doi 10.15482/USDA.ADC/28019993.v1): '13.5 mm (kg)' is linear in 'Mass (kg)' (R\u00b2 = 0.923 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "held_out_r2": 0.9659,
+   "held_out_rows": 100,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-299ce57637f9",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ae17d4db5d661529.csv",
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "form": "linear",
+   "params": [
+    0.311790043691327,
+    312.2115312449815
+   ],
+   "seed": 2603505758,
+   "x": "Mass (kg)",
+   "y": "CH2 impacts"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Gravel transport from impact plates in Goodwin Creek Experimental Watershed, Pa' (Figshare, doi 10.15482/USDA.ADC/28019993.v1): 'CH2 impacts' is linear in 'Mass (kg)' (R\u00b2 = 0.953 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "held_out_r2": 0.9195,
+   "held_out_rows": 100,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-737ee290e826",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ae17d4db5d661529.csv",
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "form": "linear",
+   "params": [
+    -0.0002675298244698799,
+    54.309881130859104
+   ],
+   "seed": 2603505758,
+   "x": "Rate (kg/s)",
+   "y": "13.5 mm (kg)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Gravel transport from impact plates in Goodwin Creek Experimental Watershed, Pa' (Figshare, doi 10.15482/USDA.ADC/28019993.v1): '13.5 mm (kg)' is linear in 'Rate (kg/s)' (R\u00b2 = 0.923 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "held_out_r2": 0.9659,
+   "held_out_rows": 100,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-dad617de1f8e",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ae17d4db5d661529.csv",
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "form": "linear",
+   "params": [
+    0.31179004369207364,
+    93663.45937349799
+   ],
+   "seed": 2603505758,
+   "x": "Rate (kg/s)",
+   "y": "CH2 impacts"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Gravel transport from impact plates in Goodwin Creek Experimental Watershed, Pa' (Figshare, doi 10.15482/USDA.ADC/28019993.v1): 'CH2 impacts' is linear in 'Rate (kg/s)' (R\u00b2 = 0.953 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "held_out_r2": 0.8372,
+   "held_out_rows": 100,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-3b4c112d4f46",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "ae17d4db5d661529.csv",
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "form": "linear",
+   "params": [
+    -0.200885596345233,
+    7515.8334302284775
+   ],
+   "seed": 2603505758,
+   "x": "8.0 mm (kg)",
+   "y": "CH2 impacts"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Gravel transport from impact plates in Goodwin Creek Experimental Watershed, Pa' (Figshare, doi 10.15482/USDA.ADC/28019993.v1): 'CH2 impacts' is linear in '8.0 mm (kg)' (R\u00b2 = 0.915 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "held_out_r2": 0.9679,
+   "held_out_rows": 100,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-788f7b3da390",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ae17d4db5d661529.csv",
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "form": "linear",
+   "params": [
+    -0.7783389584757844,
+    1415.0618946522202
+   ],
+   "seed": 2603505758,
+   "x": "9.5 mm (kg)",
+   "y": "CH2 impacts"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Gravel transport from impact plates in Goodwin Creek Experimental Watershed, Pa' (Figshare, doi 10.15482/USDA.ADC/28019993.v1): 'CH2 impacts' is linear in '9.5 mm (kg)' (R\u00b2 = 0.988 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "held_out_r2": 0.9772,
+   "held_out_rows": 100,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-392ca4e1a523",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ae17d4db5d661529.csv",
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "form": "linear",
+   "params": [
+    1.6217774006561938,
+    1136.5744574499986
+   ],
+   "seed": 2603505758,
+   "x": "11.3 mm (kg)",
+   "y": "CH2 impacts"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Gravel transport from impact plates in Goodwin Creek Experimental Watershed, Pa' (Figshare, doi 10.15482/USDA.ADC/28019993.v1): 'CH2 impacts' is linear in '11.3 mm (kg)' (R\u00b2 = 0.981 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "held_out_r2": 0.9041,
+   "held_out_rows": 100,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-1c50d8477afb",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ae17d4db5d661529.csv",
+   "doi": "10.15482/USDA.ADC/28019993.v1",
+   "form": "linear",
+   "params": [
+    1.807857487106504,
+    1622.8587072993364
+   ],
+   "seed": 2603505758,
+   "x": "13.5 mm (kg)",
+   "y": "CH2 impacts"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Gravel transport from impact plates in Goodwin Creek Experimental Watershed, Pa' (Figshare, doi 10.15482/USDA.ADC/28019993.v1): 'CH2 impacts' is linear in '13.5 mm (kg)' (R\u00b2 = 0.914 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.19777659",
+   "held_out_r2": 0.8702,
+   "held_out_rows": 10000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-dfd8d33fd6a0",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ed86ba149035fcc5.csv",
+   "doi": "10.5281/zenodo.19777659",
+   "form": "linear",
+   "params": [
+    1.5675498260842056,
+    1.0408097839399777
+   ],
+   "seed": 1680833740,
+   "x": "VTOP",
+   "y": "VBOT"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'A curated geotechnical database from over 220,000 boring logs including VS, SPT-N, stratig' (Zenodo, doi 10.5281/zenodo.19777659): 'VBOT' is linear in 'VTOP' (R\u00b2 = 0.956 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.37n69",
+   "held_out_r2": 0.9874,
+   "held_out_rows": 185,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-60e45a550a41",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "7c32d97567b73c1d.csv",
+   "doi": "10.5061/dryad.37n69",
+   "form": "linear",
+   "params": [
+    19.575644768803187,
+    1.0385750801101283
+   ],
+   "seed": 691108640,
+   "x": "TOTAL INSECTA",
+   "y": "TOTAL ARTHRO"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: The effects of timing of grazing on plant and arthropod communities in high-ele' (Zenodo, doi 10.5061/dryad.37n69): 'TOTAL ARTHRO' is linear in 'TOTAL INSECTA' (R\u00b2 = 0.970 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.13924641",
+   "held_out_r2": 0.8996,
+   "held_out_rows": 612,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-955adf5c7fe0",
+  "kind": "empirical",
+  "novelty": "KNOWN: standard atmosphere / hydrostatics (temperature, pressure and altitude, T \u221d P^(R\u00b7\u0393/g)) \u2014 not a discovery",
+  "payload": {
+   "dataset": "5c7dae9223d4aa77.csv",
+   "doi": "10.5281/zenodo.13924641",
+   "form": "power law",
+   "params": [
+    -0.9899976260045019,
+    1.3606633572048104
+   ],
+   "seed": 233534041,
+   "x": "AirTemperature0.6m_DegC",
+   "y": "BlackGlobeTemperature_DegC"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The microclimate, surface energy flux and human skin burn risks of artificial turf as comp' (Zenodo, doi 10.5281/zenodo.13924641): 'BlackGlobeTemperature_DegC' follows a power law in 'AirTemperature0.6m_DegC' (R\u00b2 = 0.905 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.13924641",
+   "held_out_r2": 0.9606,
+   "held_out_rows": 612,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-6e537992517d",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "5c7dae9223d4aa77.csv",
+   "doi": "10.5281/zenodo.13924641",
+   "form": "power law",
+   "params": [
+    0.08444469489679411,
+    1.0025135158720897
+   ],
+   "seed": 233534041,
+   "x": "AirTemperature0.6m_DegC",
+   "y": "UTCI_DegC"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The microclimate, surface energy flux and human skin burn risks of artificial turf as comp' (Zenodo, doi 10.5281/zenodo.13924641): 'UTCI_DegC' follows a power law in 'AirTemperature0.6m_DegC' (R\u00b2 = 0.962 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.13924641",
+   "held_out_r2": 0.9651,
+   "held_out_rows": 612,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-ce4b90c3b463",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "5c7dae9223d4aa77.csv",
+   "doi": "10.5281/zenodo.13924641",
+   "form": "power law",
+   "params": [
+    0.29036687281132995,
+    0.8604658097983512
+   ],
+   "seed": 233534041,
+   "x": "AirTemperature0.6m_DegC",
+   "y": "WBGT_DegC"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The microclimate, surface energy flux and human skin burn risks of artificial turf as comp' (Zenodo, doi 10.5281/zenodo.13924641): 'WBGT_DegC' follows a power law in 'AirTemperature0.6m_DegC' (R\u00b2 = 0.958 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.13924641",
+   "held_out_r2": 0.9039,
+   "held_out_rows": 612,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-61a6daf7829f",
+  "kind": "empirical",
+  "novelty": "KNOWN: standard atmosphere / hydrostatics (temperature, pressure and altitude, T \u221d P^(R\u00b7\u0393/g)) \u2014 not a discovery",
+  "payload": {
+   "dataset": "5c7dae9223d4aa77.csv",
+   "doi": "10.5281/zenodo.13924641",
+   "form": "power law",
+   "params": [
+    -0.9829962898171574,
+    1.3010195770102697
+   ],
+   "seed": 233534041,
+   "x": "AirTemperature0.6m_DegC",
+   "y": "TurfSurfaceTemperature_DegC"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The microclimate, surface energy flux and human skin burn risks of artificial turf as comp' (Zenodo, doi 10.5281/zenodo.13924641): 'TurfSurfaceTemperature_DegC' follows a power law in 'AirTemperature0.6m_DegC' (R\u00b2 = 0.909 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.13924641",
+   "held_out_r2": 0.9526,
+   "held_out_rows": 612,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-9d35e773fa2c",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "5c7dae9223d4aa77.csv",
+   "doi": "10.5281/zenodo.13924641",
+   "form": "power law",
+   "params": [
+    -0.03472949258365085,
+    1.0410316790266991
+   ],
+   "seed": 233534041,
+   "x": "AirTemperature1.1m_DegC",
+   "y": "UTCI_DegC"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The microclimate, surface energy flux and human skin burn risks of artificial turf as comp' (Zenodo, doi 10.5281/zenodo.13924641): 'UTCI_DegC' follows a power law in 'AirTemperature1.1m_DegC' (R\u00b2 = 0.954 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.13924641",
+   "held_out_r2": 0.9559,
+   "held_out_rows": 612,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-25bb5d14aacb",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "5c7dae9223d4aa77.csv",
+   "doi": "10.5281/zenodo.13924641",
+   "form": "power law",
+   "params": [
+    0.18876548194750495,
+    0.8932993640763613
+   ],
+   "seed": 233534041,
+   "x": "AirTemperature1.1m_DegC",
+   "y": "WBGT_DegC"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The microclimate, surface energy flux and human skin burn risks of artificial turf as comp' (Zenodo, doi 10.5281/zenodo.13924641): 'WBGT_DegC' follows a power law in 'AirTemperature1.1m_DegC' (R\u00b2 = 0.950 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.13924641",
+   "held_out_r2": 0.9812,
+   "held_out_rows": 612,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-3bfee1986a9d",
+  "kind": "empirical",
+  "novelty": "KNOWN: standard atmosphere / hydrostatics (temperature, pressure and altitude, T \u221d P^(R\u00b7\u0393/g)) \u2014 not a discovery",
+  "payload": {
+   "dataset": "5c7dae9223d4aa77.csv",
+   "doi": "10.5281/zenodo.13924641",
+   "form": "power law",
+   "params": [
+    -0.3375782331196989,
+    1.1233574269245932
+   ],
+   "seed": 233534041,
+   "x": "BlackGlobeTemperature_DegC",
+   "y": "MeanRadiantTemperature_DegC"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The microclimate, surface energy flux and human skin burn risks of artificial turf as comp' (Zenodo, doi 10.5281/zenodo.13924641): 'MeanRadiantTemperature_DegC' follows a power law in 'BlackGlobeTemperature_DegC' (R\u00b2 = 0.982 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.13924641",
+   "held_out_r2": 0.9716,
+   "held_out_rows": 612,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-ad25e4422090",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "5c7dae9223d4aa77.csv",
+   "doi": "10.5281/zenodo.13924641",
+   "form": "power law",
+   "params": [
+    0.9140842990833531,
+    0.7047104804888885
+   ],
+   "seed": 233534041,
+   "x": "BlackGlobeTemperature_DegC",
+   "y": "UTCI_DegC"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The microclimate, surface energy flux and human skin burn risks of artificial turf as comp' (Zenodo, doi 10.5281/zenodo.13924641): 'UTCI_DegC' follows a power law in 'BlackGlobeTemperature_DegC' (R\u00b2 = 0.972 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.13924641",
+   "held_out_r2": 0.9259,
+   "held_out_rows": 612,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-d74e0b38d0a7",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "5c7dae9223d4aa77.csv",
+   "doi": "10.5281/zenodo.13924641",
+   "form": "power law",
+   "params": [
+    1.036111495023997,
+    0.594088397739528
+   ],
+   "seed": 233534041,
+   "x": "BlackGlobeTemperature_DegC",
+   "y": "WBGT_DegC"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The microclimate, surface energy flux and human skin burn risks of artificial turf as comp' (Zenodo, doi 10.5281/zenodo.13924641): 'WBGT_DegC' follows a power law in 'BlackGlobeTemperature_DegC' (R\u00b2 = 0.935 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.13924641",
+   "held_out_r2": 0.9564,
+   "held_out_rows": 612,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-7ed9229b2de2",
+  "kind": "empirical",
+  "novelty": "KNOWN: standard atmosphere / hydrostatics (temperature, pressure and altitude, T \u221d P^(R\u00b7\u0393/g)) \u2014 not a discovery",
+  "payload": {
+   "dataset": "5c7dae9223d4aa77.csv",
+   "doi": "10.5281/zenodo.13924641",
+   "form": "linear",
+   "params": [
+    2.412620092309443,
+    0.7343588367675358
+   ],
+   "seed": 233534041,
+   "x": "BlackGlobeTemperature_DegC",
+   "y": "TurfSurfaceTemperature_DegC"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The microclimate, surface energy flux and human skin burn risks of artificial turf as comp' (Zenodo, doi 10.5281/zenodo.13924641): 'TurfSurfaceTemperature_DegC' is linear in 'BlackGlobeTemperature_DegC' (R\u00b2 = 0.949 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.13924641",
+   "held_out_r2": 0.9459,
+   "held_out_rows": 612,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-9e3ce243ece3",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "5c7dae9223d4aa77.csv",
+   "doi": "10.5281/zenodo.13924641",
+   "form": "power law",
+   "params": [
+    1.1622194757129962,
+    0.615864535209791
+   ],
+   "seed": 233534041,
+   "x": "MeanRadiantTemperature_DegC",
+   "y": "UTCI_DegC"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The microclimate, surface energy flux and human skin burn risks of artificial turf as comp' (Zenodo, doi 10.5281/zenodo.13924641): 'UTCI_DegC' follows a power law in 'MeanRadiantTemperature_DegC' (R\u00b2 = 0.954 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.13924641",
+   "held_out_r2": 0.9429,
+   "held_out_rows": 612,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-a033f84f43d0",
+  "kind": "empirical",
+  "novelty": "KNOWN: standard atmosphere / hydrostatics (temperature, pressure and altitude, T \u221d P^(R\u00b7\u0393/g)) \u2014 not a discovery",
+  "payload": {
+   "dataset": "5c7dae9223d4aa77.csv",
+   "doi": "10.5281/zenodo.13924641",
+   "form": "logarithmic",
+   "params": [
+    -30.004144801030098,
+    16.112461635407893
+   ],
+   "seed": 233534041,
+   "x": "MeanRadiantTemperature_DegC",
+   "y": "TurfSurfaceTemperature_DegC"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The microclimate, surface energy flux and human skin burn risks of artificial turf as comp' (Zenodo, doi 10.5281/zenodo.13924641): 'TurfSurfaceTemperature_DegC' grows logarithmically in 'MeanRadiantTemperature_DegC' (R\u00b2 = 0.934 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.13924641",
+   "held_out_r2": 0.9711,
+   "held_out_rows": 612,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-568430d6eeda",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "5c7dae9223d4aa77.csv",
+   "doi": "10.5281/zenodo.13924641",
+   "form": "logarithmic",
+   "params": [
+    -29.245396132770594,
+    15.421777493449609
+   ],
+   "seed": 233534041,
+   "x": "UTCI_DegC",
+   "y": "WBGT_DegC"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The microclimate, surface energy flux and human skin burn risks of artificial turf as comp' (Zenodo, doi 10.5281/zenodo.13924641): 'WBGT_DegC' grows logarithmically in 'UTCI_DegC' (R\u00b2 = 0.976 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.13924641",
+   "held_out_r2": 0.9501,
+   "held_out_rows": 612,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-94996f97f89a",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "5c7dae9223d4aa77.csv",
+   "doi": "10.5281/zenodo.13924641",
+   "form": "linear",
+   "params": [
+    -4.483222184128787,
+    1.0703376070053554
+   ],
+   "seed": 233534041,
+   "x": "UTCI_DegC",
+   "y": "TurfSurfaceTemperature_DegC"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The microclimate, surface energy flux and human skin burn risks of artificial turf as comp' (Zenodo, doi 10.5281/zenodo.13924641): 'TurfSurfaceTemperature_DegC' is linear in 'UTCI_DegC' (R\u00b2 = 0.950 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.8066503",
+   "held_out_r2": 0.9597,
+   "held_out_rows": 372,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-db9c0bc6c447",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "4e48f881bb7fb123.csv",
+   "doi": "10.5281/zenodo.8066503",
+   "form": "linear",
+   "params": [
+    63.72538152766636,
+    0.6502741266362986
+   ],
+   "seed": 880806014,
+   "x": "R_sunspot_num",
+   "y": "f10_7_index"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Solar and interplanetary magnetic field data analyzed in \"Optimal frequency-domain analysi' (Zenodo, doi 10.5281/zenodo.8066503): 'f10_7_index' is linear in 'R_sunspot_num' (R\u00b2 = 0.956 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35380924.v1",
+   "held_out_r2": 0.9302,
+   "held_out_rows": 1401,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-a4c27fcaeac0",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "c62c22a36d117b67.csv",
+   "doi": "10.6084/m9.figshare.35380924.v1",
+   "form": "linear",
+   "params": [
+    32.27119239510939,
+    -0.9814500153333503
+   ],
+   "seed": 2942151343,
+   "x": "k1",
+   "y": "E1"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Recruitment in Public Spaces: Deidentified Invitation Records, Replication Materials and t' (Figshare, doi 10.6084/m9.figshare.35380924.v1): 'E1' is linear in 'k1' (R\u00b2 = 0.932 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.35380924.v1",
+   "held_out_r2": 0.9138,
+   "held_out_rows": 1401,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-f19e7db6b9a5",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "c62c22a36d117b67.csv",
+   "doi": "10.6084/m9.figshare.35380924.v1",
+   "form": "linear",
+   "params": [
+    16.0184535711718,
+    1.0627798210949726
+   ],
+   "seed": 2942151343,
+   "x": "k2",
+   "y": "L2"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Recruitment in Public Spaces: Deidentified Invitation Records, Replication Materials and t' (Figshare, doi 10.6084/m9.figshare.35380924.v1): 'L2' is linear in 'k2' (R\u00b2 = 0.920 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18521191",
+   "held_out_r2": 0.7975,
+   "held_out_rows": 1034,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-eb9d49143365",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "29eb6e09d0160fd9.csv",
+   "doi": "10.5281/zenodo.18521191",
+   "form": "linear",
+   "params": [
+    -56.166771006282815,
+    0.7707812436257229
+   ],
+   "seed": 2632556809,
+   "x": "Ctrl_1",
+   "y": "Olig_2"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Extracellular Vesicles from Glycolytic Mesenchymal Stromal Cells protect from arthritis th' (Zenodo, doi 10.5281/zenodo.18521191): 'Olig_2' is linear in 'Ctrl_1' (R\u00b2 = 0.940 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18521191",
+   "held_out_r2": 0.9206,
+   "held_out_rows": 1034,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-a2f5f8747aad",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "29eb6e09d0160fd9.csv",
+   "doi": "10.5281/zenodo.18521191",
+   "form": "linear",
+   "params": [
+    102.3913967160631,
+    0.7751845209650794
+   ],
+   "seed": 2632556809,
+   "x": "DOG_1",
+   "y": "Olig_1"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Extracellular Vesicles from Glycolytic Mesenchymal Stromal Cells protect from arthritis th' (Zenodo, doi 10.5281/zenodo.18521191): 'Olig_1' is linear in 'DOG_1' (R\u00b2 = 0.920 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18521191",
+   "held_out_r2": 0.9776,
+   "held_out_rows": 1034,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-3b7eca8c4d3e",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "29eb6e09d0160fd9.csv",
+   "doi": "10.5281/zenodo.18521191",
+   "form": "linear",
+   "params": [
+    -10.633996636706003,
+    0.9808088380414844
+   ],
+   "seed": 2632556809,
+   "x": "DOG_2",
+   "y": "Olig_2"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Extracellular Vesicles from Glycolytic Mesenchymal Stromal Cells protect from arthritis th' (Zenodo, doi 10.5281/zenodo.18521191): 'Olig_2' is linear in 'DOG_2' (R\u00b2 = 0.970 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18521191",
+   "held_out_r2": 0.9571,
+   "held_out_rows": 1034,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-1c278549998b",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "29eb6e09d0160fd9.csv",
+   "doi": "10.5281/zenodo.18521191",
+   "form": "linear",
+   "params": [
+    16.198410537133892,
+    0.9841469136069154
+   ],
+   "seed": 2632556809,
+   "x": "DOG_3",
+   "y": "Dual_3"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Extracellular Vesicles from Glycolytic Mesenchymal Stromal Cells protect from arthritis th' (Zenodo, doi 10.5281/zenodo.18521191): 'Dual_3' is linear in 'DOG_3' (R\u00b2 = 0.954 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18521191",
+   "held_out_r2": 0.3815,
+   "held_out_rows": 1034,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-8aaf8ab35170",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "29eb6e09d0160fd9.csv",
+   "doi": "10.5281/zenodo.18521191",
+   "form": "linear",
+   "params": [
+    100.18086583922032,
+    0.8768381620859056
+   ],
+   "seed": 2632556809,
+   "x": "DOG_4",
+   "y": "Dual_3"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Extracellular Vesicles from Glycolytic Mesenchymal Stromal Cells protect from arthritis th' (Zenodo, doi 10.5281/zenodo.18521191): 'Dual_3' is linear in 'DOG_4' (R\u00b2 = 0.915 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.6b650",
+   "held_out_r2": 0.8754,
+   "held_out_rows": 80,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-c3bec95d8b1a",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "f97e4e531ca0adae.csv",
+   "doi": "10.5061/dryad.6b650",
+   "form": "power law",
+   "params": [
+    -1.068317309733305,
+    0.8852542451922377
+   ],
+   "seed": 94935601,
+   "x": "particulate C umol",
+   "y": "particulate N uml"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Watershed versus within-lake drivers of nitrogen: phosphorus dynamics in shallo' (Zenodo, doi 10.5061/dryad.6b650): 'particulate N uml' follows a power law in 'particulate C umol' (R\u00b2 = 0.944 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22814198",
+   "held_out_r2": 0.9764,
+   "held_out_rows": 10000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-403454cd01ef",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "63fbdc4d802e81a7.csv",
+   "doi": "10.5281/zenodo.22814198",
+   "form": "linear",
+   "params": [
+    -8.143547957918567,
+    0.9433252913420559
+   ],
+   "seed": 2280230609,
+   "x": "wind_speed",
+   "y": "rain"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Beyond Traditional Models: Foundation Models for Accurate Particulate Matter Prediction' (Zenodo, doi 10.5281/zenodo.22814198): 'rain' is linear in 'wind_speed' (R\u00b2 = 0.976 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5061/dryad.t4b8gtj23",
+   "held_out_r2": 0.9772,
+   "held_out_rows": 3780,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-695a25d6cde2",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "214cc3c3d6f90d07.csv",
+   "doi": "10.5061/dryad.t4b8gtj23",
+   "form": "linear",
+   "params": [
+    0.0868397974188772,
+    1.0778656543315752
+   ],
+   "seed": 3021009335,
+   "x": "Top10_lateral",
+   "y": "total_browsed"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Olfactory cues of large carnivores modify red deer behavior and browsing intens' (Zenodo, doi 10.5061/dryad.t4b8gtj23): 'total_browsed' is linear in 'Top10_lateral' (R\u00b2 = 0.981 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34982215.v1",
+   "held_out_r2": 0.4149,
+   "held_out_rows": 150,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-48757d8da68b",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "75f28b6659776093.csv",
+   "doi": "10.6084/m9.figshare.34982215.v1",
+   "form": "exponential",
+   "params": [
+    -0.37831208615233314,
+    -0.2634991035919858
+   ],
+   "seed": 3126255183,
+   "x": "train/cls_loss",
+   "y": "metrics/mAP50(B)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'PSConv-YOLOv11' (Figshare, doi 10.6084/m9.figshare.34982215.v1): 'metrics/mAP50(B)' grows exponentially in 'train/cls_loss' (R\u00b2 = 0.912 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34982215.v1",
+   "held_out_r2": 0.5015,
+   "held_out_rows": 150,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-13b3c988b166",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "75f28b6659776093.csv",
+   "doi": "10.6084/m9.figshare.34982215.v1",
+   "form": "linear",
+   "params": [
+    0.976170872460066,
+    0.10226777534977698
+   ],
+   "seed": 3126255183,
+   "x": "train/cls_loss",
+   "y": "val/dfl_loss"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'PSConv-YOLOv11' (Figshare, doi 10.6084/m9.figshare.34982215.v1): 'val/dfl_loss' is linear in 'train/cls_loss' (R\u00b2 = 0.971 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34982215.v1",
+   "held_out_r2": 0.638,
+   "held_out_rows": 150,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-0155e8b3ce37",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "75f28b6659776093.csv",
+   "doi": "10.6084/m9.figshare.34982215.v1",
+   "form": "power law",
+   "params": [
+    -0.7817909677809564,
+    -1.598422193482401
+   ],
+   "seed": 3126255183,
+   "x": "train/dfl_loss",
+   "y": "metrics/recall(B)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'PSConv-YOLOv11' (Figshare, doi 10.6084/m9.figshare.34982215.v1): 'metrics/recall(B)' follows a power law in 'train/dfl_loss' (R\u00b2 = 0.928 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34982215.v1",
+   "held_out_r2": 0.6697,
+   "held_out_rows": 150,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-bf3c4262a2ff",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "75f28b6659776093.csv",
+   "doi": "10.6084/m9.figshare.34982215.v1",
+   "form": "power law",
+   "params": [
+    -0.7791363888035342,
+    -2.2424632326911462
+   ],
+   "seed": 3126255183,
+   "x": "train/dfl_loss",
+   "y": "metrics/mAP50(B)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'PSConv-YOLOv11' (Figshare, doi 10.6084/m9.figshare.34982215.v1): 'metrics/mAP50(B)' follows a power law in 'train/dfl_loss' (R\u00b2 = 0.949 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34982215.v1",
+   "held_out_r2": 0.6985,
+   "held_out_rows": 150,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-f51d7ed9c7f9",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "75f28b6659776093.csv",
+   "doi": "10.6084/m9.figshare.34982215.v1",
+   "form": "power law",
+   "params": [
+    -1.4033527059132753,
+    -2.931493253567466
+   ],
+   "seed": 3126255183,
+   "x": "train/dfl_loss",
+   "y": "metrics/mAP50-95(B)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'PSConv-YOLOv11' (Figshare, doi 10.6084/m9.figshare.34982215.v1): 'metrics/mAP50-95(B)' follows a power law in 'train/dfl_loss' (R\u00b2 = 0.941 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34982215.v1",
+   "held_out_r2": 0.7343,
+   "held_out_rows": 150,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-e1acd9b1ff7e",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "75f28b6659776093.csv",
+   "doi": "10.6084/m9.figshare.34982215.v1",
+   "form": "logarithmic",
+   "params": [
+    1.6032330653512497,
+    1.6925611819828261
+   ],
+   "seed": 3126255183,
+   "x": "train/dfl_loss",
+   "y": "val/box_loss"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'PSConv-YOLOv11' (Figshare, doi 10.6084/m9.figshare.34982215.v1): 'val/box_loss' grows logarithmically in 'train/dfl_loss' (R\u00b2 = 0.919 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34982215.v1",
+   "held_out_r2": 0.5249,
+   "held_out_rows": 150,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-4357ece31768",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "75f28b6659776093.csv",
+   "doi": "10.6084/m9.figshare.34982215.v1",
+   "form": "linear",
+   "params": [
+    0.636805785418547,
+    0.4419528539076483
+   ],
+   "seed": 3126255183,
+   "x": "train/dfl_loss",
+   "y": "val/dfl_loss"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'PSConv-YOLOv11' (Figshare, doi 10.6084/m9.figshare.34982215.v1): 'val/dfl_loss' is linear in 'train/dfl_loss' (R\u00b2 = 0.968 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34982215.v1",
+   "held_out_r2": 0.9626,
+   "held_out_rows": 150,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-8c786d4a8e6b",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "75f28b6659776093.csv",
+   "doi": "10.6084/m9.figshare.34982215.v1",
+   "form": "power law",
+   "params": [
+    0.3047807866894563,
+    1.3820081490296854
+   ],
+   "seed": 3126255183,
+   "x": "metrics/recall(B)",
+   "y": "metrics/mAP50(B)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'PSConv-YOLOv11' (Figshare, doi 10.6084/m9.figshare.34982215.v1): 'metrics/mAP50(B)' follows a power law in 'metrics/recall(B)' (R\u00b2 = 0.992 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34982215.v1",
+   "held_out_r2": 0.959,
+   "held_out_rows": 150,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-cd80a6742031",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "75f28b6659776093.csv",
+   "doi": "10.6084/m9.figshare.34982215.v1",
+   "form": "power law",
+   "params": [
+    0.019184263273455935,
+    1.8156988941017558
+   ],
+   "seed": 3126255183,
+   "x": "metrics/recall(B)",
+   "y": "metrics/mAP50-95(B)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'PSConv-YOLOv11' (Figshare, doi 10.6084/m9.figshare.34982215.v1): 'metrics/mAP50-95(B)' follows a power law in 'metrics/recall(B)' (R\u00b2 = 0.994 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34982215.v1",
+   "held_out_r2": 0.9527,
+   "held_out_rows": 150,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-22511b5415cc",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "75f28b6659776093.csv",
+   "doi": "10.6084/m9.figshare.34982215.v1",
+   "form": "exponential",
+   "params": [
+    1.3936125657440113,
+    -1.9076021926921316
+   ],
+   "seed": 3126255183,
+   "x": "metrics/recall(B)",
+   "y": "val/box_loss"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'PSConv-YOLOv11' (Figshare, doi 10.6084/m9.figshare.34982215.v1): 'val/box_loss' grows exponentially in 'metrics/recall(B)' (R\u00b2 = 0.977 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34982215.v1",
+   "held_out_r2": 0.9318,
+   "held_out_rows": 150,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-de94f51d929b",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "75f28b6659776093.csv",
+   "doi": "10.6084/m9.figshare.34982215.v1",
+   "form": "power law",
+   "params": [
+    -1.0667400028746148,
+    -1.1191948771208489
+   ],
+   "seed": 3126255183,
+   "x": "metrics/recall(B)",
+   "y": "val/cls_loss"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'PSConv-YOLOv11' (Figshare, doi 10.6084/m9.figshare.34982215.v1): 'val/cls_loss' follows a power law in 'metrics/recall(B)' (R\u00b2 = 0.970 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34982215.v1",
+   "held_out_r2": 0.8352,
+   "held_out_rows": 150,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-a316c3744c1c",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "75f28b6659776093.csv",
+   "doi": "10.6084/m9.figshare.34982215.v1",
+   "form": "power law",
+   "params": [
+    -0.16267820344960823,
+    -0.32386599466868726
+   ],
+   "seed": 3126255183,
+   "x": "metrics/recall(B)",
+   "y": "val/dfl_loss"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'PSConv-YOLOv11' (Figshare, doi 10.6084/m9.figshare.34982215.v1): 'val/dfl_loss' follows a power law in 'metrics/recall(B)' (R\u00b2 = 0.968 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34982215.v1",
+   "held_out_r2": 0.9726,
+   "held_out_rows": 150,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-76c5337b92f6",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "75f28b6659776093.csv",
+   "doi": "10.6084/m9.figshare.34982215.v1",
+   "form": "exponential",
+   "params": [
+    1.3048334009581275,
+    -1.614262378935606
+   ],
+   "seed": 3126255183,
+   "x": "metrics/mAP50(B)",
+   "y": "val/box_loss"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'PSConv-YOLOv11' (Figshare, doi 10.6084/m9.figshare.34982215.v1): 'val/box_loss' grows exponentially in 'metrics/mAP50(B)' (R\u00b2 = 0.990 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34982215.v1",
+   "held_out_r2": 0.9071,
+   "held_out_rows": 150,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-f2bc7bc6726a",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "75f28b6659776093.csv",
+   "doi": "10.6084/m9.figshare.34982215.v1",
+   "form": "power law",
+   "params": [
+    -0.8174797115069599,
+    -0.805365329697758
+   ],
+   "seed": 3126255183,
+   "x": "metrics/mAP50(B)",
+   "y": "val/cls_loss"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'PSConv-YOLOv11' (Figshare, doi 10.6084/m9.figshare.34982215.v1): 'val/cls_loss' follows a power law in 'metrics/mAP50(B)' (R\u00b2 = 0.966 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34982215.v1",
+   "held_out_r2": 0.8748,
+   "held_out_rows": 150,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-d7c59fa45338",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "75f28b6659776093.csv",
+   "doi": "10.6084/m9.figshare.34982215.v1",
+   "form": "power law",
+   "params": [
+    -0.09128145773357063,
+    -0.2343938534614793
+   ],
+   "seed": 3126255183,
+   "x": "metrics/mAP50(B)",
+   "y": "val/dfl_loss"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'PSConv-YOLOv11' (Figshare, doi 10.6084/m9.figshare.34982215.v1): 'val/dfl_loss' follows a power law in 'metrics/mAP50(B)' (R\u00b2 = 0.976 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34982215.v1",
+   "held_out_r2": 0.9011,
+   "held_out_rows": 150,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-e351483be5ef",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "75f28b6659776093.csv",
+   "doi": "10.6084/m9.figshare.34982215.v1",
+   "form": "logarithmic",
+   "params": [
+    0.7937520322189952,
+    -0.5766661512448029
+   ],
+   "seed": 3126255183,
+   "x": "metrics/mAP50-95(B)",
+   "y": "val/box_loss"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'PSConv-YOLOv11' (Figshare, doi 10.6084/m9.figshare.34982215.v1): 'val/box_loss' grows logarithmically in 'metrics/mAP50-95(B)' (R\u00b2 = 0.974 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34982215.v1",
+   "held_out_r2": 0.9215,
+   "held_out_rows": 150,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-cb9ecf3b9f18",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "75f28b6659776093.csv",
+   "doi": "10.6084/m9.figshare.34982215.v1",
+   "form": "power law",
+   "params": [
+    -1.0523712889462769,
+    -0.6140836196994278
+   ],
+   "seed": 3126255183,
+   "x": "metrics/mAP50-95(B)",
+   "y": "val/cls_loss"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'PSConv-YOLOv11' (Figshare, doi 10.6084/m9.figshare.34982215.v1): 'val/cls_loss' follows a power law in 'metrics/mAP50-95(B)' (R\u00b2 = 0.968 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.34982215.v1",
+   "held_out_r2": 0.8919,
+   "held_out_rows": 150,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-cfdc0375ca9c",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "75f28b6659776093.csv",
+   "doi": "10.6084/m9.figshare.34982215.v1",
+   "form": "power law",
+   "params": [
+    -0.15880958412254548,
+    -0.1779632402910621
+   ],
+   "seed": 3126255183,
+   "x": "metrics/mAP50-95(B)",
+   "y": "val/dfl_loss"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'PSConv-YOLOv11' (Figshare, doi 10.6084/m9.figshare.34982215.v1): 'val/dfl_loss' follows a power law in 'metrics/mAP50-95(B)' (R\u00b2 = 0.970 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.3389/fimmu.2026.1945771.s001",
+   "held_out_r2": 0.5972,
+   "held_out_rows": 43,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-849539841974",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "4dc0186778c714a4.csv",
+   "doi": "10.3389/fimmu.2026.1945771.s001",
+   "form": "power law",
+   "params": [
+    -16.466172947277954,
+    2.602971991377456
+   ],
+   "seed": 1529699558,
+   "x": "mw",
+   "y": "dl"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data Sheet 2_Identification of dihydrokaempferol from Platycladus orientalis leaves as a p' (Figshare, doi 10.3389/fimmu.2026.1945771.s001): 'dl' follows a power law in 'mw' (R\u00b2 = 0.927 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.3389/fimmu.2026.1945771.s001",
+   "held_out_r2": 0.9177,
+   "held_out_rows": 43,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-ca328871088e",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "4dc0186778c714a4.csv",
+   "doi": "10.3389/fimmu.2026.1945771.s001",
+   "form": "linear",
+   "params": [
+    -0.5208414536421453,
+    1.4330320592575212
+   ],
+   "seed": 1529699558,
+   "x": "caco2",
+   "y": "bbb"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data Sheet 2_Identification of dihydrokaempferol from Platycladus orientalis leaves as a p' (Figshare, doi 10.3389/fimmu.2026.1945771.s001): 'bbb' is linear in 'caco2' (R\u00b2 = 0.940 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.3389/fimmu.2026.1945771.s001",
+   "held_out_r2": 0.9128,
+   "held_out_rows": 43,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-b7eb0b657a4d",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "4dc0186778c714a4.csv",
+   "doi": "10.3389/fimmu.2026.1945771.s001",
+   "form": "linear",
+   "params": [
+    6.952569625152862,
+    -3.9901537390799056
+   ],
+   "seed": 1529699558,
+   "x": "caco2",
+   "y": "hacc"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data Sheet 2_Identification of dihydrokaempferol from Platycladus orientalis leaves as a p' (Figshare, doi 10.3389/fimmu.2026.1945771.s001): 'hacc' is linear in 'caco2' (R\u00b2 = 0.959 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.3389/fimmu.2026.1945771.s001",
+   "held_out_r2": 0.9439,
+   "held_out_rows": 43,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-e410caa211f1",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "4dc0186778c714a4.csv",
+   "doi": "10.3389/fimmu.2026.1945771.s001",
+   "form": "linear",
+   "params": [
+    5.356245176822513,
+    -2.67550388704815
+   ],
+   "seed": 1529699558,
+   "x": "bbb",
+   "y": "hacc"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data Sheet 2_Identification of dihydrokaempferol from Platycladus orientalis leaves as a p' (Figshare, doi 10.3389/fimmu.2026.1945771.s001): 'hacc' is linear in 'bbb' (R\u00b2 = 0.941 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
