@@ -118996,5 +118996,63 @@
   "statement": "[physics: two-body decay] momentum of each product / (Mc) \u2265 1/2 \u00d7 Kinetic Energy Efficiency Ratio [model-proposed; physical meaning unverified]   on a > 0, b > 0, a < 1, b < 1, a + b < 1 (tight only at the edge of the domain, near (1.86e-14, 5.47e-14))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "a < 1",
+    "b < 1",
+    "a + b < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-625e3c81edc1",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'momentum of each product / (Mc)'",
+  "payload": {
+   "assumptions": [
+    "a < 1",
+    "b < 1",
+    "a + b < 1"
+   ],
+   "claim": "a**2/2 - b**2/2 + 1/2 >= 1/2*((-b**2 + (1 - a)**2)/(-a**2 + a - b**2 + b + (1 - a)**2))",
+   "symbols": [
+    "a",
+    "b"
+   ]
+  },
+  "source": "physics_discover2 round 12873",
+  "statement": "[physics: two-body decay] energy of product 1 / (Mc\u00b2) \u2265 1/2 \u00d7 Kinetic Energy Efficiency Ratio [model-proposed; physical meaning unverified]   on a > 0, b > 0, a < 1, b < 1, a + b < 1 (tight only at the edge of the domain, near (1.86e-14, 5.47e-14))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "a < 1",
+    "b < 1",
+    "a + b < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-9b4bafb0a608",
+  "kind": "physics-relation",
+  "novelty": "not checked",
+  "payload": {
+   "assumptions": [
+    "a < 1",
+    "b < 1",
+    "a + b < 1"
+   ],
+   "claim": "-a**2/2 + b**2/2 + 1/2 >= 1/2*((-b**2 + (1 - a)**2)/(-a**2 + a - b**2 + b + (1 - a)**2))",
+   "symbols": [
+    "a",
+    "b"
+   ]
+  },
+  "source": "physics_discover2 round 12873",
+  "statement": "[physics: two-body decay] energy of product 2 / (Mc\u00b2) \u2265 1/2 \u00d7 Kinetic Energy Efficiency Ratio [model-proposed; physical meaning unverified]   on a > 0, b > 0, a < 1, b < 1, a + b < 1 (tight only at the edge of the domain, near (1.86e-14, 5.47e-14))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
