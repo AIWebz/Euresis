@@ -16829,5 +16829,259 @@
   "statement": "[AI research: small transformers] changing schedule = cosine (learning-rate decay after warm-up), init_scale = 2.0 (multiplier on the initial weight scale) hurts held-out loss (held-out loss +11990.4% in screening, recipe af2baef999)",
   "status": "verified-numeric",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.00435,
+      0.00774,
+      0.00311,
+      0.00598,
+      0.00426
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -0.451,
+     "seeds": [
+      2811,
+      2812,
+      2813,
+      2814,
+      2815
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.00681,
+      0.00967,
+      0.00676,
+      0.00699,
+      0.00669
+     ]
+    },
+    {
+     "base_loss": [
+      0.0151,
+      0.01508,
+      0.00435,
+      0.00364,
+      0.00265
+     ],
+     "improved_in": 4,
+     "of": 5,
+     "relative_change": 0.0395,
+     "seeds": [
+      2811,
+      2812,
+      2813,
+      2814,
+      2815
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.01401,
+      0.01492,
+      0.00411,
+      0.00242,
+      0.00373
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
+  "id": "ml-4f67675e0a8e",
+  "kind": "ml",
+  "novelty": "did not replicate \u2014 screening effect was noise or task-specific",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.95,
+    "depth": 2,
+    "grad_clip": 1.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "lr": 0.002,
+    "schedule": "cosine"
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    2811,
+    2812,
+    2813,
+    2814,
+    2815
+   ],
+   "screen": {
+    "base_loss": [
+     0.00427,
+     0.0038,
+     0.00483,
+     0.00372
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -0.7652,
+    "seeds": [
+     2807,
+     2808,
+     2809,
+     2810
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.00714,
+     0.00676,
+     0.00817,
+     0.00726
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (grid)",
+  "statement": "[AI research: small transformers] changing lr = 0.002 (peak learning rate (AdamW)), schedule = cosine (learning-rate decay after warm-up) hurts held-out loss (held-out loss +76.5% in screening, recipe af2baef999)",
+  "status": "refuted",
+  "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.00429,
+      0.00645,
+      0.00383,
+      0.00594,
+      0.0028
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -142.4649,
+     "seeds": [
+      2820,
+      2821,
+      2822,
+      2823,
+      2824
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.57831,
+      0.6822,
+      0.82263,
+      0.57414,
+      0.68752
+     ]
+    },
+    {
+     "base_loss": [
+      0.00234,
+      0.00203,
+      0.00966,
+      0.00254,
+      0.00534
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -288.133,
+     "seeds": [
+      2820,
+      2821,
+      2822,
+      2823,
+      2824
+     ],
+     "task": "hist",
+     "treated_loss": [
+      1.27096,
+      1.26512,
+      1.27527,
+      1.26503,
+      1.25824
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
+  "id": "ml-7160baa3dce3",
+  "kind": "ml",
+  "novelty": "replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +962.6%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Training Transformers Together (https://arxiv.org/abs/2207.03481v1)",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.95,
+    "depth": 2,
+    "grad_clip": 1.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "init_scale": 0.25,
+    "lr": 0.0003
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    2820,
+    2821,
+    2822,
+    2823,
+    2824
+   ],
+   "screen": {
+    "base_loss": [
+     0.00567,
+     0.00569,
+     0.00511,
+     0.00462
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -121.6517,
+    "seeds": [
+     2816,
+     2817,
+     2818,
+     2819
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.63637,
+     0.6649,
+     0.61323,
+     0.67034
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (grid)",
+  "statement": "[AI research: small transformers] changing lr = 0.0003 (peak learning rate (AdamW)), init_scale = 0.25 (multiplier on the initial weight scale) hurts held-out loss (held-out loss +12165.2% in screening, recipe af2baef999)",
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]
