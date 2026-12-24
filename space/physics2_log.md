@@ -14240,3 +14240,4 @@
 - 2026-12-24 01:30 round 12797: Compton scattering
 - 2026-12-24 01:31 round 12798: Cournot duopoly
 - 2026-12-24 01:33 round 12799: insurance and risk
+- 2026-12-24 01:38 round 12800: auction with a reserve price
