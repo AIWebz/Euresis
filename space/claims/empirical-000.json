@@ -356217,10 +356217,15 @@
   "verifier": "held-out-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "doi": "10.6084/m9.figshare.27115516.v1",
+   "held_out_r2": 0.961,
+   "held_out_rows": 234,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
   "id": "emp-c11f344d78bf",
   "kind": "empirical",
-  "novelty": "not checked",
+  "novelty": "KNOWN: seawater carbonate chemistry (CO2SYS-type calculations) \u2014 not a discovery",
   "payload": {
    "dataset": "1b030b712576aadf.csv",
    "doi": "10.6084/m9.figshare.27115516.v1",
@@ -356235,6 +356240,55 @@
   },
   "source": "datafeeds.py",
   "statement": "In 'Data and code associtated with, \"Experimental coral reef communities transform yet persist' (Figshare, doi 10.6084/m9.figshare.27115516.v1): 'CO3 out (mmol/kgSW)' grows exponentially in 'pH out' (R\u00b2 = 0.953 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.27115516.v1",
+   "held_out_r2": 0.9801,
+   "held_out_rows": 234,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-a1cdeda6068a",
+  "kind": "empirical",
+  "novelty": "KNOWN: seawater carbonate chemistry (CO2SYS-type calculations) \u2014 not a discovery",
+  "payload": {
+   "dataset": "1b030b712576aadf.csv",
+   "doi": "10.6084/m9.figshare.27115516.v1",
+   "form": "exponential",
+   "params": [
+    23.458082770674817,
+    -2.6215472736215464
+   ],
+   "seed": 1072421341,
+   "x": "pH out",
+   "y": "CO2 out (mmol/kgSW)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data and code associtated with, \"Experimental coral reef communities transform yet persist' (Figshare, doi 10.6084/m9.figshare.27115516.v1): 'CO2 out (mmol/kgSW)' grows exponentially in 'pH out' (R\u00b2 = 0.978 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": null,
+  "id": "emp-430b2b68f181",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "1b030b712576aadf.csv",
+   "doi": "10.6084/m9.figshare.27115516.v1",
+   "form": "power law",
+   "params": [
+    -26.07068506795501,
+    14.661191530142855
+   ],
+   "seed": 1072421341,
+   "x": "pH out",
+   "y": "B Alk out (mmol/kgSW)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data and code associtated with, \"Experimental coral reef communities transform yet persist' (Figshare, doi 10.6084/m9.figshare.27115516.v1): 'B Alk out (mmol/kgSW)' follows a power law in 'pH out' (R\u00b2 = 0.970 on the discovery half)",
   "status": "candidate",
   "verifier": null
  }
