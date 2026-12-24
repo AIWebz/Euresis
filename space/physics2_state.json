@@ -182003,6 +182003,16 @@
    "family": "driven oscillator",
    "expr": "r**2/sqrt(4*r**2*z**2 + (1 - r**2)**2)",
    "why": "affine combination of known quantities (amplitude / static deflection, acceleration amplitude / (\u03c90\u00b2 \u00d7 static deflection))"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt(1 - u**2) + sqrt(1 - v**2) - sqrt(-(u + v)**2/(u*v + 1)**2 + 1)/(sqrt(1 - u**2) + sqrt(1 - v**2",
+   "why": "affine combination of known quantities (composed speed / c, Relativistic Energy Efficiency [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((u**2 + 2*u*v + v**2)/(u*v + 1)**2 + (u*v + 1)**2/((1 - u**2)*(1 - v**2))) - sqrt((u**2 + 2*u*v",
+   "why": "affine combination of known quantities (composed speed / c, Relativistic momentum magnitude ratio [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -224623,7 +224633,7 @@
    "k": "1"
   }
  ],
- "rounds": 12867,
+ "rounds": 12868,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
