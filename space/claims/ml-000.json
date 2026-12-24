@@ -19115,5 +19115,132 @@
   "statement": "[AI research: small transformers] changing lr = 0.0003 (peak learning rate (AdamW)), heads = 1 (attention heads) hurts held-out loss (held-out loss +11355.2% in screening, recipe af2baef999)",
   "status": "verified-numeric",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.00525,
+      0.00499,
+      0.00503,
+      0.00514,
+      0.00549
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -84.2333,
+     "seeds": [
+      3045,
+      3046,
+      3047,
+      3048,
+      3049
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.41002,
+      0.45642,
+      0.38389,
+      0.48763,
+      0.46875
+     ]
+    },
+    {
+     "base_loss": [
+      0.00063,
+      0.00337,
+      0.01042,
+      0.00302,
+      0.00281
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -30.4292,
+     "seeds": [
+      3045,
+      3046,
+      3047,
+      3048,
+      3049
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.12825,
+      0.11708,
+      0.12501,
+      0.14084,
+      0.12522
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
+  "id": "ml-f892957d34e3",
+  "kind": "ml",
+  "novelty": "replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +1970.4%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: DisCo-CLIP: A Distributed Contrastive Loss for Memory Efficient CLIP Training (https://arxiv.org/abs/2304.08480v1)",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.95,
+    "depth": 2,
+    "grad_clip": 1.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "grad_clip": 0.5,
+    "lr": 0.0003
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    3045,
+    3046,
+    3047,
+    3048,
+    3049
+   ],
+   "screen": {
+    "base_loss": [
+     0.00449,
+     0.00292,
+     0.00549,
+     0.0054
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -99.9638,
+    "seeds": [
+     3041,
+     3042,
+     3043,
+     3044
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.49858,
+     0.40433,
+     0.42784,
+     0.51783
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (grid)",
+  "statement": "[AI research: small transformers] changing lr = 0.0003 (peak learning rate (AdamW)), grad_clip = 0.5 (global gradient-norm clipping (0 = off)) hurts held-out loss (held-out loss +9996.4% in screening, recipe af2baef999)",
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]
