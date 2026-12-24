@@ -10533,3 +10533,4 @@ gradient
 - 2026-12-24 01:13 FINDING (confirmed on held-out rows): In 'Data from: Phenotypic shifts in urban areas in the tropical lizard Anolis cristatellus' (Zenodo, doi 10.5061/dryad.h234n): 'lTIB' is linear in 'rULN' (R² = 0.946 on the discovery half); held-out R² = 0.956 [emp-af6b13b20ac0]
 - 2026-12-24 01:14 FINDING (confirmed on held-out rows): In 'Data from: Phenotypic shifts in urban areas in the tropical lizard Anolis cristatellus' (Zenodo, doi 10.5061/dryad.h234n): 'rFIB' is linear in 'rULN' (R² = 0.941 on the discovery half); held-out R² = 0.944 [emp-8cc02a988c98]
 - 2026-12-24 01:14 data feeds: 63336 datasets analysed so far, 9070 confirmed findings
+- 2026-12-24 02:06 data feeds: online
