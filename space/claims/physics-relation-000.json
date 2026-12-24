@@ -119369,5 +119369,86 @@
   "statement": "[physics: Compton scattering] Scattered photon wavelength / initial photon wavelength [model-proposed; physical meaning unverified] \u2265 3/8 \u00d7 Scattered photon wavelength shift factor squared [model-proposed; physical meaning unverified]   on x > 0, c > 0, x < 2, c < 2 (tight only at the edge of the domain, near (4.22e-15, 2))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "p < 1",
+    "L < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-1fe37a76a6a8",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "p < 1",
+    "L < 1"
+   ],
+   "claim": "sqrt(-L*p + 1)/sqrt(L**2*p*(1 - p) + (p*sqrt(1 - L) - p + 1)**2) >= 2*(sqrt(p)*sqrt((1 - p)*(sqrt(1 - L) - 1)**2))",
+   "symbols": [
+    "p",
+    "L"
+   ]
+  },
+  "source": "physics_discover2 round 12879",
+  "statement": "[economics: insurance and risk] Insurance Quality Factor [model-proposed; physical meaning unverified] \u2265 2 \u00d7 Expected Utility Deviation [model-proposed; physical meaning unverified]   on p > 0, L > 0, p < 1, L < 1 (tight only at the edge of the domain, near (0.5, 1))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "p < 1",
+    "L < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-92a8c1cefe91",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "p < 1",
+    "L < 1"
+   ],
+   "claim": "sqrt(-L*p + 1)/sqrt(L**2*p*(1 - p) + (p*sqrt(1 - L) - p + 1)**2) >= 1*(1 - (p*sqrt(1 - L) - p + 1)**2/(-L*p + 1))",
+   "symbols": [
+    "p",
+    "L"
+   ]
+  },
+  "source": "physics_discover2 round 12879",
+  "statement": "[economics: insurance and risk] Insurance Quality Factor [model-proposed; physical meaning unverified] \u2265 1 \u00d7 Insurance Coverage Ratio [model-proposed; physical meaning unverified]   on p > 0, L > 0, p < 1, L < 1 (tight only at the edge of the domain, near (1, 1))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "p < 1",
+    "L < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-479deae01a0c",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "p < 1",
+    "L < 1"
+   ],
+   "claim": "sqrt(-L*p + 1)/sqrt(L**2*p*(1 - p) + (p*sqrt(1 - L) - p + 1)**2) >= 1*(sqrt(-L*p + 1)/(-p*sqrt(1 - L) + p + 1))",
+   "symbols": [
+    "p",
+    "L"
+   ]
+  },
+  "source": "physics_discover2 round 12879",
+  "statement": "[economics: insurance and risk] Insurance Quality Factor [model-proposed; physical meaning unverified] \u2265 1 \u00d7 Risk Adjustment Ratio [model-proposed; physical meaning unverified]   on p > 0, L > 0, p < 1, L < 1 (tight only at the edge of the domain, near (4.23e-13, 0.000113))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
