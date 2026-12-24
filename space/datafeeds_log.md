@@ -10642,3 +10642,4 @@ gradient
 - 2026-12-24 02:36 FINDING (confirmed on held-out rows): In 'Acceptable loss: Fitness consequences of salinity-induced cell death in a halotolerant mic' (Zenodo, doi 10.5061/dryad.mkkwh713j): 'se_slope' is linear in 'se_intercept' (R² = 0.983 on the discovery half); held-out R² = 0.984 [emp-236bf118f66b]
 - 2026-12-24 02:36 FINDING (confirmed on held-out rows): In 'Acceptable loss: Fitness consequences of salinity-induced cell death in a halotolerant mic' (Zenodo, doi 10.5061/dryad.mkkwh713j): 'DunaDead.SingleCell.Concentration' is linear in 'DunaDead.Count' (R² = 0.983 on the discovery half); held-out R² = 0.974 [emp-c81e25d8fea5]
 - 2026-12-24 02:36 data feeds: 63942 datasets analysed so far, 9177 confirmed findings
+- 2026-12-24 05:37 data feeds: online
