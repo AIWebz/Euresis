@@ -134,3 +134,4 @@
 - 2026-12-23 22:14 segment start (budget 30 min; 66 findings, 5 adopted so far)
 - 2026-12-23 22:45 FINDING (replicated on fresh seeds and a second task): changing beta2 = 0.98 (AdamW second-moment decay), batch = 128 (batch size (at an equal number of training examples)) hurts held-out loss of small transformers — held-out loss +830.6% on sort, held-out loss +433.1% on hist; holds at 2× width (held-out loss +168.8%); literature: related work exists — read the closest papers before claiming novelty; closest paper: Small Batch Size Training for Language Models: When Vanilla SGD Works, and Why Gradient Ac (https://arxiv.org/abs/2507.07101v4) [ml-2b6ef7ef6b40]
 - 2026-12-23 22:45 segment end: 11 experiments (1 replicated findings, 4 failed to replicate, 6 no effect); 5 changes adopted in total
+- 2026-12-24 01:46 segment start (budget 19 min; 67 findings, 5 adopted so far)
