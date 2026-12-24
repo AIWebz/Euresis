@@ -116294,5 +116294,32 @@
   "statement": "[economics: auction with a reserve price] Welfare Reserve Efficiency with Seller Value and Bidder Surplus [model-proposed; physical meaning unverified] \u2265 2/3 \u00d7 Bidder Surplus Efficiency Ratio with Seller Value and Reserve [model-proposed; physical meaning unverified]   on r > 0, v > 0, r < 1, v < 1 (tight only at the edge of the domain, near (1, 2.33e-08))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "p < 1",
+    "L < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-8a634cfbffa9",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "p < 1",
+    "L < 1"
+   ],
+   "claim": "sqrt(-L*p + 1)/(-p*sqrt(1 - L) + p + 1 + 1/(p*sqrt(1 - L) - p + 1)) >= 1*((-L*p + 1)**2/(L**2*p*(1 - p) + (p*sqrt(1 - L) - p + 1)**2 + 1/(p*sqrt(1 - L) - p + 1)))",
+   "symbols": [
+    "p",
+    "L"
+   ]
+  },
+  "source": "physics_discover2 round 12807",
+  "statement": "[economics: insurance and risk] Risk Adjustment Ratio Adjusted [model-proposed; physical meaning unverified] \u2265 1 \u00d7 Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]   on p > 0, L > 0, p < 1, L < 1 (tight only at the edge of the domain, near (0.000113, 4.23e-13))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
