@@ -181476,6 +181476,11 @@
    "family": "collision",
    "expr": "e**2*m**2/(m + 1)**2 + e**2*m/(m + 1)",
    "why": "affine combination of known quantities (target speed / initial speed, Fraction of kinetic energy retained by the target [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt(4*r**2*z**2 + (1 - r**2)**2)/(sqrt(4*r**2*z**2 + 1) + 1)",
+   "why": "affine combination of known quantities (amplitude / static deflection, Dynamic Compliance Factor [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -223434,7 +223439,7 @@
    "k": "3"
   }
  ],
- "rounds": 12826,
+ "rounds": 12827,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
