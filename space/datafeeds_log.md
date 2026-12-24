@@ -10934,3 +10934,4 @@ gradient
 - 2026-12-24 15:10 FINDING (confirmed on held-out rows): In 'SWDeltaWaterT' (Zenodo, doi 10.5281/zenodo.21625575): '   PN' grows logarithmically in '   PG' (R² = 0.954 on the discovery half); held-out R² = 0.952 [emp-103ebc2778b2]
 - 2026-12-24 15:11 FINDING (confirmed on held-out rows): In 'Data used in "Characteristics of long-track tropopause polar vortices"' (Zenodo, doi 10.5281/zenodo.14563701): 'amplitude' is linear in 'thetamin' (R² = 0.987 on the discovery half); held-out R² = 0.988 [emp-b07249411675]
 - 2026-12-24 15:13 data feeds: 65850 datasets analysed so far, 9457 confirmed findings
+- 2026-12-24 16:07 data feeds: online
