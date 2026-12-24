@@ -181797,6 +181797,21 @@
    "family": "collision",
    "expr": "e**2*m/(m + 1) + 1",
    "why": "affine combination of known quantities (fraction of kinetic energy lost, Fraction of kinetic energy retained by the projectile relative to initial kineti [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt(8*r**2*z**2 + 1)/sqrt(4*r**2*z**2 + (1 - r**2)**2)",
+   "why": "affine combination of known quantities (amplitude / static deflection, Velocity transmissibility [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt(4*r**2*z**2 + 1)*sqrt(4*r**2*z**2 + (1 - r**2)**2)/(2*r*z*(sqrt(4*r**2*z**2 + 1) + sqrt(4*r**2*",
+   "why": "affine combination of known quantities (quality factor, Power Amplification Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "2*r**2*z/(8*r**2*z**2 + (1 - r**2)**2 + 1)",
+   "why": "affine combination of known quantities (amplitude / static deflection, Normalized Power Transmission (Corrected) [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -224093,7 +224108,7 @@
    "k": "1/2"
   }
  ],
- "rounds": 12850,
+ "rounds": 12851,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
