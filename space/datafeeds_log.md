@@ -10534,3 +10534,6 @@ gradient
 - 2026-12-24 01:14 FINDING (confirmed on held-out rows): In 'Data from: Phenotypic shifts in urban areas in the tropical lizard Anolis cristatellus' (Zenodo, doi 10.5061/dryad.h234n): 'rFIB' is linear in 'rULN' (R² = 0.941 on the discovery half); held-out R² = 0.944 [emp-8cc02a988c98]
 - 2026-12-24 01:14 data feeds: 63336 datasets analysed so far, 9070 confirmed findings
 - 2026-12-24 02:06 data feeds: online
+- 2026-12-24 02:07 FINDING (confirmed on held-out rows): In 'Gold-Nanoclusters' (Zenodo, doi 10.5281/zenodo.17221138): 'Predictions' is linear in 'EHOMO' (R² = 0.950 on the discovery half); held-out R² = 0.871 [emp-1733781f2a1c]
+- 2026-12-24 02:07 FINDING (confirmed on held-out rows): In 'Gold-Nanoclusters' (Zenodo, doi 10.5281/zenodo.17221138): 'Predictions' is linear in 'True_Values' (R² = 0.950 on the discovery half); held-out R² = 0.871 [emp-51c039ecd297]
+- 2026-12-24 02:08 FINDING (confirmed on held-out rows): In 'Gold-Nanoclusters' (Zenodo, doi 10.5281/zenodo.17221138): 'Predictions' is linear in 'ELUMO' (R² = 0.925 on the discovery half); held-out R² = 0.907 [emp-2287d3c12a66]
