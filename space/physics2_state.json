@@ -181506,6 +181506,16 @@
    "family": "Compton scattering",
    "expr": "(-c/(c*x + 1) + 1)**2",
    "why": "affine combination of known quantities (scattered photon energy / initial energy, Compton scattering factor squared [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "sqrt((-2*c1 + c2 + 1)**2 + (c1 - 2*c2 + 1)**2)/(-c1 - c2 + 1)**2",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "sqrt((1 - c1 - c2)**2)/sqrt((-2*c1 + c2 + 1)**2 + (c1 - 2*c2 + 1)**2)",
+   "why": "only + \u2212 \u00d7 \u00f7, integer powers and square roots (so the prover can decide it)"
   }
  ],
  "tried": [
@@ -223494,7 +223504,7 @@
    "k": "3"
   }
  ],
- "rounds": 12829,
+ "rounds": 12830,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
