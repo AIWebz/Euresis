@@ -181481,6 +181481,11 @@
    "family": "driven oscillator",
    "expr": "sqrt(4*r**2*z**2 + (1 - r**2)**2)/(sqrt(4*r**2*z**2 + 1) + 1)",
    "why": "affine combination of known quantities (amplitude / static deflection, Dynamic Compliance Factor [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)/(sqrt(1 - u**2) + sqrt(1 - v**2) - 1)",
+   "why": "not positive on the physical domain"
   }
  ],
  "tried": [
@@ -198355,7 +198360,13 @@
   "auction with a reserve price|Welfare Reserve Efficiency with Seller Value and Bidder Surplus Ratio [model-proposed; physical meaning unverified]|expected revenue",
   "auction with a reserve price|Welfare Reserve Efficiency with Seller Value and Bidder Surplus Ratio [model-proposed; physical meaning unverified]|seller's expected payoff",
   "auction with a reserve price|Welfare Reserve Efficiency with Seller Value and Bidder Surplus Ratio [model-proposed; physical meaning unverified]|probability the item is not sold",
-  "auction with a reserve price|Welfare Reserve Efficiency with Seller Value and Bidder Surplus Ratio [model-proposed; physical meaning unverified]|expected total bidder surplus"
+  "auction with a reserve price|Welfare Reserve Efficiency with Seller Value and Bidder Surplus Ratio [model-proposed; physical meaning unverified]|expected total bidder surplus",
+  "velocity addition|Relativistic Quality Factor [model-proposed; physical meaning unverified]|Relativistic energy-momentum invariant [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Quality Factor [model-proposed; physical meaning unverified]|Relativistic Velocity Addition Factor [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Quality Factor [model-proposed; physical meaning unverified]|Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Quality Factor [model-proposed; physical meaning unverified]|Relativistic Elasticity Factor [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Quality Factor [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Quality Factor [model-proposed; physical meaning unverified]|Relativistic Transmission Coefficient [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -223439,7 +223450,7 @@
    "k": "3"
   }
  ],
- "rounds": 12827,
+ "rounds": 12828,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
