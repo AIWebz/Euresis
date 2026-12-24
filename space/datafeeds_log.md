@@ -10683,3 +10683,4 @@ gradient
 - 2026-12-24 05:53 FINDING (confirmed on held-out rows): In 'Long-term nitrogen fertilization alters arbuscular mycorrhizal fungi community phylogeneti' (Zenodo, doi 10.5061/dryad.s1rn8pkbq): 'A4.M' is linear in 'A4.E' (R² = 0.936 on the discovery half); held-out R² = 0.864 [emp-1681037d8b03]
 - 2026-12-24 05:55 FINDING (confirmed on held-out rows): In 'Above-canopy solar irradiance measurements at Hartheim Forest Research Site (DE-Har) from ' (Zenodo, doi 10.5281/zenodo.17794578): 'No_of_hours_with_max_SolarIrradiance_ge_5_W_m2' is linear in 'ExtraterrestrialIrradiance_Avg_W_m2' (R² = 0.953 on the discovery half); held-out R² = 0.956 [emp-bcd11f90d9c4]
 - 2026-12-24 05:55 data feeds: 64272 datasets analysed so far, 9216 confirmed findings
+- 2026-12-24 06:59 data feeds: online
