@@ -17720,10 +17720,68 @@
   "verifier": "fresh-seed-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.00556,
+      0.00392,
+      0.00362,
+      0.00669,
+      0.00494
+     ],
+     "improved_in": 1,
+     "of": 5,
+     "relative_change": -0.1941,
+     "seeds": [
+      2898,
+      2899,
+      2900,
+      2901,
+      2902
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.00674,
+      0.00524,
+      0.00531,
+      0.00526,
+      0.00698
+     ]
+    },
+    {
+     "base_loss": [
+      0.00646,
+      0.00327,
+      0.00432,
+      0.00322,
+      0.00185
+     ],
+     "improved_in": 3,
+     "of": 5,
+     "relative_change": 0.0841,
+     "seeds": [
+      2898,
+      2899,
+      2900,
+      2901,
+      2902
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.00467,
+      0.00343,
+      0.00406,
+      0.00362,
+      0.00173
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
   "id": "ml-92331cc2b598",
   "kind": "ml",
-  "novelty": "not checked",
+  "novelty": "did not replicate \u2014 screening effect was noise or task-specific",
   "payload": {
    "base": {
     "act": "relu",
@@ -17785,6 +17843,75 @@
   },
   "source": "ml_research (grid)",
   "statement": "[AI research: small transformers] changing warmup = 0.1 (fraction of steps with linear learning-rate warm-up), heads = 8 (attention heads) hurts held-out loss (held-out loss +25.1% in screening, recipe af2baef999)",
+  "status": "refuted",
+  "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": null,
+  "id": "ml-23e9d0b1a80c",
+  "kind": "ml",
+  "novelty": "not checked",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.95,
+    "depth": 2,
+    "grad_clip": 1.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "batch": 256,
+    "norm": "none"
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    2907,
+    2908,
+    2909,
+    2910,
+    2911
+   ],
+   "screen": {
+    "base_loss": [
+     0.00296,
+     0.00368,
+     0.00213,
+     0.00646
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -34.7142,
+    "seeds": [
+     2903,
+     2904,
+     2905,
+     2906
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.14293,
+     0.16572,
+     0.10968,
+     0.12517
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (grid)",
+  "statement": "[AI research: small transformers] changing batch = 256 (batch size (at an equal number of training examples)), norm = none (layer-normalisation placement (pre-LN, post-LN, none)) hurts held-out loss (held-out loss +3471.4% in screening, recipe af2baef999)",
   "status": "candidate",
   "verifier": null
  }
