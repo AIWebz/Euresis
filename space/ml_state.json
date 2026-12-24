@@ -1477,6 +1477,22 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Small Batch Size Training for Language Models: When Vanilla SGD Works, and Why Gradient Ac (https://arxiv.org/abs/2507.07101v4)",
    "transfer_holds": false
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "batch": 128,
+    "warmup": 0.05
+   },
+   "claim": "ml-cb7932208e19",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -1.4038,
+    "hist": -3.0421,
+    "sort": -4.7205
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Analyzing & Reducing the Need for Learning Rate Warmup in GPT Training (https://arxiv.org/abs/2410.23922v1)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -1593,7 +1609,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 2981,
+ "seed_counter": 2998,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -3473,6 +3489,24 @@
     "grad_clip": 0.5
    },
    "outcome": "hurts: replicated (held-out loss +77.1% sort, held-out loss +52.2% hist); does NOT hold at 2\u00d7 width (held-out loss +2.6%) \u2014 may not scale",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "grad_clip": 0.0,
+    "lr": 0.01
+   },
+   "outcome": "no consistent effect in screening (3/4 seeds better, held-out loss -9.8%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "batch": 128,
+    "warmup": 0.05
+   },
+   "outcome": "hurts: replicated (held-out loss +472.1% sort, held-out loss +304.2% hist); holds at 2\u00d7 width (held-out loss +140.4%)",
    "source": "grid"
   }
  ]
