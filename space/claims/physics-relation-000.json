@@ -116699,5 +116699,32 @@
   "statement": "[physics: Compton scattering] Scattered photon wavelength shift factor (alternative) [model-proposed; physical meaning unverified] \u2265 1/6 \u00d7 Compton scattering efficiency squared [model-proposed; physical meaning unverified]   on x > 0, c > 0, x < 2, c < 2 (tight only at the edge of the domain, near (2, 1.83e-15))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "p < 1",
+    "L < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-f2f58e6a84e5",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'Relative Risk Adjustment Index [model-proposed; physical meaning unverified]'",
+  "payload": {
+   "assumptions": [
+    "p < 1",
+    "L < 1"
+   ],
+   "claim": "sqrt(-L*p + 1)/(-p*sqrt(1 - L) - p + 2) >= 1*(sqrt(-L*p + 1)/(p*sqrt(1 - L) - p + 1 + 1/(p*sqrt(1 - L) - p + 1)))",
+   "symbols": [
+    "p",
+    "L"
+   ]
+  },
+  "source": "physics_discover2 round 12823",
+  "statement": "[economics: insurance and risk] Risk Adjustment Index [model-proposed; physical meaning unverified] \u2265 1 \u00d7 Insurance Efficiency Ratio [model-proposed; physical meaning unverified]   on p > 0, L > 0, p < 1, L < 1 (tight only at the edge of the domain, near (1.33e-15, 0.998))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
