@@ -1669,6 +1669,54 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Small Batch Size Training for Language Models: When Vanilla SGD Works, and Why Gradient Ac (https://arxiv.org/abs/2507.07101v4)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "batch": 128,
+    "weight_decay": 0.01
+   },
+   "claim": "ml-5ab610f7468a",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -0.8718,
+    "hist": -2.3677,
+    "sort": -6.6461
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Small Batch Size Training for Language Models: When Vanilla SGD Works, and Why Gradient Ac (https://arxiv.org/abs/2507.07101v4)",
+   "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "heads": 1,
+    "lr": 0.002
+   },
+   "claim": "ml-14cc1088ca43",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -0.0341,
+    "hist": -1.0501,
+    "sort": -0.491
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: In-context Learning and Induction Heads (https://openalex.org/W4297412003)",
+   "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "schedule": "constant",
+    "warmup": 0.05
+   },
+   "claim": "ml-0f15bdfe2322",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -31.5933,
+    "hist": -7.5788,
+    "sort": -18.6537
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Fast Certified Robust Training with Short Warmup (https://arxiv.org/abs/2103.17268v4)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -1785,7 +1833,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 3229,
+ "seed_counter": 3272,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -3936,6 +3984,42 @@
    },
    "outcome": "hurts: replicated (held-out loss +3744.0% sort, held-out loss +3345.2% hist); holds at 2\u00d7 width (held-out loss +1019.4%)",
    "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "grad_clip": 0.5,
+    "lr": 0.005
+   },
+   "outcome": "no consistent effect in screening (1/4 seeds better, held-out loss +2.4%)",
+   "source": "model"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "batch": 128,
+    "weight_decay": 0.01
+   },
+   "outcome": "hurts: replicated (held-out loss +664.6% sort, held-out loss +236.8% hist); holds at 2\u00d7 width (held-out loss +87.2%)",
+   "source": "model"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "heads": 1,
+    "lr": 0.002
+   },
+   "outcome": "hurts: replicated (held-out loss +49.1% sort, held-out loss +105.0% hist); holds at 2\u00d7 width (held-out loss +3.4%)",
+   "source": "model"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "schedule": "constant",
+    "warmup": 0.05
+   },
+   "outcome": "hurts: replicated (held-out loss +1865.4% sort, held-out loss +757.9% hist); holds at 2\u00d7 width (held-out loss +3159.3%)",
+   "source": "model"
   }
  ]
 }
