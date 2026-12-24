@@ -19498,10 +19498,68 @@
   "verifier": "fresh-seed-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.00405,
+      0.00553,
+      0.00315,
+      0.00497,
+      0.00391
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -0.8423,
+     "seeds": [
+      3092,
+      3093,
+      3094,
+      3095,
+      3096
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.00902,
+      0.00804,
+      0.00678,
+      0.00783,
+      0.00815
+     ]
+    },
+    {
+     "base_loss": [
+      0.00645,
+      0.00724,
+      0.00253,
+      0.00474,
+      0.00722
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -0.5766,
+     "seeds": [
+      3092,
+      3093,
+      3094,
+      3095,
+      3096
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.00825,
+      0.01071,
+      0.00366,
+      0.00835,
+      0.01346
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
   "id": "ml-c441e7518057",
   "kind": "ml",
-  "novelty": "not checked",
+  "novelty": "replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +19.2%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: DisCo-CLIP: A Distributed Contrastive Loss for Memory Efficient CLIP Training (https://arxiv.org/abs/2304.08480v1)",
   "payload": {
    "base": {
     "act": "relu",
@@ -19563,7 +19621,7 @@
   },
   "source": "ml_research (grid)",
   "statement": "[AI research: small transformers] changing grad_clip = 0.5 (global gradient-norm clipping (0 = off)), norm = pre (layer-normalisation placement (pre-LN, post-LN, none)) hurts held-out loss (held-out loss +64.4% in screening, recipe af2baef999)",
-  "status": "candidate",
-  "verifier": null
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]
