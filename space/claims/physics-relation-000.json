@@ -118454,5 +118454,59 @@
   "statement": "[economics: auction with a reserve price] Welfare Efficiency with Seller Value and Reserve Ratio [model-proposed; physical meaning unverified] \u2265 1 \u00d7 Welfare Efficiency with Seller Value and Reserve [model-proposed; physical meaning unverified]   on r > 0, v > 0, r < 1, v < 1 (tight only at the edge of the domain, near (7.8e-11, 0.881))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "x < 2",
+    "c < 2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-cc362f0be02a",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "x < 2",
+    "c < 2"
+   ],
+   "claim": "1/(c*x + 1) >= 1/8*(c**2/(x + 1)**2 + c**2/(x + 1)**4)",
+   "symbols": [
+    "x",
+    "c"
+   ]
+  },
+  "source": "physics_discover2 round 12869",
+  "statement": "[physics: Compton scattering] scattered photon energy / initial energy \u2265 1/8 \u00d7 Scattered photon wavelength shift factor squared [model-proposed; physical meaning unverified]   on x > 0, c > 0, x < 2, c < 2 (tight only at the edge of the domain, near (1.92e-13, 2))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "x < 2",
+    "c < 2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-f4f2ee2503c7",
+  "kind": "physics-relation",
+  "novelty": "not checked",
+  "payload": {
+   "assumptions": [
+    "x < 2",
+    "c < 2"
+   ],
+   "claim": "c*x/(c*x + 1) >= 1/6*(c**2*x**4/(c*x**2 + c*x + 1)**2 + (c*x**2 + c*x + 1)**(-2) - 1/(c*x**2 + c*x + 1)**4)",
+   "symbols": [
+    "x",
+    "c"
+   ]
+  },
+  "source": "physics_discover2 round 12869",
+  "statement": "[physics: Compton scattering] electron kinetic energy / photon energy \u2265 1/6 \u00d7 Photon energy transfer efficiency squared [model-proposed; physical meaning unverified]   on x > 0, c > 0, x < 2, c < 2 (tight only at the edge of the domain, near (2, 2.87e-11))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
