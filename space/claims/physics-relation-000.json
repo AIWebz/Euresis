@@ -116834,5 +116834,32 @@
   "statement": "[economics: auction with a reserve price] Welfare Reserve Efficiency with Seller Value and Bidder Surplus Ratio [model-proposed; physical meaning unverified] \u2265 3 \u00d7 expected total bidder surplus   on r > 0, v > 0, r < 1, v < 1 (tight only at the edge of the domain, near (3.93e-09, 0.853))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "p < 1",
+    "L < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-08aadca60831",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'expected utility'",
+  "payload": {
+   "assumptions": [
+    "p < 1",
+    "L < 1"
+   ],
+   "claim": "sqrt(-L*p + 1)/(-p*sqrt(1 - L) - p + 2) >= 3/2*(sqrt(-L*p + 1)/(p*sqrt(1 - L) - p + 1 + 1/(p*sqrt(1 - L) - p + 1) + (p*sqrt(1 - L) - p + 1)**(-2)))",
+   "symbols": [
+    "p",
+    "L"
+   ]
+  },
+  "source": "physics_discover2 round 12831",
+  "statement": "[economics: insurance and risk] Risk Adjustment Index [model-proposed; physical meaning unverified] \u2265 3/2 \u00d7 Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]   on p > 0, L > 0, p < 1, L < 1 (tight only at the edge of the domain, near (3.45e-17, 0.000117))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
