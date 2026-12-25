@@ -183399,6 +183399,11 @@
    "family": "insurance and risk",
    "expr": "sqrt(-L*p + 1)/(p*sqrt(1 - L) - p + 1 + 1/(p*sqrt(1 - L) - p + 1) + (p*sqrt(1 - L) - p + 1)**(-2))",
    "why": "affine combination of known quantities (expected wealth, Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(-2*r**3/3 + r**2*v + 2/3)/(2*r**3/3 + r**2*v - r**2 + 2/3)",
+   "why": "affine combination of known quantities (expected revenue, Welfare Efficiency with Seller Value and Reserve Ratio [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -227489,7 +227494,7 @@
    "k": "1/2"
   }
  ],
- "rounds": 12975,
+ "rounds": 12976,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
