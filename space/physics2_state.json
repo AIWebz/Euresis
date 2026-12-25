@@ -183063,6 +183063,46 @@
    "family": "Cournot duopoly",
    "expr": "((1 - 2*c1 + c2)**2 + (1 - 2*c2 + c1)**2) / ((1 - c1)**2 + (1 - c2)**2)",
    "why": "affine combination of known quantities (output of firm 1, Hirshleifer Index [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "(-L*p + 1)**2/(L**2*p*(1 - p) + (p*sqrt(1 - L) - p + 1)**2 + 1/(p*sqrt(1 - L) - p + 1))",
+   "why": "affine combination of known quantities (expected wealth, Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/(sqrt(1 - L) + sqrt(-L*p + 1) + 1/(p*sqrt(1 - L) - p + 1) + (p*sqrt(1 - L) - p + 1)**",
+   "why": "affine combination of known quantities (expected wealth, Insurance Transmission Coefficient Adjusted [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/sqrt(-L*p - p*sqrt(1 - L) + 1 + 1/(p*sqrt(1 - L) - p + 1) + (p*sqrt(1 - L) - p + 1)**",
+   "why": "affine combination of known quantities (expected wealth, Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/(p*sqrt(1 - L) - p + 1 + 1/(p*sqrt(1 - L) - p + 1) + (p*sqrt(1 - L) - p + 1)**(-2))",
+   "why": "affine combination of known quantities (expected wealth, Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(-2*r**3/3 + r**2*v + 2/3)/(2*r**3/3 + r**2*v - r**2 + 2/3)",
+   "why": "affine combination of known quantities (expected revenue, Welfare Efficiency with Seller Value and Reserve Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(2*r**3/3 + r**2*v - r**2 + 1/3)/(2*r**3/3 + r**2*v - r**2 + 1)",
+   "why": "affine combination of known quantities (expected revenue, Bidder Surplus Efficiency Ratio with Seller Value and Reserve [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(-2*r**3/3 + r**2*v + 2/3)/(2*r**3/3 + 2*r**2*v + r**2 + 2/3)",
+   "why": "affine combination of known quantities (expected revenue, Welfare Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(2*r**3/3 + r**2*v - r**2 + 1/3)/(2*r**3/3 + 2*r**2*v - 2*r**2 + 4/3)",
+   "why": "affine combination of known quantities (expected revenue, Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -200827,7 +200867,31 @@
   "Compton scattering|Scattered photon wavelength shift factor [model-proposed; physical meaning unverified]|Compton Scattering Quality Factor [model-proposed; physical meaning unverified]",
   "Compton scattering|Recoil electron momentum to initial photon momentum ratio [model-proposed; physical meaning unverified]|Compton Scattering Quality Factor [model-proposed; physical meaning unverified]",
   "Compton scattering|Scattered photon wavelength shift factor (alternative) [model-proposed; physical meaning unverified]|Compton Scattering Quality Factor [model-proposed; physical meaning unverified]",
-  "Compton scattering|Electron kinetic energy to scattered photon energy ratio (alternative) [model-proposed; physical meaning unverified]|Compton Scattering Quality Factor [model-proposed; physical meaning unverified]"
+  "Compton scattering|Electron kinetic energy to scattered photon energy ratio (alternative) [model-proposed; physical meaning unverified]|Compton Scattering Quality Factor [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Transmission Coefficient [model-proposed; physical meaning unverified]|Relative Risk Aversion Index Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Transmission Coefficient [model-proposed; physical meaning unverified]|Insurance Risk Exposure Index Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Transmission Coefficient [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Transmission Coefficient [model-proposed; physical meaning unverified]|Risk Adjustment Index Adjusted Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Transmission Coefficient [model-proposed; physical meaning unverified]|Relative Risk Aversion Index Adjusted Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Transmission Coefficient [model-proposed; physical meaning unverified]|Insurance Risk Adjustment Ratio Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Transmission Coefficient [model-proposed; physical meaning unverified]|Insurance Risk Adjustment Ratio Squared Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Transmission Coefficient [model-proposed; physical meaning unverified]|Insurance Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Transmission Coefficient [model-proposed; physical meaning unverified]|Insurance Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Transmission Coefficient [model-proposed; physical meaning unverified]|Insurance Quality Factor [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Transmission Coefficient [model-proposed; physical meaning unverified]|Insurance Quality Factor Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Transmission Coefficient [model-proposed; physical meaning unverified]|Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Transmission Coefficient [model-proposed; physical meaning unverified]|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Transmission Coefficient [model-proposed; physical meaning unverified]|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Transmission Coefficient [model-proposed; physical meaning unverified]|Insurance Transmission Coefficient Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Transmission Coefficient [model-proposed; physical meaning unverified]|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]|expected wealth",
+  "insurance and risk|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]|expected utility",
+  "insurance and risk|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]|certainty equivalent",
+  "insurance and risk|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]|risk premium",
+  "insurance and risk|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]|actuarially fair insurance premium",
+  "insurance and risk|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]|maximum premium the person would pay for full insurance",
+  "insurance and risk|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]|variance of wealth",
+  "insurance and risk|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]|Risk-adjusted expected utility [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -226773,9 +226837,21 @@
    "f": "electron kinetic energy / (m_e c\u00b2)",
    "g": "Compton Scattering Quality Factor [model-proposed; physical meaning unverified]",
    "k": "1"
+  },
+  {
+   "family": "insurance and risk",
+   "f": "Insurance Transmission Coefficient [model-proposed; physical meaning unverified]",
+   "g": "Insurance Risk Adjustment Ratio Adjusted [model-proposed; physical meaning unverified]",
+   "k": "1/3"
+  },
+  {
+   "family": "insurance and risk",
+   "f": "Insurance Transmission Coefficient [model-proposed; physical meaning unverified]",
+   "g": "Insurance Efficiency Ratio [model-proposed; physical meaning unverified]",
+   "k": "2/3"
   }
  ],
- "rounds": 12950,
+ "rounds": 12952,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
