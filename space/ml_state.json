@@ -2393,7 +2393,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 3976,
+ "seed_counter": 3997,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -5263,6 +5263,42 @@
     "beta2": 0.999
    },
    "outcome": "hurts in screening but did NOT replicate on fresh seeds (held-out loss +23.6% on sort, held-out loss -15.1% on hist)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "warmup": 0.2,
+    "weight_decay": 0.01
+   },
+   "outcome": "hurts in screening but did NOT replicate on fresh seeds (held-out loss -11.3% on sort, held-out loss +9.3% on hist)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "warmup": 0.2,
+    "weight_decay": 0.3
+   },
+   "outcome": "no consistent effect in screening (2/4 seeds better, held-out loss -2.9%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "act": "silu",
+    "norm": "none"
+   },
+   "outcome": "no consistent effect in screening (2/4 seeds better, held-out loss -3.2%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "lr": 0.01,
+    "norm": "none"
+   },
+   "outcome": "no consistent effect in screening (2/4 seeds better, held-out loss -9.4%)",
    "source": "grid"
   }
  ]
