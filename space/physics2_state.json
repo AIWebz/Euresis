@@ -182333,6 +182333,26 @@
    "family": "auction with a reserve price",
    "expr": "(2*r**3/3 + r**2*v - r**2 + 1/3)/(2*r**3/3 + r**2*v - r**2 + 1)",
    "why": "affine combination of known quantities (expected revenue, Bidder Surplus Efficiency Ratio with Seller Value and Reserve [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "two-body decay",
+   "expr": "((-b**2 + (1 - a)**2)/2)/(-a**2/2 - b**2 + (1 - a)**2/2 + 1/2)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "two-body decay",
+   "expr": "((-a**2 + b**2)/2)/(-a**2/2 - b**2 + (1 - a)**2/2 + 1/2)",
+   "why": "not positive on the physical domain"
+  },
+  {
+   "family": "two-body decay",
+   "expr": "sqrt((1 - (a - b)**2)*(1 - (a + b)**2)/4 + (a**2 - b**2 + 1)**2)/sqrt((1 - (a - b)**2)*(1 - (a + b)*",
+   "why": "affine combination of known quantities (momentum of each product / (Mc), Lorentz Factor Ratio of Products [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "two-body decay",
+   "expr": "((-b**2 + (1 - a)**2)/2)/(((-a**2 + b**2)/2) + 1/2)",
+   "why": "a power or product of known quantities"
   }
  ],
  "tried": [
@@ -199783,7 +199803,9 @@
   "insurance and risk|Insurance Quality Factor Adjusted [model-proposed; physical meaning unverified]|Insurance Risk Adjustment Factor [model-proposed; physical meaning unverified]",
   "insurance and risk|Insurance Quality Factor Adjusted [model-proposed; physical meaning unverified]|Insurance Risk Adjustment Index [model-proposed; physical meaning unverified]",
   "insurance and risk|Insurance Quality Factor Adjusted [model-proposed; physical meaning unverified]|Insurance Risk Sensitivity Ratio [model-proposed; physical meaning unverified]",
-  "insurance and risk|Insurance Quality Factor Adjusted [model-proposed; physical meaning unverified]|Relative Risk Sensitivity [model-proposed; physical meaning unverified]"
+  "insurance and risk|Insurance Quality Factor Adjusted [model-proposed; physical meaning unverified]|Relative Risk Sensitivity [model-proposed; physical meaning unverified]",
+  "two-body decay|Kinetic Energy Efficiency Ratio [model-proposed; physical meaning unverified]|Quality Factor [model-proposed; physical meaning unverified]",
+  "two-body decay|Kinetic Energy Efficiency Ratio [model-proposed; physical meaning unverified]|Efficiency Ratio [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -225563,7 +225585,7 @@
    "k": "2"
   }
  ],
- "rounds": 12896,
+ "rounds": 12897,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
