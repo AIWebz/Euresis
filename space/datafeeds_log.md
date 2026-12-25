@@ -11240,3 +11240,4 @@ gradient
 - 2026-12-25 07:39 FINDING (confirmed on held-out rows): In 'Nitrogen-fixing tree relative abundance is associated with trade-offs in multidimensional ' (Figshare, doi 10.6084/m9.figshare.30498467.v1): 'Ininon_pc1' is linear in 'Inipc1' (R² = 0.937 on the discovery half); held-out R² = 0.944 [emp-7b3642e11233]
 - 2026-12-25 07:39 FINDING (confirmed on held-out rows): In 'Nitrogen-fixing tree relative abundance is associated with trade-offs in multidimensional ' (Figshare, doi 10.6084/m9.figshare.30498467.v1): 'Finnon_pc1' is linear in 'Finpc1' (R² = 0.948 on the discovery half); held-out R² = 0.951 [emp-a3ddbe708458]
 - 2026-12-25 07:39 data feeds: 66731 datasets analysed so far, 9756 confirmed findings
+- 2026-12-25 08:33 data feeds: online
