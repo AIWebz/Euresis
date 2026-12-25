@@ -11385,3 +11385,4 @@ gradient
 - 2026-12-25 12:22 FINDING (confirmed on held-out rows): In 'Gaia DR4 catalogue, cell measurements, N-body mock tables and code for vertical breathing ' (Zenodo, doi 10.5281/zenodo.24822471): 'n_north' follows a power law in 'n' (R² = 0.913 on the discovery half); held-out R² = 0.913 [emp-0a75572e3b7d]
 - 2026-12-25 12:22 FINDING (confirmed on held-out rows): In 'Gaia DR4 catalogue, cell measurements, N-body mock tables and code for vertical breathing ' (Zenodo, doi 10.5281/zenodo.24822471): 'n_south' follows a power law in 'n' (R² = 0.970 on the discovery half); held-out R² = 0.970 [emp-e9092bf7dd19]
 - 2026-12-25 12:22 data feeds: 67540 datasets analysed so far, 9897 confirmed findings
+- 2026-12-25 13:25 data feeds: online
