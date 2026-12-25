@@ -14412,3 +14412,4 @@
 - 2026-12-25 17:00 round 12939: driven oscillator
 - 2026-12-25 17:01 round 12940: velocity addition
 - 2026-12-25 17:03 round 12941: Compton scattering
+- 2026-12-25 17:05 round 12942: Cournot duopoly
