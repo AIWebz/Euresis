@@ -14344,3 +14344,4 @@
 - 2026-12-24 22:10 segment end: 12882 rounds, 6 discoveries, 2 known laws rediscovered
 - 2026-12-25 07:39 segment start (budget 30 min; model: Qwen3-8B; 6 discoveries so far)
 - 2026-12-25 07:39 round 12883: driven oscillator
+- 2026-12-25 07:43 round 12884: velocity addition
