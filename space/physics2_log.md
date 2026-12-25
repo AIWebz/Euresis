@@ -14418,3 +14418,4 @@
 - 2026-12-25 17:14 segment end: 12944 rounds, 6 discoveries, 2 known laws rediscovered
 - 2026-12-25 18:08 segment start (budget 30 min; model: Qwen3-8B; 6 discoveries so far)
 - 2026-12-25 18:08 round 12945: two-body decay
+- 2026-12-25 18:09 round 12946: collision

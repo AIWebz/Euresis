@@ -182977,6 +182977,11 @@
    "family": "auction with a reserve price",
    "expr": "(2*r**3/3 + r**2*v - r**2 + 1/3)/(2*r**3/3 + r**2*v - r**2 + 1)",
    "why": "affine combination of known quantities (expected revenue, Bidder Surplus Efficiency Ratio with Seller Value and Reserve [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "two-body decay",
+   "expr": "sqrt((1 - (a + b)**2)*(1 - (a - b)**2))/sqrt((a**2 - b**2 + 1)**2 + (-a**2 + b**2 + 1)**2 - 1)",
+   "why": "a power or product of known quantities"
   }
  ],
  "tried": [
@@ -226659,7 +226664,7 @@
    "k": "2/3"
   }
  ],
- "rounds": 12944,
+ "rounds": 12945,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
