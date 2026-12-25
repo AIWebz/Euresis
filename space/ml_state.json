@@ -2133,6 +2133,22 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Your LR Schedule May Not Be Principled: Effective Learning Rate Scheduling in Weight-Norma (https://arxiv.org/abs/2610.40362v2)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "heads": 2,
+    "lr": 0.0005
+   },
+   "claim": "ml-06fa69917c41",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -3.1897,
+    "hist": -7.1789,
+    "sort": -34.4801
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: In-context Learning and Induction Heads (https://openalex.org/W4297412003)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -2249,7 +2265,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 3807,
+ "seed_counter": 3820,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -4966,6 +4982,15 @@
     "schedule": "cosine"
    },
    "outcome": "hurts: replicated (held-out loss +10047.9% sort, held-out loss +3036.3% hist); holds at 2\u00d7 width (held-out loss +1917.6%)",
+   "source": "model"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "heads": 2,
+    "lr": 0.0005
+   },
+   "outcome": "hurts: replicated (held-out loss +3448.0% sort, held-out loss +717.9% hist); holds at 2\u00d7 width (held-out loss +319.0%)",
    "source": "model"
   }
  ]
