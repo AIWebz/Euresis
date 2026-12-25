@@ -11634,3 +11634,4 @@ gradient
 - 2026-12-25 20:01 FINDING (confirmed on held-out rows): In 'Automated Pipeline Leak' (Figshare, doi 10.6084/m9.figshare.35362861.v1): 'T_leak_c' is linear in 'T_medium_c' (R² = 0.913 on the discovery half); held-out R² = 0.885 [emp-22229ddab975]
 - 2026-12-25 20:02 FINDING (confirmed on held-out rows): In 'Data from: Keeping an eye on coloration: ecological correlates of the evolution of pitcher' (Zenodo, doi 10.5061/dryad.m5ct8): 'Capacity' follows a power law in 'Width' (R² = 0.950 on the discovery half); held-out R² = 0.925 [emp-e6e734c9b021]
 - 2026-12-25 20:02 data feeds: 69807 datasets analysed so far, 10138 confirmed findings
+- 2026-12-25 21:06 data feeds: online
