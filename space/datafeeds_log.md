@@ -11806,3 +11806,4 @@ size' (R² = 0.907 on the discovery half); held-out R² = 0.934 [emp-aac329d08d4
 - 2026-12-25 22:57 FINDING (confirmed on held-out rows): In 'Reddit Mental Health Dataset' (Zenodo, doi 10.17605/OSF.IO/7PEYQ): 'n_syllables' is linear in 'n_monosyllable_words' (R² = 0.978 on the discovery half); held-out R² = 0.975 [emp-a514408c6b65]
 - 2026-12-25 22:58 FINDING (confirmed on held-out rows): In 'Reddit Mental Health Dataset' (Zenodo, doi 10.17605/OSF.IO/7PEYQ): 'n_syllables' follows a power law in 'n_chars' (R² = 0.991 on the discovery half); held-out R² = 0.990 [emp-ff3e78d4b6fa]
 - 2026-12-25 22:59 data feeds: 70968 datasets analysed so far, 10305 confirmed findings
+- 2026-12-25 23:54 data feeds: online
