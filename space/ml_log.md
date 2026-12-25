@@ -227,3 +227,4 @@
 - 2026-12-25 12:54 segment end: 12 experiments (3 replicated findings, 5 failed to replicate, 4 no effect); 5 changes adopted in total
 - 2026-12-25 15:56 segment start (budget 17 min; 129 findings, 5 adopted so far)
 - 2026-12-25 16:01 FINDING (replicated on fresh seeds and a second task): changing lr = 0.0005 (peak learning rate (AdamW)), beta2 = 0.999 (AdamW second-moment decay) hurts held-out loss of small transformers — held-out loss +3383.8% on sort, held-out loss +620.3% on hist; holds at 2× width (held-out loss +589.0%); literature: related work exists — read the closest papers before claiming novelty; closest paper: Training Transformers Together (https://arxiv.org/abs/2207.03481v1) [ml-5d60a762c0ea]
+- 2026-12-25 16:13 segment end: 8 experiments (1 replicated findings, 3 failed to replicate, 4 no effect); 5 changes adopted in total
