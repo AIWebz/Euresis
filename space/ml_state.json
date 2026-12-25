@@ -2357,6 +2357,22 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Automated Learning Rate Scheduler for Large-batch Training (https://arxiv.org/abs/2107.05855v1)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "heads": 2,
+    "init_scale": 2.0
+   },
+   "claim": "ml-9813d220b4f8",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -57.7659,
+    "hist": -424.2574,
+    "sort": -69.9955
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: In-context Learning and Induction Heads (https://openalex.org/W4297412003)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -2473,7 +2489,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 4097,
+ "seed_counter": 4110,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -5469,6 +5485,15 @@
     "weight_decay": 0.1
    },
    "outcome": "hurts: replicated (held-out loss +3341.4% sort, held-out loss +1359.5% hist); holds at 2\u00d7 width (held-out loss +894.7%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "heads": 2,
+    "init_scale": 2.0
+   },
+   "outcome": "hurts: replicated (held-out loss +6999.6% sort, held-out loss +42425.7% hist); holds at 2\u00d7 width (held-out loss +5776.6%)",
    "source": "grid"
   }
  ]
