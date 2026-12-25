@@ -1909,6 +1909,22 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Fast Certified Robust Training with Short Warmup (https://arxiv.org/abs/2103.17268v4)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "lr": 0.0005,
+    "norm": "none"
+   },
+   "claim": "ml-09c9b19d9137",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -5.398,
+    "hist": -7.0238,
+    "sort": -31.1739
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Training Transformers Together (https://arxiv.org/abs/2207.03481v1)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -2025,7 +2041,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 3466,
+ "seed_counter": 3479,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -4382,6 +4398,15 @@
     "warmup": 0.1
    },
    "outcome": "hurts: replicated (held-out loss +1640.6% sort, held-out loss +1432.2% hist); holds at 2\u00d7 width (held-out loss +1477.4%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "lr": 0.0005,
+    "norm": "none"
+   },
+   "outcome": "hurts: replicated (held-out loss +3117.4% sort, held-out loss +702.4% hist); holds at 2\u00d7 width (held-out loss +539.8%)",
    "source": "grid"
   }
  ]
