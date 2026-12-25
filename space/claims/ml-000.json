@@ -22419,7 +22419,65 @@
   "verifier": "fresh-seed-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.00513,
+      0.00462,
+      0.01014,
+      0.00838,
+      0.00535
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -16.2699,
+     "seeds": [
+      3431,
+      3432,
+      3433,
+      3434,
+      3435
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.18342,
+      0.09659,
+      0.09854,
+      0.06295,
+      0.13915
+     ]
+    },
+    {
+     "base_loss": [
+      0.00316,
+      0.00593,
+      0.00189,
+      0.00125,
+      0.00222
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -18.5846,
+     "seeds": [
+      3431,
+      3432,
+      3433,
+      3434,
+      3435
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.02941,
+      0.06061,
+      0.0671,
+      0.04672,
+      0.07917
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
   "id": "ml-4f7c444faecf",
   "kind": "ml",
   "novelty": "not checked",
@@ -22484,7 +22542,7 @@
   },
   "source": "ml_research (grid)",
   "statement": "[AI research: small transformers] changing schedule = constant (learning-rate decay after warm-up), heads = 2 (attention heads) hurts held-out loss (held-out loss +2140.0% in screening, recipe af2baef999)",
-  "status": "candidate",
-  "verifier": null
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]
