@@ -182493,6 +182493,26 @@
    "family": "driven oscillator",
    "expr": "sqrt(4*r**2*z**2 + 1)*sqrt(4*r**2*z**2 + (1 - r**2)**2)/(2*r*z*(sqrt(4*r**2*z**2 + 1) + sqrt(4*r**2*",
    "why": "affine combination of known quantities (quality factor, Power Amplification Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "(sqrt(1 - u**2) + sqrt(1 - v**2) - sqrt(-(u + v)**2/(u*v + 1)**2 + 1))/(sqrt(1 - u**2) + sqrt(1 - v*",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)/(sqrt(1 - u**2) + sqrt(1 - v**2))",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "(sqrt(1 - u**2) + sqrt(1 - v**2) - 2)/sqrt(-(u + v)**2/(u*v + 1)**2 + 1) + 1",
+   "why": "not positive on the physical domain"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 - u**2)*(1 - v**2))/(sqrt(1 - u**2) + sqrt(1 - v**2))",
+   "why": "a power or product of known quantities"
   }
  ],
  "tried": [
@@ -225791,7 +225811,7 @@
    "k": "1/6"
   }
  ],
- "rounds": 12907,
+ "rounds": 12908,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
