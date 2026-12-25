@@ -11591,3 +11591,4 @@ gradient
 - 2026-12-25 16:40 FINDING (confirmed on held-out rows): In 'Building Energy Consumption 2' (Zenodo, doi 10.5281/zenodo.18773274): 'Total Heat Capacity' follows a power law in 'Floor Area' (R² = 0.983 on the discovery half); held-out R² = 0.982 [emp-de9c0af1c8fe]
 - 2026-12-25 16:40 FINDING (confirmed on held-out rows): In 'Building Energy Consumption 2' (Zenodo, doi 10.5281/zenodo.18773274): 'Total Heat Capacity' follows a power law in 'Volume' (R² = 0.966 on the discovery half); held-out R² = 0.966 [emp-54b545ae6060]
 - 2026-12-25 16:44 data feeds: 69306 datasets analysed so far, 10097 confirmed findings
+- 2026-12-25 19:42 data feeds: online
