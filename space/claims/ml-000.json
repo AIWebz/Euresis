@@ -24068,5 +24068,132 @@
   "statement": "[AI research: small transformers] changing init_scale = 2.0 (multiplier on the initial weight scale), act = silu (MLP activation function) hurts held-out loss (held-out loss +9856.1% in screening, recipe af2baef999)",
   "status": "verified-numeric",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.00502,
+      0.0039,
+      0.00362,
+      0.00277,
+      0.01205
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -2.7107,
+     "seeds": [
+      3612,
+      3613,
+      3614,
+      3615,
+      3616
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.0213,
+      0.0178,
+      0.02233,
+      0.01891,
+      0.0212
+     ]
+    },
+    {
+     "base_loss": [
+      0.00769,
+      0.00805,
+      0.00223,
+      0.00343,
+      0.01964
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -2.0167,
+     "seeds": [
+      3612,
+      3613,
+      3614,
+      3615,
+      3616
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.03003,
+      0.02212,
+      0.01443,
+      0.01141,
+      0.04583
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
+  "id": "ml-762d9b5906ca",
+  "kind": "ml",
+  "novelty": "replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +110.9%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Finite depth and Jacobson-Bourbaki correspondence (https://arxiv.org/abs/0707.3756v1)",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.95,
+    "depth": 2,
+    "grad_clip": 1.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "depth": 1,
+    "norm": "pre"
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    3612,
+    3613,
+    3614,
+    3615,
+    3616
+   ],
+   "screen": {
+    "base_loss": [
+     0.00443,
+     0.00356,
+     0.00498,
+     0.00343
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -3.7458,
+    "seeds": [
+     3608,
+     3609,
+     3610,
+     3611
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.02098,
+     0.02067,
+     0.01885,
+     0.01738
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (grid)",
+  "statement": "[AI research: small transformers] changing depth = 1 (number of transformer blocks), norm = pre (layer-normalisation placement (pre-LN, post-LN, none)) hurts held-out loss (held-out loss +374.6% in screening, recipe af2baef999)",
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]
