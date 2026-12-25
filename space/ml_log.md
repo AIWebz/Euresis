@@ -200,3 +200,4 @@
 - 2026-12-24 22:43 segment end: 9 experiments (6 replicated findings, 0 failed to replicate, 3 no effect); 5 changes adopted in total
 - 2026-12-24 23:32 segment start (budget 30 min; 111 findings, 5 adopted so far)
 - 2026-12-25 08:12 segment start (budget 20 min; 111 findings, 5 adopted so far)
+- 2026-12-25 08:18 FINDING (replicated on fresh seeds and a second task): changing lr = 0.0003 (peak learning rate (AdamW)), norm = none (layer-normalisation placement (pre-LN, post-LN, none)) hurts held-out loss of small transformers — held-out loss +8132.6% on sort, held-out loss +2425.9% on hist; holds at 2× width (held-out loss +1640.2%); literature: related work exists — read the closest papers before claiming novelty; closest paper: Training Transformers Together (https://arxiv.org/abs/2207.03481v1) [ml-0aeb75a3d256]
