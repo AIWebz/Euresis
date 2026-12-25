@@ -182626,6 +182626,26 @@
    "family": "Cournot duopoly",
    "expr": "((1 - c1)**2/4 + (1 - c2)**2/4)/((1 - 2*c1 + c2)**2/9 + (1 - 2*c2 + c1)**2/9)",
    "why": "affine combination of known quantities (output of firm 1, 1/(Hirshleifer Index [model-proposed; physical meaning unverified]))"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/sqrt(L**2*p*(1 - p) + (p*sqrt(1 - L) - p + 1)**2 + 1/(p*sqrt(1 - L) - p + 1))",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/(sqrt(1 - L) + sqrt(-L*p + 1) + 1/(p*sqrt(1 - L) - p + 1))",
+   "why": "affine combination of known quantities (expected wealth, Insurance Transmission Coefficient [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/sqrt(-L*p - p*sqrt(1 - L) + 1 + 1/(p*sqrt(1 - L) - p + 1))",
+   "why": "affine combination of known quantities (expected wealth, Insurance Reflection Coefficient [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "L*p/(sqrt(1 - L) - sqrt(-L*p + 1) + 1)",
+   "why": "affine combination of known quantities (expected wealth, Risk Sensitivity Index [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -200198,7 +200218,31 @@
   "Compton scattering|Scattered photon wavelength / initial photon wavelength [model-proposed; physical meaning unverified]|Photon Energy Transfer Efficiency Normalized [model-proposed; physical meaning unverified]",
   "Compton scattering|Scattered photon wavelength / initial photon wavelength [model-proposed; physical meaning unverified]|Scattered Photon Momentum Efficiency [model-proposed; physical meaning unverified]",
   "Compton scattering|Scattered photon momentum / initial photon momentum [model-proposed; physical meaning unverified]|Photon Energy Transfer Efficiency Normalized [model-proposed; physical meaning unverified]",
-  "Compton scattering|Scattered photon momentum / initial photon momentum [model-proposed; physical meaning unverified]|Scattered Photon Momentum Efficiency [model-proposed; physical meaning unverified]"
+  "Compton scattering|Scattered photon momentum / initial photon momentum [model-proposed; physical meaning unverified]|Scattered Photon Momentum Efficiency [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]|variance of wealth",
+  "insurance and risk|Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]|Risk-adjusted expected utility [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]|Insurance risk sensitivity [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]|Coefficient of Risk Aversion [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]|Relative Risk Aversion [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]|Expected Utility Deviation [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]|Insurance Coverage Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]|Insurance Risk Adjustment Factor [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]|Insurance Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]|Insurance Risk Sensitivity Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]|Relative Risk Sensitivity [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]|Insurance Risk Adjustment Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]|Insurance Risk Adjustment Factor Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]|Relative Risk Aversion Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]|Insurance Risk Exposure Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]|Risk Adjustment Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]|Expected Utility Adjustment Factor [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]|Insurance Risk Sensitivity Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]|Relative Risk Sensitivity Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]|Insurance Risk Exposure Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]|Risk Sensitivity Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]|Relative Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]|Insurance Risk Adjustment Ratio Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]|Insurance Coverage Ratio Adjusted [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -226062,7 +226106,7 @@
    "k": "1/2"
   }
  ],
- "rounds": 12918,
+ "rounds": 12919,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",

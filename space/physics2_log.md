@@ -14386,3 +14386,4 @@
 - 2026-12-25 13:59 round 12917: Compton scattering
 - 2026-12-25 14:06 round 12918: Cournot duopoly
 - 2026-12-25 14:08 round 12919: insurance and risk
+- 2026-12-25 14:11 round 12920: auction with a reserve price
