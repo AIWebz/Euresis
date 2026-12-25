@@ -380571,7 +380571,12 @@
   "verifier": "held-out-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "doi": "10.25338/B8XS8T",
+   "held_out_r2": -106.3963,
+   "held_out_rows": 53,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
   "id": "emp-5077439cbcb3",
   "kind": "empirical",
   "novelty": "not checked",
@@ -380589,7 +380594,34 @@
   },
   "source": "datafeeds.py",
   "statement": "In 'Intraspecific diversity poorly predicts invasibility and invasiveness: A meta-analysis of ' (Zenodo, doi 10.25338/B8XS8T): 'mean_poly' is linear in 'mean_control' (R\u00b2 = 0.967 on the discovery half)",
-  "status": "candidate",
-  "verifier": null
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.25338/B8XS8T",
+   "held_out_r2": 0.7161,
+   "held_out_rows": 53,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-ef0b81e8f47b",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "872fa36f79f6a9cf.csv",
+   "doi": "10.25338/B8XS8T",
+   "form": "power law",
+   "params": [
+    -0.14447863568635175,
+    0.9203836277324005
+   ],
+   "seed": 4215050563,
+   "x": "sd_control",
+   "y": "sd_poly"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Intraspecific diversity poorly predicts invasibility and invasiveness: A meta-analysis of ' (Zenodo, doi 10.25338/B8XS8T): 'sd_poly' follows a power law in 'sd_control' (R\u00b2 = 0.912 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
  }
 ]
