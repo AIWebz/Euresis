@@ -2197,6 +2197,22 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: In-context Learning and Induction Heads (https://openalex.org/W4297412003)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "depth": 1,
+    "warmup": 0.1
+   },
+   "claim": "ml-013379f7a98c",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -1.1219,
+    "hist": -2.0443,
+    "sort": -2.446
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Balancing Early Performance Sacrifices with Long-Term Gains: Scaling Learning-Rate Warmup  (https://arxiv.org/abs/2609.33041v1)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -2313,7 +2329,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 3859,
+ "seed_counter": 3872,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -5066,6 +5082,15 @@
     "heads": 2
    },
    "outcome": "hurts: replicated (held-out loss +409.3% sort, held-out loss +160.5% hist); holds at 2\u00d7 width (held-out loss +244.6%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "depth": 1,
+    "warmup": 0.1
+   },
+   "outcome": "hurts: replicated (held-out loss +244.6% sort, held-out loss +204.4% hist); holds at 2\u00d7 width (held-out loss +112.2%)",
    "source": "grid"
   }
  ]
