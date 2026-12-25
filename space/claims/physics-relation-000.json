@@ -120004,5 +120004,59 @@
   "statement": "[economics: insurance and risk] Insurance Quality Factor [model-proposed; physical meaning unverified] \u2265 2 \u00d7 Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]   on p > 0, L > 0, p < 1, L < 1 (tight only at the edge of the domain, near (0.000113, 4.23e-13))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "x < 2",
+    "c < 2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-6a348cc7e894",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "x < 2",
+    "c < 2"
+   ],
+   "claim": "c*x/(c*x**2 + c*x + 1) >= 1/5*(c*x**2/(c*x**2 + c*x + 1) + 1/(c*x**2 + c*x + 1) - 1/(c*x**2 + c*x + 1)**2)",
+   "symbols": [
+    "x",
+    "c"
+   ]
+  },
+  "source": "physics_discover2 round 12901",
+  "statement": "[physics: Compton scattering] Compton scattering efficiency [model-proposed; physical meaning unverified] \u2265 1/5 \u00d7 Photon energy transfer efficiency [model-proposed; physical meaning unverified]   on x > 0, c > 0, x < 2, c < 2 (tight only at the edge of the domain, near (2, 5.95e-13))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "x < 2",
+    "c < 2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-c621ed792c41",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'Electron kinetic energy to scattered photon energy ratio (alternative) [model-proposed; physical meaning unverified]'",
+  "payload": {
+   "assumptions": [
+    "x < 2",
+    "c < 2"
+   ],
+   "claim": "c*x/(c**2*x**2 + c*x + 1) >= 1/5*(c*x**2/(c*x**2 + c*x + 1) + 1/(c*x**2 + c*x + 1) - 1/(c*x**2 + c*x + 1)**2)",
+   "symbols": [
+    "x",
+    "c"
+   ]
+  },
+  "source": "physics_discover2 round 12901",
+  "statement": "[physics: Compton scattering] Photon energy transfer factor [model-proposed; physical meaning unverified] \u2265 1/5 \u00d7 Photon energy transfer efficiency [model-proposed; physical meaning unverified]   on x > 0, c > 0, x < 2, c < 2 (tight only at the edge of the domain, near (2, 1.07e-09))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
