@@ -14438,3 +14438,4 @@
 - 2026-12-25 21:50 round 12961: two-body decay
 - 2026-12-25 21:51 round 12962: collision
 - 2026-12-25 21:54 round 12963: driven oscillator
+- 2026-12-25 21:55 round 12964: velocity addition
