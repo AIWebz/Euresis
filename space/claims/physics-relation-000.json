@@ -119977,5 +119977,32 @@
   "statement": "[economics: insurance and risk] Insurance Quality Factor [model-proposed; physical meaning unverified] \u2265 3 \u00d7 Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]   on p > 0, L > 0, p < 1, L < 1 (tight only at the edge of the domain, near (4.23e-13, 0.000113))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "p < 1",
+    "L < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-5825a296444f",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'expected wealth'",
+  "payload": {
+   "assumptions": [
+    "p < 1",
+    "L < 1"
+   ],
+   "claim": "sqrt(-L*p + 1)/sqrt(L**2*p*(1 - p) + (p*sqrt(1 - L) - p + 1)**2) >= 2*((-L*p + 1)**2/(L**2*p*(1 - p) + (p*sqrt(1 - L) - p + 1)**2 + 1/(p*sqrt(1 - L) - p + 1)))",
+   "symbols": [
+    "p",
+    "L"
+   ]
+  },
+  "source": "physics_discover2 round 12895",
+  "statement": "[economics: insurance and risk] Insurance Quality Factor [model-proposed; physical meaning unverified] \u2265 2 \u00d7 Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]   on p > 0, L > 0, p < 1, L < 1 (tight only at the edge of the domain, near (0.000113, 4.23e-13))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
