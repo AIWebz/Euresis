@@ -120922,5 +120922,59 @@
   "statement": "[economics: Cournot duopoly] Price Deviation Ratio [model-proposed; physical meaning unverified] \u2265 8/21 \u00d7 Profit Symmetry Ratio [model-proposed; physical meaning unverified]   on c1 > 0, c2 > 0, c1 < 1/2, c2 < 1/2 (tight only at the edge of the domain, near (1.48e-15, 0.5))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "x < 2",
+    "c < 2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-1476acd88e3e",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "x < 2",
+    "c < 2"
+   ],
+   "claim": "c*x**2/(c*x**2 + c*x + 1) + 1/(c*x**2 + c*x + 1) - 1/(c*x**2 + c*x + 1)**2 >= 1*(c*x/(c*x**2 + c*x + 1))",
+   "symbols": [
+    "x",
+    "c"
+   ]
+  },
+  "source": "physics_discover2 round 12965",
+  "statement": "[physics: Compton scattering] Photon energy transfer efficiency [model-proposed; physical meaning unverified] \u2265 1 \u00d7 Compton scattering efficiency [model-proposed; physical meaning unverified]   on x > 0, c > 0, x < 2, c < 2 (tight only at the edge of the domain, near (2.6e-05, 2))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "x < 2",
+    "c < 2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-1336476f55e3",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "x < 2",
+    "c < 2"
+   ],
+   "claim": "c*x**2/(c*x**2 + c*x + 1) + 1/(c*x**2 + c*x + 1) - 1/(c*x**2 + c*x + 1)**2 >= 1*(c*x/(c**2*x**2 + c*x + 1))",
+   "symbols": [
+    "x",
+    "c"
+   ]
+  },
+  "source": "physics_discover2 round 12965",
+  "statement": "[physics: Compton scattering] Photon energy transfer efficiency [model-proposed; physical meaning unverified] \u2265 1 \u00d7 Photon energy transfer factor [model-proposed; physical meaning unverified]   on x > 0, c > 0, x < 2, c < 2 (tight only at the edge of the domain, near (5.01e-09, 2))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
