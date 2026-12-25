@@ -14348,3 +14348,5 @@
 - 2026-12-25 07:45 round 12885: Compton scattering
 - 2026-12-25 07:52 round 12886: Cournot duopoly
 - 2026-12-25 07:54 round 12887: insurance and risk
+- 2026-12-25 08:06 round 12888: auction with a reserve price
+- 2026-12-25 08:08 round 12889: two-body decay
