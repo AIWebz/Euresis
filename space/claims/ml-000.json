@@ -24576,5 +24576,132 @@
   "statement": "[AI research: small transformers] changing lr = 0.0003 (peak learning rate (AdamW)), heads = 2 (attention heads) hurts held-out loss (held-out loss +7197.6% in screening, recipe af2baef999)",
   "status": "verified-numeric",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.00934,
+      0.00733,
+      0.0039,
+      0.00519,
+      0.00488
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -0.424,
+     "seeds": [
+      3660,
+      3661,
+      3662,
+      3663,
+      3664
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.01195,
+      0.00988,
+      0.00833,
+      0.0077,
+      0.00578
+     ]
+    },
+    {
+     "base_loss": [
+      0.01017,
+      0.00409,
+      0.003,
+      0.00163,
+      0.00267
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -0.9631,
+     "seeds": [
+      3660,
+      3661,
+      3662,
+      3663,
+      3664
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.01377,
+      0.00878,
+      0.00743,
+      0.00529,
+      0.00708
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
+  "id": "ml-1f9738c94a8f",
+  "kind": "ml",
+  "novelty": "replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +14.6%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Loss spikes: Why do they happen in large-model training, and how do QK-norm and z-loss pre (https://openalex.org/W7242294878)",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.95,
+    "depth": 2,
+    "grad_clip": 1.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "act": "silu",
+    "norm": "pre"
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    3660,
+    3661,
+    3662,
+    3663,
+    3664
+   ],
+   "screen": {
+    "base_loss": [
+     0.0055,
+     0.00517,
+     0.005,
+     0.00319
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -0.7193,
+    "seeds": [
+     3656,
+     3657,
+     3658,
+     3659
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.00854,
+     0.00825,
+     0.00864,
+     0.00698
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (grid)",
+  "statement": "[AI research: small transformers] changing act = silu (MLP activation function), norm = pre (layer-normalisation placement (pre-LN, post-LN, none)) hurts held-out loss (held-out loss +71.9% in screening, recipe af2baef999)",
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]
