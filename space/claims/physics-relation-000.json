@@ -120058,5 +120058,32 @@
   "statement": "[physics: Compton scattering] Photon energy transfer factor [model-proposed; physical meaning unverified] \u2265 1/5 \u00d7 Photon energy transfer efficiency [model-proposed; physical meaning unverified]   on x > 0, c > 0, x < 2, c < 2 (tight only at the edge of the domain, near (2, 1.07e-09))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "x < 2",
+    "c < 2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-ab5b2cb73093",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "x < 2",
+    "c < 2"
+   ],
+   "claim": "c*x/(c**2*x**2 + c*x + 1) >= 1/6*(c**2*x**4/(c*x**2 + c*x + 1)**2 + (c*x**2 + c*x + 1)**(-2) - 1/(c*x**2 + c*x + 1)**4)",
+   "symbols": [
+    "x",
+    "c"
+   ]
+  },
+  "source": "physics_discover2 round 12901",
+  "statement": "[physics: Compton scattering] Photon energy transfer factor [model-proposed; physical meaning unverified] \u2265 1/6 \u00d7 Photon energy transfer efficiency squared [model-proposed; physical meaning unverified]   on x > 0, c > 0, x < 2, c < 2 (tight only at the edge of the domain, near (2, 2.87e-11))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]

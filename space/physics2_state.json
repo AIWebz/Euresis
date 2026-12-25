@@ -182383,6 +182383,31 @@
    "family": "velocity addition",
    "expr": "(sqrt(1 - u**2) + sqrt(1 - v**2) - 2)/sqrt(-(u + v)**2/(u*v + 1)**2 + 1)",
    "why": "not positive on the physical domain"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "c*x/(c*x + 1) + 1/(c*x + 1) - 1/(c*x + 1)**2",
+   "why": "affine combination of known quantities (scattered photon energy / initial energy, Compton scattering cross-section factor [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "c**2*x**4/(c*x**2 + c*x + 1)**2 + c**2*x**2/(c*x**2 + c*x + 1)**4 - 1/(c*x**2 + c*x + 1)**4",
+   "why": "not positive on the physical domain"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "1/(2*c**2*x**2 + 1)**2",
+   "why": "affine combination of known quantities (scattered photon energy / initial energy, Electron recoil angle (sine squared) [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "c**2*x**2/(c*x**2 + c*x + 1)**2 + c**2*x**2/(c*x**2 + c*x + 1)**4 - 1/(c*x**2 + c*x + 1)**4",
+   "why": "not positive on the physical domain"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "((1 - c1)**2/4 + (1 - c2)**2/4)/((1 - 2*c1 + c2)**2/9 + (1 - 2*c2 + c1)**2/9)",
+   "why": "affine combination of known quantities (output of firm 1, 1/(Hirshleifer Index [model-proposed; physical meaning unverified]))"
   }
  ],
  "tried": [
@@ -199835,7 +199860,31 @@
   "insurance and risk|Insurance Quality Factor Adjusted [model-proposed; physical meaning unverified]|Insurance Risk Sensitivity Ratio [model-proposed; physical meaning unverified]",
   "insurance and risk|Insurance Quality Factor Adjusted [model-proposed; physical meaning unverified]|Relative Risk Sensitivity [model-proposed; physical meaning unverified]",
   "two-body decay|Kinetic Energy Efficiency Ratio [model-proposed; physical meaning unverified]|Quality Factor [model-proposed; physical meaning unverified]",
-  "two-body decay|Kinetic Energy Efficiency Ratio [model-proposed; physical meaning unverified]|Efficiency Ratio [model-proposed; physical meaning unverified]"
+  "two-body decay|Kinetic Energy Efficiency Ratio [model-proposed; physical meaning unverified]|Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering factor squared [model-proposed; physical meaning unverified]|Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering factor squared [model-proposed; physical meaning unverified]|Photon energy transfer efficiency squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering factor squared [model-proposed; physical meaning unverified]|Electron kinetic energy to scattered photon energy ratio squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering factor squared [model-proposed; physical meaning unverified]|Scattered photon wavelength shift factor squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering factor squared [model-proposed; physical meaning unverified]|Compton scattering efficiency squared normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering efficiency [model-proposed; physical meaning unverified]|Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering efficiency [model-proposed; physical meaning unverified]|Photon energy transfer efficiency squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering efficiency [model-proposed; physical meaning unverified]|Electron kinetic energy to scattered photon energy ratio squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering efficiency [model-proposed; physical meaning unverified]|Scattered photon wavelength shift factor squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering efficiency [model-proposed; physical meaning unverified]|Compton scattering efficiency squared normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Photon energy transfer factor [model-proposed; physical meaning unverified]|Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|Photon energy transfer factor [model-proposed; physical meaning unverified]|Photon energy transfer efficiency squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Photon energy transfer factor [model-proposed; physical meaning unverified]|Electron kinetic energy to scattered photon energy ratio squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Photon energy transfer factor [model-proposed; physical meaning unverified]|Scattered photon wavelength shift factor squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Photon energy transfer factor [model-proposed; physical meaning unverified]|Compton scattering efficiency squared normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]|Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]|Photon energy transfer efficiency squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]|Electron kinetic energy to scattered photon energy ratio squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]|Scattered photon wavelength shift factor squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]|Compton scattering efficiency squared normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering efficiency squared [model-proposed; physical meaning unverified]|Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering efficiency squared [model-proposed; physical meaning unverified]|Photon energy transfer efficiency squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering efficiency squared [model-proposed; physical meaning unverified]|Electron kinetic energy to scattered photon energy ratio squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering efficiency squared [model-proposed; physical meaning unverified]|Scattered photon wavelength shift factor squared [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -225613,9 +225662,27 @@
    "f": "Insurance Quality Factor [model-proposed; physical meaning unverified]",
    "g": "Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]",
    "k": "2"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Compton scattering efficiency [model-proposed; physical meaning unverified]",
+   "g": "Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+   "k": "1/5"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Photon energy transfer factor [model-proposed; physical meaning unverified]",
+   "g": "Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
+   "k": "1/5"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Photon energy transfer factor [model-proposed; physical meaning unverified]",
+   "g": "Photon energy transfer efficiency squared [model-proposed; physical meaning unverified]",
+   "k": "1/6"
   }
  ],
- "rounds": 12900,
+ "rounds": 12902,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
