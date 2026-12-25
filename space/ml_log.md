@@ -199,3 +199,4 @@
 - 2026-12-24 22:43 FINDING (replicated on fresh seeds and a second task): changing schedule = cosine (learning-rate decay after warm-up), depth = 1 (number of transformer blocks) hurts held-out loss of small transformers — held-out loss +207.4% on sort, held-out loss +192.9% on hist; holds at 2× width (held-out loss +120.2%); literature: related work exists — read the closest papers before claiming novelty; closest paper: Your LR Schedule May Not Be Principled: Effective Learning Rate Scheduling in Weight-Norma (https://arxiv.org/abs/2610.40362v2) [ml-d6679d7af1d6]
 - 2026-12-24 22:43 segment end: 9 experiments (6 replicated findings, 0 failed to replicate, 3 no effect); 5 changes adopted in total
 - 2026-12-24 23:32 segment start (budget 30 min; 111 findings, 5 adopted so far)
+- 2026-12-25 08:12 segment start (budget 20 min; 111 findings, 5 adopted so far)
