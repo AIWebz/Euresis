@@ -11328,3 +11328,4 @@ gradient
 - 2026-12-25 09:03 FINDING (confirmed on held-out rows): In 'Geographic range size and species morphology determines the organization of sponge host-gu' (Zenodo, doi 10.5281/zenodo.8171115): 'katz_centrality' is linear in 'degree' (R² = 0.919 on the discovery half); held-out R² = 0.901 [emp-7f888155fb2e]
 - 2026-12-25 09:03 FINDING (confirmed on held-out rows): In 'Geographic range size and species morphology determines the organization of sponge host-gu' (Zenodo, doi 10.5281/zenodo.8171115): 'PCO_1' is linear in 'degree' (R² = 0.922 on the discovery half); held-out R² = 0.905 [emp-de698a05a90b]
 - 2026-12-25 09:03 data feeds: 67203 datasets analysed so far, 9842 confirmed findings
+- 2026-12-25 12:01 data feeds: online
