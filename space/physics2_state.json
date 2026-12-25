@@ -219,7 +219,8 @@
    "Photon energy transfer efficiency squared [model-proposed; physical meaning unverified]": "c**2*x**4/(c*x**2 + c*x + 1)**2 + (c*x**2 + c*x + 1)**(-2) - 1/(c*x**2 + c*x + 1)**4",
    "Electron kinetic energy to scattered photon energy ratio squared [model-proposed; physical meaning unverified]": "c**2*x**4/(c*x + 1)**4 + c**2*x**2/(c*x + 1)**2",
    "Scattered photon wavelength shift factor squared [model-proposed; physical meaning unverified]": "c**2/(x + 1)**2 + c**2/(x + 1)**4",
-   "Compton scattering efficiency squared normalized [model-proposed; physical meaning unverified]": "c**2*x**2/(c*x**2 + c*x + 1)**2 + c**2*x**2/(c*x**2 + c*x + 1)**4"
+   "Compton scattering efficiency squared normalized [model-proposed; physical meaning unverified]": "c**2*x**2/(c*x**2 + c*x + 1)**2 + c**2*x**2/(c*x**2 + c*x + 1)**4",
+   "Compton Scattering Factor Normalized [model-proposed; physical meaning unverified]": "(-c/(c*x + 1) + 1)**2 + (c*x + 1)**(-2)"
   },
   "Cournot duopoly": {
    "output of firm 1": "(1 - 2*c1 + c2)/3",
@@ -182513,6 +182514,26 @@
    "family": "velocity addition",
    "expr": "sqrt((1 - u**2)*(1 - v**2))/(sqrt(1 - u**2) + sqrt(1 - v**2))",
    "why": "a power or product of known quantities"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "c**2*x**2/(c*x**2 + c*x + 1)**2 + c**2*x**2/(c*x**2 + c*x + 1)**4",
+   "why": "affine combination of known quantities (scattered photon energy / initial energy, Compton scattering efficiency squared normalized [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "c*x**2/(c*x**2 + c*x + 1) + 1/(c*x**2 + c*x + 1) - 1/(c*x**2 + c*x + 1)**2",
+   "why": "affine combination of known quantities (scattered photon energy / initial energy, Photon energy transfer efficiency [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "c*x**2/(c*x + 1)**2 + c*x/(c*x + 1)**2",
+   "why": "affine combination of known quantities (scattered photon energy / initial energy, Electron kinetic energy to scattered photon energy ratio (alternative) [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "sqrt((-4*(c1 + c2)**2 + (c1 + c2 + 1)**2))/(-c1 - c2 + 1)",
+   "why": "affine combination of known quantities (output of firm 1, Market Price Resilience Index [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -200013,7 +200034,31 @@
   "insurance and risk|Insurance Quality Factor Adjusted [model-proposed; physical meaning unverified]|Risk Sensitivity Index [model-proposed; physical meaning unverified]",
   "insurance and risk|Insurance Quality Factor Adjusted [model-proposed; physical meaning unverified]|Risk Adjustment Ratio Adjusted [model-proposed; physical meaning unverified]",
   "insurance and risk|Insurance Quality Factor Adjusted [model-proposed; physical meaning unverified]|Insurance Coverage Sensitivity Adjusted [model-proposed; physical meaning unverified]",
-  "insurance and risk|Insurance Quality Factor Adjusted [model-proposed; physical meaning unverified]|Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]"
+  "insurance and risk|Insurance Quality Factor Adjusted [model-proposed; physical meaning unverified]|Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]",
+  "Compton scattering|scattered photon energy / initial energy|Compton Scattering Factor Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|electron kinetic energy / photon energy|Compton Scattering Factor Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|scattered photon energy / (m_e c\u00b2)|Compton Scattering Factor Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|electron kinetic energy / (m_e c\u00b2)|Compton Scattering Factor Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|wavelength shift / Compton wavelength|Compton Scattering Factor Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|photon energy / (m_e c\u00b2)|Compton Scattering Factor Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Recoil electron momentum / (m_e c) [model-proposed; physical meaning unverified]|Compton Scattering Factor Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron recoil angle (cosine) [model-proposed; physical meaning unverified]|Compton Scattering Factor Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton wavelength shift / (initial photon wavelength) [model-proposed; physical meaning unverified]|Compton Scattering Factor Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering formula (recoil angle cosine) [model-proposed; physical meaning unverified]|Compton Scattering Factor Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Scattered photon wavelength / initial photon wavelength [model-proposed; physical meaning unverified]|Compton Scattering Factor Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Scattered photon momentum / initial photon momentum [model-proposed; physical meaning unverified]|Compton Scattering Factor Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Scattered photon wavelength / Compton wavelength [model-proposed; physical meaning unverified]|Compton Scattering Factor Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron recoil angle (sine squared) [model-proposed; physical meaning unverified]|Compton Scattering Factor Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron momentum fraction [model-proposed; physical meaning unverified]|Compton Scattering Factor Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy fraction [model-proposed; physical meaning unverified]|Compton Scattering Factor Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy / initial photon energy [model-proposed; physical meaning unverified]|Compton Scattering Factor Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering factor [model-proposed; physical meaning unverified]|Compton Scattering Factor Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering cross-section factor [model-proposed; physical meaning unverified]|Compton Scattering Factor Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy to scattered photon energy ratio [model-proposed; physical meaning unverified]|Compton Scattering Factor Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Scattered photon wavelength shift factor [model-proposed; physical meaning unverified]|Compton Scattering Factor Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Recoil electron momentum to initial photon momentum ratio [model-proposed; physical meaning unverified]|Compton Scattering Factor Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Scattered photon wavelength shift factor (alternative) [model-proposed; physical meaning unverified]|Compton Scattering Factor Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy to scattered photon energy ratio (alternative) [model-proposed; physical meaning unverified]|Compton Scattering Factor Normalized [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -225809,9 +225854,57 @@
    "f": "Photon energy transfer factor [model-proposed; physical meaning unverified]",
    "g": "Photon energy transfer efficiency squared [model-proposed; physical meaning unverified]",
    "k": "1/6"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "scattered photon energy / initial energy",
+   "g": "Compton Scattering Factor Normalized [model-proposed; physical meaning unverified]",
+   "k": "1/2"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Compton scattering formula (recoil angle cosine) [model-proposed; physical meaning unverified]",
+   "g": "Compton Scattering Factor Normalized [model-proposed; physical meaning unverified]",
+   "k": "5/18"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Scattered photon wavelength / initial photon wavelength [model-proposed; physical meaning unverified]",
+   "g": "Compton Scattering Factor Normalized [model-proposed; physical meaning unverified]",
+   "k": "1/2"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Scattered photon momentum / initial photon momentum [model-proposed; physical meaning unverified]",
+   "g": "Compton Scattering Factor Normalized [model-proposed; physical meaning unverified]",
+   "k": "1/4"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Scattered photon wavelength / Compton wavelength [model-proposed; physical meaning unverified]",
+   "g": "Compton Scattering Factor Normalized [model-proposed; physical meaning unverified]",
+   "k": "1/4"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Electron momentum fraction [model-proposed; physical meaning unverified]",
+   "g": "Compton Scattering Factor Normalized [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Compton scattering cross-section factor [model-proposed; physical meaning unverified]",
+   "g": "Compton Scattering Factor Normalized [model-proposed; physical meaning unverified]",
+   "k": "3/5"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Scattered photon wavelength shift factor (alternative) [model-proposed; physical meaning unverified]",
+   "g": "Compton Scattering Factor Normalized [model-proposed; physical meaning unverified]",
+   "k": "1/6"
   }
  ],
- "rounds": 12908,
+ "rounds": 12910,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
@@ -227099,5 +227192,5 @@
    "known": "\u03b3_w = \u03b3_u \u03b3_v (1 + uv)"
   }
  ],
- "accepted_this_segment": 0
+ "accepted_this_segment": 1
 }
