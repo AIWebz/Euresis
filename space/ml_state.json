@@ -2277,6 +2277,22 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Optimal Learning Rate Schedules under Functional Scaling Laws: Power Decay and Warmup-Stab (https://arxiv.org/abs/2602.06797v3)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "depth": 3,
+    "lr": 0.0005
+   },
+   "claim": "ml-d2eda832c137",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -1.6209,
+    "hist": -1.8524,
+    "sort": -19.2108
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Finite depth and Jacobson-Bourbaki correspondence (https://arxiv.org/abs/0707.3756v1)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -2393,7 +2409,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 3997,
+ "seed_counter": 4010,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -5300,6 +5316,15 @@
    },
    "outcome": "no consistent effect in screening (2/4 seeds better, held-out loss -9.4%)",
    "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "depth": 3,
+    "lr": 0.0005
+   },
+   "outcome": "hurts: replicated (held-out loss +1921.1% sort, held-out loss +185.2% hist); holds at 2\u00d7 width (held-out loss +162.1%)",
+   "source": "model"
   }
  ]
 }
