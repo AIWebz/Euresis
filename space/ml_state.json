@@ -1829,6 +1829,22 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Training Transformers Together (https://arxiv.org/abs/2207.03481v1)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "norm": "none",
+    "schedule": "constant"
+   },
+   "claim": "ml-19bcfcb508bb",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -23.9252,
+    "hist": -21.5885,
+    "sort": -17.8583
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Your LR Schedule May Not Be Principled: Effective Learning Rate Scheduling in Weight-Norma (https://arxiv.org/abs/2610.40362v2)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -1945,7 +1961,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 3375,
+ "seed_counter": 3388,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -4221,6 +4237,15 @@
     "norm": "none"
    },
    "outcome": "hurts: replicated (held-out loss +8132.6% sort, held-out loss +2425.9% hist); holds at 2\u00d7 width (held-out loss +1640.2%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "norm": "none",
+    "schedule": "constant"
+   },
+   "outcome": "hurts: replicated (held-out loss +1785.8% sort, held-out loss +2158.8% hist); holds at 2\u00d7 width (held-out loss +2392.5%)",
    "source": "grid"
   }
  ]
