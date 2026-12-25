@@ -24703,5 +24703,74 @@
   "statement": "[AI research: small transformers] changing act = silu (MLP activation function), norm = pre (layer-normalisation placement (pre-LN, post-LN, none)) hurts held-out loss (held-out loss +71.9% in screening, recipe af2baef999)",
   "status": "verified-numeric",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": null,
+  "id": "ml-e0bbfeb81c8b",
+  "kind": "ml",
+  "novelty": "not checked",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.95,
+    "depth": 2,
+    "grad_clip": 1.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "grad_clip": 0.5,
+    "init_scale": 2.0
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    3681,
+    3682,
+    3683,
+    3684,
+    3685
+   ],
+   "screen": {
+    "base_loss": [
+     0.00549,
+     0.00601,
+     0.005,
+     0.00663
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -105.2076,
+    "seeds": [
+     3677,
+     3678,
+     3679,
+     3680
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.67667,
+     0.61486,
+     0.50071,
+     0.66365
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (grid)",
+  "statement": "[AI research: small transformers] changing init_scale = 2.0 (multiplier on the initial weight scale), grad_clip = 0.5 (global gradient-norm clipping (0 = off)) hurts held-out loss (held-out loss +10520.8% in screening, recipe af2baef999)",
+  "status": "candidate",
+  "verifier": null
  }
 ]
