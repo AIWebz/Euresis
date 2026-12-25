@@ -119566,5 +119566,113 @@
   "statement": "[physics: two-body decay] Kinetic Energy Efficiency Ratio [model-proposed; physical meaning unverified] \u2265 8/5 \u00d7 kinetic energy of product 1 / (Mc\u00b2)   on a > 0, b > 0, a < 1, b < 1, a + b < 1 (tight only at the edge of the domain, near (8e-17, 0.5))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "x < 2",
+    "c < 2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-58927520d169",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'electron kinetic energy / photon energy'",
+  "payload": {
+   "assumptions": [
+    "x < 2",
+    "c < 2"
+   ],
+   "claim": "c/(c*x + 1) + (c*x + 1)/x >= 5/2*(c**2*x**4/(c*x + 1)**4 + c**2*x**2/(c*x + 1)**2)",
+   "symbols": [
+    "x",
+    "c"
+   ]
+  },
+  "source": "physics_discover2 round 12885",
+  "statement": "[physics: Compton scattering] Scattered photon wavelength / Compton wavelength [model-proposed; physical meaning unverified] \u2265 5/2 \u00d7 Electron kinetic energy to scattered photon energy ratio squared [model-proposed; physical meaning unverified]   on x > 0, c > 0, x < 2, c < 2 (tight only at the edge of the domain, near (2, 0.5))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "x < 2",
+    "c < 2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-5db74fe25a49",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "x < 2",
+    "c < 2"
+   ],
+   "claim": "c*x**2/(c*x**2 + 1) >= 1/2*(c**2*x**4/(c*x + 1)**4 + c**2*x**2/(c*x + 1)**2)",
+   "symbols": [
+    "x",
+    "c"
+   ]
+  },
+  "source": "physics_discover2 round 12885",
+  "statement": "[physics: Compton scattering] Electron kinetic energy fraction [model-proposed; physical meaning unverified] \u2265 1/2 \u00d7 Electron kinetic energy to scattered photon energy ratio squared [model-proposed; physical meaning unverified]   on x > 0, c > 0, x < 2, c < 2 (tight only at the edge of the domain, near (1.28e-15, 2))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "x < 2",
+    "c < 2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-edf18752477f",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "x < 2",
+    "c < 2"
+   ],
+   "claim": "c*x**2/(c*x**2 + 1) >= 1/4*(c**2*x**2/(c*x**2 + c*x + 1)**2 + c**2*x**2/(c*x**2 + c*x + 1)**4)",
+   "symbols": [
+    "x",
+    "c"
+   ]
+  },
+  "source": "physics_discover2 round 12885",
+  "statement": "[physics: Compton scattering] Electron kinetic energy fraction [model-proposed; physical meaning unverified] \u2265 1/4 \u00d7 Compton scattering efficiency squared normalized [model-proposed; physical meaning unverified]   on x > 0, c > 0, x < 2, c < 2 (tight only at the edge of the domain, near (4.51e-15, 2))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "x < 2",
+    "c < 2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-a455900b7d98",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "x < 2",
+    "c < 2"
+   ],
+   "claim": "c*x**2/(x + 1) + c*x >= 5/18*(c**2*x**4/(c*x**2 + c*x + 1)**2 + (c*x**2 + c*x + 1)**(-2) - 1/(c*x**2 + c*x + 1)**4)",
+   "symbols": [
+    "x",
+    "c"
+   ]
+  },
+  "source": "physics_discover2 round 12885",
+  "statement": "[physics: Compton scattering] Electron kinetic energy / initial photon energy [model-proposed; physical meaning unverified] \u2265 5/18 \u00d7 Photon energy transfer efficiency squared [model-proposed; physical meaning unverified]   on x > 0, c > 0, x < 2, c < 2 (tight only at the edge of the domain, near (2, 3.06e-13))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
