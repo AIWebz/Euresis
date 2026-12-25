@@ -2213,6 +2213,22 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Balancing Early Performance Sacrifices with Long-Term Gains: Scaling Learning-Rate Warmup  (https://arxiv.org/abs/2609.33041v1)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "batch": 128,
+    "init_scale": 0.25
+   },
+   "claim": "ml-066ac623301e",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -0.654,
+    "hist": -417.9415,
+    "sort": -6.0841
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Automated Learning Rate Scheduler for Large-batch Training (https://arxiv.org/abs/2107.05855v1)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -2329,7 +2345,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 3890,
+ "seed_counter": 3912,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -5110,6 +5126,24 @@
    },
    "outcome": "hurts in screening but did NOT replicate on fresh seeds (held-out loss +1.5% on sort, held-out loss +7.1% on hist)",
    "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "act": "silu",
+    "weight_decay": 0.01
+   },
+   "outcome": "improves in screening but did NOT replicate on fresh seeds (held-out loss -7.3% on sort, held-out loss -17.1% on hist)",
+   "source": "model"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "batch": 128,
+    "init_scale": 0.25
+   },
+   "outcome": "hurts: replicated (held-out loss +608.4% sort, held-out loss +41794.2% hist); holds at 2\u00d7 width (held-out loss +65.4%)",
+   "source": "model"
   }
  ]
 }
