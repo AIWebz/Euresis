@@ -1893,6 +1893,22 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Optimal Learning Rate Schedules under Functional Scaling Laws: Power Decay and Warmup-Stab (https://arxiv.org/abs/2602.06797v3)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "schedule": "constant",
+    "warmup": 0.1
+   },
+   "claim": "ml-395f3f0cb883",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -14.7736,
+    "hist": -14.3217,
+    "sort": -16.4057
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Fast Certified Robust Training with Short Warmup (https://arxiv.org/abs/2103.17268v4)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -2009,7 +2025,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 3453,
+ "seed_counter": 3466,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -4357,6 +4373,15 @@
     "weight_decay": 0.1
    },
    "outcome": "hurts: replicated (held-out loss +2834.0% sort, held-out loss +266.9% hist); holds at 2\u00d7 width (held-out loss +344.3%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "schedule": "constant",
+    "warmup": 0.1
+   },
+   "outcome": "hurts: replicated (held-out loss +1640.6% sort, held-out loss +1432.2% hist); holds at 2\u00d7 width (held-out loss +1477.4%)",
    "source": "grid"
   }
  ]
