@@ -121246,5 +121246,26 @@
   "statement": "[economics: Cournot duopoly] Profit Symmetry Ratio [model-proposed; physical meaning unverified] \u2265 6 \u00d7 profit of firm 1   on c1 > 0, c2 > 0, c1 < 1/2, c2 < 1/2 (tight only at the edge of the domain, near (3.36e-17, 0.5))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": null,
+  "id": "phy-3c3e8cec68dc",
+  "kind": "physics-relation",
+  "novelty": "not checked",
+  "payload": {
+   "assumptions": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "claim": "sqrt(4*(c1 - 2*c2 + 1)**2/(1 - c2)**2 + 4*(-2*c1 + c2 + 1)**2/(1 - c1)**2)/2 >= 6*((c1 - 2*c2 + 1)**2/9)",
+   "symbols": [
+    "c1",
+    "c2"
+   ]
+  },
+  "source": "physics_discover2 round 12974",
+  "statement": "[economics: Cournot duopoly] Profit Symmetry Ratio [model-proposed; physical meaning unverified] \u2265 6 \u00d7 profit of firm 2   on c1 > 0, c2 > 0, c1 < 1/2, c2 < 1/2 (tight only at the edge of the domain, near (0.5, 3.36e-17))",
+  "status": "candidate",
+  "verifier": null
  }
 ]
