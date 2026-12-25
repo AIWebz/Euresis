@@ -183289,6 +183289,11 @@
    "family": "Compton scattering",
    "expr": "(c*x**2/(c*x**2 + c*x + 1)**2 + c*x**2/(c*x**2 + c*x + 1)**4 + (c*x**2 + c*x + 1)**(-2))**2",
    "why": "a power or product of known quantities"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "abs((-2*c1 + c2 + 1)**2 - (c1 - 2*c2 + 1)**2)/((1 - c1)**2 + (1 - c2)**2)",
+   "why": "only + \u2212 \u00d7 \u00f7, integer powers and square roots (so the prover can decide it)"
   }
  ],
  "tried": [
@@ -201173,7 +201178,31 @@
   "Compton scattering|Photon energy transfer efficiency squared [model-proposed; physical meaning unverified]|wavelength shift / Compton wavelength",
   "Compton scattering|Photon energy transfer efficiency squared [model-proposed; physical meaning unverified]|photon energy / (m_e c\u00b2)",
   "Compton scattering|Photon energy transfer efficiency squared [model-proposed; physical meaning unverified]|Recoil electron momentum / (m_e c) [model-proposed; physical meaning unverified]",
-  "Compton scattering|Photon energy transfer efficiency squared [model-proposed; physical meaning unverified]|Electron recoil angle (cosine) [model-proposed; physical meaning unverified]"
+  "Compton scattering|Photon energy transfer efficiency squared [model-proposed; physical meaning unverified]|Electron recoil angle (cosine) [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Consumer Surplus to Total Welfare Ratio [model-proposed; physical meaning unverified]|Profit Symmetry Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Consumer Surplus Efficiency Ratio [model-proposed; physical meaning unverified]|Profit Symmetry Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Cournot Price Deviation Index [model-proposed; physical meaning unverified]|Profit Symmetry Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Cournot Price Ratio [model-proposed; physical meaning unverified]|Profit Symmetry Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Competition Index [model-proposed; physical meaning unverified]|Profit Symmetry Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Total Welfare Efficiency Ratio [model-proposed; physical meaning unverified]|Profit Symmetry Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Output Deviation Index [model-proposed; physical meaning unverified]|Profit Symmetry Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Total Welfare Deviation Ratio [model-proposed; physical meaning unverified]|Profit Symmetry Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Cournot Price Index [model-proposed; physical meaning unverified]|Profit Symmetry Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Welfare Deviation Index [model-proposed; physical meaning unverified]|Profit Symmetry Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Market Price Deviation from Monopoly [model-proposed; physical meaning unverified]|Profit Symmetry Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Lerner Index for Firm 1 (Standard) [model-proposed; physical meaning unverified]|Profit Symmetry Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Markup Ratio for Firm 2 [model-proposed; physical meaning unverified]|Profit Symmetry Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Consumer Surplus Efficiency Index [model-proposed; physical meaning unverified]|Profit Symmetry Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Price Competition Ratio [model-proposed; physical meaning unverified]|Profit Symmetry Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Cournot Price Deviation Ratio [model-proposed; physical meaning unverified]|Profit Symmetry Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Market Price Deviation Ratio [model-proposed; physical meaning unverified]|Profit Symmetry Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]|Profit Symmetry Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Profit Symmetry Index [model-proposed; physical meaning unverified]|Profit Symmetry Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Market Price Resilience Index [model-proposed; physical meaning unverified]|Profit Symmetry Ratio [model-proposed; physical meaning unverified]",
+  "Cournot duopoly|Profit Symmetry Ratio [model-proposed; physical meaning unverified]|output of firm 1",
+  "Cournot duopoly|Profit Symmetry Ratio [model-proposed; physical meaning unverified]|output of firm 2",
+  "Cournot duopoly|Profit Symmetry Ratio [model-proposed; physical meaning unverified]|market price",
+  "Cournot duopoly|Profit Symmetry Ratio [model-proposed; physical meaning unverified]|profit of firm 1"
  ],
  "edges": [
   {
@@ -227179,9 +227208,57 @@
    "f": "Photon energy transfer efficiency [model-proposed; physical meaning unverified]",
    "g": "Photon Energy Transfer Efficiency Normalized [model-proposed; physical meaning unverified]",
    "k": "1/2"
+  },
+  {
+   "family": "Cournot duopoly",
+   "f": "Consumer Surplus to Total Welfare Ratio [model-proposed; physical meaning unverified]",
+   "g": "Profit Symmetry Ratio [model-proposed; physical meaning unverified]",
+   "k": "2/9"
+  },
+  {
+   "family": "Cournot duopoly",
+   "f": "Cournot Price Ratio [model-proposed; physical meaning unverified]",
+   "g": "Profit Symmetry Ratio [model-proposed; physical meaning unverified]",
+   "k": "2/9"
+  },
+  {
+   "family": "Cournot duopoly",
+   "f": "Total Welfare Efficiency Ratio [model-proposed; physical meaning unverified]",
+   "g": "Profit Symmetry Ratio [model-proposed; physical meaning unverified]",
+   "k": "47/57"
+  },
+  {
+   "family": "Cournot duopoly",
+   "f": "Market Price Deviation from Monopoly [model-proposed; physical meaning unverified]",
+   "g": "Profit Symmetry Ratio [model-proposed; physical meaning unverified]",
+   "k": "1/24"
+  },
+  {
+   "family": "Cournot duopoly",
+   "f": "Profit Symmetry Index [model-proposed; physical meaning unverified]",
+   "g": "Profit Symmetry Ratio [model-proposed; physical meaning unverified]",
+   "k": "1/2"
+  },
+  {
+   "family": "Cournot duopoly",
+   "f": "Profit Symmetry Ratio [model-proposed; physical meaning unverified]",
+   "g": "output of firm 1",
+   "k": "3"
+  },
+  {
+   "family": "Cournot duopoly",
+   "f": "Profit Symmetry Ratio [model-proposed; physical meaning unverified]",
+   "g": "output of firm 2",
+   "k": "3"
+  },
+  {
+   "family": "Cournot duopoly",
+   "f": "Profit Symmetry Ratio [model-proposed; physical meaning unverified]",
+   "g": "profit of firm 1",
+   "k": "6"
   }
  ],
- "rounds": 12965,
+ "rounds": 12966,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
