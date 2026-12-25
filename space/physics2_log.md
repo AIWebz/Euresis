@@ -14350,3 +14350,5 @@
 - 2026-12-25 07:54 round 12887: insurance and risk
 - 2026-12-25 08:06 round 12888: auction with a reserve price
 - 2026-12-25 08:08 round 12889: two-body decay
+- 2026-12-25 08:09 round 12890: collision
+- 2026-12-25 08:12 segment end: 12890 rounds, 6 discoveries, 2 known laws rediscovered

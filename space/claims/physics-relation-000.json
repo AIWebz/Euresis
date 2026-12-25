@@ -119842,10 +119842,17 @@
   "verifier": "z3-sqrt"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "domain": [
+    "a < 1",
+    "b < 1",
+    "a + b < 1"
+   ],
+   "z3": "proved"
+  },
   "id": "phy-98c5f92f99d3",
   "kind": "physics-relation",
-  "novelty": "not checked",
+  "novelty": "follows from proved bounds: follows from bounds through 'Ratio of kinetic energy of product 1 to total kinetic energy [model-proposed; physical meaning unverified]'",
   "payload": {
    "assumptions": [
     "a < 1",
@@ -119860,7 +119867,7 @@
   },
   "source": "physics_discover2 round 12889",
   "statement": "[physics: two-body decay] Kinetic Energy Efficiency Ratio [model-proposed; physical meaning unverified] \u2265 1 \u00d7 Relative Kinetic Energy Ratio [model-proposed; physical meaning unverified]   on a > 0, b > 0, a < 1, b < 1, a + b < 1 (tight only at the edge of the domain, near (5.05e-16, 1))",
-  "status": "candidate",
-  "verifier": null
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
