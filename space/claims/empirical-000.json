@@ -368502,10 +368502,15 @@
   "verifier": "held-out-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "doi": "10.6084/m9.figshare.30498467.v1",
+   "held_out_r2": 0.9438,
+   "held_out_rows": 4955,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
   "id": "emp-7b3642e11233",
   "kind": "empirical",
-  "novelty": "not checked",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
   "payload": {
    "dataset": "af01513f3b3c1b72.csv",
    "doi": "10.6084/m9.figshare.30498467.v1",
@@ -368520,7 +368525,34 @@
   },
   "source": "datafeeds.py",
   "statement": "In 'Nitrogen-fixing tree relative abundance is associated with trade-offs in multidimensional ' (Figshare, doi 10.6084/m9.figshare.30498467.v1): 'Ininon_pc1' is linear in 'Inipc1' (R\u00b2 = 0.937 on the discovery half)",
-  "status": "candidate",
-  "verifier": null
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.6084/m9.figshare.30498467.v1",
+   "held_out_r2": 0.951,
+   "held_out_rows": 4955,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-a3ddbe708458",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "af01513f3b3c1b72.csv",
+   "doi": "10.6084/m9.figshare.30498467.v1",
+   "form": "linear",
+   "params": [
+    0.01646302898163386,
+    1.0714860313337085
+   ],
+   "seed": 1640886882,
+   "x": "Finpc1",
+   "y": "Finnon_pc1"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Nitrogen-fixing tree relative abundance is associated with trade-offs in multidimensional ' (Figshare, doi 10.6084/m9.figshare.30498467.v1): 'Finnon_pc1' is linear in 'Finpc1' (R\u00b2 = 0.948 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
