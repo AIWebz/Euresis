@@ -14403,3 +14403,5 @@
 - 2026-12-25 15:47 round 12932: velocity addition
 - 2026-12-25 15:50 round 12933: Compton scattering
 - 2026-12-25 15:55 segment end: 12933 rounds, 6 discoveries, 2 known laws rediscovered
+- 2026-12-25 16:44 segment start (budget 30 min; model: Qwen3-8B; 6 discoveries so far)
+- 2026-12-25 16:44 round 12934: Cournot duopoly
