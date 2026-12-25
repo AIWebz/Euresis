@@ -1845,6 +1845,22 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Your LR Schedule May Not Be Principled: Effective Learning Rate Scheduling in Weight-Norma (https://arxiv.org/abs/2610.40362v2)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "beta2": 0.98,
+    "depth": 1
+   },
+   "claim": "ml-1e8050434da0",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -0.9649,
+    "hist": -1.9996,
+    "sort": -1.9368
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Finite depth and Jacobson-Bourbaki correspondence (https://arxiv.org/abs/0707.3756v1)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -1961,7 +1977,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 3388,
+ "seed_counter": 3418,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -4246,6 +4262,42 @@
     "schedule": "constant"
    },
    "outcome": "hurts: replicated (held-out loss +1785.8% sort, held-out loss +2158.8% hist); holds at 2\u00d7 width (held-out loss +2392.5%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "beta2": 0.98,
+    "depth": 3
+   },
+   "outcome": "no consistent effect in screening (3/4 seeds better, held-out loss -18.2%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "heads": 8,
+    "schedule": "cosine"
+   },
+   "outcome": "no consistent effect in screening (3/4 seeds better, held-out loss -11.1%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "beta2": 0.999,
+    "init_scale": 0.25
+   },
+   "outcome": "improves in screening but did NOT replicate on fresh seeds (held-out loss -34.1% on sort, held-out loss +27408.3% on hist)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "beta2": 0.98,
+    "depth": 1
+   },
+   "outcome": "hurts: replicated (held-out loss +193.7% sort, held-out loss +200.0% hist); holds at 2\u00d7 width (held-out loss +96.5%)",
    "source": "grid"
   }
  ]
