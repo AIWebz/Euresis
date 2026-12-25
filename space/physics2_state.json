@@ -182584,6 +182584,11 @@
    "family": "collision",
    "expr": "1 - (1 - e**2)/(1 + m) - (1 - e**2)*(1 - m)/(1 + m) + 1",
    "why": "affine combination of known quantities (Fraction of kinetic energy retained by projectile [model-proposed; physical meaning unverified], Fraction of kinetic energy retained by the projectile relative to initial kineti [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt((1 - r**2)**2 + (2*z*r)**2)/sqrt(1 + (2*z*r)**2)",
+   "why": "affine combination of known quantities (amplitude / static deflection, 1/(transmissibility))"
   }
  ],
  "tried": [
@@ -225978,7 +225983,7 @@
    "k": "1/6"
   }
  ],
- "rounds": 12914,
+ "rounds": 12915,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
@@ -227266,5 +227271,5 @@
    "known": "\u03b3_w = \u03b3_u \u03b3_v (1 + uv)"
   }
  ],
- "accepted_this_segment": 1
+ "accepted_this_segment": 0
 }
