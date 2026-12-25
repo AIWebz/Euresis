@@ -119782,5 +119782,85 @@
   "statement": "[economics: insurance and risk] Insurance Quality Factor [model-proposed; physical meaning unverified] \u2265 2 \u00d7 Insurance Efficiency Ratio [model-proposed; physical meaning unverified]   on p > 0, L > 0, p < 1, L < 1 (tight only at the edge of the domain, near (4.23e-13, 0.000113))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "a < 1",
+    "b < 1",
+    "a + b < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-7c48b03351e0",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "a < 1",
+    "b < 1",
+    "a + b < 1"
+   ],
+   "claim": "(-b**2 + (1 - a)**2)/(-a**2 + a - b**2 + b + (1 - a)**2) >= 1*((-b**2 + (1 - a)**2)/(-a**2 - b**2 + (1 - a)**2 + 1))",
+   "symbols": [
+    "a",
+    "b"
+   ]
+  },
+  "source": "physics_discover2 round 12889",
+  "statement": "[physics: two-body decay] Kinetic Energy Efficiency Ratio [model-proposed; physical meaning unverified] \u2265 1 \u00d7 Ratio of kinetic energy of product 1 to total kinetic energy [model-proposed; physical meaning unverified]   on a > 0, b > 0, a < 1, b < 1, a + b < 1 (tight only at the edge of the domain, near (0.000107, 1))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "a < 1",
+    "b < 1",
+    "a + b < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-34c40c9246a3",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'kinetic energy released Q / (Mc\u00b2)'",
+  "payload": {
+   "assumptions": [
+    "a < 1",
+    "b < 1",
+    "a + b < 1"
+   ],
+   "claim": "(-b**2 + (1 - a)**2)/(-a**2 + a - b**2 + b + (1 - a)**2) >= 1/2*(1 - (a + b)**2)",
+   "symbols": [
+    "a",
+    "b"
+   ]
+  },
+  "source": "physics_discover2 round 12889",
+  "statement": "[physics: two-body decay] Kinetic Energy Efficiency Ratio [model-proposed; physical meaning unverified] \u2265 1/2 \u00d7 Invariant mass squared of the system [model-proposed; physical meaning unverified]   on a > 0, b > 0, a < 1, b < 1, a + b < 1 (tight only at the edge of the domain, near (1, 2.36e-08))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": null,
+  "id": "phy-98c5f92f99d3",
+  "kind": "physics-relation",
+  "novelty": "not checked",
+  "payload": {
+   "assumptions": [
+    "a < 1",
+    "b < 1",
+    "a + b < 1"
+   ],
+   "claim": "(-b**2 + (1 - a)**2)/(-a**2 + a - b**2 + b + (1 - a)**2) >= 1*((-b**2/2 + (1 - a)**2/2)/(-a**2 - b**2 + 3/2))",
+   "symbols": [
+    "a",
+    "b"
+   ]
+  },
+  "source": "physics_discover2 round 12889",
+  "statement": "[physics: two-body decay] Kinetic Energy Efficiency Ratio [model-proposed; physical meaning unverified] \u2265 1 \u00d7 Relative Kinetic Energy Ratio [model-proposed; physical meaning unverified]   on a > 0, b > 0, a < 1, b < 1, a + b < 1 (tight only at the edge of the domain, near (5.05e-16, 1))",
+  "status": "candidate",
+  "verifier": null
  }
 ]
