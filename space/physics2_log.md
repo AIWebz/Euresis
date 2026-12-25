@@ -14447,3 +14447,4 @@
 - 2026-12-25 23:08 round 12968: auction with a reserve price
 - 2026-12-25 23:11 round 12969: two-body decay
 - 2026-12-25 23:11 round 12970: collision
+- 2026-12-25 23:14 round 12971: driven oscillator
