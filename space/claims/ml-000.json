@@ -26227,5 +26227,132 @@
   "statement": "[AI research: small transformers] changing init_scale = 0.25 (multiplier on the initial weight scale), depth = 1 (number of transformer blocks) hurts held-out loss (held-out loss +587.3% in screening, recipe af2baef999)",
   "status": "verified-numeric",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.00619,
+      0.00628,
+      0.00349,
+      0.00517,
+      0.00344
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -0.5001,
+     "seeds": [
+      3837,
+      3838,
+      3839,
+      3840,
+      3841
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.0099,
+      0.0075,
+      0.00607,
+      0.00811,
+      0.00527
+     ]
+    },
+    {
+     "base_loss": [
+      0.00513,
+      0.00509,
+      0.0082,
+      0.00093,
+      0.00327
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -0.5493,
+     "seeds": [
+      3837,
+      3838,
+      3839,
+      3840,
+      3841
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.00688,
+      0.00916,
+      0.00906,
+      0.00379,
+      0.00613
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
+  "id": "ml-159b865f0e44",
+  "kind": "ml",
+  "novelty": "replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +5.9%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Optimal Learning Rate Schedules under Functional Scaling Laws: Power Decay and Warmup-Stab (https://arxiv.org/abs/2602.06797v3)",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.95,
+    "depth": 2,
+    "grad_clip": 1.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "act": "silu",
+    "weight_decay": 0.3
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    3837,
+    3838,
+    3839,
+    3840,
+    3841
+   ],
+   "screen": {
+    "base_loss": [
+     0.00293,
+     0.00367,
+     0.00394,
+     0.00431
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -0.8908,
+    "seeds": [
+     3833,
+     3834,
+     3835,
+     3836
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.00597,
+     0.00672,
+     0.00738,
+     0.00801
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (grid)",
+  "statement": "[AI research: small transformers] changing weight_decay = 0.3 (AdamW decoupled weight decay), act = silu (MLP activation function) hurts held-out loss (held-out loss +89.1% in screening, recipe af2baef999)",
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]
