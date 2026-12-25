@@ -11449,3 +11449,4 @@ gradient
 - 2026-12-25 13:54 FINDING (confirmed on held-out rows): In 'Data and code for: Climate and geography differentially structure functional and genomic v' (Zenodo, doi 10.5281/zenodo.24731203): 'DD0' grows exponentially in 'CMT_C' (R² = 0.930 on the discovery half); held-out R² = 0.932 [emp-e26e9cdc86bb]
 - 2026-12-25 13:55 FINDING (confirmed on held-out rows): In 'Portable Optical Particle Sizer (POPS) measurements of aerosol particle number concentrati' (Zenodo, doi 10.5281/zenodo.15388013): 'totalconc' is linear in '272.2' (R² = 0.937 on the discovery half); held-out R² = 0.937 [emp-d0e1fe8c2a17]
 - 2026-12-25 13:55 data feeds: 68202 datasets analysed so far, 9959 confirmed findings
+- 2026-12-25 14:49 data feeds: online
