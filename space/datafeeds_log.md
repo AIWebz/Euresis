@@ -11114,3 +11114,4 @@ gradient
 - 2026-12-24 23:32 FINDING (confirmed on held-out rows): In 'In-situ relative humidity and air temperature urban microclimate data' (Zenodo, doi 10.5061/dryad.m63xsj47v): 'VL18_167' follows a power law in 'H17_184' (R² = 0.961 on the discovery half); held-out R² = 0.958 [emp-22afca23f93f]
 - 2026-12-24 23:32 FINDING (confirmed on held-out rows): In 'In-situ relative humidity and air temperature urban microclimate data' (Zenodo, doi 10.5061/dryad.m63xsj47v): 'VL20_43' follows a power law in 'H17_184' (R² = 0.951 on the discovery half); held-out R² = 0.952 [emp-fb5a90d7bd96]
 - 2026-12-24 23:32 data feeds: 66357 datasets analysed so far, 9632 confirmed findings
+- 2026-12-25 07:09 data feeds: online
