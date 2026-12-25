@@ -121248,10 +121248,16 @@
   "verifier": "z3-sqrt"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "domain": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "z3": "proved"
+  },
   "id": "phy-3c3e8cec68dc",
   "kind": "physics-relation",
-  "novelty": "not checked",
+  "novelty": "follows from proved bounds: follows from bounds through 'output of firm 2'",
   "payload": {
    "assumptions": [
     "c1 < 1/2",
@@ -121265,7 +121271,115 @@
   },
   "source": "physics_discover2 round 12974",
   "statement": "[economics: Cournot duopoly] Profit Symmetry Ratio [model-proposed; physical meaning unverified] \u2265 6 \u00d7 profit of firm 2   on c1 > 0, c2 > 0, c1 < 1/2, c2 < 1/2 (tight only at the edge of the domain, near (0.5, 3.36e-17))",
-  "status": "candidate",
-  "verifier": null
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-5da69f72fc44",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "claim": "sqrt(4*(c1 - 2*c2 + 1)**2/(1 - c2)**2 + 4*(-2*c1 + c2 + 1)**2/(1 - c1)**2)/2 >= 6*((-2*c1 + c2 + 1)**2/9 + (c1 - 2*c2 + 1)**2/9)",
+   "symbols": [
+    "c1",
+    "c2"
+   ]
+  },
+  "source": "physics_discover2 round 12974",
+  "statement": "[economics: Cournot duopoly] Profit Symmetry Ratio [model-proposed; physical meaning unverified] \u2265 6 \u00d7 total industry profit   on c1 > 0, c2 > 0, c1 < 1/2, c2 < 1/2 (tight only at the edge of the domain, near (0.5, 5.91e-16))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-88ab565c5600",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "claim": "sqrt(4*(c1 - 2*c2 + 1)**2/(1 - c2)**2 + 4*(-2*c1 + c2 + 1)**2/(1 - c1)**2)/2 >= 3/2*(c1/(c1/3 + c2/3 + 1/3))",
+   "symbols": [
+    "c1",
+    "c2"
+   ]
+  },
+  "source": "physics_discover2 round 12974",
+  "statement": "[economics: Cournot duopoly] Profit Symmetry Ratio [model-proposed; physical meaning unverified] \u2265 3/2 \u00d7 Lerner Index for Firm 1 [model-proposed; physical meaning unverified]   on c1 > 0, c2 > 0, c1 < 1/2, c2 < 1/2 (tight only at the edge of the domain, near (0.5, 9.23e-15))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-8e29567fea03",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "claim": "sqrt(4*(c1 - 2*c2 + 1)**2/(1 - c2)**2 + 4*(-2*c1 + c2 + 1)**2/(1 - c1)**2)/2 >= 5/6*(((-2*c1 + c2 + 1)**2 + (c1 - 2*c2 + 1)**2)/((1 - c1)**2 + (1 - c2)**2))",
+   "symbols": [
+    "c1",
+    "c2"
+   ]
+  },
+  "source": "physics_discover2 round 12974",
+  "statement": "[economics: Cournot duopoly] Profit Symmetry Ratio [model-proposed; physical meaning unverified] \u2265 5/6 \u00d7 Hirshleifer Index [model-proposed; physical meaning unverified]   on c1 > 0, c2 > 0, c1 < 1/2, c2 < 1/2 (tight only at the edge of the domain, near (1.3e-14, 0.5))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-38f6280f288a",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'Hirshleifer Index [model-proposed; physical meaning unverified]'",
+  "payload": {
+   "assumptions": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "claim": "sqrt(4*(c1 - 2*c2 + 1)**2/(1 - c2)**2 + 4*(-2*c1 + c2 + 1)**2/(1 - c1)**2)/2 >= 1/2*((-c1/3 + c2/3 + 1/3)/(c1/3 - c2/3 + 1/3))",
+   "symbols": [
+    "c1",
+    "c2"
+   ]
+  },
+  "source": "physics_discover2 round 12974",
+  "statement": "[economics: Cournot duopoly] Profit Symmetry Ratio [model-proposed; physical meaning unverified] \u2265 1/2 \u00d7 Cournot Price Ratio [model-proposed; physical meaning unverified]   on c1 > 0, c2 > 0, c1 < 1/2, c2 < 1/2 (tight only at the edge of the domain, near (5.21e-15, 0.5))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
