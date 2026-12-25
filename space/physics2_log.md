@@ -14388,3 +14388,4 @@
 - 2026-12-25 14:08 round 12919: insurance and risk
 - 2026-12-25 14:11 round 12920: auction with a reserve price
 - 2026-12-25 14:14 round 12921: two-body decay
+- 2026-12-25 14:15 round 12922: collision
