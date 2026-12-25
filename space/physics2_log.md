@@ -14414,3 +14414,5 @@
 - 2026-12-25 17:03 round 12941: Compton scattering
 - 2026-12-25 17:05 round 12942: Cournot duopoly
 - 2026-12-25 17:07 round 12943: insurance and risk
+- 2026-12-25 17:13 round 12944: auction with a reserve price
+- 2026-12-25 17:14 segment end: 12944 rounds, 6 discoveries, 2 known laws rediscovered
