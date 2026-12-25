@@ -2309,6 +2309,22 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Loss spikes: Why do they happen in large-model training, and how do QK-norm and z-loss pre (https://openalex.org/W7242294878)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "batch": 128,
+    "warmup": 0.1
+   },
+   "claim": "ml-389e48b1be57",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -1.8725,
+    "hist": -3.2352,
+    "sort": -7.4235
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Automated Learning Rate Scheduler for Large-batch Training (https://arxiv.org/abs/2107.05855v1)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -2425,7 +2441,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 4049,
+ "seed_counter": 4062,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -5385,6 +5401,15 @@
     "norm": "pre"
    },
    "outcome": "hurts: replicated (held-out loss +1000.0% sort, held-out loss +902.6% hist); holds at 2\u00d7 width (held-out loss +761.9%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "batch": 128,
+    "warmup": 0.1
+   },
+   "outcome": "hurts: replicated (held-out loss +742.4% sort, held-out loss +323.5% hist); holds at 2\u00d7 width (held-out loss +187.2%)",
    "source": "grid"
   }
  ]
