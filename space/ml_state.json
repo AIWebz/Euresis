@@ -2101,6 +2101,22 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: DisCo-CLIP: A Distributed Contrastive Loss for Memory Efficient CLIP Training (https://arxiv.org/abs/2304.08480v1)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "beta2": 0.999,
+    "lr": 0.0005
+   },
+   "claim": "ml-5d60a762c0ea",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -5.8904,
+    "hist": -6.2027,
+    "sort": -33.8383
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Training Transformers Together (https://arxiv.org/abs/2207.03481v1)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -2217,7 +2233,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 3734,
+ "seed_counter": 3747,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -4845,6 +4861,15 @@
    },
    "outcome": "improves in screening but did NOT replicate on fresh seeds (held-out loss -32.4% on sort, held-out loss +1.6% on hist)",
    "source": "model"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "beta2": 0.999,
+    "lr": 0.0005
+   },
+   "outcome": "hurts: replicated (held-out loss +3383.8% sort, held-out loss +620.3% hist); holds at 2\u00d7 width (held-out loss +589.0%)",
+   "source": "grid"
   }
  ]
 }
