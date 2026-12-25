@@ -182378,6 +182378,11 @@
    "family": "driven oscillator",
    "expr": "sqrt(4*z**2 + 1) - 1",
    "why": "affine combination of known quantities (amplitude / static deflection, Resonance Width [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "(sqrt(1 - u**2) + sqrt(1 - v**2) - 2)/sqrt(-(u + v)**2/(u*v + 1)**2 + 1)",
+   "why": "not positive on the physical domain"
   }
  ],
  "tried": [
@@ -225610,7 +225615,7 @@
    "k": "2"
   }
  ],
- "rounds": 12899,
+ "rounds": 12900,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
