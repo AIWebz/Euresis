@@ -22417,5 +22417,74 @@
   "statement": "[AI research: small transformers] changing warmup = 0.2 (fraction of steps with linear learning-rate warm-up), init_scale = 0.25 (multiplier on the initial weight scale) improves held-out loss (held-out loss -55.9% in screening, recipe af2baef999)",
   "status": "refuted",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": null,
+  "id": "ml-4f7c444faecf",
+  "kind": "ml",
+  "novelty": "not checked",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.95,
+    "depth": 2,
+    "grad_clip": 1.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "heads": 2,
+    "schedule": "constant"
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    3431,
+    3432,
+    3433,
+    3434,
+    3435
+   ],
+   "screen": {
+    "base_loss": [
+     0.00348,
+     0.00371,
+     0.00452,
+     0.00448
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -21.3999,
+    "seeds": [
+     3427,
+     3428,
+     3429,
+     3430
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.11426,
+     0.06407,
+     0.06805,
+     0.1165
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (grid)",
+  "statement": "[AI research: small transformers] changing schedule = constant (learning-rate decay after warm-up), heads = 2 (attention heads) hurts held-out loss (held-out loss +2140.0% in screening, recipe af2baef999)",
+  "status": "candidate",
+  "verifier": null
  }
 ]
