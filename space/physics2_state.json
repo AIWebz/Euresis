@@ -183294,6 +183294,31 @@
    "family": "Cournot duopoly",
    "expr": "abs((-2*c1 + c2 + 1)**2 - (c1 - 2*c2 + 1)**2)/((1 - c1)**2 + (1 - c2)**2)",
    "why": "only + \u2212 \u00d7 \u00f7, integer powers and square roots (so the prover can decide it)"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/sqrt(p*(1 - p)*L**2 + (p*sqrt(1 - L) - p + 1)**2)",
+   "why": "affine combination of known quantities (expected wealth, Insurance Quality Factor [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(-2*r**3/3 + r**2*v + 2/3)/(2*r**3/3 + r**2*v - r**2 + 2/3)",
+   "why": "affine combination of known quantities (expected revenue, Welfare Efficiency with Seller Value and Reserve Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(2*r**3/3 + r**2*v - r**2 + 1/3)/(2*r**3/3 + r**2*v - r**2 + 1)",
+   "why": "affine combination of known quantities (expected revenue, Bidder Surplus Efficiency Ratio with Seller Value and Reserve [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(-2*r**3/3 + r**2*v + 2/3)/(2*r**3/3 + 2*r**2*v + r**2 + 2/3)",
+   "why": "affine combination of known quantities (expected revenue, Welfare Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(2*r**3/3 + r**2*v - r**2 + 1/3)/(2*r**3/3 + 2*r**2*v - 2*r**2 + 4/3)",
+   "why": "affine combination of known quantities (expected revenue, Bidder Surplus Reserve Elasticity with Seller Value and Reserve [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -201202,7 +201227,31 @@
   "Cournot duopoly|Profit Symmetry Ratio [model-proposed; physical meaning unverified]|output of firm 1",
   "Cournot duopoly|Profit Symmetry Ratio [model-proposed; physical meaning unverified]|output of firm 2",
   "Cournot duopoly|Profit Symmetry Ratio [model-proposed; physical meaning unverified]|market price",
-  "Cournot duopoly|Profit Symmetry Ratio [model-proposed; physical meaning unverified]|profit of firm 1"
+  "Cournot duopoly|Profit Symmetry Ratio [model-proposed; physical meaning unverified]|profit of firm 1",
+  "insurance and risk|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]|Insurance Risk Exposure Ratio Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]|Relative Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]|Insurance Coverage Sensitivity [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]|Relative Risk Adjustment Index Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]|Relative Risk Aversion Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]|Risk Sensitivity Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]|Risk Adjustment Ratio Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]|Insurance Coverage Sensitivity Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]|Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]|Relative Risk Aversion Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]|Relative Risk Aversion Index Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]|Relative Risk Aversion Index Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]|Insurance Risk Exposure Index Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]|Risk Adjustment Index Adjusted Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]|Relative Risk Aversion Index Adjusted Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]|Insurance Risk Adjustment Ratio Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]|Insurance Risk Adjustment Ratio Squared Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]|Insurance Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]|Insurance Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]|Insurance Quality Factor [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]|Insurance Quality Factor Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]|Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient [model-proposed; physical meaning unverified]|Insurance Transmission Coefficient [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -227258,7 +227307,7 @@
    "k": "6"
   }
  ],
- "rounds": 12966,
+ "rounds": 12968,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
