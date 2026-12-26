@@ -395691,10 +395691,15 @@
   "verifier": "held-out-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "doi": "10.15482/USDA.ADC/28835924.v1",
+   "held_out_r2": 0.9577,
+   "held_out_rows": 104,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
   "id": "emp-dcb4361829bf",
   "kind": "empirical",
-  "novelty": "not checked",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
   "payload": {
    "dataset": "48357f199b312a7e.csv",
    "doi": "10.15482/USDA.ADC/28835924.v1",
@@ -395709,7 +395714,7 @@
   },
   "source": "datafeeds.py",
   "statement": "In 'Code and data for: Phenology and developmental stage mediate symbiotic N fixation in a hai' (Figshare, doi 10.15482/USDA.ADC/28835924.v1): 'N.Amount.ug' follows a power law in 'percentNbymass' (R\u00b2 = 0.964 on the discovery half)",
-  "status": "candidate",
-  "verifier": null
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
