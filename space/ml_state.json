@@ -3401,7 +3401,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 5056,
+ "seed_counter": 5060,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -7234,6 +7234,15 @@
     "warmup": 0.1
    },
    "outcome": "hurts: replicated (held-out loss +81.2% sort, held-out loss +26.4% hist); does NOT hold at 2\u00d7 width (held-out loss -10.1%) \u2014 may not scale",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "lr": 0.01,
+    "schedule": "cosine"
+   },
+   "outcome": "no consistent effect in screening (2/4 seeds better, held-out loss -0.9%)",
    "source": "grid"
   }
  ]
