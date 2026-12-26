@@ -12261,3 +12261,4 @@ A Structure–Property Machine Learni' (Figshare, doi 10.1021/acs.jcim.6c01153.s
 - 2026-12-26 16:45 FINDING (confirmed on held-out rows): In 'More to legs than meets the eye: Presence and function of pheromone compounds on heliothin' (Zenodo, doi 10.5061/dryad.kh18932bd): 'oh2' grows exponentially in 'hexane1' (R² = 0.988 on the discovery half); held-out R² = 0.977 [emp-50987c434345]
 - 2026-12-26 16:45 FINDING (confirmed on held-out rows): In 'More to legs than meets the eye: Presence and function of pheromone compounds on heliothin' (Zenodo, doi 10.5061/dryad.kh18932bd): 'oh1' grows exponentially in 'hexane1' (R² = 0.991 on the discovery half); held-out R² = 0.983 [emp-0089e8eafd89]
 - 2026-12-26 16:51 data feeds: 74779 datasets analysed so far, 10738 confirmed findings
+- 2026-12-26 19:51 data feeds: online
