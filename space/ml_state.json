@@ -2437,6 +2437,22 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Automated Learning Rate Scheduler for Large-batch Training (https://arxiv.org/abs/2107.05855v1)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "beta2": 0.999,
+    "weight_decay": 0.3
+   },
+   "claim": "ml-0dca46740692",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -0.5884,
+    "hist": -1.3054,
+    "sort": -2.0633
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Optimal Learning Rate Schedules under Functional Scaling Laws: Power Decay and Warmup-Stab (https://arxiv.org/abs/2602.06797v3)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -2553,7 +2569,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 4162,
+ "seed_counter": 4202,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -5594,6 +5610,42 @@
     "warmup": 0.2
    },
    "outcome": "hurts: replicated (held-out loss +1693.0% sort, held-out loss +1691.1% hist); holds at 2\u00d7 width (held-out loss +6297.6%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "depth": 3,
+    "norm": "pre"
+   },
+   "outcome": "hurts in screening but did NOT replicate on fresh seeds (held-out loss +34.2% on sort, held-out loss +64.7% on hist)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "init_scale": 0.25,
+    "warmup": 0.1
+   },
+   "outcome": "improves in screening but did NOT replicate on fresh seeds (held-out loss -54.4% on sort, held-out loss +5015.1% on hist)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "init_scale": 0.5,
+    "schedule": "cosine"
+   },
+   "outcome": "improves in screening but did NOT replicate on fresh seeds (held-out loss -52.3% on sort, held-out loss +31.5% on hist)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "beta2": 0.999,
+    "weight_decay": 0.3
+   },
+   "outcome": "hurts: replicated (held-out loss +206.3% sort, held-out loss +130.5% hist); holds at 2\u00d7 width (held-out loss +58.8%)",
    "source": "grid"
   }
  ]
