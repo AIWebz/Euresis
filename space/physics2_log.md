@@ -14495,3 +14495,5 @@
 - 2026-12-26 09:05 segment start (budget 30 min; model: Qwen3-8B; 6 discoveries so far)
 - 2026-12-26 09:05 round 13009: two-body decay
 - 2026-12-26 09:06 round 13010: collision
+- 2026-12-26 09:14 round 13011: driven oscillator
+- 2026-12-26 09:15 round 13012: velocity addition
