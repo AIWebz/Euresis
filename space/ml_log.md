@@ -273,3 +273,4 @@
 - 2026-12-26 02:52 segment end: 12 experiments (7 replicated findings, 3 failed to replicate, 2 no effect); 5 changes adopted in total
 - 2026-12-26 03:43 segment start (budget 30 min; 161 findings, 5 adopted so far)
 - 2026-12-26 08:10 segment start (budget 21 min; 161 findings, 5 adopted so far)
+- 2026-12-26 08:16 FINDING (replicated on fresh seeds and a second task): changing beta2 = 0.98 (AdamW second-moment decay), batch = 256 (batch size (at an equal number of training examples)) hurts held-out loss of small transformers — held-out loss +4345.9% on sort, held-out loss +2170.0% on hist; holds at 2× width (held-out loss +1751.5%); literature: related work exists — read the closest papers before claiming novelty; closest paper: Automated Learning Rate Scheduler for Large-batch Training (https://arxiv.org/abs/2107.05855v1) [ml-625bab7c5c5d]
