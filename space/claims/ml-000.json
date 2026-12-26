@@ -35500,10 +35500,68 @@
   "verifier": "fresh-seed-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.00487,
+      0.00725,
+      0.00267,
+      0.00541,
+      0.00479
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -2.1096,
+     "seeds": [
+      4806,
+      4807,
+      4808,
+      4809,
+      4810
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.0147,
+      0.0165,
+      0.00891,
+      0.01988,
+      0.01771
+     ]
+    },
+    {
+     "base_loss": [
+      0.00535,
+      0.00557,
+      0.00172,
+      0.00297,
+      0.00364
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -1.763,
+     "seeds": [
+      4806,
+      4807,
+      4808,
+      4809,
+      4810
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.00979,
+      0.01658,
+      0.00592,
+      0.00883,
+      0.01209
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
   "id": "ml-f6e73b84caf8",
   "kind": "ml",
-  "novelty": "not checked",
+  "novelty": "replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +99.9%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: In-context Learning and Induction Heads (https://openalex.org/W4297412003)",
   "payload": {
    "base": {
     "act": "relu",
@@ -35565,7 +35623,7 @@
   },
   "source": "ml_research (grid)",
   "statement": "[AI research: small transformers] changing depth = 1 (number of transformer blocks), heads = 8 (attention heads) hurts held-out loss (held-out loss +139.1% in screening, recipe af2baef999)",
-  "status": "candidate",
-  "verifier": null
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]
