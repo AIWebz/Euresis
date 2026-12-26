@@ -32069,5 +32069,132 @@
   "statement": "[AI research: small transformers] changing init_scale = 2.0 (multiplier on the initial weight scale), batch = 128 (batch size (at an equal number of training examples)) hurts held-out loss (held-out loss +26200.1% in screening, recipe af2baef999)",
   "status": "verified-numeric",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.00421,
+      0.00358,
+      0.00416,
+      0.00367,
+      0.00398
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -2.7613,
+     "seeds": [
+      4435,
+      4436,
+      4437,
+      4438,
+      4439
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.01561,
+      0.00997,
+      0.01775,
+      0.01431,
+      0.01608
+     ]
+    },
+    {
+     "base_loss": [
+      0.00149,
+      0.00153,
+      0.00629,
+      0.00232,
+      0.01214
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -1.826,
+     "seeds": [
+      4435,
+      4436,
+      4437,
+      4438,
+      4439
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.01074,
+      0.00668,
+      0.01627,
+      0.00942,
+      0.02409
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
+  "id": "ml-fdef71f44318",
+  "kind": "ml",
+  "novelty": "replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +128.2%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Consistency Training Along the Transformer Stack (https://openalex.org/W7163714912)",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.95,
+    "depth": 2,
+    "grad_clip": 1.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "act": "silu",
+    "depth": 1
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    4435,
+    4436,
+    4437,
+    4438,
+    4439
+   ],
+   "screen": {
+    "base_loss": [
+     0.00305,
+     0.00388,
+     0.00626,
+     0.00441
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -2.589,
+    "seeds": [
+     4431,
+     4432,
+     4433,
+     4434
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.01347,
+     0.01422,
+     0.01815,
+     0.0173
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (grid)",
+  "statement": "[AI research: small transformers] changing depth = 1 (number of transformer blocks), act = silu (MLP activation function) hurts held-out loss (held-out loss +258.9% in screening, recipe af2baef999)",
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]
