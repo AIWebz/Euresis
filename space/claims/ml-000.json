@@ -34865,10 +34865,68 @@
   "verifier": "fresh-seed-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.00734,
+      0.00308,
+      0.00913,
+      0.00405,
+      0.00424
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -4.6319,
+     "seeds": [
+      4741,
+      4742,
+      4743,
+      4744,
+      4745
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.03701,
+      0.02736,
+      0.03531,
+      0.03118,
+      0.02593
+     ]
+    },
+    {
+     "base_loss": [
+      0.00542,
+      0.00198,
+      0.00452,
+      0.00206,
+      0.00342
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -2.4973,
+     "seeds": [
+      4741,
+      4742,
+      4743,
+      4744,
+      4745
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.02105,
+      0.0052,
+      0.01058,
+      0.00975,
+      0.01426
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
   "id": "ml-94ca674b3610",
   "kind": "ml",
-  "novelty": "not checked",
+  "novelty": "replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +131.8%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Automated Learning Rate Scheduler for Large-batch Training (https://arxiv.org/abs/2107.05855v1)",
   "payload": {
    "base": {
     "act": "relu",
@@ -34930,7 +34988,7 @@
   },
   "source": "ml_research (grid)",
   "statement": "[AI research: small transformers] changing batch = 128 (batch size (at an equal number of training examples)), act = gelu (MLP activation function) hurts held-out loss (held-out loss +520.5% in screening, recipe af2baef999)",
-  "status": "candidate",
-  "verifier": null
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]
