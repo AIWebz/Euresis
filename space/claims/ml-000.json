@@ -32577,5 +32577,132 @@
   "statement": "[AI research: small transformers] changing batch = 128 (batch size (at an equal number of training examples)), norm = none (layer-normalisation placement (pre-LN, post-LN, none)) hurts held-out loss (held-out loss +907.2% in screening, recipe af2baef999)",
   "status": "verified-numeric",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.00389,
+      0.00282,
+      0.00458,
+      0.00473,
+      0.00688
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -14.4157,
+     "seeds": [
+      4487,
+      4488,
+      4489,
+      4490,
+      4491
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.08223,
+      0.06387,
+      0.07677,
+      0.06784,
+      0.06235
+     ]
+    },
+    {
+     "base_loss": [
+      0.00665,
+      0.00569,
+      0.00095,
+      0.00356,
+      0.00316
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -17.2457,
+     "seeds": [
+      4487,
+      4488,
+      4489,
+      4490,
+      4491
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.07388,
+      0.05447,
+      0.04893,
+      0.10968,
+      0.07822
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
+  "id": "ml-5eddea8db5e2",
+  "kind": "ml",
+  "novelty": "replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +2394.9%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: In-context Learning and Induction Heads (https://openalex.org/W4297412003)",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.95,
+    "depth": 2,
+    "grad_clip": 1.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "heads": 8,
+    "schedule": "constant"
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    4487,
+    4488,
+    4489,
+    4490,
+    4491
+   ],
+   "screen": {
+    "base_loss": [
+     0.00433,
+     0.00379,
+     0.0052,
+     0.00526
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -17.9836,
+    "seeds": [
+     4483,
+     4484,
+     4485,
+     4486
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.08532,
+     0.09322,
+     0.05295,
+     0.12107
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (grid)",
+  "statement": "[AI research: small transformers] changing schedule = constant (learning-rate decay after warm-up), heads = 8 (attention heads) hurts held-out loss (held-out loss +1798.4% in screening, recipe af2baef999)",
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]
