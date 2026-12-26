@@ -33468,10 +33468,68 @@
   "verifier": "fresh-seed-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.00544,
+      0.00348,
+      0.00447,
+      0.00464,
+      0.00817
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -16.6241,
+     "seeds": [
+      4578,
+      4579,
+      4580,
+      4581,
+      4582
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.11295,
+      0.05988,
+      0.03965,
+      0.15019,
+      0.09925
+     ]
+    },
+    {
+     "base_loss": [
+      0.00388,
+      0.00175,
+      0.00246,
+      0.01282,
+      0.0117
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -9.4732,
+     "seeds": [
+      4578,
+      4579,
+      4580,
+      4581,
+      4582
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.0521,
+      0.03901,
+      0.04683,
+      0.10889,
+      0.09478
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
   "id": "ml-4a6ee173740b",
   "kind": "ml",
-  "novelty": "not checked",
+  "novelty": "replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +4634.4%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Your LR Schedule May Not Be Principled: Effective Learning Rate Scheduling in Weight-Norma (https://arxiv.org/abs/2610.40362v2)",
   "payload": {
    "base": {
     "act": "relu",
@@ -33533,7 +33591,7 @@
   },
   "source": "ml_research (grid)",
   "statement": "[AI research: small transformers] changing schedule = constant (learning-rate decay after warm-up), act = silu (MLP activation function) hurts held-out loss (held-out loss +1568.6% in screening, recipe af2baef999)",
-  "status": "candidate",
-  "verifier": null
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]
