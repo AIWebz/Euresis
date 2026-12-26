@@ -123325,5 +123325,86 @@
   "statement": "[physics: collision] Reflection Efficiency [model-proposed; physical meaning unverified] \u2265 1/4 \u00d7 Sum of Square Roots of Mass Ratio and Coefficient of Restitution [model-proposed; physical meaning unverified]   on m > 0, e > 0, m < 1, e < 1 (tight only at the edge of the domain, near (1, 1))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "x < 2",
+    "c < 2"
+   ],
+   "z3": "unknown"
+  },
+  "id": "phy-767920eea420",
+  "kind": "physics-relation",
+  "novelty": "not checked",
+  "payload": {
+   "assumptions": [
+    "x < 2",
+    "c < 2"
+   ],
+   "claim": "1/(c*x + 1) >= 13/45*(c*x**2/(c*x**2 + c*x + 1) + 1/(c*x**2 + c*x + 1) - 1/(c*x**2 + c*x + 1)**8)",
+   "symbols": [
+    "x",
+    "c"
+   ]
+  },
+  "source": "physics_discover2 round 13037",
+  "statement": "[physics: Compton scattering] scattered photon energy / initial energy \u2265 13/45 \u00d7 Photon Energy Transfer Efficiency Cubed [model-proposed; physical meaning unverified]   on x > 0, c > 0, x < 2, c < 2 (tight only at the edge of the domain, near (2, 2))",
+  "status": "unverified",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "x < 2",
+    "c < 2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-2359b7adc512",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "x < 2",
+    "c < 2"
+   ],
+   "claim": "c*x/(c*x + 1) >= 1/23*(c*x**2/(c*x**2 + c*x + 1) + 1/(c*x**2 + c*x + 1) - 1/(c*x**2 + c*x + 1)**8)",
+   "symbols": [
+    "x",
+    "c"
+   ]
+  },
+  "source": "physics_discover2 round 13037",
+  "statement": "[physics: Compton scattering] electron kinetic energy / photon energy \u2265 1/23 \u00d7 Photon Energy Transfer Efficiency Cubed [model-proposed; physical meaning unverified]   on x > 0, c > 0, x < 2, c < 2 (tight only at the edge of the domain, near (2, 2.59e-10))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "x < 2",
+    "c < 2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-a5d26cc108fa",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'electron kinetic energy / photon energy'",
+  "payload": {
+   "assumptions": [
+    "x < 2",
+    "c < 2"
+   ],
+   "claim": "c >= 1/46*(c*x**2/(c*x**2 + c*x + 1) + 1/(c*x**2 + c*x + 1) - 1/(c*x**2 + c*x + 1)**8)",
+   "symbols": [
+    "x",
+    "c"
+   ]
+  },
+  "source": "physics_discover2 round 13037",
+  "statement": "[physics: Compton scattering] wavelength shift / Compton wavelength \u2265 1/46 \u00d7 Photon Energy Transfer Efficiency Cubed [model-proposed; physical meaning unverified]   on x > 0, c > 0, x < 2, c < 2 (tight only at the edge of the domain, near (2, 1.81e-14))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]

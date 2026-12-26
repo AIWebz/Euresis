@@ -229,7 +229,11 @@
    "Compton Scattering Efficiency Normalized [model-proposed; physical meaning unverified]": "c*x**2/(c*x**2 + c*x + 1)**2 + c*x**2/(c*x**2 + c*x + 1)**4 + (c*x**2 + c*x + 1)**(-2)",
    "Compton Scattering Quality Factor [model-proposed; physical meaning unverified]": "sqrt(c**2*x**2 + 1)/(c*x + 1) - 1/(c*x + 1)",
    "Compton Scattering Quality Factor Squared [model-proposed; physical meaning unverified]": "sqrt(c**2*x**2 + 1)/(c*x + 1) - 1/(c*x + 1) + (c*x + 1)**(-2)",
-   "Electron Kinetic Energy to Scattered Photon Energy Ratio Squared Normalized [model-proposed; physical meaning unverified]": "(c**2*x**4/(c*x + 1)**4 + c**2*x**2/(c*x + 1)**2 + (c*x + 1)**(-2))**2"
+   "Electron Kinetic Energy to Scattered Photon Energy Ratio Squared Normalized [model-proposed; physical meaning unverified]": "(c**2*x**4/(c*x + 1)**4 + c**2*x**2/(c*x + 1)**2 + (c*x + 1)**(-2))**2",
+   "Compton Scattering Quality Factor Cubed [model-proposed; physical meaning unverified]": "sqrt(c**2*x**2 + 1)/(c*x + 1) - 1/(c*x + 1) + (c*x + 1)**(-8)",
+   "Photon Energy Transfer Efficiency Cubed [model-proposed; physical meaning unverified]": "c*x**2/(c*x**2 + c*x + 1) + 1/(c*x**2 + c*x + 1) - 1/(c*x**2 + c*x + 1)**8",
+   "Electron Kinetic Energy to Scattered Photon Energy Ratio Cubed [model-proposed; physical meaning unverified]": "c**2*x**4/(c*x + 1)**4 + c**2*x**2/(c*x + 1)**8",
+   "Compton Scattering Efficiency Cubed [model-proposed; physical meaning unverified]": "c*x/(c*x**2 + c*x + 1) + (c*x + 1)**(-8)"
   },
   "Cournot duopoly": {
    "output of firm 1": "(1 - 2*c1 + c2)/3",
@@ -202688,7 +202692,31 @@
   "velocity addition|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]|Energy-momentum ratio [model-proposed; physical meaning unverified]",
   "velocity addition|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]|Total relativistic energy / mc\u00b2 [model-proposed; physical meaning unverified]",
   "velocity addition|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]|Relativistic momentum magnitude ratio [model-proposed; physical meaning unverified]",
-  "velocity addition|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]|Relativistic Energy-Momentum Ratio [model-proposed; physical meaning unverified]"
+  "velocity addition|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]|Relativistic Energy-Momentum Ratio [model-proposed; physical meaning unverified]",
+  "Compton scattering|scattered photon energy / initial energy|Compton Scattering Quality Factor Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|scattered photon energy / initial energy|Photon Energy Transfer Efficiency Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|scattered photon energy / initial energy|Electron Kinetic Energy to Scattered Photon Energy Ratio Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|scattered photon energy / initial energy|Compton Scattering Efficiency Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|electron kinetic energy / photon energy|Compton Scattering Quality Factor Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|electron kinetic energy / photon energy|Photon Energy Transfer Efficiency Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|electron kinetic energy / photon energy|Electron Kinetic Energy to Scattered Photon Energy Ratio Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|electron kinetic energy / photon energy|Compton Scattering Efficiency Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|scattered photon energy / (m_e c\u00b2)|Compton Scattering Quality Factor Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|scattered photon energy / (m_e c\u00b2)|Photon Energy Transfer Efficiency Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|scattered photon energy / (m_e c\u00b2)|Electron Kinetic Energy to Scattered Photon Energy Ratio Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|scattered photon energy / (m_e c\u00b2)|Compton Scattering Efficiency Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|electron kinetic energy / (m_e c\u00b2)|Compton Scattering Quality Factor Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|electron kinetic energy / (m_e c\u00b2)|Photon Energy Transfer Efficiency Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|electron kinetic energy / (m_e c\u00b2)|Electron Kinetic Energy to Scattered Photon Energy Ratio Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|electron kinetic energy / (m_e c\u00b2)|Compton Scattering Efficiency Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|wavelength shift / Compton wavelength|Compton Scattering Quality Factor Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|wavelength shift / Compton wavelength|Photon Energy Transfer Efficiency Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|wavelength shift / Compton wavelength|Electron Kinetic Energy to Scattered Photon Energy Ratio Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|wavelength shift / Compton wavelength|Compton Scattering Efficiency Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|photon energy / (m_e c\u00b2)|Compton Scattering Quality Factor Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|photon energy / (m_e c\u00b2)|Photon Energy Transfer Efficiency Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|photon energy / (m_e c\u00b2)|Electron Kinetic Energy to Scattered Photon Energy Ratio Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|photon energy / (m_e c\u00b2)|Compton Scattering Efficiency Cubed [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -229204,9 +229232,21 @@
    "f": "Reflection Efficiency [model-proposed; physical meaning unverified]",
    "g": "Sum of Square Roots of Mass Ratio and Coefficient of Restitution [model-proposed; physical meaning unverified]",
    "k": "1/4"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "electron kinetic energy / photon energy",
+   "g": "Photon Energy Transfer Efficiency Cubed [model-proposed; physical meaning unverified]",
+   "k": "1/23"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "wavelength shift / Compton wavelength",
+   "g": "Photon Energy Transfer Efficiency Cubed [model-proposed; physical meaning unverified]",
+   "k": "1/46"
   }
  ],
- "rounds": 13036,
+ "rounds": 13037,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
@@ -230494,5 +230534,5 @@
    "known": "\u03b3_w = \u03b3_u \u03b3_v (1 + uv)"
   }
  ],
- "accepted_this_segment": 0
+ "accepted_this_segment": 4
 }
