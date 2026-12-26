@@ -120,7 +120,8 @@
    "Fraction of Kinetic Energy Transferred to the Target Relative to Initial [model-proposed; physical meaning unverified]": "e**2*m**2/(m + 1)**2 + e**2*m/(m + 1) - (1 - e**2)*(1 - m)/(m + 1) + 1",
    "Kinetic Energy Ratio of Projectile to Target Relative to System [model-proposed; physical meaning unverified]": "e**2*m**2/(e**2*m**2/(m + 1)**2 + (1 - e**2)*(m + 1) + (1 - e**2)/(m + 1)) + 1",
    "Elasticity Factor [model-proposed; physical meaning unverified]": "e*(m + 1)/sqrt(m**2 + 1) + 1",
-   "Impact Quality Factor [model-proposed; physical meaning unverified]": "e + sqrt(m**2 + 1)"
+   "Impact Quality Factor [model-proposed; physical meaning unverified]": "e + sqrt(m**2 + 1)",
+   "Reflection Efficiency [model-proposed; physical meaning unverified]": "-e**2*m**2/(e**2*m**2 + (1 - e**2)*(m + 1)**2) - e**2*m/(m + 1) + 2"
   },
   "driven oscillator": {
    "amplitude / static deflection": "1/sqrt((1 - r**2)**2 + (2*z*r)**2)",
@@ -183707,6 +183708,26 @@
    "family": "two-body decay",
    "expr": "sqrt((1 - (a + b)**2)*(1 - (a - b)**2)) / sqrt((a**2 - b**2 + 1)**2 + (-a**2 + b**2 + 1)**2 - 1)",
    "why": "a power or product of known quantities"
+  },
+  {
+   "family": "collision",
+   "expr": "e**2*m**2/(e**2*m**2 + (1 - e**2)*(m + 1)**2) + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, Normalized Kinetic Energy Retention Ratio of Target [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "e*(m + 1)/sqrt(m**2 + 1) + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, Elasticity Factor [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "e**2*m**2/(e**2*m**2 + (1 - e**2)*(m + 1)**2) + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, Normalized Kinetic Energy Retention Ratio of Target [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "driven oscillator",
+   "expr": "sqrt((1 - r**2)**2 + (2*z*r)**2)/sqrt(4*z**2 + 1)",
+   "why": "affine combination of known quantities (amplitude / static deflection, Mechanical Impedance Ratio [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -201933,7 +201954,31 @@
   "insurance and risk|Insurance Transmission Coefficient Adjusted [model-proposed; physical meaning unverified]|Insurance Coverage Ratio Adjusted Squared [model-proposed; physical meaning unverified]",
   "insurance and risk|Insurance Transmission Coefficient Adjusted [model-proposed; physical meaning unverified]|Insurance Risk Sensitivity Ratio Adjusted [model-proposed; physical meaning unverified]",
   "insurance and risk|Insurance Transmission Coefficient Adjusted [model-proposed; physical meaning unverified]|Insurance Risk Exposure Ratio Adjusted [model-proposed; physical meaning unverified]",
-  "insurance and risk|Insurance Transmission Coefficient Adjusted [model-proposed; physical meaning unverified]|Relative Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]"
+  "insurance and risk|Insurance Transmission Coefficient Adjusted [model-proposed; physical meaning unverified]|Relative Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]",
+  "collision|target speed / initial speed|Reflection Efficiency [model-proposed; physical meaning unverified]",
+  "collision|momentum transferred / initial momentum|Reflection Efficiency [model-proposed; physical meaning unverified]",
+  "collision|fraction of kinetic energy lost|Reflection Efficiency [model-proposed; physical meaning unverified]",
+  "collision|fraction of kinetic energy given to the target|Reflection Efficiency [model-proposed; physical meaning unverified]",
+  "collision|speed of the centre of mass / initial speed|Reflection Efficiency [model-proposed; physical meaning unverified]",
+  "collision|relative speed after / relative speed before|Reflection Efficiency [model-proposed; physical meaning unverified]",
+  "collision|velocity ratio of target to projectile after collision [model-proposed; physical meaning unverified]|Reflection Efficiency [model-proposed; physical meaning unverified]",
+  "collision|velocity ratio of projectile to target after collision [model-proposed; physical meaning unverified]|Reflection Efficiency [model-proposed; physical meaning unverified]",
+  "collision|relative velocity after collision divided by initial velocity of projectile [model-proposed; physical meaning unverified]|Reflection Efficiency [model-proposed; physical meaning unverified]",
+  "collision|Fraction of kinetic energy retained by projectile [model-proposed; physical meaning unverified]|Reflection Efficiency [model-proposed; physical meaning unverified]",
+  "collision|Fraction of kinetic energy retained by target [model-proposed; physical meaning unverified]|Reflection Efficiency [model-proposed; physical meaning unverified]",
+  "collision|Fraction of kinetic energy retained by the system [model-proposed; physical meaning unverified]|Reflection Efficiency [model-proposed; physical meaning unverified]",
+  "collision|Fraction of kinetic energy retained by the projectile [model-proposed; physical meaning unverified]|Reflection Efficiency [model-proposed; physical meaning unverified]",
+  "collision|Fraction of kinetic energy transferred to the target [model-proposed; physical meaning unverified]|Reflection Efficiency [model-proposed; physical meaning unverified]",
+  "collision|Fraction of kinetic energy retained by the target [model-proposed; physical meaning unverified]|Reflection Efficiency [model-proposed; physical meaning unverified]",
+  "collision|Fraction of kinetic energy retained by the projectile relative to initial kineti [model-proposed; physical meaning unverified]|Reflection Efficiency [model-proposed; physical meaning unverified]",
+  "collision|Fraction of kinetic energy retained by projectile relative to initial kinetic en [model-proposed; physical meaning unverified]|Reflection Efficiency [model-proposed; physical meaning unverified]",
+  "collision|Fraction of kinetic energy transferred to the target relative to initial kinetic [model-proposed; physical meaning unverified]|Reflection Efficiency [model-proposed; physical meaning unverified]",
+  "collision|Fraction of kinetic energy retained by the system relative to initial kinetic en [model-proposed; physical meaning unverified]|Reflection Efficiency [model-proposed; physical meaning unverified]",
+  "collision|Kinetic energy ratio after collision [model-proposed; physical meaning unverified]|Reflection Efficiency [model-proposed; physical meaning unverified]",
+  "collision|Ratio of kinetic energy transferred to the target over initial kinetic energy [model-proposed; physical meaning unverified]|Reflection Efficiency [model-proposed; physical meaning unverified]",
+  "collision|Fraction of kinetic energy retained by projectile relative to target [model-proposed; physical meaning unverified]|Reflection Efficiency [model-proposed; physical meaning unverified]",
+  "collision|Kinetic energy ratio of the target to the projectile after collision [model-proposed; physical meaning unverified]|Reflection Efficiency [model-proposed; physical meaning unverified]",
+  "collision|Kinetic energy ratio of the target to the system after collision [model-proposed; physical meaning unverified]|Reflection Efficiency [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -228065,9 +228110,27 @@
    "f": "Scattered photon wavelength shift factor (alternative) [model-proposed; physical meaning unverified]",
    "g": "Electron Kinetic Energy to Scattered Photon Energy Ratio Squared Normalized [model-proposed; physical meaning unverified]",
    "k": "1/3"
+  },
+  {
+   "family": "collision",
+   "f": "momentum transferred / initial momentum",
+   "g": "Reflection Efficiency [model-proposed; physical meaning unverified]",
+   "k": "1/4"
+  },
+  {
+   "family": "collision",
+   "f": "Fraction of kinetic energy retained by the projectile [model-proposed; physical meaning unverified]",
+   "g": "Reflection Efficiency [model-proposed; physical meaning unverified]",
+   "k": "1/2"
+  },
+  {
+   "family": "collision",
+   "f": "Fraction of kinetic energy retained by the system relative to initial kinetic en [model-proposed; physical meaning unverified]",
+   "g": "Reflection Efficiency [model-proposed; physical meaning unverified]",
+   "k": "1/4"
   }
  ],
- "rounds": 13001,
+ "rounds": 13003,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
@@ -229355,5 +229418,5 @@
    "known": "\u03b3_w = \u03b3_u \u03b3_v (1 + uv)"
   }
  ],
- "accepted_this_segment": 0
+ "accepted_this_segment": 1
 }
