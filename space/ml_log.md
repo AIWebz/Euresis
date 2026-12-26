@@ -272,3 +272,4 @@
 - 2026-12-26 02:49 FINDING (replicated on fresh seeds and a second task): changing schedule = constant (learning-rate decay after warm-up), heads = 1 (attention heads) hurts held-out loss of small transformers — held-out loss +1231.3% on sort, held-out loss +1290.0% on hist; holds at 2× width (held-out loss +2837.6%); literature: related work exists — read the closest papers before claiming novelty; closest paper: In-context Learning and Induction Heads (https://openalex.org/W4297412003) [ml-3c6e5188e29a]
 - 2026-12-26 02:52 segment end: 12 experiments (7 replicated findings, 3 failed to replicate, 2 no effect); 5 changes adopted in total
 - 2026-12-26 03:43 segment start (budget 30 min; 161 findings, 5 adopted so far)
+- 2026-12-26 08:10 segment start (budget 21 min; 161 findings, 5 adopted so far)
