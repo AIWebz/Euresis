@@ -14507,3 +14507,4 @@
 - 2026-12-26 10:29 segment start (budget 30 min; model: Qwen3-8B; 6 discoveries so far)
 - 2026-12-26 10:29 round 13019: driven oscillator
 - 2026-12-26 10:31 round 13020: velocity addition
+- 2026-12-26 10:32 round 13021: Compton scattering
