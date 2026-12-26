@@ -183733,6 +183733,11 @@
    "family": "velocity addition",
    "expr": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)/(sqrt(1 - u**2) + sqrt(1 - v**2) + 1)",
    "why": "affine combination of known quantities (composed speed / c, Relativistic Quality Efficiency [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "sqrt(c**2*x**2 + 1)/(c*x + 1) - 1/(c*x + 1) + (c*x + 1)**(-2)",
+   "why": "affine combination of known quantities (scattered photon energy / initial energy, Compton Scattering Quality Factor Squared [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -201983,7 +201988,31 @@
   "collision|Ratio of kinetic energy transferred to the target over initial kinetic energy [model-proposed; physical meaning unverified]|Reflection Efficiency [model-proposed; physical meaning unverified]",
   "collision|Fraction of kinetic energy retained by projectile relative to target [model-proposed; physical meaning unverified]|Reflection Efficiency [model-proposed; physical meaning unverified]",
   "collision|Kinetic energy ratio of the target to the projectile after collision [model-proposed; physical meaning unverified]|Reflection Efficiency [model-proposed; physical meaning unverified]",
-  "collision|Kinetic energy ratio of the target to the system after collision [model-proposed; physical meaning unverified]|Reflection Efficiency [model-proposed; physical meaning unverified]"
+  "collision|Kinetic energy ratio of the target to the system after collision [model-proposed; physical meaning unverified]|Reflection Efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering factor squared [model-proposed; physical meaning unverified]|Compton Scattering Quality Factor Squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering factor squared [model-proposed; physical meaning unverified]|Electron Kinetic Energy to Scattered Photon Energy Ratio Squared Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering efficiency [model-proposed; physical meaning unverified]|Compton Scattering Quality Factor Squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering efficiency [model-proposed; physical meaning unverified]|Electron Kinetic Energy to Scattered Photon Energy Ratio Squared Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Photon energy transfer factor [model-proposed; physical meaning unverified]|Compton Scattering Quality Factor Squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Photon energy transfer factor [model-proposed; physical meaning unverified]|Electron Kinetic Energy to Scattered Photon Energy Ratio Squared Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]|Compton Scattering Quality Factor Squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]|Electron Kinetic Energy to Scattered Photon Energy Ratio Squared Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering efficiency squared [model-proposed; physical meaning unverified]|Compton Scattering Quality Factor Squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering efficiency squared [model-proposed; physical meaning unverified]|Electron Kinetic Energy to Scattered Photon Energy Ratio Squared Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Photon energy transfer efficiency [model-proposed; physical meaning unverified]|Compton Scattering Quality Factor Squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Photon energy transfer efficiency [model-proposed; physical meaning unverified]|Electron Kinetic Energy to Scattered Photon Energy Ratio Squared Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Photon energy transfer efficiency squared [model-proposed; physical meaning unverified]|Compton Scattering Quality Factor Squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Photon energy transfer efficiency squared [model-proposed; physical meaning unverified]|Electron Kinetic Energy to Scattered Photon Energy Ratio Squared Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy to scattered photon energy ratio squared [model-proposed; physical meaning unverified]|Compton scattering cross-section factor [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy to scattered photon energy ratio squared [model-proposed; physical meaning unverified]|Electron kinetic energy to scattered photon energy ratio [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy to scattered photon energy ratio squared [model-proposed; physical meaning unverified]|Scattered photon wavelength shift factor [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy to scattered photon energy ratio squared [model-proposed; physical meaning unverified]|Recoil electron momentum to initial photon momentum ratio [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy to scattered photon energy ratio squared [model-proposed; physical meaning unverified]|Scattered photon wavelength shift factor (alternative) [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy to scattered photon energy ratio squared [model-proposed; physical meaning unverified]|Electron kinetic energy to scattered photon energy ratio (alternative) [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy to scattered photon energy ratio squared [model-proposed; physical meaning unverified]|Compton scattering factor squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy to scattered photon energy ratio squared [model-proposed; physical meaning unverified]|Compton scattering efficiency [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy to scattered photon energy ratio squared [model-proposed; physical meaning unverified]|Photon energy transfer factor [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy to scattered photon energy ratio squared [model-proposed; physical meaning unverified]|Electron recoil angle sine squared normalized [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -228135,7 +228164,7 @@
    "k": "1/4"
   }
  ],
- "rounds": 13004,
+ "rounds": 13005,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
