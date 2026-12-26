@@ -3077,6 +3077,22 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Optimal Learning Rate Schedules under Functional Scaling Laws: Power Decay and Warmup-Stab (https://arxiv.org/abs/2602.06797v3)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "grad_clip": 0.0,
+    "lr": 0.0005
+   },
+   "claim": "ml-4a82cd2bf7dd",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -4.189,
+    "hist": -9.5686,
+    "sort": -26.8199
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: DisCo-CLIP: A Distributed Contrastive Loss for Memory Efficient CLIP Training (https://arxiv.org/abs/2304.08480v1)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -3193,7 +3209,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 4832,
+ "seed_counter": 4845,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -6819,6 +6835,15 @@
     "weight_decay": 0.3
    },
    "outcome": "hurts: replicated (held-out loss +513.1% sort, held-out loss +125.5% hist); holds at 2\u00d7 width (held-out loss +225.2%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "grad_clip": 0.0,
+    "lr": 0.0005
+   },
+   "outcome": "hurts: replicated (held-out loss +2682.0% sort, held-out loss +956.9% hist); holds at 2\u00d7 width (held-out loss +418.9%)",
    "source": "grid"
   }
  ]
