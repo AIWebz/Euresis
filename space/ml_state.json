@@ -3269,6 +3269,22 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Balancing Early Performance Sacrifices with Long-Term Gains: Scaling Learning-Rate Warmup  (https://arxiv.org/abs/2609.33041v1)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "norm": "pre",
+    "warmup": 0.1
+   },
+   "claim": "ml-4acce89eb360",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": 0.1007,
+    "hist": -0.2643,
+    "sort": -0.8125
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Analyzing & Reducing the Need for Learning Rate Warmup in GPT Training (https://arxiv.org/abs/2410.23922v1)",
+   "transfer_holds": false
   }
  ],
  "progress": [
@@ -3385,7 +3401,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 5043,
+ "seed_counter": 5056,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -7209,6 +7225,15 @@
     "warmup": 0.2
    },
    "outcome": "hurts: replicated (held-out loss +236.8% sort, held-out loss +135.0% hist); holds at 2\u00d7 width (held-out loss +243.6%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "norm": "pre",
+    "warmup": 0.1
+   },
+   "outcome": "hurts: replicated (held-out loss +81.2% sort, held-out loss +26.4% hist); does NOT hold at 2\u00d7 width (held-out loss -10.1%) \u2014 may not scale",
    "source": "grid"
   }
  ]
