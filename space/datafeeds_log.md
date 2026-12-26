@@ -12055,3 +12055,4 @@ size' (R² = 0.907 on the discovery half); held-out R² = 0.934 [emp-aac329d08d4
 - 2026-12-26 09:05 FINDING (confirmed on held-out rows): In 'Field and laboratory data for crumb rubber in fly ash and stone dust stabilised subgrade' (Zenodo, doi 10.5281/zenodo.23824428): 'Resilient_Modulus_MPa_mean' is linear in 'CBR_percent_lcb' (R² = 0.900 on the discovery half); held-out R² = 0.919 [emp-255ae2e02c87]
 - 2026-12-26 09:05 FINDING (confirmed on held-out rows): In 'Field and laboratory data for crumb rubber in fly ash and stone dust stabilised subgrade' (Zenodo, doi 10.5281/zenodo.23824428): 'Resilient_Modulus_MPa_lcb' is linear in 'CBR_percent_lcb' (R² = 0.900 on the discovery half); held-out R² = 0.919 [emp-e5f290f36963]
 - 2026-12-26 09:05 data feeds: 73582 datasets analysed so far, 10546 confirmed findings
+- 2026-12-26 12:05 data feeds: online
