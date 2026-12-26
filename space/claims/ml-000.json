@@ -32450,5 +32450,74 @@
   "statement": "[AI research: small transformers] changing lr = 0.0005 (peak learning rate (AdamW)), heads = 1 (attention heads) hurts held-out loss (held-out loss +4355.1% in screening, recipe af2baef999)",
   "status": "verified-numeric",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": null,
+  "id": "ml-f2a0e5a58734",
+  "kind": "ml",
+  "novelty": "not checked",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.95,
+    "depth": 2,
+    "grad_clip": 1.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "batch": 128,
+    "norm": "none"
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    4474,
+    4475,
+    4476,
+    4477,
+    4478
+   ],
+   "screen": {
+    "base_loss": [
+     0.00368,
+     0.00439,
+     0.00464,
+     0.00265
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -9.0717,
+    "seeds": [
+     4470,
+     4471,
+     4472,
+     4473
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.03809,
+     0.03489,
+     0.04366,
+     0.03799
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (grid)",
+  "statement": "[AI research: small transformers] changing batch = 128 (batch size (at an equal number of training examples)), norm = none (layer-normalisation placement (pre-LN, post-LN, none)) hurts held-out loss (held-out loss +907.2% in screening, recipe af2baef999)",
+  "status": "candidate",
+  "verifier": null
  }
 ]
