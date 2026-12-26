@@ -34609,5 +34609,132 @@
   "statement": "[AI research: small transformers] changing batch = 128 (batch size (at an equal number of training examples)), act = silu (MLP activation function) hurts held-out loss (held-out loss +443.3% in screening, recipe af2baef999)",
   "status": "verified-numeric",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.00454,
+      0.00604,
+      0.00988,
+      0.00539,
+      0.00317
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -0.9401,
+     "seeds": [
+      4711,
+      4712,
+      4713,
+      4714,
+      4715
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.00885,
+      0.0109,
+      0.01867,
+      0.01014,
+      0.00776
+     ]
+    },
+    {
+     "base_loss": [
+      0.00494,
+      0.00229,
+      0.00243,
+      0.00567,
+      0.0027
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -1.5999,
+     "seeds": [
+      4711,
+      4712,
+      4713,
+      4714,
+      4715
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.01119,
+      0.01457,
+      0.00667,
+      0.00986,
+      0.00457
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
+  "id": "ml-60170b57fc72",
+  "kind": "ml",
+  "novelty": "replicated on fresh seeds and a second task; does NOT hold at 2\u00d7 width (held-out loss +3.9%) \u2014 may not scale; literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Automated Learning Rate Scheduler for Large-batch Training (https://arxiv.org/abs/2107.05855v1)",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.95,
+    "depth": 2,
+    "grad_clip": 1.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "act": "silu",
+    "batch": 64
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    4711,
+    4712,
+    4713,
+    4714,
+    4715
+   ],
+   "screen": {
+    "base_loss": [
+     0.0075,
+     0.00508,
+     0.00575,
+     0.00456
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -0.9045,
+    "seeds": [
+     4707,
+     4708,
+     4709,
+     4710
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.01405,
+     0.00925,
+     0.01047,
+     0.00982
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (grid)",
+  "statement": "[AI research: small transformers] changing batch = 64 (batch size (at an equal number of training examples)), act = silu (MLP activation function) hurts held-out loss (held-out loss +90.5% in screening, recipe af2baef999)",
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]
