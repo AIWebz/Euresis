@@ -124675,5 +124675,59 @@
   "statement": "[physics: Compton scattering] Scattered photon momentum / initial photon momentum [model-proposed; physical meaning unverified] \u2265 1/2 \u00d7 Electron Kinetic Energy to Scattered Photon Energy Ratio Cubed Normalized [model-proposed; physical meaning unverified]   on x > 0, c > 0, x < 2, c < 2 (tight only at the edge of the domain, near (2, 6.94e-16))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "x < 2",
+    "c < 2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-1a0f5333a853",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'Scattered photon momentum / initial photon momentum [model-proposed; physical meaning unverified]'",
+  "payload": {
+   "assumptions": [
+    "x < 2",
+    "c < 2"
+   ],
+   "claim": "c/(c*x + 1) + (c*x + 1)/x >= 1/2*(c*x/(c*x**2 + c*x + 1) + (c*x + 1)**(-8))",
+   "symbols": [
+    "x",
+    "c"
+   ]
+  },
+  "source": "physics_discover2 round 13061",
+  "statement": "[physics: Compton scattering] Scattered photon wavelength / Compton wavelength [model-proposed; physical meaning unverified] \u2265 1/2 \u00d7 Compton Scattering Efficiency Cubed [model-proposed; physical meaning unverified]   on x > 0, c > 0, x < 2, c < 2 (tight only at the edge of the domain, near (2, 2.19e-17))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "x < 2",
+    "c < 2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-5cdc538c732a",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'scattered photon energy / initial energy'",
+  "payload": {
+   "assumptions": [
+    "x < 2",
+    "c < 2"
+   ],
+   "claim": "c/(c*x + 1) + (c*x + 1)/x >= 1/2*(c**2*x**4/(c*x + 1)**4 + c**2*x**2/(c*x + 1)**8 + (c*x + 1)**(-8))",
+   "symbols": [
+    "x",
+    "c"
+   ]
+  },
+  "source": "physics_discover2 round 13061",
+  "statement": "[physics: Compton scattering] Scattered photon wavelength / Compton wavelength [model-proposed; physical meaning unverified] \u2265 1/2 \u00d7 Electron Kinetic Energy to Scattered Photon Energy Ratio Cubed Normalized [model-proposed; physical meaning unverified]   on x > 0, c > 0, x < 2, c < 2 (tight only at the edge of the domain, near (2, 3.76e-16))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
