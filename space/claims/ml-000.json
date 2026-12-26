@@ -34228,5 +34228,132 @@
   "statement": "[AI research: small transformers] changing lr = 0.0005 (peak learning rate (AdamW)), depth = 1 (number of transformer blocks) hurts held-out loss (held-out loss +9228.4% in screening, recipe af2baef999)",
   "status": "verified-numeric",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.00239,
+      0.004,
+      0.00637,
+      0.00482,
+      0.00511
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -1.1759,
+     "seeds": [
+      4656,
+      4657,
+      4658,
+      4659,
+      4660
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.00826,
+      0.01003,
+      0.01427,
+      0.00795,
+      0.00888
+     ]
+    },
+    {
+     "base_loss": [
+      0.00752,
+      0.00378,
+      0.00694,
+      0.00431,
+      0.00425
+     ],
+     "improved_in": 1,
+     "of": 5,
+     "relative_change": -0.4655,
+     "seeds": [
+      4656,
+      4657,
+      4658,
+      4659,
+      4660
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.0125,
+      0.00891,
+      0.00504,
+      0.00636,
+      0.00648
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
+  "id": "ml-b6f954598d49",
+  "kind": "ml",
+  "novelty": "replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +70.8%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: DisCo-CLIP: A Distributed Contrastive Loss for Memory Efficient CLIP Training (https://arxiv.org/abs/2304.08480v1)",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.95,
+    "depth": 2,
+    "grad_clip": 1.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "grad_clip": 0.0,
+    "norm": "pre"
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    4656,
+    4657,
+    4658,
+    4659,
+    4660
+   ],
+   "screen": {
+    "base_loss": [
+     0.00552,
+     0.00415,
+     0.00381,
+     0.00426
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -1.1809,
+    "seeds": [
+     4652,
+     4653,
+     4654,
+     4655
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.0109,
+     0.00777,
+     0.00907,
+     0.01093
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (grid)",
+  "statement": "[AI research: small transformers] changing grad_clip = 0.0 (global gradient-norm clipping (0 = off)), norm = pre (layer-normalisation placement (pre-LN, post-LN, none)) hurts held-out loss (held-out loss +118.1% in screening, recipe af2baef999)",
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]
