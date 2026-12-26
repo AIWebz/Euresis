@@ -183928,6 +183928,31 @@
    "family": "Cournot duopoly",
    "expr": "sqrt((-2*c1 + c2 + 1)**2 + (c1 - 2*c2 + 1)**2)/sqrt((1 - c1)**2 + (1 - c2)**2)",
    "why": "a power or product of known quantities"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "(-L*p + 1)**2/(L**2*p*(1 - p) + (p*sqrt(1 - L) - p + 1)**2 + 1/(p*sqrt(1 - L) - p + 1))",
+   "why": "affine combination of known quantities (expected wealth, Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/(sqrt(1 - L) + sqrt(-L*p + 1) + 1/(p*sqrt(1 - L) - p + 1) + (p*sqrt(1 - L) - p + 1)**",
+   "why": "affine combination of known quantities (expected wealth, Insurance Transmission Coefficient Adjusted [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/sqrt(-L*p - p*sqrt(1 - L) + 1 + 1/(p*sqrt(1 - L) - p + 1) + (p*sqrt(1 - L) - p + 1)**",
+   "why": "affine combination of known quantities (expected wealth, Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/(p*sqrt(1 - L) - p + 1 + 1/(p*sqrt(1 - L) - p + 1) + (p*sqrt(1 - L) - p + 1)**(-2))",
+   "why": "affine combination of known quantities (expected wealth, Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(-2*r**3/3 + r**2*v + 2/3)/(4*r**3/3 + r**2*v - r**2 + 1/3)",
+   "why": "affine combination of known quantities (expected revenue, Welfare Reserve Efficiency with Seller Value [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -202346,7 +202371,31 @@
   "Compton scattering|Scattered photon wavelength shift factor squared [model-proposed; physical meaning unverified]|Compton scattering efficiency squared normalized [model-proposed; physical meaning unverified]",
   "Compton scattering|Scattered photon wavelength shift factor squared [model-proposed; physical meaning unverified]|Compton Scattering Factor Normalized [model-proposed; physical meaning unverified]",
   "Compton scattering|Scattered photon wavelength shift factor squared [model-proposed; physical meaning unverified]|Photon Energy Transfer Efficiency Normalized [model-proposed; physical meaning unverified]",
-  "Compton scattering|Scattered photon wavelength shift factor squared [model-proposed; physical meaning unverified]|Scattered Photon Momentum Efficiency [model-proposed; physical meaning unverified]"
+  "Compton scattering|Scattered photon wavelength shift factor squared [model-proposed; physical meaning unverified]|Scattered Photon Momentum Efficiency [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]|Insurance Risk Sensitivity Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]|Relative Risk Sensitivity Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]|Insurance Risk Exposure Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]|Risk Sensitivity Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]|Relative Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]|Insurance Risk Adjustment Ratio Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]|Insurance Coverage Ratio Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]|Insurance Coverage Ratio Adjusted Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]|Insurance Risk Sensitivity Ratio Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]|Insurance Risk Exposure Ratio Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]|Relative Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]|Insurance Coverage Sensitivity [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]|Relative Risk Adjustment Index Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]|Relative Risk Aversion Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]|Risk Sensitivity Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]|Risk Adjustment Ratio Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]|Insurance Coverage Sensitivity Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]|Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]|Relative Risk Aversion Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]|Relative Risk Aversion Index Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]|Relative Risk Aversion Index Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]|Insurance Risk Exposure Index Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]|Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified]|Risk Adjustment Index Adjusted Squared [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -228600,7 +228649,7 @@
    "k": "1/2"
   }
  ],
- "rounds": 13022,
+ "rounds": 13024,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
