@@ -3109,6 +3109,22 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Balancing Early Performance Sacrifices with Long-Term Gains: Scaling Learning-Rate Warmup  (https://arxiv.org/abs/2609.33041v1)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "init_scale": 2.0,
+    "lr": 0.002
+   },
+   "claim": "ml-028a02e0307d",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -75.2722,
+    "hist": -83.6575,
+    "sort": -193.3465
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Training Transformers Together (https://arxiv.org/abs/2207.03481v1)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -3225,7 +3241,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 4858,
+ "seed_counter": 4871,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -6869,6 +6885,15 @@
     "warmup": 0.05
    },
    "outcome": "hurts: replicated (held-out loss +44.8% sort, held-out loss +13.0% hist); holds at 2\u00d7 width (held-out loss +16.5%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "init_scale": 2.0,
+    "lr": 0.002
+   },
+   "outcome": "hurts: replicated (held-out loss +19334.6% sort, held-out loss +8365.8% hist); holds at 2\u00d7 width (held-out loss +7527.2%)",
    "source": "grid"
   }
  ]
