@@ -2485,6 +2485,22 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Balancing Early Performance Sacrifices with Long-Term Gains: Scaling Learning-Rate Warmup  (https://arxiv.org/abs/2609.33041v1)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "heads": 2,
+    "norm": "pre"
+   },
+   "claim": "ml-326dc841149d",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -0.474,
+    "hist": -0.8635,
+    "sort": -1.053
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: In-context Learning and Induction Heads (https://openalex.org/W4297412003)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -2601,7 +2617,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 4228,
+ "seed_counter": 4259,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -5697,6 +5713,33 @@
    },
    "outcome": "hurts: replicated (held-out loss +3514.0% sort, held-out loss +530.3% hist); holds at 2\u00d7 width (held-out loss +283.1%)",
    "source": "model"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "init_scale": 0.25,
+    "schedule": "cosine"
+   },
+   "outcome": "improves in screening but did NOT replicate on fresh seeds (held-out loss -57.7% on sort, held-out loss +7157.7% on hist)",
+   "source": "model"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "act": "gelu",
+    "lr": 0.002
+   },
+   "outcome": "hurts in screening but did NOT replicate on fresh seeds (held-out loss +25.3% on sort, held-out loss -2.1% on hist)",
+   "source": "model"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "heads": 2,
+    "norm": "pre"
+   },
+   "outcome": "hurts: replicated (held-out loss +105.3% sort, held-out loss +86.4% hist); holds at 2\u00d7 width (held-out loss +47.4%)",
+   "source": "grid"
   }
  ]
 }
