@@ -33466,5 +33466,74 @@
   "statement": "[AI research: small transformers] changing warmup = 0.05 (fraction of steps with linear learning-rate warm-up), batch = 64 (batch size (at an equal number of training examples)) hurts held-out loss (held-out loss +99.9% in screening, recipe af2baef999)",
   "status": "verified-numeric",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": null,
+  "id": "ml-4a6ee173740b",
+  "kind": "ml",
+  "novelty": "not checked",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.95,
+    "depth": 2,
+    "grad_clip": 1.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "act": "silu",
+    "schedule": "constant"
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    4578,
+    4579,
+    4580,
+    4581,
+    4582
+   ],
+   "screen": {
+    "base_loss": [
+     0.00458,
+     0.00327,
+     0.00356,
+     0.00438
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -15.6857,
+    "seeds": [
+     4574,
+     4575,
+     4576,
+     4577
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.05012,
+     0.08126,
+     0.05364,
+     0.07857
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (grid)",
+  "statement": "[AI research: small transformers] changing schedule = constant (learning-rate decay after warm-up), act = silu (MLP activation function) hurts held-out loss (held-out loss +1568.6% in screening, recipe af2baef999)",
+  "status": "candidate",
+  "verifier": null
  }
 ]
