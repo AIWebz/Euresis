@@ -31815,5 +31815,132 @@
   "statement": "[AI research: small transformers] changing weight_decay = 0.01 (AdamW decoupled weight decay), beta2 = 0.999 (AdamW second-moment decay) hurts held-out loss (held-out loss +50.0% in screening, recipe af2baef999)",
   "status": "refuted",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.004,
+      0.00394,
+      0.00371,
+      0.0063,
+      0.00488
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -43.4593,
+     "seeds": [
+      4389,
+      4390,
+      4391,
+      4392,
+      4393
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.21022,
+      0.18828,
+      0.16543,
+      0.21236,
+      0.23891
+     ]
+    },
+    {
+     "base_loss": [
+      0.00256,
+      0.00405,
+      0.00383,
+      0.00542,
+      0.0025
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -21.6997,
+     "seeds": [
+      4389,
+      4390,
+      4391,
+      4392,
+      4393
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.08207,
+      0.069,
+      0.07805,
+      0.08807,
+      0.09962
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
+  "id": "ml-625bab7c5c5d",
+  "kind": "ml",
+  "novelty": "not checked",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.95,
+    "depth": 2,
+    "grad_clip": 1.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "batch": 256,
+    "beta2": 0.98
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    4389,
+    4390,
+    4391,
+    4392,
+    4393
+   ],
+   "screen": {
+    "base_loss": [
+     0.00318,
+     0.0043,
+     0.00454,
+     0.00352
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -50.9856,
+    "seeds": [
+     4385,
+     4386,
+     4387,
+     4388
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.18881,
+     0.21449,
+     0.21082,
+     0.19413
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (grid)",
+  "statement": "[AI research: small transformers] changing beta2 = 0.98 (AdamW second-moment decay), batch = 256 (batch size (at an equal number of training examples)) hurts held-out loss (held-out loss +5098.6% in screening, recipe af2baef999)",
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]
