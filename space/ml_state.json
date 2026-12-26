@@ -2629,6 +2629,22 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Automated Learning Rate Scheduler for Large-batch Training (https://arxiv.org/abs/2107.05855v1)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "batch": 128,
+    "init_scale": 2.0
+   },
+   "claim": "ml-8a140e51ba4e",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -176.9477,
+    "hist": -189.0875,
+    "sort": -232.3974
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Automated Learning Rate Scheduler for Large-batch Training (https://arxiv.org/abs/2107.05855v1)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -2745,7 +2761,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 4398,
+ "seed_counter": 4411,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -5984,6 +6000,15 @@
     "beta2": 0.98
    },
    "outcome": "hurts: replicated (held-out loss +4345.9% sort, held-out loss +2170.0% hist); holds at 2\u00d7 width (held-out loss +1751.5%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "batch": 128,
+    "init_scale": 2.0
+   },
+   "outcome": "hurts: replicated (held-out loss +23239.7% sort, held-out loss +18908.8% hist); holds at 2\u00d7 width (held-out loss +17694.8%)",
    "source": "grid"
   }
  ]
