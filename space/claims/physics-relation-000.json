@@ -125107,5 +125107,32 @@
   "statement": "[physics: collision] Relative Kinetic Energy Gain of Target [model-proposed; physical meaning unverified] \u2265 1 \u00d7 Momentum Reflection Coefficient [model-proposed; physical meaning unverified]   on m > 0, e > 0, m < 1, e < 1 (tight only at the edge of the domain, near (1.45e-08, 1))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "x < 2",
+    "c < 2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-f87ce2c2557c",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "x < 2",
+    "c < 2"
+   ],
+   "claim": "c*x**2/(c*x**2 + 1) >= 1/2*(c**2*x**4/(c*x + 1)**4 + c**2*x**2/(c*x + 1)**8)",
+   "symbols": [
+    "x",
+    "c"
+   ]
+  },
+  "source": "physics_discover2 round 13069",
+  "statement": "[physics: Compton scattering] Electron kinetic energy fraction [model-proposed; physical meaning unverified] \u2265 1/2 \u00d7 Electron Kinetic Energy to Scattered Photon Energy Ratio Cubed [model-proposed; physical meaning unverified]   on x > 0, c > 0, x < 2, c < 2 (tight only at the edge of the domain, near (8.31e-16, 2))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
