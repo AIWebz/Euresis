@@ -12208,3 +12208,4 @@ size' (R² = 0.907 on the discovery half); held-out R² = 0.934 [emp-aac329d08d4
 - 2026-12-26 15:23 FINDING (confirmed on held-out rows): In 'HELIO4CAST Interplanetary Coronal Mass Ejection Catalog v2.3' (Figshare, doi 10.6084/m9.figshare.6356420.v24): 'mo_bmax' is linear in 'icme_bmean' (R² = 0.978 on the discovery half); held-out R² = 0.964 [emp-344bf1fe83d3]
 - 2026-12-26 15:24 FINDING (confirmed on held-out rows): In 'HELIO4CAST Interplanetary Coronal Mass Ejection Catalog v2.3' (Figshare, doi 10.6084/m9.figshare.6356420.v24): 'mo_bmean' is linear in 'mo_bmax' (R² = 0.978 on the discovery half); held-out R² = 0.972 [emp-a71e4fa969cc]
 - 2026-12-26 15:26 data feeds: 74496 datasets analysed so far, 10693 confirmed findings
+- 2026-12-26 16:21 data feeds: online
