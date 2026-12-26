@@ -11978,3 +11978,4 @@ size' (R² = 0.907 on the discovery half); held-out R² = 0.934 [emp-aac329d08d4
 - 2026-12-26 07:36 FINDING (confirmed on held-out rows): In 'Singing behaviour of Ruby-crowned Kinglets (Regulus calendula) in relation to time-of-day,' (Zenodo, doi 10.5061/dryad.g1jwstqnh): 'Variance_BF' follows a power law in 'SumAbsDiff_BF' (R² = 0.975 on the discovery half); held-out R² = 0.973 [emp-8c8827bc7f7f]
 - 2026-12-26 07:37 FINDING (confirmed on held-out rows): In 'Singing behaviour of Ruby-crowned Kinglets (Regulus calendula) in relation to time-of-day,' (Zenodo, doi 10.5061/dryad.g1jwstqnh): 'Variance_BF' follows a power law in 'Range_BF' (R² = 0.994 on the discovery half); held-out R² = 0.994 [emp-16256c8e1c16]
 - 2026-12-26 07:38 data feeds: 72817 datasets analysed so far, 10471 confirmed findings
+- 2026-12-26 08:35 data feeds: online
