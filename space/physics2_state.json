@@ -184109,6 +184109,11 @@
    "family": "driven oscillator",
    "expr": "sqrt(4*r**2*z**2 + (1 - r**2)**2)/(sqrt(4*r**2*z**2 + 1) + 1)",
    "why": "affine combination of known quantities (amplitude / static deflection, Dynamic Compliance Factor [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)/(sqrt(1 - u**2) + sqrt(1 - v**2) + 1)",
+   "why": "affine combination of known quantities (composed speed / c, Relativistic Quality Efficiency [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -202659,7 +202664,31 @@
   "collision|Reflection Efficiency [model-proposed; physical meaning unverified]|Sum of Squares of Mass Ratio and Coefficient of Restitution [model-proposed; physical meaning unverified]",
   "collision|Reflection Efficiency [model-proposed; physical meaning unverified]|Mass ratio squared plus coefficient of restitution [model-proposed; physical meaning unverified]",
   "collision|Reflection Efficiency [model-proposed; physical meaning unverified]|Mass Ratio Squared Plus Reciprocal [model-proposed; physical meaning unverified]",
-  "collision|Reflection Efficiency [model-proposed; physical meaning unverified]|Sum of Square Roots of Mass Ratio and Coefficient of Restitution [model-proposed; physical meaning unverified]"
+  "collision|Reflection Efficiency [model-proposed; physical meaning unverified]|Sum of Square Roots of Mass Ratio and Coefficient of Restitution [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic energy-momentum invariant [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Velocity Addition Factor [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relative Momentum Elasticity [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Elasticity Factor [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Energy Efficiency [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Transmission Coefficient [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Quality Factor [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Quality Efficiency [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]|composed speed / c",
+  "velocity addition|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]|Galilean sum / c",
+  "velocity addition|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]|Lorentz factor of the composed motion",
+  "velocity addition|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]|product of the two Lorentz factors",
+  "velocity addition|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]|Doppler factor of the composed motion",
+  "velocity addition|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]|kinetic energy of the composed motion / mc\u00b2",
+  "velocity addition|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]|sum of the two kinetic energies / mc\u00b2",
+  "velocity addition|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]|Relativistic momentum ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]|Lorentz gamma of the composed motion [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]|Relative velocity in terms of rapidities [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]|Relativistic velocity parameter [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]|Energy-momentum invariant [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]|Energy-momentum ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]|Total relativistic energy / mc\u00b2 [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]|Relativistic momentum magnitude ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]|Relativistic Energy-Momentum Ratio [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -229177,7 +229206,7 @@
    "k": "1/4"
   }
  ],
- "rounds": 13035,
+ "rounds": 13036,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
