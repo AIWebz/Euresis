@@ -185,7 +185,8 @@
    "Relativistic Energy Efficiency [model-proposed; physical meaning unverified]": "sqrt(1 - u**2) + sqrt(1 - v**2) - sqrt(-(u + v)**2/(u*v + 1)**2 + 1)/(sqrt(1 - u**2) + sqrt(1 - v**2))",
    "Relativistic Transmission Coefficient [model-proposed; physical meaning unverified]": "sqrt(1 - u**2) + sqrt(1 - v**2)/sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2) + 1",
    "Relativistic Quality Factor [model-proposed; physical meaning unverified]": "-sqrt(1 - u**2) - sqrt(1 - v**2) + sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2) + 2",
-   "Relativistic Quality Efficiency [model-proposed; physical meaning unverified]": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)/(sqrt(1 - u**2) + sqrt(1 - v**2) + 1)"
+   "Relativistic Quality Efficiency [model-proposed; physical meaning unverified]": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)/(sqrt(1 - u**2) + sqrt(1 - v**2) + 1)",
+   "Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)/(sqrt(1 - u**2) + sqrt(1 - v**2) + 2)"
   },
   "Compton scattering": {
    "scattered photon energy / initial energy": "1/(1 + x*c)",
@@ -183983,6 +183984,41 @@
    "family": "driven oscillator",
    "expr": "sqrt(4*r**2*z**2 + (1 - r**2)**2)/sqrt(4*z**2 + 1)",
    "why": "affine combination of known quantities (amplitude / static deflection, Mechanical Impedance Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)/(sqrt(1 - u**2) + sqrt(1 - v**2))",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)/(sqrt(1 - u**2) + sqrt(1 - v**2) + 1)",
+   "why": "affine combination of known quantities (composed speed / c, Relativistic Quality Efficiency [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)/(sqrt(1 - u**2) + sqrt(1 - v**2) - 1)",
+   "why": "not positive on the physical domain"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "sqrt(c**2*x**2 + 1)/(c*x + 1) - 1/(c*x + 1) + 1/(c*x + 1)**2",
+   "why": "affine combination of known quantities (scattered photon energy / initial energy, Compton Scattering Quality Factor Squared [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "c*x**2/(c*x**2 + c*x + 1)**2 + 1/(c*x**2 + c*x + 1)**2 - 1/(c*x**2 + c*x + 1)**4",
+   "why": "affine combination of known quantities (scattered photon energy / initial energy, Photon Energy Transfer Efficiency Normalized [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "x**2*c/(x + 1) + x*c",
+   "why": "affine combination of known quantities (scattered photon energy / initial energy, Electron kinetic energy / initial photon energy [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "sqrt(c**2*x**2 + 1)/(x*(c*x + 1)) + 1/(x*(c*x + 1))",
+   "why": "affine combination of known quantities (scattered photon energy / initial energy, Scattered Photon Momentum Efficiency [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -202449,7 +202485,55 @@
   "collision|Reflection Efficiency [model-proposed; physical meaning unverified]|Fraction of kinetic energy retained by the projectile [model-proposed; physical meaning unverified]",
   "collision|Reflection Efficiency [model-proposed; physical meaning unverified]|Fraction of kinetic energy transferred to the target [model-proposed; physical meaning unverified]",
   "collision|Reflection Efficiency [model-proposed; physical meaning unverified]|Fraction of kinetic energy retained by the target [model-proposed; physical meaning unverified]",
-  "collision|Reflection Efficiency [model-proposed; physical meaning unverified]|Fraction of kinetic energy retained by the projectile relative to initial kineti [model-proposed; physical meaning unverified]"
+  "collision|Reflection Efficiency [model-proposed; physical meaning unverified]|Fraction of kinetic energy retained by the projectile relative to initial kineti [model-proposed; physical meaning unverified]",
+  "velocity addition|composed speed / c|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Galilean sum / c|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Lorentz factor of the composed motion|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|product of the two Lorentz factors|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Doppler factor of the composed motion|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|kinetic energy of the composed motion / mc\u00b2|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|sum of the two kinetic energies / mc\u00b2|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic momentum ratio [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Lorentz gamma of the composed motion [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relative velocity in terms of rapidities [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic velocity parameter [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Energy-momentum invariant [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Energy-momentum ratio [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Total relativistic energy / mc\u00b2 [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic momentum magnitude ratio [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Energy-Momentum Ratio [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Energy-Momentum Invariant [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Beta Addition [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Total Relativistic Energy Ratio [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Momentum Ratio [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Velocity Addition [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Energy-Momentum Invariant Ratio [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Energy-Momentum Ratio [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Kinetic Energy Ratio [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]",
+  "Compton scattering|Scattered photon wavelength shift factor squared [model-proposed; physical meaning unverified]|Compton Scattering Efficiency Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Scattered photon wavelength shift factor squared [model-proposed; physical meaning unverified]|Compton Scattering Quality Factor [model-proposed; physical meaning unverified]",
+  "Compton scattering|Scattered photon wavelength shift factor squared [model-proposed; physical meaning unverified]|Compton Scattering Quality Factor Squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Scattered photon wavelength shift factor squared [model-proposed; physical meaning unverified]|Electron Kinetic Energy to Scattered Photon Energy Ratio Squared Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering efficiency squared normalized [model-proposed; physical meaning unverified]|scattered photon energy / initial energy",
+  "Compton scattering|Compton scattering efficiency squared normalized [model-proposed; physical meaning unverified]|electron kinetic energy / photon energy",
+  "Compton scattering|Compton scattering efficiency squared normalized [model-proposed; physical meaning unverified]|scattered photon energy / (m_e c\u00b2)",
+  "Compton scattering|Compton scattering efficiency squared normalized [model-proposed; physical meaning unverified]|electron kinetic energy / (m_e c\u00b2)",
+  "Compton scattering|Compton scattering efficiency squared normalized [model-proposed; physical meaning unverified]|wavelength shift / Compton wavelength",
+  "Compton scattering|Compton scattering efficiency squared normalized [model-proposed; physical meaning unverified]|photon energy / (m_e c\u00b2)",
+  "Compton scattering|Compton scattering efficiency squared normalized [model-proposed; physical meaning unverified]|Recoil electron momentum / (m_e c) [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering efficiency squared normalized [model-proposed; physical meaning unverified]|Electron recoil angle (cosine) [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering efficiency squared normalized [model-proposed; physical meaning unverified]|Compton wavelength shift / (initial photon wavelength) [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering efficiency squared normalized [model-proposed; physical meaning unverified]|Compton scattering formula (recoil angle cosine) [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering efficiency squared normalized [model-proposed; physical meaning unverified]|Scattered photon wavelength / initial photon wavelength [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering efficiency squared normalized [model-proposed; physical meaning unverified]|Scattered photon momentum / initial photon momentum [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering efficiency squared normalized [model-proposed; physical meaning unverified]|Scattered photon wavelength / Compton wavelength [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering efficiency squared normalized [model-proposed; physical meaning unverified]|Electron recoil angle (sine squared) [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering efficiency squared normalized [model-proposed; physical meaning unverified]|Electron momentum fraction [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering efficiency squared normalized [model-proposed; physical meaning unverified]|Electron kinetic energy fraction [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering efficiency squared normalized [model-proposed; physical meaning unverified]|Electron kinetic energy / initial photon energy [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering efficiency squared normalized [model-proposed; physical meaning unverified]|Compton scattering factor [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering efficiency squared normalized [model-proposed; physical meaning unverified]|Compton scattering cross-section factor [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering efficiency squared normalized [model-proposed; physical meaning unverified]|Electron kinetic energy to scattered photon energy ratio [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -228833,9 +228917,15 @@
    "f": "Reflection Efficiency [model-proposed; physical meaning unverified]",
    "g": "Fraction of kinetic energy retained by the projectile relative to initial kineti [model-proposed; physical meaning unverified]",
    "k": "1"
+  },
+  {
+   "family": "velocity addition",
+   "f": "Relativistic Beta Addition [model-proposed; physical meaning unverified]",
+   "g": "Relativistic Energy Efficiency Ratio [model-proposed; physical meaning unverified]",
+   "k": "2"
   }
  ],
- "rounds": 13027,
+ "rounds": 13029,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
@@ -230123,5 +230213,5 @@
    "known": "\u03b3_w = \u03b3_u \u03b3_v (1 + uv)"
   }
  ],
- "accepted_this_segment": 0
+ "accepted_this_segment": 1
 }
