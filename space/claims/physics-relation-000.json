@@ -121408,5 +121408,59 @@
   "statement": "[physics: velocity addition] Relativistic Beta Addition [model-proposed; physical meaning unverified] \u2265 1 \u00d7 Relativistic Quality Efficiency [model-proposed; physical meaning unverified]   on u > 0, v > 0, u < 1, v < 1 (tight only at the edge of the domain, near (1, 1))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-d018b7ff9947",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'total industry profit'",
+  "payload": {
+   "assumptions": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "claim": "sqrt(4*(c1 - 2*c2 + 1)**2/(1 - c2)**2 + 4*(-2*c1 + c2 + 1)**2/(1 - c1)**2)/2 >= 3/32*((c1/6 - c2/3 - 1/6)**2/(-c1/3 + c2/6 - 1/6)**2)",
+   "symbols": [
+    "c1",
+    "c2"
+   ]
+  },
+  "source": "physics_discover2 round 12982",
+  "statement": "[economics: Cournot duopoly] Profit Symmetry Ratio [model-proposed; physical meaning unverified] \u2265 3/32 \u00d7 Market Price Deviation from Monopoly [model-proposed; physical meaning unverified]   on c1 > 0, c2 > 0, c1 < 1/2, c2 < 1/2 (tight only at the edge of the domain, near (1.8e-15, 0.5))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-d6140f866db0",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "claim": "sqrt(4*(c1 - 2*c2 + 1)**2/(1 - c2)**2 + 4*(-2*c1 + c2 + 1)**2/(1 - c1)**2)/2 >= 27/20*(((1 - c2)**2 + (-2*c1 + c2 + 1)**2 - (-2*c1 + c2 + 1)*(c1 - 2*c2 + 1))/((-2*c1 + c2 + 1)**2 + (c1 - 2*c2 + 1)**2))",
+   "symbols": [
+    "c1",
+    "c2"
+   ]
+  },
+  "source": "physics_discover2 round 12982",
+  "statement": "[economics: Cournot duopoly] Profit Symmetry Ratio [model-proposed; physical meaning unverified] \u2265 27/20 \u00d7 Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]   on c1 > 0, c2 > 0, c1 < 1/2, c2 < 1/2 (tight only at the edge of the domain, near (2.36e-09, 0.5))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
