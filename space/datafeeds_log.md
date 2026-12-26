@@ -12124,3 +12124,4 @@ size' (R² = 0.907 on the discovery half); held-out R² = 0.934 [emp-aac329d08d4
 - 2026-12-26 12:24 FINDING (confirmed on held-out rows): In 'Dataset on 21 years of the dairy production sector in the Brazilian state of Minas Gerais' (Zenodo, doi 10.5281/zenodo.21697256): 'QPw/o embryo transfer' is linear in 'QPw/o AI' (R² = 0.954 on the discovery half); held-out R² = 0.916 [emp-a587fc15efc4]
 - 2026-12-26 12:24 FINDING (confirmed on held-out rows): In 'Dataset on 21 years of the dairy production sector in the Brazilian state of Minas Gerais' (Zenodo, doi 10.5281/zenodo.21697256): 'VMw/o embryo transfer' is linear in 'QPw/o AI' (R² = 0.954 on the discovery half); held-out R² = 0.916 [emp-e6727c698090]
 - 2026-12-26 12:24 data feeds: 73840 datasets analysed so far, 10613 confirmed findings
+- 2026-12-26 13:26 data feeds: online
