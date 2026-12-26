@@ -3205,6 +3205,22 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Balancing Early Performance Sacrifices with Long-Term Gains: Scaling Learning-Rate Warmup  (https://arxiv.org/abs/2609.33041v1)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "batch": 256,
+    "warmup": 0.1
+   },
+   "claim": "ml-403a4c099f8c",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -10.0834,
+    "hist": -75.9822,
+    "sort": -40.1333
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Automated Learning Rate Scheduler for Large-batch Training (https://arxiv.org/abs/2107.05855v1)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -3321,7 +3337,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 4944,
+ "seed_counter": 4957,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -7037,6 +7053,15 @@
     "warmup": 0.2
    },
    "outcome": "hurts: replicated (held-out loss +8293.3% sort, held-out loss +1733.3% hist); holds at 2\u00d7 width (held-out loss +1108.4%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "batch": 256,
+    "warmup": 0.1
+   },
+   "outcome": "hurts: replicated (held-out loss +4013.3% sort, held-out loss +7598.2% hist); holds at 2\u00d7 width (held-out loss +1008.3%)",
    "source": "grid"
   }
  ]
