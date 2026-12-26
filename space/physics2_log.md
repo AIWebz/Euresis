@@ -14484,3 +14484,4 @@
 - 2026-12-26 07:44 round 12999: insurance and risk
 - 2026-12-26 07:48 round 13000: auction with a reserve price
 - 2026-12-26 07:50 round 13001: two-body decay
+- 2026-12-26 07:50 round 13002: collision
