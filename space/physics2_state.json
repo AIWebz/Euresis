@@ -184019,6 +184019,26 @@
    "family": "Compton scattering",
    "expr": "sqrt(c**2*x**2 + 1)/(x*(c*x + 1)) + 1/(x*(c*x + 1))",
    "why": "affine combination of known quantities (scattered photon energy / initial energy, Scattered Photon Momentum Efficiency [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "sqrt((-2*c1 + c2 + 1)**2 + (c1 - 2*c2 + 1)**2)/sqrt((1 - c1)**2 + (1 - c2)**2)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "((1 - c1)**2/4 + (1 - c2)**2/4)/((1 - 2*c1 + c2)**2/9 + (1 - 2*c2 + c1)**2/9)",
+   "why": "affine combination of known quantities (output of firm 1, 1/(Hirshleifer Index [model-proposed; physical meaning unverified]))"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "sqrt((1 - c1)**2 + (1 - c2)**2)/sqrt((-2*c1 + c2 + 1)**2 + (c1 - 2*c2 + 1)**2)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "sqrt((c1 - 2*c2 + 1)**2 + (-2*c1 + c2 + 1)**2)/sqrt((1 - c1)**2 + (1 - c2)**2)",
+   "why": "a power or product of known quantities"
   }
  ],
  "tried": [
@@ -228925,7 +228945,7 @@
    "k": "2"
   }
  ],
- "rounds": 13029,
+ "rounds": 13030,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
