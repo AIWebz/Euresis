@@ -183520,6 +183520,21 @@
    "family": "two-body decay",
    "expr": "sqrt((1 - (a + b)**2)*(1 - (a - b)**2)) / (sqrt((a**2 - b**2 + 1)**2 + (-a**2 + b**2 + 1)**2) - 1)",
    "why": "affine combination of known quantities (momentum of each product / (Mc), Quality Factor [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "e**2*m**2/(m + 1)**2 + e**2*m/(m + 1) + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, Fraction of kinetic energy retained by the target [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "e*(m + 1)/sqrt(m**2 + 1) + 1",
+   "why": "affine combination of known quantities (target speed / initial speed, Elasticity Factor [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "collision",
+   "expr": "1 - e**2*m**2/(m + 1)**2 - e**2*m/(m + 1)",
+   "why": "affine combination of known quantities (target speed / initial speed, Fraction of kinetic energy retained by the target [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -227716,7 +227731,7 @@
    "k": "27/20"
   }
  ],
- "rounds": 12985,
+ "rounds": 12986,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
