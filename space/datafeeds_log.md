@@ -12386,3 +12386,4 @@ A Structure–Property Machine Learni' (Figshare, doi 10.1021/acs.jcim.6c01153.s
 - 2026-12-26 21:43 FINDING (confirmed on held-out rows): In 'Norway spruce shows stronger growth sensitivity and weaker intrinsic water-use efficiency ' (Zenodo, doi 10.5281/zenodo.23237170): 'vap' grows exponentially in 'tmp' (R² = 0.965 on the discovery half); held-out R² = 0.957 [emp-63cbe95cc20e]
 - 2026-12-26 21:43 FINDING (confirmed on held-out rows): In 'Norway spruce shows stronger growth sensitivity and weaker intrinsic water-use efficiency ' (Zenodo, doi 10.5281/zenodo.23237170): 'VPD' is linear in 'pet_mm_month' (R² = 0.974 on the discovery half); held-out R² = 0.973 [emp-3043d6931f1c]
 - 2026-12-26 21:43 data feeds: 75461 datasets analysed so far, 10859 confirmed findings
+- 2026-12-26 22:37 data feeds: online
