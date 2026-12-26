@@ -14543,3 +14543,5 @@
 - 2026-12-26 17:05 round 13048: auction with a reserve price
 - 2026-12-26 17:08 round 13049: two-body decay
 - 2026-12-26 17:09 round 13050: collision
+- 2026-12-26 17:14 round 13051: driven oscillator
+- 2026-12-26 17:15 round 13052: velocity addition
