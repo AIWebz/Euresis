@@ -2693,6 +2693,22 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: In-context Learning and Induction Heads (https://openalex.org/W4297412003)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "batch": 128,
+    "norm": "none"
+   },
+   "claim": "ml-f2a0e5a58734",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -2.0273,
+    "hist": -2.762,
+    "sort": -8.6992
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Small Batch Size Training for Language Models: When Vanilla SGD Works, and Why Gradient Ac (https://arxiv.org/abs/2507.07101v4)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -2809,7 +2825,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 4470,
+ "seed_counter": 4483,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -6129,6 +6145,15 @@
     "lr": 0.0005
    },
    "outcome": "hurts: replicated (held-out loss +2794.3% sort, held-out loss +837.0% hist); holds at 2\u00d7 width (held-out loss +473.4%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "batch": 128,
+    "norm": "none"
+   },
+   "outcome": "hurts: replicated (held-out loss +869.9% sort, held-out loss +276.2% hist); holds at 2\u00d7 width (held-out loss +202.7%)",
    "source": "grid"
   }
  ]

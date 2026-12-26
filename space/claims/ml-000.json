@@ -32452,10 +32452,68 @@
   "verifier": "fresh-seed-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.0035,
+      0.00569,
+      0.00324,
+      0.00341,
+      0.00272
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -8.6992,
+     "seeds": [
+      4474,
+      4475,
+      4476,
+      4477,
+      4478
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.0332,
+      0.03615,
+      0.03098,
+      0.04563,
+      0.03399
+     ]
+    },
+    {
+     "base_loss": [
+      0.01056,
+      0.00141,
+      0.01109,
+      0.00226,
+      0.00173
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -2.762,
+     "seeds": [
+      4474,
+      4475,
+      4476,
+      4477,
+      4478
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.0301,
+      0.0035,
+      0.0523,
+      0.00696,
+      0.00891
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
   "id": "ml-f2a0e5a58734",
   "kind": "ml",
-  "novelty": "not checked",
+  "novelty": "replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +202.7%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Small Batch Size Training for Language Models: When Vanilla SGD Works, and Why Gradient Ac (https://arxiv.org/abs/2507.07101v4)",
   "payload": {
    "base": {
     "act": "relu",
@@ -32517,7 +32575,7 @@
   },
   "source": "ml_research (grid)",
   "statement": "[AI research: small transformers] changing batch = 128 (batch size (at an equal number of training examples)), norm = none (layer-normalisation placement (pre-LN, post-LN, none)) hurts held-out loss (held-out loss +907.2% in screening, recipe af2baef999)",
-  "status": "candidate",
-  "verifier": null
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]
