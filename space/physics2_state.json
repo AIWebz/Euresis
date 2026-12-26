@@ -183647,6 +183647,11 @@
    "family": "driven oscillator",
    "expr": "sqrt((1 - r**2)**2 + (2*z*r)**2)/sqrt(4*z**2 + 1)",
    "why": "affine combination of known quantities (amplitude / static deflection, Mechanical Impedance Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "velocity addition",
+   "expr": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)/(sqrt(1 - u**2) + sqrt(1 - v**2) - 1)",
+   "why": "not positive on the physical domain"
   }
  ],
  "tried": [
@@ -201811,7 +201816,21 @@
   "insurance and risk|Insurance Transmission Coefficient Adjusted [model-proposed; physical meaning unverified]|variance of wealth",
   "insurance and risk|Insurance Transmission Coefficient Adjusted [model-proposed; physical meaning unverified]|Risk-adjusted expected utility [model-proposed; physical meaning unverified]",
   "insurance and risk|Insurance Transmission Coefficient Adjusted [model-proposed; physical meaning unverified]|Insurance risk sensitivity [model-proposed; physical meaning unverified]",
-  "insurance and risk|Insurance Transmission Coefficient Adjusted [model-proposed; physical meaning unverified]|Coefficient of Risk Aversion [model-proposed; physical meaning unverified]"
+  "insurance and risk|Insurance Transmission Coefficient Adjusted [model-proposed; physical meaning unverified]|Coefficient of Risk Aversion [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Quality Efficiency [model-proposed; physical meaning unverified]|Relativistic Beta Addition [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Quality Efficiency [model-proposed; physical meaning unverified]|Total Relativistic Energy Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Quality Efficiency [model-proposed; physical meaning unverified]|Relativistic Momentum Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Quality Efficiency [model-proposed; physical meaning unverified]|Relativistic Velocity Addition [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Quality Efficiency [model-proposed; physical meaning unverified]|Relativistic Energy-Momentum Invariant Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Quality Efficiency [model-proposed; physical meaning unverified]|Energy-Momentum Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Quality Efficiency [model-proposed; physical meaning unverified]|Relativistic Kinetic Energy Ratio [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Quality Efficiency [model-proposed; physical meaning unverified]|Relativistic energy-momentum invariant [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Quality Efficiency [model-proposed; physical meaning unverified]|Relativistic Velocity Addition Factor [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Quality Efficiency [model-proposed; physical meaning unverified]|Relative Momentum Elasticity [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Quality Efficiency [model-proposed; physical meaning unverified]|Relativistic Elasticity Factor [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Quality Efficiency [model-proposed; physical meaning unverified]|Relativistic Energy Efficiency [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Quality Efficiency [model-proposed; physical meaning unverified]|Relativistic Transmission Coefficient [model-proposed; physical meaning unverified]",
+  "velocity addition|Relativistic Quality Efficiency [model-proposed; physical meaning unverified]|Relativistic Quality Factor [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -227931,9 +227950,15 @@
    "f": "Scattered photon momentum / initial photon momentum [model-proposed; physical meaning unverified]",
    "g": "Electron Kinetic Energy to Scattered Photon Energy Ratio Squared Normalized [model-proposed; physical meaning unverified]",
    "k": "1/2"
+  },
+  {
+   "family": "velocity addition",
+   "f": "Relativistic Quality Efficiency [model-proposed; physical meaning unverified]",
+   "g": "Relativistic Beta Addition [model-proposed; physical meaning unverified]",
+   "k": "1/3"
   }
  ],
- "rounds": 12995,
+ "rounds": 12996,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
