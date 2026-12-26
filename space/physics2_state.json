@@ -183475,6 +183475,26 @@
    "family": "Cournot duopoly",
    "expr": "sqrt((-4*(c1 + c2)**2 + (c1 + c2 + 1)**2))/(-c1 - c2 + 1)",
    "why": "affine combination of known quantities (output of firm 1, Market Price Resilience Index [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "(-L*p + 1)**2/(L**2*p*(1 - p) + (p*sqrt(1 - L) - p + 1)**2 + 1/(p*sqrt(1 - L) - p + 1))",
+   "why": "affine combination of known quantities (expected wealth, Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/(sqrt(1 - L) + sqrt(-L*p + 1) + 1/(p*sqrt(1 - L) - p + 1) + (p*sqrt(1 - L) - p + 1)**",
+   "why": "affine combination of known quantities (expected wealth, Insurance Transmission Coefficient Adjusted [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/sqrt(-L*p - p*sqrt(1 - L) + 1 + 1/(p*sqrt(1 - L) - p + 1) + (p*sqrt(1 - L) - p + 1)**",
+   "why": "affine combination of known quantities (expected wealth, Insurance Reflection Coefficient Adjusted [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/(p*sqrt(1 - L) - p + 1 + 1/(p*sqrt(1 - L) - p + 1) + (p*sqrt(1 - L) - p + 1)**(-2))",
+   "why": "affine combination of known quantities (expected wealth, Insurance Efficiency Ratio Adjusted [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -201543,7 +201563,31 @@
   "Cournot duopoly|Profit Symmetry Ratio [model-proposed; physical meaning unverified]|Market Price Deviation Ratio [model-proposed; physical meaning unverified]",
   "Cournot duopoly|Profit Symmetry Ratio [model-proposed; physical meaning unverified]|Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
   "Cournot duopoly|Profit Symmetry Ratio [model-proposed; physical meaning unverified]|Profit Symmetry Index [model-proposed; physical meaning unverified]",
-  "Cournot duopoly|Profit Symmetry Ratio [model-proposed; physical meaning unverified]|Market Price Resilience Index [model-proposed; physical meaning unverified]"
+  "Cournot duopoly|Profit Symmetry Ratio [model-proposed; physical meaning unverified]|Market Price Resilience Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]|Risk Adjustment Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]|Expected Utility Adjustment Factor [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]|Insurance Risk Sensitivity Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]|Relative Risk Sensitivity Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]|Insurance Risk Exposure Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]|Risk Sensitivity Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]|Relative Risk Adjustment Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]|Insurance Risk Adjustment Ratio Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]|Insurance Coverage Ratio Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]|Insurance Coverage Ratio Adjusted Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]|Insurance Risk Sensitivity Ratio Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]|Insurance Risk Exposure Ratio Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]|Relative Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]|Insurance Coverage Sensitivity [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]|Relative Risk Adjustment Index Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]|Relative Risk Aversion Ratio [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]|Risk Sensitivity Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]|Risk Adjustment Ratio Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]|Insurance Coverage Sensitivity Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]|Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]|Relative Risk Aversion Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]|Relative Risk Aversion Index Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]|Relative Risk Aversion Index Squared [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified]|Insurance Risk Exposure Index Squared [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -227647,7 +227691,7 @@
    "k": "27/20"
   }
  ],
- "rounds": 12982,
+ "rounds": 12983,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
