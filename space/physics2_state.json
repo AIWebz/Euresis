@@ -225,7 +225,9 @@
    "Photon Energy Transfer Efficiency Normalized [model-proposed; physical meaning unverified]": "c*x**2/(c*x**2 + c*x + 1)**2 + (c*x**2 + c*x + 1)**(-2) - 1/(c*x**2 + c*x + 1)**4",
    "Scattered Photon Momentum Efficiency [model-proposed; physical meaning unverified]": "sqrt(c**2*x**2 + 1)/(x*(c*x + 1)) + 1/(x*(c*x + 1))",
    "Compton Scattering Efficiency Normalized [model-proposed; physical meaning unverified]": "c*x**2/(c*x**2 + c*x + 1)**2 + c*x**2/(c*x**2 + c*x + 1)**4 + (c*x**2 + c*x + 1)**(-2)",
-   "Compton Scattering Quality Factor [model-proposed; physical meaning unverified]": "sqrt(c**2*x**2 + 1)/(c*x + 1) - 1/(c*x + 1)"
+   "Compton Scattering Quality Factor [model-proposed; physical meaning unverified]": "sqrt(c**2*x**2 + 1)/(c*x + 1) - 1/(c*x + 1)",
+   "Compton Scattering Quality Factor Squared [model-proposed; physical meaning unverified]": "sqrt(c**2*x**2 + 1)/(c*x + 1) - 1/(c*x + 1) + (c*x + 1)**(-2)",
+   "Electron Kinetic Energy to Scattered Photon Energy Ratio Squared Normalized [model-proposed; physical meaning unverified]": "(c**2*x**4/(c*x + 1)**4 + c**2*x**2/(c*x + 1)**2 + (c*x + 1)**(-2))**2"
   },
   "Cournot duopoly": {
    "output of firm 1": "(1 - 2*c1 + c2)/3",
@@ -183560,6 +183562,36 @@
    "family": "velocity addition",
    "expr": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)/(sqrt(1 - u**2) + sqrt(1 - v**2) + 1)",
    "why": "affine combination of known quantities (composed speed / c, Relativistic Quality Efficiency [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "(c*x**2/(c*x**2 + c*x + 1)**2 + (c*x**2 + c*x + 1)**(-2) - 1/(c*x**2 + c*x + 1)**4)**2",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "(c*x**2/(c*x**2 + c*x + 1)**2 + c*x**2/(c*x**2 + c*x + 1)**4 + (c*x**2 + c*x + 1)**(-2))**2",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "sqrt((-2*c1 + c2 + 1)**2 + (c1 - 2*c2 + 1)**2)/(-c1 - c2 + 1)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "(-2*c1 + c2 + 1)*(c1 - 2*c2 + 1)/((-c1 - c2 + 1)**2 + (1 - c1)**2 + (1 - c2)**2)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "sqrt((1 - 2*c1 + c2)**2 + (1 - 2*c2 + c1)**2)/(-c1 - c2 + 1)",
+   "why": "a power or product of known quantities"
+  },
+  {
+   "family": "Cournot duopoly",
+   "expr": "((1 - 2*c1 + c2)**2 + (1 - 2*c2 + c1)**2)/((1 - c1)**2 + (1 - c2)**2 + (-c1 - c2 + 1)**2)",
+   "why": "a power or product of known quantities"
   }
  ],
  "tried": [
@@ -201676,7 +201708,31 @@
   "velocity addition|Relativistic Quality Efficiency [model-proposed; physical meaning unverified]|Total relativistic energy / mc\u00b2 [model-proposed; physical meaning unverified]",
   "velocity addition|Relativistic Quality Efficiency [model-proposed; physical meaning unverified]|Relativistic momentum magnitude ratio [model-proposed; physical meaning unverified]",
   "velocity addition|Relativistic Quality Efficiency [model-proposed; physical meaning unverified]|Relativistic Energy-Momentum Ratio [model-proposed; physical meaning unverified]",
-  "velocity addition|Relativistic Quality Efficiency [model-proposed; physical meaning unverified]|Relativistic Energy-Momentum Invariant [model-proposed; physical meaning unverified]"
+  "velocity addition|Relativistic Quality Efficiency [model-proposed; physical meaning unverified]|Relativistic Energy-Momentum Invariant [model-proposed; physical meaning unverified]",
+  "Compton scattering|scattered photon energy / initial energy|Compton Scattering Quality Factor Squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|scattered photon energy / initial energy|Electron Kinetic Energy to Scattered Photon Energy Ratio Squared Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|electron kinetic energy / photon energy|Compton Scattering Quality Factor Squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|electron kinetic energy / photon energy|Electron Kinetic Energy to Scattered Photon Energy Ratio Squared Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|scattered photon energy / (m_e c\u00b2)|Compton Scattering Quality Factor Squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|scattered photon energy / (m_e c\u00b2)|Electron Kinetic Energy to Scattered Photon Energy Ratio Squared Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|electron kinetic energy / (m_e c\u00b2)|Compton Scattering Quality Factor Squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|electron kinetic energy / (m_e c\u00b2)|Electron Kinetic Energy to Scattered Photon Energy Ratio Squared Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|wavelength shift / Compton wavelength|Compton Scattering Quality Factor Squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|wavelength shift / Compton wavelength|Electron Kinetic Energy to Scattered Photon Energy Ratio Squared Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|photon energy / (m_e c\u00b2)|Compton Scattering Quality Factor Squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|photon energy / (m_e c\u00b2)|Electron Kinetic Energy to Scattered Photon Energy Ratio Squared Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Recoil electron momentum / (m_e c) [model-proposed; physical meaning unverified]|Compton Scattering Quality Factor Squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Recoil electron momentum / (m_e c) [model-proposed; physical meaning unverified]|Electron Kinetic Energy to Scattered Photon Energy Ratio Squared Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron recoil angle (cosine) [model-proposed; physical meaning unverified]|Compton Scattering Quality Factor Squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron recoil angle (cosine) [model-proposed; physical meaning unverified]|Electron Kinetic Energy to Scattered Photon Energy Ratio Squared Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton wavelength shift / (initial photon wavelength) [model-proposed; physical meaning unverified]|Compton Scattering Quality Factor Squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton wavelength shift / (initial photon wavelength) [model-proposed; physical meaning unverified]|Electron Kinetic Energy to Scattered Photon Energy Ratio Squared Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering formula (recoil angle cosine) [model-proposed; physical meaning unverified]|Compton Scattering Quality Factor Squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering formula (recoil angle cosine) [model-proposed; physical meaning unverified]|Electron Kinetic Energy to Scattered Photon Energy Ratio Squared Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Scattered photon wavelength / initial photon wavelength [model-proposed; physical meaning unverified]|Compton Scattering Quality Factor Squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Scattered photon wavelength / initial photon wavelength [model-proposed; physical meaning unverified]|Electron Kinetic Energy to Scattered Photon Energy Ratio Squared Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Scattered photon momentum / initial photon momentum [model-proposed; physical meaning unverified]|Compton Scattering Quality Factor Squared [model-proposed; physical meaning unverified]",
+  "Compton scattering|Scattered photon momentum / initial photon momentum [model-proposed; physical meaning unverified]|Electron Kinetic Energy to Scattered Photon Energy Ratio Squared Normalized [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -227778,9 +227834,27 @@
    "f": "Profit Symmetry Ratio [model-proposed; physical meaning unverified]",
    "g": "Gini Coefficient of Market Share Distribution [model-proposed; physical meaning unverified]",
    "k": "27/20"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Scattered photon wavelength / initial photon wavelength [model-proposed; physical meaning unverified]",
+   "g": "Electron Kinetic Energy to Scattered Photon Energy Ratio Squared Normalized [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Scattered photon momentum / initial photon momentum [model-proposed; physical meaning unverified]",
+   "g": "Compton Scattering Quality Factor Squared [model-proposed; physical meaning unverified]",
+   "k": "1/2"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Scattered photon momentum / initial photon momentum [model-proposed; physical meaning unverified]",
+   "g": "Electron Kinetic Energy to Scattered Photon Energy Ratio Squared Normalized [model-proposed; physical meaning unverified]",
+   "k": "1/2"
   }
  ],
- "rounds": 12988,
+ "rounds": 12990,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
@@ -229068,5 +229142,5 @@
    "known": "\u03b3_w = \u03b3_u \u03b3_v (1 + uv)"
   }
  ],
- "accepted_this_segment": 1
+ "accepted_this_segment": 2
 }
