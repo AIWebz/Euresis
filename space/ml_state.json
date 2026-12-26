@@ -3221,6 +3221,22 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Automated Learning Rate Scheduler for Large-batch Training (https://arxiv.org/abs/2107.05855v1)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "lr": 0.005,
+    "norm": "pre"
+   },
+   "claim": "ml-09b091933ece",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -0.5272,
+    "hist": -0.9243,
+    "sort": -0.475
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Loss spikes: Why do they happen in large-model training, and how do QK-norm and z-loss pre (https://openalex.org/W7242294878)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -3337,7 +3353,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 5004,
+ "seed_counter": 5017,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -7134,6 +7150,15 @@
     "norm": "pre"
    },
    "outcome": "no consistent effect in screening (1/4 seeds better, held-out loss +18.2%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "lr": 0.005,
+    "norm": "pre"
+   },
+   "outcome": "hurts: replicated (held-out loss +47.5% sort, held-out loss +92.4% hist); holds at 2\u00d7 width (held-out loss +52.7%)",
    "source": "grid"
   }
  ]
