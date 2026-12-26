@@ -12316,3 +12316,4 @@ A Structure–Property Machine Learni' (Figshare, doi 10.1021/acs.jcim.6c01153.s
 - 2026-12-26 20:06 FINDING (confirmed on held-out rows): In 'An African leaf-cutting, fungus-growing ant: a case of convergent evolution' (Zenodo, doi 10.5281/zenodo.4506428): 'sample:CTc' is linear in 'count_CT' (R² = 0.982 on the discovery half); held-out R² = 0.954 [emp-d5787e841e2e]
 - 2026-12-26 20:07 FINDING (confirmed on held-out rows): In 'An African leaf-cutting, fungus-growing ant: a case of convergent evolution' (Zenodo, doi 10.5281/zenodo.4506428): 'sample:CN1b' is linear in 'count_CN1' (R² = 0.988 on the discovery half); held-out R² = 0.905 [emp-496c21bedd60]
 - 2026-12-26 20:10 data feeds: 74878 datasets analysed so far, 10791 confirmed findings
+- 2026-12-26 21:13 data feeds: online
