@@ -393639,10 +393639,15 @@
   "verifier": "held-out-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "doi": "10.5281/zenodo.22373700",
+   "held_out_r2": 0.9286,
+   "held_out_rows": 33,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
   "id": "emp-81a602d3496c",
   "kind": "empirical",
-  "novelty": "not checked",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
   "payload": {
    "dataset": "0d31aed3b3dc2fce.csv",
    "doi": "10.5281/zenodo.22373700",
@@ -393657,7 +393662,61 @@
   },
   "source": "datafeeds.py",
   "statement": "In 'Woody vegetation and soil across a Carrasco\u2013Cerrado contact, Chapada do Araripe, Brazil' (Zenodo, doi 10.5281/zenodo.22373700): 'IVI' follows a power law in 'FA' (R\u00b2 = 0.939 on the discovery half)",
-  "status": "candidate",
-  "verifier": null
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22373700",
+   "held_out_r2": 0.9058,
+   "held_out_rows": 33,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-2f7683d0c3ba",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "0d31aed3b3dc2fce.csv",
+   "doi": "10.5281/zenodo.22373700",
+   "form": "power law",
+   "params": [
+    0.2298709546897456,
+    0.6906516880698593
+   ],
+   "seed": 3196630827,
+   "x": "DoR",
+   "y": "IVI"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Woody vegetation and soil across a Carrasco\u2013Cerrado contact, Chapada do Araripe, Brazil' (Zenodo, doi 10.5281/zenodo.22373700): 'IVI' follows a power law in 'DoR' (R\u00b2 = 0.931 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22373700",
+   "held_out_r2": 0.9271,
+   "held_out_rows": 33,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-3c59f6041c71",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "0d31aed3b3dc2fce.csv",
+   "doi": "10.5281/zenodo.22373700",
+   "form": "power law",
+   "params": [
+    0.2938713476108528,
+    0.7750633099604468
+   ],
+   "seed": 3196630827,
+   "x": "IVI",
+   "y": "FR"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Woody vegetation and soil across a Carrasco\u2013Cerrado contact, Chapada do Araripe, Brazil' (Zenodo, doi 10.5281/zenodo.22373700): 'FR' follows a power law in 'IVI' (R\u00b2 = 0.939 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
