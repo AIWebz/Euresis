@@ -121381,5 +121381,32 @@
   "statement": "[economics: Cournot duopoly] Profit Symmetry Ratio [model-proposed; physical meaning unverified] \u2265 1/2 \u00d7 Cournot Price Ratio [model-proposed; physical meaning unverified]   on c1 > 0, c2 > 0, c1 < 1/2, c2 < 1/2 (tight only at the edge of the domain, near (5.21e-15, 0.5))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "u < 1",
+    "v < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-9ce4d07e90ec",
+  "kind": "physics-relation",
+  "novelty": "boundary comparison (tight only at the edge of the domain) \u2014 proved, not counted",
+  "payload": {
+   "assumptions": [
+    "u < 1",
+    "v < 1"
+   ],
+   "claim": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2) >= 1*(sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)/(sqrt(1 - u**2) + sqrt(1 - v**2) + 1))",
+   "symbols": [
+    "u",
+    "v"
+   ]
+  },
+  "source": "physics_discover2 round 12980",
+  "statement": "[physics: velocity addition] Relativistic Beta Addition [model-proposed; physical meaning unverified] \u2265 1 \u00d7 Relativistic Quality Efficiency [model-proposed; physical meaning unverified]   on u > 0, v > 0, u < 1, v < 1 (tight only at the edge of the domain, near (1, 1))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
