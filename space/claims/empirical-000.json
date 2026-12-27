@@ -426334,5 +426334,59 @@
   "statement": "In 'JWST imaging and spectroscopy of a z=9.51 galaxy' (Zenodo, doi 10.5281/zenodo.7765036): 'mag_ierr' follows a power law in 'mag_rerr' (R\u00b2 = 0.927 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24822471",
+   "held_out_r2": 0.9968,
+   "held_out_rows": 2250,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-7df697a124bf",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "d8bf728a512a642a.csv",
+   "doi": "10.5281/zenodo.24822471",
+   "form": "power law",
+   "params": [
+    0.8033084687472865,
+    0.9918156791942907
+   ],
+   "seed": 2780616364,
+   "x": "n_north",
+   "y": "n_draw"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Gaia DR4 catalogue, cell measurements, N-body mock tables and code for vertical breathing ' (Zenodo, doi 10.5281/zenodo.24822471): 'n_draw' follows a power law in 'n_north' (R\u00b2 = 0.995 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24822471",
+   "held_out_r2": 0.9871,
+   "held_out_rows": 550,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-37245c17c7b6",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "54d3c8780e09decf.csv",
+   "doi": "10.5281/zenodo.24822471",
+   "form": "linear",
+   "params": [
+    273.28455097384955,
+    1.9164792030332876
+   ],
+   "seed": 3076462583,
+   "x": "n_south",
+   "y": "n_draw"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Gaia DR4 catalogue, cell measurements, N-body mock tables and code for vertical breathing ' (Zenodo, doi 10.5281/zenodo.24822471): 'n_draw' is linear in 'n_south' (R\u00b2 = 0.985 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
