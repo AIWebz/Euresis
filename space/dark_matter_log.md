@@ -126,3 +126,4 @@
 - 2026-12-27 15:42 dark-matter data feeds: 1643 datasets read so far, 6 confirmed relations this slice
 - 2026-12-27 16:04 segment end: 2644 halo shapes tried, 34 beat the standard models on half A (1782 s)
 - 2026-12-27 16:05 segment start (budget 30 min; 2644 halo shapes tried so far)
+- 2026-12-27 16:07 THINKING: Dark matter halos may have a core-like structure with a sharp transition to a power-law density profile, which could explain the cusp/core problem without requiring self-interaction or ultra-light par — needs: High-resolution simulations of dark matter halo formation with varying core-cusp; More detailed observations of dwarf galaxy rotation curves to distinguish betwee; Data on dark matter subhalo encounters in stellar streams — read 2 new arXiv papers (173 s)

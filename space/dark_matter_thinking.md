@@ -2,6 +2,25 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-27 16:07 UTC
+
+**Thinking:** The data suggests dark matter may have a core-like structure with a sharp transition to a power-law density profile, but the results are not conclusive. The preference for cores in some cases and cusps in others remains unresolved. MOND performs poorly in median fits but has the best total likelihood, indicating a possible need for a hybrid approach. The data does not confirm dark matter annihilation or self-interaction, but it does support the existence of a massive dark matter halo in dwarf galaxies.
+
+**Hypothesis:** Dark matter halos may have a core-like structure with a sharp transition to a power-law density profile, which could explain the cusp/core problem without requiring self-interaction or ultra-light particles.
+
+**What it needs:** High-resolution simulations of dark matter halo formation with varying core-cusp profiles; More detailed observations of dwarf galaxy rotation curves to distinguish between core and cusp profiles; Data on dark matter subhalo encounters in stellar streams
+
+**Papers it read:** [A universal scaling relation incorporating the cusp-to-core transition of dark matter haloes](https://arxiv.org/abs/2407.03614v2); [Does Fornax have a cored halo? Implications for the nature of dark matter](https://arxiv.org/abs/1806.09591v3)
+
+**Its takeaways:**
+
+- This study suggests that the scaling relations of dark matter haloes may be explained by a universal cusp-to-core transition, which could provide insights into the nature of dark matter and its interactions.
+- The Fornax cusp-core problem highlights the tension between simulation predictions and observational data, which may indicate that dark matter's density profile is not as predicted by the cold dark matter paradigm.
+
+**Next test it wants:** Conduct a detailed analysis of the gamma-ray emissions from dwarf galaxies to further investigate the possibility of dark matter annihilation, leveraging the latest observational data.
+
+**Datasets it went looking for:** Gaia DR3 halo star distribution; SPARC galaxy rotation curve data; LZ dark matter detection limits
+
 ## 2026-12-27 15:37 UTC
 
 **Thinking:** The data suggests dark matter may have a cored structure rather than a cuspy one, with some support for modified gravity models like MOND. However, the results are inconsistent, and the true nature of dark matter remains ambiguous. The recurring pattern of a near-flat core with a sharp turn to a power-law density profile is intriguing but not conclusively proven.
