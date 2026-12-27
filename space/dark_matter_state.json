@@ -11375,6 +11375,66 @@
    "median": 2.716,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm Dark Matter Halo #1913": {
+   "expr": "1/(x*(1 + x**1.4)**0.7*(1 + x**0.6)**0.5*(1 + x**1.3)**0.3)",
+   "median": 2.14,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Einasto \u03b1=1.316": {
+   "expr": "exp(-(2/1.316)*(x**1.316-1))",
+   "median": 6.77,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3.89,4.19,0.1)": {
+   "expr": "x**(-0.1)*(1+x**3.89)**((0.1-4.19)/3.89)",
+   "median": 7.494,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3.09,1.94,0.18)": {
+   "expr": "x**(-0.18)*(1+x**3.09)**((0.18-1.94)/3.09)",
+   "median": 1.732,
+   "ok_A": true,
+   "why": "beats standard models on half A"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.76,4.04,0.04)": {
+   "expr": "x**(-0.04)*(1+x**5.76)**((0.04-4.04)/5.76)",
+   "median": 15.069,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(0.55,1.89,0.39)": {
+   "expr": "x**(-0.39)*(1+x**0.55)**((0.39-1.89)/0.55)",
+   "median": 3.451,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2.0,3.11,0.26)": {
+   "expr": "x**(-0.26)*(1+x**2.0)**((0.26-3.11)/2.0)",
+   "median": 2.501,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3.03,3.96,0.62)": {
+   "expr": "x**(-0.62)*(1+x**3.03)**((0.62-3.96)/3.03)",
+   "median": 3.862,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(4.35,2.59,0.26)": {
+   "expr": "x**(-0.26)*(1+x**4.35)**((0.26-2.59)/4.35)",
+   "median": 1.946,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1.48,3.61,0.43) with cut-off at 20.7 r_s": {
+   "expr": "x**(-0.43)*(1+x**1.48)**((0.43-3.61)/1.48)*exp(-x/20.7)",
+   "median": 4.216,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
