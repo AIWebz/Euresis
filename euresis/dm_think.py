@@ -10,6 +10,7 @@ from __future__ import annotations
 import json
 import re
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -27,7 +28,15 @@ def _get(url, timeout=40) -> bytes:
 
 def arxiv(query: str, n=5) -> list[dict]:
     q = urllib.parse.quote(f"all:{query}")
-    x = ET.fromstring(_get(f"https://export.arxiv.org/api/query?search_query={q}&max_results={n}&sortBy=relevance"))
+    url = f"https://export.arxiv.org/api/query?search_query={q}&max_results={n}&sortBy=relevance"
+    for attempt in range(3):                          # arXiv answers 429/503 when busy; back off and retry
+        try:
+            x = ET.fromstring(_get(url))
+            break
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 500, 502, 503) or attempt == 2:
+                raise
+            time.sleep(10 * (attempt + 1))
     ns = {"a": "http://www.w3.org/2005/Atom"}
     out = []
     for e in x.findall("a:entry", ns):
