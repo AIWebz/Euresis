@@ -37784,5 +37784,132 @@
   "statement": "[AI research: small transformers] changing warmup = 0.1 (fraction of steps with linear learning-rate warm-up), norm = pre (layer-normalisation placement (pre-LN, post-LN, none)) hurts held-out loss (held-out loss +97.1% in screening, recipe af2baef999)",
   "status": "verified-numeric",
   "verifier": "fresh-seed-replication"
+ },
+ {
+  "evidence": {
+   "replication": [
+    {
+     "base_loss": [
+      0.00579,
+      0.00302,
+      0.0079,
+      0.00328,
+      0.00519
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -20.2487,
+     "seeds": [
+      5072,
+      5073,
+      5074,
+      5075,
+      5076
+     ],
+     "task": "sort",
+     "treated_loss": [
+      0.11129,
+      0.09715,
+      0.09531,
+      0.09892,
+      0.13226
+     ]
+    },
+    {
+     "base_loss": [
+      0.0012,
+      0.00571,
+      0.00565,
+      0.00445,
+      0.00186
+     ],
+     "improved_in": 0,
+     "of": 5,
+     "relative_change": -16.0582,
+     "seeds": [
+      5072,
+      5073,
+      5074,
+      5075,
+      5076
+     ],
+     "task": "hist",
+     "treated_loss": [
+      0.12935,
+      0.06332,
+      0.03773,
+      0.05896,
+      0.03265
+     ]
+    }
+   ],
+   "rule": "fresh seeds: all 5 on sort and \u2265 4 on hist move the same way, |effect| \u2265 2% on sort"
+  },
+  "id": "ml-72db2e0ab40d",
+  "kind": "ml",
+  "novelty": "replicated on fresh seeds and a second task; holds at 2\u00d7 width (held-out loss +2888.7%); literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Your LR Schedule May Not Be Principled: Effective Learning Rate Scheduling in Weight-Norma (https://arxiv.org/abs/2610.40362v2)",
+  "payload": {
+   "base": {
+    "act": "relu",
+    "batch": 32,
+    "beta2": 0.95,
+    "depth": 2,
+    "grad_clip": 1.0,
+    "heads": 4,
+    "init_scale": 1.0,
+    "label_smoothing": 0.0,
+    "lr": 0.003,
+    "norm": "post",
+    "schedule": "linear",
+    "steps": 600,
+    "warmup": 0.0,
+    "weight_decay": 0.0,
+    "width": 64
+   },
+   "change": {
+    "schedule": "constant",
+    "weight_decay": 0.01
+   },
+   "direction": "hurts",
+   "gate_seeds": [
+    5072,
+    5073,
+    5074,
+    5075,
+    5076
+   ],
+   "screen": {
+    "base_loss": [
+     0.00317,
+     0.00468,
+     0.00486,
+     0.00436
+    ],
+    "improved_in": 0,
+    "of": 4,
+    "relative_change": -18.5017,
+    "seeds": [
+     5068,
+     5069,
+     5070,
+     5071
+    ],
+    "task": "sort",
+    "treated_loss": [
+     0.10155,
+     0.05666,
+     0.12349,
+     0.05108
+    ]
+   },
+   "tasks": [
+    "sort",
+    "hist"
+   ]
+  },
+  "source": "ml_research (model)",
+  "statement": "[AI research: small transformers] changing schedule = constant (learning-rate decay after warm-up), weight_decay = 0.01 (AdamW decoupled weight decay) hurts held-out loss (held-out loss +1850.2% in screening, recipe af2baef999)",
+  "status": "verified-numeric",
+  "verifier": "fresh-seed-replication"
  }
 ]

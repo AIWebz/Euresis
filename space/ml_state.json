@@ -3285,6 +3285,22 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Analyzing & Reducing the Need for Learning Rate Warmup in GPT Training (https://arxiv.org/abs/2410.23922v1)",
    "transfer_holds": false
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "schedule": "constant",
+    "weight_decay": 0.01
+   },
+   "claim": "ml-72db2e0ab40d",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -28.8871,
+    "hist": -16.0582,
+    "sort": -20.2487
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Your LR Schedule May Not Be Principled: Effective Learning Rate Scheduling in Weight-Norma (https://arxiv.org/abs/2610.40362v2)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -3401,7 +3417,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 5060,
+ "seed_counter": 5081,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -7244,6 +7260,33 @@
    },
    "outcome": "no consistent effect in screening (2/4 seeds better, held-out loss -0.9%)",
    "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "init_scale": 0.5,
+    "weight_decay": 0.01
+   },
+   "outcome": "no consistent effect in screening (3/4 seeds better, held-out loss -42.8%)",
+   "source": "model"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "depth": 3,
+    "lr": 0.005
+   },
+   "outcome": "no consistent effect in screening (3/4 seeds better, held-out loss -14.8%)",
+   "source": "model"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "schedule": "constant",
+    "weight_decay": 0.01
+   },
+   "outcome": "hurts: replicated (held-out loss +2024.9% sort, held-out loss +1605.8% hist); holds at 2\u00d7 width (held-out loss +2888.7%)",
+   "source": "model"
   }
  ]
 }
