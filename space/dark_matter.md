@@ -1,6 +1,6 @@
 # Dark matter — what Euresis has found so far
 
-_Updated 2026-12-27 09:27 UTC. Full log: `space/dark_matter_log.md`._
+_Updated 2026-12-27 09:50 UTC. Full log: `space/dark_matter_log.md`._
 
 ## Halo models, tested by predicting the outer 30% of each rotation curve
 
@@ -27,11 +27,12 @@ Global MOND/RAR constant a0 = 1.16e-10 m/s² (literature: 1.2e-10).
 | 0.2 | ×0.81 | ×0.92 | ×0.98 | ×1.02 | ×1.03 | ×1.01 |
 | 0.3 | ×0.71 | ×0.87 | ×0.98 | ×1.03 | ×1.04 | ×1.01 |
 
-## Open search: 466 halo shapes tried
+## Open search: 617 halo shapes tried
 
 | shape | ρ(x) | median outer χ²/N (A) | passes A |
 |---|---|---|---|
 | model: Fuzzy Wave Halo #361 | `1/(x**2 + sqrt(1 + x**4))` | 1.36 | yes |
+| Zhao (α,β,γ)=(3.65,2.03,0.05) | `x**(-0.05)*(1+x**3.65)**((0.05-2.03)/3.65)` | 1.38 | yes |
 | Zhao (α,β,γ)=(3,2,0) | `x**(-0)*(1+x**3)**((0-2)/3)` | 1.40 | yes |
 | Zhao (α,β,γ)=(3,2.5,0) | `x**(-0)*(1+x**3)**((0-2.5)/3)` | 1.41 | no |
 | model: Baryonic Feedback Halo | `1/(x**2 + exp(-x**2))` | 1.42 | yes |
@@ -45,5 +46,4 @@ Global MOND/RAR constant a0 = 1.16e-10 m/s² (literature: 1.2e-10).
 | model: Baryonic Feedback Halo #215 | `1/(x**2 + x**2.5 + 0.8)` | 1.49 | yes |
 | model: Warm Fuzzy Halo | `1/(1+x**2 + x**3/10)` | 1.51 | no |
 | model: Fuzzy Feedback Halo #455 | `1/(x**2 + 1) ** 1.2` | 1.51 | no |
-| Zhao (α,β,γ)=(2,2.5,0) | `x**(-0)*(1+x**2)**((0-2.5)/2)` | 1.51 | yes |
 
