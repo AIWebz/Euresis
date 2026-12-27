@@ -14587,3 +14587,4 @@
 - 2026-12-27 00:40 round 13084: velocity addition
 - 2026-12-27 00:42 round 13085: Compton scattering
 - 2026-12-27 00:50 round 13086: Cournot duopoly
+- 2026-12-27 00:58 round 13087: insurance and risk
