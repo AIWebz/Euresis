@@ -420367,5 +420367,86 @@
   "statement": "In 'Data from: \"Deep Generative Modeling of Periodic Variable Stars Using Physical Parameters\"' (Zenodo, doi 10.5281/zenodo.3820679): 'parallax_error' follows a power law in 'dec_error' (R\u00b2 = 0.958 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.25255898",
+   "held_out_r2": 0.9701,
+   "held_out_rows": 105,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-5f265ce94074",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "4567a830d9904df6.csv",
+   "doi": "10.5281/zenodo.25255898",
+   "form": "exponential",
+   "params": [
+    2.128892791603364,
+    0.04455151641716792
+   ],
+   "seed": 2340890711,
+   "x": "G",
+   "y": "BP"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'MagE Outer Halo Survey' (Zenodo, doi 10.5281/zenodo.25255898): 'BP' grows exponentially in 'G' (R\u00b2 = 0.960 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.25255898",
+   "held_out_r2": 0.9536,
+   "held_out_rows": 105,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-de02a181ca92",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "4567a830d9904df6.csv",
+   "doi": "10.5281/zenodo.25255898",
+   "form": "logarithmic",
+   "params": [
+    -51.15833015717246,
+    23.31156575762544
+   ],
+   "seed": 2340890711,
+   "x": "BP",
+   "y": "RP"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'MagE Outer Halo Survey' (Zenodo, doi 10.5281/zenodo.25255898): 'RP' grows logarithmically in 'BP' (R\u00b2 = 0.923 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24863117",
+   "held_out_r2": 0.14,
+   "held_out_rows": 670,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-0e48f828cf75",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "5dc68fefefd5c7c0.csv",
+   "doi": "10.5281/zenodo.24863117",
+   "form": "linear",
+   "params": [
+    21.676265593982098,
+    1.8293354891820017
+   ],
+   "seed": 1894737666,
+   "x": "n_shboost",
+   "y": "n_stars"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The Hierarchical Structure of the Milky Way II: Digital Catalogue of 1,409 Uncatalogued Ga' (Zenodo, doi 10.5281/zenodo.24863117): 'n_stars' is linear in 'n_shboost' (R\u00b2 = 0.921 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
  }
 ]
