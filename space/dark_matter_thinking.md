@@ -2,6 +2,35 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-27 23:15 UTC
+
+**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law profile. However, the results are inconclusive, as some models like MOND perform better overall but fail in individual cases. The nature of dark matter remains ambiguous, with no definitive evidence for or against self-interacting or ultra-light dark matter.
+
+**Hypothesis:** Dark matter halos exhibit a cored structure with a sharp transition to a power-law density profile, which could be explained by self-interacting dark matter with a specific cross-section.
+
+**What it needs:** Observations of dark matter halo profiles in galaxy clusters with high-resolution data; More precise measurements of gamma-ray emissions from dwarf galaxies; Detailed velocity dispersion data for halo stars in the Gaia-Sausage-Enceladus debris
+
+**Papers it read:** [Seeking Observable Imprints of Small-Scale Structure on the Properties of Dark Matter Haloes](https://arxiv.org/abs/1309.1591v1)
+
+**Its takeaways:**
+
+- The presence of small-scale dark matter structures may be difficult to distinguish from a universe without them, but simulations suggest potential observational signatures.
+- Rotation curve data show that MOND models perform worse than dark matter models in median fits, despite some success in specific cases.
+- Halo shapes with a near-flat core and a sharp transition to a power-law density profile are more successful in some tests than standard models.
+- The evidence for cored versus cuspy halos is inconclusive, with mixed results depending on the galaxy's stellar mass.
+- MOND models outperform dark matter models in overall likelihood but are less accurate for individual galaxies.
+- Self-interacting dark matter is consistent with certain cross-section values but does not provide definitive proof.
+- Fuzzy dark matter fails to match observations of galaxy cores and mass-dependent predictions.
+- Newtonian gravity holds at low accelerations, contradicting MOND predictions and supporting dark matter.
+- No dark matter annihilation signal is detected in dwarf galaxies, challenging some dark matter theories.
+- Dark matter dominates the mass of dwarf galaxies, with high mass-to-light ratios.
+- The LZ detector's limits are not significantly affected by the Gaia-Enceladus debris, suggesting no strong signal for dark matter particles.
+- The GD-1 stellar stream shows a density gap that may indicate a dark subhalo interaction.
+
+**Next test it wants:** Measure the kinematics of high-redshift dwarf galaxies to test dark matter halo profiles and compare with MOND predictions.
+
+**Datasets it went looking for:** Gaia DR3 stellar velocity data; Dark matter halo profiles from SDSS; Gamma-ray emission data from dwarf galaxies
+
 ## 2026-12-27 22:51 UTC
 
 **Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law profile. However, the results are mixed, with some models like MOND performing better on certain metrics but failing on others. The ambiguity remains in whether dark matter is a standard particle or if it requires modifications to gravity.
