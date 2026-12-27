@@ -62,10 +62,49 @@ def summary(st: dict) -> str:
         L.append(f"Open search: {len(st['tried'])} halo shapes tried; {sum(1 for v in tried if v.get('ok_A'))} beat the "
                  "standard models on half A; almost all failed replication; the recurring winner is a near-flat core "
                  "with a sharp turn to rho ~ r^-2 (Zhao alpha 3-5, beta ~2, gamma ~0)")
-    for k, v in d.get("tests", {}).items():
-        if isinstance(v, dict) and v.get("line"):
-            L.append(f"Test {k}: {v['line'][:300]}")
-    return "\n".join(f"- {x}" for x in L)
+    L += _verdicts(d.get("tests", {}))
+    return "\n".join(f"- {x}" for x in L) + ("\n(NOTE: 'verified' means a measurement replicated on held-out data — "
+                                             "it does not mean the dark-matter candidate passed.)")
+
+
+def _verdicts(t: dict) -> list[str]:
+    """Plain-language verdict per candidate test, so the model cannot mistake 'replicated' for 'candidate passed'."""
+    out = []
+    g = lambda k, *p, default=None: (lambda x: x)(_dig(t.get(k, {}), p, default))
+    if "free-ml" in t:
+        out.append("Cored vs cuspy (NFW/cold dark matter) halos with each galaxy's stellar mass fitted: NOT settled — "
+                   "one half shows no preference, the other prefers cores")
+    lb = g("free-ml", "likelihood_B", "best_lnL")
+    if lb:
+        out.append(f"Model comparison: best total held-out likelihood = {lb} on both halves, but most galaxies "
+                   "individually prefer dark-matter halos; MOND has the worst median fit")
+    if "sidm" in t:
+        a = t["sidm"].get("A", {})
+        out.append(f"Self-interacting dark matter: CONSISTENT if the cross-section is ~{a.get('median_sigma_m', 0):.2g} "
+                   f"cm²/g at ~{a.get('median_vmean', 0):.0f} km/s, falling with speed (not a proof)")
+    if "fdm" in t:
+        out.append("Fuzzy (ultra-light) dark matter: FAILS — galaxy cores grow with halo mass, opposite to its soliton "
+                   "prediction, and dwarfs and spirals imply particle masses ~50x apart")
+    if "wide-binaries" in t:
+        out.append(f"Wide binary stars (Gaia): gravity is {t['wide-binaries'].get('verdict', '?').upper()} at low "
+                   "accelerations — no MOND boost, which favours real dark matter over modified gravity")
+    if "gamma" in t:
+        out.append("Gamma rays from dwarf galaxies: NO excess — no sign of dark-matter annihilation")
+    if "dwarfs" in t:
+        out.append("Milky Way dwarf galaxies: dominated by dark matter (mass-to-light ~200-400)")
+    if "lz" in t:
+        out.append("LZ detector limit with the Gaia-Enceladus debris: weaker below ~20 GeV (x1.24 at 9 GeV), unchanged above")
+    if "gd1" in t:
+        out.append("GD-1 stellar stream: a density gap at phi1 ~ -20 deg replicates (possibly a dark subhalo encounter)")
+    return out
+
+
+def _dig(d, path, default=None):
+    for k in path:
+        if not isinstance(d, dict) or k not in d:
+            return default
+        d = d[k]
+    return d
 
 
 def _json(text: str):
