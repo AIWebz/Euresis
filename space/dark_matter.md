@@ -1,6 +1,6 @@
 # Dark matter — what Euresis has found so far
 
-_Updated 2026-12-27 08:57 UTC. Full log: `space/dark_matter_log.md`._
+_Updated 2026-12-27 09:27 UTC. Full log: `space/dark_matter_log.md`._
 
 ## Halo models, tested by predicting the outer 30% of each rotation curve
 
