@@ -426388,5 +426388,59 @@
   "statement": "In 'Gaia DR4 catalogue, cell measurements, N-body mock tables and code for vertical breathing ' (Zenodo, doi 10.5281/zenodo.24822471): 'n_draw' is linear in 'n_south' (R\u00b2 = 0.985 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10150171",
+   "held_out_r2": 0.9352,
+   "held_out_rows": 438,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-d32074b49451",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "dd04a66437039280.csv",
+   "doi": "10.5281/zenodo.10150171",
+   "form": "power law",
+   "params": [
+    -55.31193212508056,
+    6.616540449194383
+   ],
+   "seed": 969430902,
+   "x": "Teff",
+   "y": "Mass"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Comprehensive Archive of Substellar and Planetary Accretion Rates' (Zenodo, doi 10.5281/zenodo.10150171): 'Mass' follows a power law in 'Teff' (R\u00b2 = 0.946 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.4302393",
+   "held_out_r2": 0.9366,
+   "held_out_rows": 10000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-f83c61b1880d",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "c0738d666d2b0263.csv",
+   "doi": "10.5281/zenodo.4302393",
+   "form": "linear",
+   "params": [
+    -3.6057761243062156,
+    0.4078071580182553
+   ],
+   "seed": 3953079010,
+   "x": "# velocity dispersion [km/s]",
+   "y": "# errors in ages from AVR"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Gyro-kinematic ages for Kepler stars' (Zenodo, doi 10.5281/zenodo.4302393): '# errors in ages from AVR' is linear in '# velocity dispersion [km/s]' (R\u00b2 = 0.926 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
