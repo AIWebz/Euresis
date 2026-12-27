@@ -126567,10 +126567,16 @@
   "verifier": "z3-sqrt"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "domain": [
+    "m < 1",
+    "e < 1"
+   ],
+   "z3": "proved"
+  },
   "id": "phy-f42874bd535c",
   "kind": "physics-relation",
-  "novelty": "not checked",
+  "novelty": "follows from proved bounds: follows from bounds through 'Relative Kinetic Energy Ratio After Collision [model-proposed; physical meaning unverified]'",
   "payload": {
    "assumptions": [
     "m < 1",
@@ -126584,7 +126590,34 @@
   },
   "source": "physics_discover2 round 13098",
   "statement": "[physics: collision] Momentum Reflection Coefficient [model-proposed; physical meaning unverified] \u2265 1 \u00d7 Kinetic Energy Ratio of Target to Projectile Relative to System [model-proposed; physical meaning unverified]   on m > 0, e > 0, m < 1, e < 1 (tight only at the edge of the domain, near (1, 1))",
-  "status": "candidate",
-  "verifier": null
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "m < 1",
+    "e < 1"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-f93087f59bec",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'Fraction of kinetic energy retained by the target [model-proposed; physical meaning unverified]'",
+  "payload": {
+   "assumptions": [
+    "m < 1",
+    "e < 1"
+   ],
+   "claim": "e*m/(e*m + (1 - e)*(m + 1)) >= 3/2*(e**2*m**2/(e**2*m**2/(m + 1) + (1 - e**2)*(m + 1) + 1))",
+   "symbols": [
+    "m",
+    "e"
+   ]
+  },
+  "source": "physics_discover2 round 13098",
+  "statement": "[physics: collision] Momentum Reflection Coefficient [model-proposed; physical meaning unverified] \u2265 3/2 \u00d7 Kinetic Energy Ratio of Target to System Adjusted by Mass [model-proposed; physical meaning unverified]   on m > 0, e > 0, m < 1, e < 1 (tight only at the edge of the domain, near (1, 1))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
