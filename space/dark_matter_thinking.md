@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-27 22:21 UTC
+
+**Thinking:** The data suggests that dark matter halos may have cored structures rather than cuspy ones, with some evidence supporting modified gravity theories like MOND. However, the results are inconsistent, and no single model consistently outperforms others across all datasets. The lack of clear evidence for dark matter annihilation or self-interaction complicates the identification of its nature.
+
+**Hypothesis:** Dark matter may exhibit a combination of self-interactions and non-cuspy halo profiles, which could explain the observed rotation curves and halo structures in galaxies.
+
+**What it needs:** Detailed kinematic data from dwarf galaxies; High-resolution dark matter subhalo observations in galaxy clusters; Long-term tracking of stellar streams for dark matter subhalo interactions
+
+**Papers it read:** [Recovering cores and cusps in dark matter haloes using mock velocity field observations](https://arxiv.org/abs/1012.3471v2); [Halos of Modified Gravity](https://arxiv.org/abs/0805.2668v1); [Halo velocity profiles in screened modified gravity theories](https://arxiv.org/abs/1412.0066v1); [Accelerated Expansion of the Universe in a Higher Dimensional Modified Gravity with Euler-Poincaré Terms](https://arxiv.org/abs/1507.08225v2)
+
+**Its takeaways:**
+
+- Dark matter halo types affect velocity fields differently, supporting the ability to recover halo parameters, which aligns with findings showing core vs. cuspy halo preferences.
+- Modified gravity theories predict halos that could explain dark matter phenomena, but the local cosmological constant in the solar system would need to be much larger than observed, challenging their viability.
+- Screened modified gravity models exhibit distinct velocity field signatures, suggesting potential tests for gravity on cosmological scales, which could complement dark matter halo studies.
+- Higher dimensional modified gravity theories offer alternative explanations for cosmic acceleration, but their relevance to dark matter remains unclear.
+
+**Next test it wants:** Analyze the velocity dispersion of dwarf galaxy satellites to distinguish between dark matter halos and modified gravity models.
+
+**Datasets it went looking for:** Gaia DR3 stellar stream data; Chandra galaxy cluster dark matter observations; Pantheon+ dark energy constraints
+
 ## 2026-12-27 21:51 UTC
 
 **Thinking:** The data suggests that dark matter may have a cored structure rather than a cuspy one, with some evidence supporting modified gravity models like MOND. However, the results are inconsistent, and no single theory fully explains all observations. The recurring pattern of a near-flat core with a sharp turn to a power-law density profile hints at a new class of dark matter halo structures.
