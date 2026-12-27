@@ -26,9 +26,9 @@ def _get(url, timeout=40) -> bytes:
     return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout).read()
 
 
-def arxiv(query: str, n=5) -> list[dict]:
+def arxiv(query: str, n=5, sort="relevance") -> list[dict]:
     q = urllib.parse.quote(f"all:{query}")
-    url = f"https://export.arxiv.org/api/query?search_query={q}&max_results={n}&sortBy=relevance"
+    url = f"https://export.arxiv.org/api/query?search_query={q}&max_results={n}&sortBy={sort}"
     for attempt in range(3):                          # arXiv answers 429/503 when busy; back off and retry
         try:
             x = ET.fromstring(_get(url))
@@ -156,6 +156,9 @@ def think(st: dict, minutes: float = 4, echo=print) -> dict | None:
         try:
             seen = {x["id"] for x in papers} | {x["id"] for x in found}
             new = [p for p in arxiv(q, 10) if p["id"] not in seen][:4]   # skip papers it already read
+            if not new:                                   # all read: take the newest papers on the topic instead
+                time.sleep(3)
+                new = [p for p in arxiv(q, 10, "submittedDate") if p["id"] not in seen][:4]
             found += [{**p, "query": q} for p in new]
         except Exception as e:
             echo(f"  arXiv search '{q}' failed: {type(e).__name__}")

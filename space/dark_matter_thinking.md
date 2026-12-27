@@ -2,6 +2,16 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-27 23:44 UTC
+
+**Thinking:** The data suggests dark matter may have a cored structure rather than a cuspy one, with some support for modified gravity models like MOND. However, the results are inconsistent across different galaxy types and observations, and the evidence is not conclusive. The lack of a clear dark matter signal in gamma rays and the failure of ultra-light dark matter models add complexity.
+
+**Hypothesis:** Dark matter may have a cored structure with a sharp transition to a power-law density profile, and some form of self-interaction could explain certain observations.
+
+**What it needs:** Detailed velocity dispersion profiles of dwarf galaxies; High-resolution simulations of cored dark matter halos; Observations of dark matter substructure in galaxy clusters
+
+**Datasets it went looking for:** SPARC galaxy rotation curves; Gaia DR3 stellar kinematics; LZ dark matter detection limits
+
 ## 2026-12-27 23:15 UTC
 
 **Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law profile. However, the results are inconclusive, as some models like MOND perform better overall but fail in individual cases. The nature of dark matter remains ambiguous, with no definitive evidence for or against self-interacting or ultra-light dark matter.
