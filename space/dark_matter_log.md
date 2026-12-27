@@ -120,3 +120,4 @@
 - 2026-12-27 15:11 segment start (budget 23 min; 2407 halo shapes tried so far)
 - 2026-12-27 15:15 THINKING: Dark matter may have a core-like structure with a sharp transition to a power-law density distribution, which could explain the observed discrepancies in galaxy rotation curves and halo shapes. — needs: Detailed analysis of the density profiles of dark matter halos in different gala; High-resolution data on the kinematics of dwarf galaxies; More precise measurements of dark matter annihilation signals from dwarf galaxie — read 4 new arXiv papers (202 s)
 - 2026-12-27 15:19 dark-matter data feeds: 1581 datasets read so far, 0 confirmed relations this slice
+- 2026-12-27 15:34 segment end: 2508 halo shapes tried, 34 beat the standard models on half A (1366 s)
