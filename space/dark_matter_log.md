@@ -14,3 +14,5 @@
 - 2026-12-27 05:59 CANDIDATE (refuted): halo shape ρ(x) = x**(-0)*(1+x**2)**((0-2.5)/2) [Zhao (α,β,γ)=(2,2.5,0)] — half A: 1.515 vs pseudo-isothermal (cored) 1.874; replication half B: 2.47 vs pseudo-isothermal (cored) 1.881 (wins 0.478) [dar-cb846da5ca37] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
 - 2026-12-27 06:02 segment end: 62 halo shapes tried, 2 beat the standard models on half A (397 s)
 - 2026-12-27 06:02 segment start (budget 30 min; 62 halo shapes tried so far)
+- 2026-12-27 06:07 dark-matter data feeds: 53 datasets read so far, 30 confirmed relations this slice
+- 2026-12-27 06:27 CANDIDATE (refuted): halo shape ρ(x) = 1/(x**2 + x**2.5 + 1) [model: Baryonic-Feedback Halo] — half A: 1.49 vs pseudo-isothermal (cored) 1.874; replication half B: 1.901 vs pseudo-isothermal (cored) 1.881 (wins 0.493) [dar-a03dbbf28860] — new functional form proposed by the model; check the literature (Zhao, Einasto, DC14, coreNFW, SIDM and soliton profiles) before claiming novelty — a better fit is evidence about the halo shape, not about what dark matter is
