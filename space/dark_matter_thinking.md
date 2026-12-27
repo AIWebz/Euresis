@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-27 21:20 UTC
+
+**Thinking:** The data suggests dark matter may have a cored profile rather than a cuspy one, with some support for modified gravity like MOND. However, the results are inconsistent, and the true nature of dark matter remains unresolved. The recurring winner in halo shapes indicates a possible near-flat core with a sharp transition, but this is not definitive.
+
+**Hypothesis:** Dark matter may consist of self-interacting particles that form cored halos, with a cross-section of ~0.12 cm²/g at ~198 km/s.
+
+**What it needs:** Detailed analysis of dark matter halo profiles in galaxy clusters; More data on the distribution of dark matter in dwarf galaxies; Observations of dark matter interactions in high-velocity environments
+
+**Papers it read:** [Measurement of the dark matter velocity anisotropy profile in galaxy clusters](https://arxiv.org/abs/0810.3676v1); [The galaxy rotation curves in the $f(R,T)$ modified gravity formalism](https://arxiv.org/abs/2206.14920v1); [Comparing the dark matter models, modified Newtonian dynamics and modified gravity in accounting for the galaxy rotation curves](https://arxiv.org/abs/1703.06282v1); [Testing Covarying Coupling Constants (CCC) against the full SPARC rotation-curve sample: a like-for-like comparison with MOND and NFW](https://arxiv.org/abs/2608.11575v1); [A first attempt to differentiate between modified gravity and modified inertia with galaxy rotation curves](https://arxiv.org/abs/2001.03348v1); [$γ$-ray and $ν$ searches for dark matter subhalos in the Milky Way with a baryonic potential](https://arxiv.org/abs/1904.10935v2); [Dark Matter in Dwarf Galaxies: High Resolution Observations](https://arxiv.org/abs/0311259v1)
+
+**Its takeaways:**
+
+- Dark matter velocity anisotropy in galaxy clusters suggests a non-uniform dynamic behavior, which could challenge existing models of dark matter halos.
+- Modified gravity theories like $f(R,T)$ can explain flat galaxy rotation curves without dark matter, offering an alternative to dark matter models.
+- Comparing dark matter, MOND, and modified gravity models shows that while dark matter models can fit data, they are not universally preferred, and MOND has limitations.
+- The CCC framework, which modifies galactic dynamics without dark matter, performs comparably to MOND and NFW models but lacks strong evidence for dark matter.
+
+**Next test it wants:** Measurements of the velocity dispersion in dwarf galaxy satellites to further distinguish between dark matter halo models and modified gravity theories.
+
+**Datasets it went looking for:** Gaia DR3 halo star distribution; Dark matter halo mass distribution in galaxy clusters; Gamma ray emission from dwarf galaxies
+
 ## 2026-12-27 20:56 UTC
 
 **Thinking:** The data suggests dark matter may have a cored structure with a sharp transition to a power-law density profile, but the preference between cored and cuspy halos is ambiguous. MOND performs poorly in median fits but has the best total likelihood, though it fails in some tests like wide binary stars. The results do not conclusively favor any specific dark matter candidate.
