@@ -141,3 +141,4 @@
 - 2026-12-27 17:12 dark-matter data feeds: 1718 datasets read so far, 2 confirmed relations this slice
 - 2026-12-27 17:29 segment end: 3064 halo shapes tried, 37 beat the standard models on half A (1414 s)
 - 2026-12-27 17:29 segment start (budget 30 min; 3064 halo shapes tried so far)
+- 2026-12-27 17:33 THINKING: Dark matter may consist of self-interacting particles with a specific cross-section that allows for cored halo structures while explaining galaxy rotation curves. — needs: Detailed observations of dwarf galaxy rotation curves; High-resolution simulations of dark matter halo formation; Independent verification of the Gaia-Sausage-Enceladus debris impact on halo str — read 3 new arXiv papers (248 s)
