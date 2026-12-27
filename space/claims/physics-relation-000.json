@@ -126376,5 +126376,26 @@
   "statement": "[physics: Compton scattering] Scattered photon wavelength shift factor [model-proposed; physical meaning unverified] \u2265 1/45 \u00d7 Compton Scattering Efficiency Normalized Cubed [model-proposed; physical meaning unverified]   on x > 0, c > 0, x < 2, c < 2 (tight only at the edge of the domain, near (2, 5.24e-10))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": null,
+  "id": "phy-bdcb8f801830",
+  "kind": "physics-relation",
+  "novelty": "not checked",
+  "payload": {
+   "assumptions": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "claim": "((1 - c1)**2 + (1 - c2)**2)/((-c1 - c2 + 1)**2 + 1) >= 1/2*(sqrt((1 - c1)**2 + (1 - c2)**2 + (-c1 - c2 + 1)**2)/sqrt((-2*c1 + c2 + 1)**2 + (-c1 - c2 + 1)**2 + (c1 - 2*c2 + 1)**2))",
+   "symbols": [
+    "c1",
+    "c2"
+   ]
+  },
+  "source": "physics_discover2 round 13094",
+  "statement": "[economics: Cournot duopoly] Price Competition Index [model-proposed; physical meaning unverified] \u2265 1/2 \u00d7 Quality Factor of Market Competition [model-proposed; physical meaning unverified]   on c1 > 0, c2 > 0, c1 < 1/2, c2 < 1/2 (tight only at the edge of the domain, near (0.5, 0.5))",
+  "status": "candidate",
+  "verifier": null
  }
 ]
