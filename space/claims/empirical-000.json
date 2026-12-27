@@ -419422,5 +419422,81 @@
   "statement": "In 'Data from: Phylogenetic history of vascular plant metabolism revealed using a macroevoluti' (Zenodo, doi 10.5061/dryad.9zw3r22f0): 'dry_mass_g' follows a power law in 'fresh_mass_g' (R\u00b2 = 0.928 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23021880",
+   "held_out_r2": 0.905,
+   "held_out_rows": 2380,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-4fae5b0abb3d",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "4ef3074b429fb027.csv",
+   "doi": "10.5281/zenodo.23021880",
+   "form": "linear",
+   "params": [
+    -0.02682795855380557,
+    0.4619044085715534
+   ],
+   "seed": 1742353932,
+   "x": "log_sigma_UV_err",
+   "y": "cov_log_sigma_UV_log_tau_UV_RF"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Table Data and Figures for \"Evidence for evolving Dark Energy from a new cosmic probe\"' (Zenodo, doi 10.5281/zenodo.23021880): 'cov_log_sigma_UV_log_tau_UV_RF' is linear in 'log_sigma_UV_err' (R\u00b2 = 0.902 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.13341839",
+   "held_out_r2": 0.9837,
+   "held_out_rows": 301,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-ffed9b080a8d",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "59e92fb61c9132c4.csv",
+   "doi": "10.5281/zenodo.13341839",
+   "form": "linear",
+   "params": [
+    53.490737717490575,
+    0.8718545205953276
+   ],
+   "seed": 2494138338,
+   "x": "Ref_1",
+   "y": "Ref_avg"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Technological Evaluation of Fiber Effects in Wheat-Based Dough and Bread' (Zenodo, doi 10.5281/zenodo.13341839): 'Ref_avg' is linear in 'Ref_1' (R\u00b2 = 0.986 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": null,
+  "id": "emp-be3f5d8957c1",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "59e92fb61c9132c4.csv",
+   "doi": "10.5281/zenodo.13341839",
+   "form": "linear",
+   "params": [
+    59.67395665585458,
+    0.8736379074857386
+   ],
+   "seed": 2494138338,
+   "x": "Ref_1",
+   "y": "PF1_1"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data from: Technological Evaluation of Fiber Effects in Wheat-Based Dough and Bread' (Zenodo, doi 10.5281/zenodo.13341839): 'PF1_1' is linear in 'Ref_1' (R\u00b2 = 0.980 on the discovery half)",
+  "status": "candidate",
+  "verifier": null
  }
 ]
