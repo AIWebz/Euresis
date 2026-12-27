@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-27 21:51 UTC
+
+**Thinking:** The data suggests that dark matter may have a cored structure rather than a cuspy one, with some evidence supporting modified gravity models like MOND. However, the results are inconsistent, and no single theory fully explains all observations. The recurring pattern of a near-flat core with a sharp turn to a power-law density profile hints at a new class of dark matter halo structures.
+
+**Hypothesis:** Dark matter halos may have a core-cusp transition with a near-flat core and a sharp transition to a power-law density profile, which could be explained by a combination of self-interacting dark matter and modified gravity effects.
+
+**What it needs:** Observations of dark matter halo profiles in high-mass galaxy clusters; Precise measurements of dark matter velocity anisotropy in dwarf galaxies; Detailed simulations of cored dark matter halos with self-interactions
+
+**Papers it read:** [The dark matter halos of massive, relaxed galaxy clusters observed with Chandra](https://arxiv.org/abs/0610038v2); [Dark matter -- Modified dynamics: Reaction vs. Prediction](https://arxiv.org/abs/1912.00716v1); [Pantheon+ constraints on dark energy and modified gravity: An evidence of dynamical dark energy](https://arxiv.org/abs/2207.07164v3); [Evolution of dark-matter haloes in a variety of dark-energy cosmologies](https://arxiv.org/abs/0404489v1); [Properties of subhalos in the interacting dark matter scenario](https://arxiv.org/abs/1907.12531v2)
+
+**Its takeaways:**
+
+- The NFW model fits dark matter halos in galaxy clusters better than the singular isothermal sphere, supporting the CDM paradigm but not ruling out alternative models.
+- The ΛCDM paradigm is widely accepted but may fail to explain the discrepancy between observed and predicted mass distributions in astronomical systems.
+- Pantheon+ data suggests possible evidence for dark energy evolution when combined with other cosmological datasets, indicating potential dynamical dark energy.
+- Dark-matter halo properties like concentrations are consistent across different cosmologies, suggesting a universal scaling relation for haloes.
+
+**Next test it wants:** Investigate the effect of dark matter self-interaction on the dynamics of galaxy clusters using high-resolution simulations and observational data.
+
+**Datasets it went looking for:** Dark matter halo profiles in galaxy clusters from SDSS; Velocity anisotropy measurements in dwarf galaxies from Gaia; High-resolution simulations of cored dark matter halos
+
 ## 2026-12-27 21:20 UTC
 
 **Thinking:** The data suggests dark matter may have a cored profile rather than a cuspy one, with some support for modified gravity like MOND. However, the results are inconsistent, and the true nature of dark matter remains unresolved. The recurring winner in halo shapes indicates a possible near-flat core with a sharp transition, but this is not definitive.
