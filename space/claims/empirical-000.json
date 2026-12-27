@@ -428523,10 +428523,15 @@
   "verifier": "held-out-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "doi": "10.5281/zenodo.15222790",
+   "held_out_r2": 0.8542,
+   "held_out_rows": 36,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
   "id": "emp-1b2fb58413c4",
   "kind": "empirical",
-  "novelty": "not checked",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
   "payload": {
    "dataset": "ede28a47a6257978.csv",
    "doi": "10.5281/zenodo.15222790",
@@ -428541,7 +428546,88 @@
   },
   "source": "datafeeds.py",
   "statement": "In 'Dataset of oxygen abundance for six galaxy samples' (Zenodo, doi 10.5281/zenodo.15222790): 'N2(SB94)' grows logarithmically in 'O3N2(PP04)' (R\u00b2 = 0.950 on the discovery half)",
-  "status": "candidate",
-  "verifier": null
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.15222790",
+   "held_out_r2": 0.853,
+   "held_out_rows": 36,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-894695aff53d",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ede28a47a6257978.csv",
+   "doi": "10.5281/zenodo.15222790",
+   "form": "logarithmic",
+   "params": [
+    -6.437683855132747,
+    6.975720149670792
+   ],
+   "seed": 3960747451,
+   "x": "O3N2(M13)",
+   "y": "N2(SB94)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Dataset of oxygen abundance for six galaxy samples' (Zenodo, doi 10.5281/zenodo.15222790): 'N2(SB94)' grows logarithmically in 'O3N2(M13)' (R\u00b2 = 0.949 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.15222790",
+   "held_out_r2": 0.8718,
+   "held_out_rows": 36,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-03fda38c1229",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ede28a47a6257978.csv",
+   "doi": "10.5281/zenodo.15222790",
+   "form": "exponential",
+   "params": [
+    1.104966062292948,
+    0.12238913671136788
+   ],
+   "seed": 3960747451,
+   "x": "O3N2(M13)",
+   "y": "N2(PP04)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Dataset of oxygen abundance for six galaxy samples' (Zenodo, doi 10.5281/zenodo.15222790): 'N2(PP04)' grows exponentially in 'O3N2(M13)' (R\u00b2 = 0.947 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.15222790",
+   "held_out_r2": 0.974,
+   "held_out_rows": 36,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-ae2a0ee5492e",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ede28a47a6257978.csv",
+   "doi": "10.5281/zenodo.15222790",
+   "form": "exponential",
+   "params": [
+    0.9137958986097351,
+    0.14499706182145317
+   ],
+   "seed": 3960747451,
+   "x": "N2(SB94)",
+   "y": "N2(PP04)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Dataset of oxygen abundance for six galaxy samples' (Zenodo, doi 10.5281/zenodo.15222790): 'N2(PP04)' grows exponentially in 'N2(SB94)' (R\u00b2 = 0.987 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
