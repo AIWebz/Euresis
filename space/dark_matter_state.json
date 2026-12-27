@@ -12544,6 +12544,470 @@
     "UGC12732": 9.09263789716049,
     "UGCA442": 3.111288726899997
    }
+  },
+  "tests": {
+   "zhao-free-ml": {
+    "median_new": 2.054779217153015,
+    "median_iso": 2.5538545431450546,
+    "wins": 0.6956521739130435,
+    "wilcoxon_p": 0.0018143416674814606
+   },
+   "free-ml": {
+    "A": {
+     "test": "cand-free-ml",
+     "a0": 9.966176578193422e-11,
+     "verdict": "no-preference",
+     "galaxies": 62,
+     "total_lnL": {
+      "NFW (cold dark matter cusp)": -7142.373443664093,
+      "Burkert (cored)": -4856.020115744907,
+      "pseudo-isothermal (cored)": -4812.887258988993,
+      "Zhao (3.09,1.94,0.18) \u2014 Euresis shape": -3824.7390263039897,
+      "MOND / RAR (no dark matter)": -3711.3388548596745
+     },
+     "median_chi2": {
+      "NFW (cold dark matter cusp)": 2.0927737778047693,
+      "Burkert (cored)": 1.586594102217357,
+      "pseudo-isothermal (cored)": 1.9270174885149132,
+      "Zhao (3.09,1.94,0.18) \u2014 Euresis shape": 1.7329594016732444,
+      "MOND / RAR (no dark matter)": 4.000285471492727
+     },
+     "votes": {
+      "NFW (cold dark matter cusp)": 20,
+      "Burkert (cored)": 16,
+      "pseudo-isothermal (cored)": 3,
+      "Zhao (3.09,1.94,0.18) \u2014 Euresis shape": 9,
+      "MOND / RAR (no dark matter)": 14
+     },
+     "best_lnL": "MOND / RAR (no dark matter)",
+     "best_median": "Burkert (cored)",
+     "best_votes": "NFW (cold dark matter cusp)",
+     "core_vs_cusp": {
+      "cored_wins": 0.5161290322580645,
+      "wilcoxon_p": 0.48182570328925006
+     },
+     "median_ups": 0.49861055037654317
+    },
+    "B": {
+     "a0": 9.966176578193422e-11,
+     "best_lnL": "MOND / RAR (no dark matter)",
+     "best_median": "Zhao (3.09,1.94,0.18) \u2014 Euresis shape",
+     "best_votes": "Burkert (cored)",
+     "core_vs_cusp": {
+      "cored_wins": 0.6521739130434783,
+      "wilcoxon_p": 0.014000842180395424
+     },
+     "galaxies": 69,
+     "median_chi2": {
+      "Burkert (cored)": 3.069273485504215,
+      "MOND / RAR (no dark matter)": 2.74944363998684,
+      "NFW (cold dark matter cusp)": 2.8197179512055373,
+      "Zhao (3.09,1.94,0.18) \u2014 Euresis shape": 2.054779217153015,
+      "pseudo-isothermal (cored)": 2.5538545431450546
+     },
+     "median_ups": 0.48932812880558363,
+     "total_lnL": {
+      "Burkert (cored)": -33183.58345052866,
+      "MOND / RAR (no dark matter)": -4494.642805232439,
+      "NFW (cold dark matter cusp)": -6829.441612757388,
+      "Zhao (3.09,1.94,0.18) \u2014 Euresis shape": -45493.19244975098,
+      "pseudo-isothermal (cored)": -23827.32671589449
+     },
+     "votes": {
+      "Burkert (cored)": 17,
+      "MOND / RAR (no dark matter)": 17,
+      "NFW (cold dark matter cusp)": 10,
+      "Zhao (3.09,1.94,0.18) \u2014 Euresis shape": 16,
+      "pseudo-isothermal (cored)": 9
+     }
+    },
+    "likelihood_B": {
+     "a0": 9.966176578193422e-11,
+     "best_lnL": "MOND / RAR (no dark matter)",
+     "best_median": "Zhao (3.09,1.94,0.18) \u2014 Euresis shape",
+     "best_votes": "Burkert (cored)",
+     "core_vs_cusp": {
+      "cored_wins": 0.6521739130434783,
+      "wilcoxon_p": 0.014000842180395424
+     },
+     "galaxies": 69,
+     "median_chi2": {
+      "Burkert (cored)": 3.069273485504215,
+      "MOND / RAR (no dark matter)": 2.74944363998684,
+      "NFW (cold dark matter cusp)": 2.8197179512055373,
+      "Zhao (3.09,1.94,0.18) \u2014 Euresis shape": 2.054779217153015,
+      "pseudo-isothermal (cored)": 2.5538545431450546
+     },
+     "median_ups": 0.48932812880558363,
+     "total_lnL": {
+      "Burkert (cored)": -33183.58345052866,
+      "MOND / RAR (no dark matter)": -4494.642805232439,
+      "NFW (cold dark matter cusp)": -6829.441612757388,
+      "Zhao (3.09,1.94,0.18) \u2014 Euresis shape": -45493.19244975098,
+      "pseudo-isothermal (cored)": -23827.32671589449
+     },
+     "votes": {
+      "Burkert (cored)": 17,
+      "MOND / RAR (no dark matter)": 17,
+      "NFW (cold dark matter cusp)": 10,
+      "Zhao (3.09,1.94,0.18) \u2014 Euresis shape": 16,
+      "pseudo-isothermal (cored)": 9
+     }
+    },
+    "lines": [
+     "2026-12-27 13:40 FINDING (refuted): with free stellar mass-to-light ratios (no-preference), cored halos beat NFW cusps in 52% of galaxies (half A, p = 0.48); replication half B: 65% (p = 0.014); median fitted \u03a5disk = 0.50 [dar-3c25a3dcb69b] \u2014 halves disagree (no-preference vs cored) \u2014 the cored preference is not robust to free \u03a5",
+     "2026-12-27 13:40 RESULT (verified-numeric): held-out likelihood (free \u03a5) \u2014 half A: total lnL NFW -7142, Burkert -4856, pseudo-isothermal -4813, Zhao -3825, MOND / RAR -3711; votes NFW 20, Burkert 16, pseudo-isothermal 3, Zhao 9, MOND / RAR 14; half B best by lnL MOND / RAR (no dark matter), by votes Burkert (cored) [dar-3c7d6b1e702a]",
+     "2026-12-27 13:40 RECHECK: Euresis Zhao (3.09,1.94,0.18) shape with free \u03a5 on half B \u2014 median \u03c7\u00b2/N 2.055 vs pseudo-isothermal 2.554, wins 70%, one-sided Wilcoxon p = 0.00181"
+    ],
+    "line": "2026-12-27 13:40 FINDING (refuted): with free stellar mass-to-light ratios (no-preference), cored halos beat NFW cusps in 52% of galaxies (half A, p = 0.48); replication half B: 65% (p = 0.014); median fitted \u03a5disk = 0.50 [dar-3c25a3dcb69b] \u2014 halves disagree (no-preference vs cored) \u2014 the cored preference is not robust to free \u03a5 | 2026-12-27 13:40 RESULT (verified-numeric): held-out likelihood (free \u03a5) \u2014 half A: total lnL NFW -7142, Burkert -4856, pseudo-isothermal -4813, Zhao -3825, MOND / RAR -3711; votes NFW 20, Burkert 16, pseudo-isothermal 3, Zhao 9, MOND / RAR 14; half B best by lnL MOND / RAR (no dark matter), by votes Burkert (cored) [dar-3c7d6b1e702a] | 2026-12-27 13:40 RECHECK: Euresis Zhao (3.09,1.94,0.18) shape with free \u03a5 on half B \u2014 median \u03c7\u00b2/N 2.055 vs pseudo-isothermal 2.554, wins 70%, one-sided Wilcoxon p = 0.00181"
+   },
+   "sidm": {
+    "A": {
+     "galaxies": 59,
+     "median_sigma_m": 0.12253664750202409,
+     "median_vmean": 198.06376265812398,
+     "sigma_m_at_100kms": 0.19283532336978168,
+     "slope": -0.9938226152990793,
+     "slope_se": 0.4450016323757504,
+     "p16_84": [
+      0.015409785479760359,
+      0.40258767613465646
+     ]
+    },
+    "B": {
+     "galaxies": 64,
+     "median_sigma_m": 0.07057203908379532,
+     "median_vmean": 185.54605104061187,
+     "p16_84": [
+      0.017907396280851775,
+      0.4408181492241943
+     ],
+     "sigma_m_at_100kms": 0.15573595436073834,
+     "slope": -0.9387809902049908,
+     "slope_se": 0.43469721680052764
+    },
+    "lines": [
+     "2026-12-27 13:40 RESULT (verified-numeric): self-interacting dark matter \u2014 \u03c3/m \u2248 0.12 cm\u00b2/g at \u27e8v\u27e9 \u2248 198 km/s, slope -0.99\u00b10.45 (59 galaxies, half A); half B: 0.071 cm\u00b2/g, slope -0.94\u00b10.43 [dar-c7fa77f07d3d] \u2014 KNOWN METHOD (Kaplinghat+2016)"
+    ],
+    "line": "2026-12-27 13:40 RESULT (verified-numeric): self-interacting dark matter \u2014 \u03c3/m \u2248 0.12 cm\u00b2/g at \u27e8v\u27e9 \u2248 198 km/s, slope -0.99\u00b10.45 (59 galaxies, half A); half B: 0.071 cm\u00b2/g, slope -0.94\u00b10.43 [dar-c7fa77f07d3d] \u2014 KNOWN METHOD (Kaplinghat+2016)"
+   },
+   "fdm": {
+    "A": {
+     "spirals": {
+      "galaxies": 51,
+      "slope_rc_vs_M": 0.18683806738583744,
+      "slope_se": 0.07637267811081624,
+      "fdm_slope": -0.3333333333333333,
+      "sigma_from_fdm": 6.810961898761827,
+      "median_m22": 0.09152681124202514,
+      "m22_16_84": [
+       0.0275284161374782,
+       0.22156693818438528
+      ]
+     },
+     "dwarfs": {
+      "dwarfs": 18,
+      "median_m22": 4.71537242985219,
+      "m22_16_84": [
+       2.763008731199271,
+       48.78541111350051
+      ]
+     },
+     "mass_ratio": 51.519028860114986
+    },
+    "B": {
+     "dwarfs": {
+      "dwarfs": 26,
+      "m22_16_84": [
+       7.042733348641535,
+       61.40335616942849
+      ],
+      "median_m22": 21.18244404823497
+     },
+     "mass_ratio": 260.14689619274856,
+     "spirals": {
+      "fdm_slope": -0.3333333333333333,
+      "galaxies": 57,
+      "m22_16_84": [
+       0.03281032022986646,
+       0.31662951028215924
+      ],
+      "median_m22": 0.08142493475125082,
+      "sigma_from_fdm": 6.931813340678771,
+      "slope_rc_vs_M": 0.21100246080542495,
+      "slope_se": 0.07852718580062866
+     }
+    },
+    "lines": [
+     "2026-12-27 13:41 RESULT (verified-numeric): fuzzy dark matter \u2014 core radius \u221d M^0.19\u00b10.08 (soliton predicts \u22120.33; 6.8\u03c3 off); particle mass from dwarfs 4.7 vs spirals 0.092 \u00d71e-22 eV (half A); half B ratio \u00d7260, 6.9\u03c3 [dar-4ce3237664ef] \u2014 KNOWN TENSION"
+    ],
+    "line": "2026-12-27 13:41 RESULT (verified-numeric): fuzzy dark matter \u2014 core radius \u221d M^0.19\u00b10.08 (soliton predicts \u22120.33; 6.8\u03c3 off); particle mass from dwarfs 4.7 vs spirals 0.092 \u00d71e-22 eV (half A); half B ratio \u00d7260, 6.9\u03c3 [dar-4ce3237664ef] \u2014 KNOWN TENSION"
+   },
+   "dwarfs": {
+    "A": {
+     "dwarfs": 18,
+     "median_ML": 203.5302989326159,
+     "frac_ML_over_10": 0.9444444444444444,
+     "slope_M_vs_r": 1.4508046634656349,
+     "slope_se": 0.2503728860776536,
+     "density_slope": -1.5491953365343651
+    },
+    "B": {
+     "density_slope": -1.6522325990076723,
+     "dwarfs": 26,
+     "frac_ML_over_10": 1.0,
+     "median_ML": 401.5975830384357,
+     "slope_M_vs_r": 1.3477674009923277,
+     "slope_se": 0.22400861309256984
+    },
+    "lines": [
+     "2026-12-27 13:41 FINDING (verified-numeric): dwarf galaxies \u2014 median M/L within r1/2 = 204, M \u221d r^1.45\u00b10.25 (18 dwarfs, half A); half B: M/L 402, slope 1.35 [dar-93810d1c9c8c] \u2014 KNOWN"
+    ],
+    "line": "2026-12-27 13:41 FINDING (verified-numeric): dwarf galaxies \u2014 median M/L within r1/2 = 204, M \u221d r^1.45\u00b10.25 (18 dwarfs, half A); half B: M/L 402, slope 1.35 [dar-93810d1c9c8c] \u2014 KNOWN"
+   },
+   "gamma": {
+    "A": {
+     "dwarfs": 18,
+     "observed": 2,
+     "expected": 2.39,
+     "p_excess": 0.688827486184681,
+     "hits": [
+      "Hydrus I",
+      "Sculptor"
+     ],
+     "radius_deg": 0.5
+    },
+    "B": {
+     "dwarfs": 26,
+     "expected": 3.08,
+     "hits": [
+      "Sagittarius"
+     ],
+     "observed": 1,
+     "p_excess": 0.9541554979895122,
+     "radius_deg": 0.5
+    },
+    "lines": [
+     "2026-12-27 13:41 RESULT (verified-numeric): gamma rays at dwarfs \u2014 2 sources vs 2.39 expected (p = 0.69, half A); half B: 1 vs 3.08 (p = 0.95) [dar-77a9b8d94b09] \u2014 KNOWN (no signal)"
+    ],
+    "line": "2026-12-27 13:41 RESULT (verified-numeric): gamma rays at dwarfs \u2014 2 sources vs 2.39 expected (p = 0.69, half A); half B: 1 vs 3.08 (p = 0.95) [dar-77a9b8d94b09] \u2014 KNOWN (no signal)"
+   },
+   "gd1": {
+    "A": {
+     "stars": 489,
+     "phi1_range": [
+      -80.0,
+      8.0
+     ],
+     "bin_deg": 2.0,
+     "gaps": [
+      {
+       "phi1": -19.0,
+       "count": 3,
+       "expected": 9.276488067537082,
+       "p": 0.017442072417170988
+      }
+     ]
+    },
+    "B": {
+     "bin_deg": 2.0,
+     "gaps": [
+      {
+       "count": 5,
+       "expected": 12.1781789254079,
+       "p": 0.01818529095591403,
+       "phi1": -41.0
+      },
+      {
+       "count": 3,
+       "expected": 10.373622755724277,
+       "p": 0.007850033139297802,
+       "phi1": -21.0
+      }
+     ],
+     "phi1_range": [
+      -80.0,
+      8.0
+     ],
+     "stars": 445
+    },
+    "lines": [
+     "2026-12-27 13:41 RESULT (verified-numeric): GD-1 gaps (half A) at \u03c61 = -19\u00b0; half B at -41\u00b0, -21\u00b0; matched: -19\u00b0 [dar-6d0a4e7ecdd1] \u2014 KNOWN"
+    ],
+    "line": "2026-12-27 13:41 RESULT (verified-numeric): GD-1 gaps (half A) at \u03c61 = -19\u00b0; half B at -41\u00b0, -21\u00b0; matched: -19\u00b0 [dar-6d0a4e7ecdd1] \u2014 KNOWN"
+   },
+   "lz": {
+    "eta": 0.2,
+    "table": {
+     "9": {
+      "lz_limit": 1.0199214818092348e-46,
+      "rate_ratio": 0.8062829161950823,
+      "reweighted_limit": 1.2649672482487054e-46
+     },
+     "11": {
+      "lz_limit": 2.7574936853333923e-47,
+      "rate_ratio": 0.8168106300865939,
+      "reweighted_limit": 3.3759277655838754e-47
+     },
+     "13": {
+      "lz_limit": 1.2291221601112764e-47,
+      "rate_ratio": 0.8291053106368916,
+      "reweighted_limit": 1.4824680825733764e-47
+     },
+     "16": {
+      "lz_limit": 6.00362024779195e-48,
+      "rate_ratio": 0.8531191286833565,
+      "reweighted_limit": 7.03725897818926e-48
+     },
+     "17": {
+      "lz_limit": 5.3348205653471906e-48,
+      "rate_ratio": 0.8622639852017138,
+      "reweighted_limit": 6.186992216889574e-48
+     },
+     "19": {
+      "lz_limit": 3.896848454379515e-48,
+      "rate_ratio": 0.8810695245055106,
+      "reweighted_limit": 4.422861472329977e-48
+     },
+     "21": {
+      "lz_limit": 3.323727092028127e-48,
+      "rate_ratio": 0.8995657213570358,
+      "reweighted_limit": 3.6948129670994285e-48
+     },
+     "23": {
+      "lz_limit": 2.968490798015544e-48,
+      "rate_ratio": 0.9167998030803464,
+      "reweighted_limit": 3.2378833285541094e-48
+     },
+     "26": {
+      "lz_limit": 2.6155789945448642e-48,
+      "rate_ratio": 0.9393894468166573,
+      "reweighted_limit": 2.784339342333865e-48
+     },
+     "29": {
+      "lz_limit": 2.368424326343989e-48,
+      "rate_ratio": 0.9578861612898598,
+      "reweighted_limit": 2.472553025669295e-48
+     },
+     "32": {
+      "lz_limit": 2.287306921114239e-48,
+      "rate_ratio": 0.9728509303209547,
+      "reweighted_limit": 2.351138134143152e-48
+     },
+     "36": {
+      "lz_limit": 2.104230188726472e-48,
+      "rate_ratio": 0.9884712510564105,
+      "reweighted_limit": 2.1287722697828736e-48
+     },
+     "40": {
+      "lz_limit": 2.115332912193402e-48,
+      "rate_ratio": 1.000398994688225,
+      "reweighted_limit": 2.1144892422174482e-48
+     },
+     "43": {
+      "lz_limit": 2.2352757396556997e-48,
+      "rate_ratio": 1.0075522942520732,
+      "reweighted_limit": 2.2185208176365583e-48
+     },
+     "46": {
+      "lz_limit": 2.1976972131899662e-48,
+      "rate_ratio": 1.0135181737557308,
+      "reweighted_limit": 2.1683846132192156e-48
+     },
+     "65": {
+      "lz_limit": 2.505718637217682e-48,
+      "rate_ratio": 1.0343072721184152,
+      "reweighted_limit": 2.4226056460819397e-48
+     },
+     "91": {
+      "lz_limit": 3.195915359877079e-48,
+      "rate_ratio": 1.040253380227924,
+      "reweighted_limit": 3.0722470319460444e-48
+     },
+     "129": {
+      "lz_limit": 3.8815261565995756e-48,
+      "rate_ratio": 1.0357988720870528,
+      "reweighted_limit": 3.747374380490112e-48
+     },
+     "182": {
+      "lz_limit": 5.594168215658859e-48,
+      "rate_ratio": 1.0281611248801616,
+      "reweighted_limit": 5.440945081745717e-48
+     },
+     "256": {
+      "lz_limit": 7.656920668880268e-48,
+      "rate_ratio": 1.021717117500786,
+      "reweighted_limit": 7.49416892183406e-48
+     },
+     "361": {
+      "lz_limit": 1.0628391162129717e-47,
+      "rate_ratio": 1.0171226235269821,
+      "reweighted_limit": 1.044946884110652e-47
+     },
+     "508": {
+      "lz_limit": 1.4393418129001175e-47,
+      "rate_ratio": 1.0140347758440424,
+      "reweighted_limit": 1.419420563463483e-47
+     },
+     "1008": {
+      "lz_limit": 2.9420174519256495e-47,
+      "rate_ratio": 1.010552238108351,
+      "reweighted_limit": 2.9112967553590314e-47
+     },
+     "2000": {
+      "lz_limit": 5.819333597956092e-47,
+      "rate_ratio": 1.0089136194437136,
+      "reweighted_limit": 5.767920549198957e-47
+     },
+     "5000": {
+      "lz_limit": 1.422698125240569e-46,
+      "rate_ratio": 1.0079579283386717,
+      "reweighted_limit": 1.4114657816973343e-46
+     },
+     "10000": {
+      "lz_limit": 2.884421626978188e-46,
+      "rate_ratio": 1.0076483935674059,
+      "reweighted_limit": 2.8625278870999728e-46
+     }
+    },
+    "lines": [
+     "2026-12-27 13:41 RESULT (verified-numeric): LZ 2024 limit with the collision debris (\u03b7 = 0.2) \u2014 9 GeV: 1e-46 \u2192 1.3e-46 cm\u00b2, 11 GeV: 2.8e-47 \u2192 3.4e-47 cm\u00b2, 16 GeV: 6e-48 \u2192 7e-48 cm\u00b2, 21 GeV: 3.3e-48 \u2192 3.7e-48 cm\u00b2, 40 GeV: 2.1e-48 \u2192 2.1e-48 cm\u00b2; replication half max difference 0.3% [dar-c98c51c74ec8]"
+    ],
+    "line": "2026-12-27 13:41 RESULT (verified-numeric): LZ 2024 limit with the collision debris (\u03b7 = 0.2) \u2014 9 GeV: 1e-46 \u2192 1.3e-46 cm\u00b2, 11 GeV: 2.8e-47 \u2192 3.4e-47 cm\u00b2, 16 GeV: 6e-48 \u2192 7e-48 cm\u00b2, 21 GeV: 3.3e-48 \u2192 3.7e-48 cm\u00b2, 40 GeV: 2.1e-48 \u2192 2.1e-48 cm\u00b2; replication half max difference 0.3% [dar-c98c51c74ec8]"
+   },
+   "wide-binaries": {
+    "A": {
+     "close": 2614,
+     "wide": 752,
+     "ratio": 1.0229233684018695,
+     "ci95": [
+      0.9643457362792145,
+      1.1198120307853978
+     ],
+     "median_vtilde_close": 0.5501271400290274,
+     "median_vtilde_wide": 0.5627379071277796,
+     "newton": 1.0,
+     "mond_expected": 1.18
+    },
+    "B": {
+     "ci95": [
+      0.9726174724112475,
+      1.101612098844267
+     ],
+     "close": 2472,
+     "median_vtilde_close": 0.5611723546491525,
+     "median_vtilde_wide": 0.5810544236997004,
+     "mond_expected": 1.18,
+     "newton": 1.0,
+     "ratio": 1.03542952336449,
+     "wide": 731
+    },
+    "verdict": "newtonian",
+    "lines": [
+     "2026-12-27 13:41 RESULT (verified-numeric): wide binaries \u2014 ratio 1.023 (CI 0.964\u20131.120; 2614 close, 752 wide pairs, half A) \u2192 newtonian; half B 1.035 \u2192 newtonian [dar-7e714f539fe3] \u2014 KNOWN QUESTION"
+    ],
+    "line": "2026-12-27 13:41 RESULT (verified-numeric): wide binaries \u2014 ratio 1.023 (CI 0.964\u20131.120; 2614 close, 752 wide pairs, half A) \u2192 newtonian; half B 1.035 \u2192 newtonian [dar-7e714f539fe3] \u2014 KNOWN QUESTION"
+   }
   }
  },
  "feeds_seen": [
@@ -13903,5 +14367,140 @@
   "10.5281/zenodo.7765036Shibuya_SFGs.csv",
   "10.5281/zenodo.7765036hsyu_pd.csv"
  ],
- "feeds_query": 52
+ "feeds_query": 52,
+ "papers": [
+  {
+   "id": "2309.00041v2",
+   "title": "EDGE -- Dark matter or astrophysics? Breaking dark matter heating degeneracies with HI rotation in faint dwarf galaxies",
+   "query": "self-interacting dark matter galaxy rotation curves"
+  },
+  {
+   "id": "1312.3715v1",
+   "title": "Rotation curves in Bose-Einstein Condensate Dark Matter Halos",
+   "query": "self-interacting dark matter galaxy rotation curves"
+  },
+  {
+   "id": "1611.02716v1",
+   "title": "How the Self-Interacting Dark Matter Model Explains the Diverse Galactic Rotation Curves",
+   "query": "self-interacting dark matter galaxy rotation curves"
+  },
+  {
+   "id": "0510346v1",
+   "title": "The Dark Energy Survey",
+   "query": "self-interacting dark matter galaxy rotation curves"
+  },
+  {
+   "id": "1907.11775v1",
+   "title": "Dark matter haloes and subhaloes",
+   "query": "cored dark matter halo profiles"
+  },
+  {
+   "id": "1903.11427v2",
+   "title": "Halo Substructure Boosts to the Signatures of Dark Matter Annihilation",
+   "query": "cored dark matter halo profiles"
+  },
+  {
+   "id": "1809.09971v1",
+   "title": "Possible Couplings of Dark Matter",
+   "query": "cored dark matter halo profiles"
+  },
+  {
+   "id": "1910.08177v1",
+   "title": "Twelve Years of Galaxy Zoo",
+   "query": "modified gravity galaxy dynamics"
+  },
+  {
+   "id": "9910026v1",
+   "title": "Structure, dynamics and evolution of disk galaxies in a hierarchical formation scenario",
+   "query": "modified gravity galaxy dynamics"
+  },
+  {
+   "id": "2103.14095v2",
+   "title": "First-order perturbations of G\u00f6del-type metrics in non-dynamical Chern-Simons modified gravity",
+   "query": "modified gravity galaxy dynamics"
+  },
+  {
+   "id": "1409.4147v1",
+   "title": "The SAMI Galaxy Survey: first 1000 galaxies",
+   "query": "modified gravity galaxy dynamics"
+  }
+ ],
+ "pending_queries": [
+  "Gaia DR3 halo star data",
+  "Fuzzy dark matter simulation results"
+ ],
+ "thoughts": [
+  {
+   "time": "2026-12-27 13:45",
+   "thinking": "The results suggest that dark matter may have a cored structure with a sharp transition to a power-law density profile, which challenges the standard NFW cusps. However, the discrepancies between halves and the ambiguous results in some tests indicate the need for more detailed analysis. The recurring winner in halo shapes and the success of cored halos with free stellar mass-to-light ratios point toward a non-standard dark matter distribution.",
+   "hypothesis": "Dark matter may exhibit a cored density profile with a sharp transition to a power-law, which could be explained by self-interacting dark matter or modified gravity.",
+   "needs": [
+    "More detailed analysis of the cored halo profiles across different galaxy types",
+    "Independent verification of the self-interacting dark matter results across multiple datasets",
+    "Further investigation into the discrepancies between the halves of the datasets"
+   ],
+   "arxiv": [
+    [
+     "2309.00041v2",
+     "EDGE -- Dark matter or astrophysics? Breaking dark matter heating degeneracies with HI rotation in faint dwarf galaxies"
+    ],
+    [
+     "1312.3715v1",
+     "Rotation curves in Bose-Einstein Condensate Dark Matter Halos"
+    ],
+    [
+     "1611.02716v1",
+     "How the Self-Interacting Dark Matter Model Explains the Diverse Galactic Rotation Curves"
+    ],
+    [
+     "0510346v1",
+     "The Dark Energy Survey"
+    ],
+    [
+     "1907.11775v1",
+     "Dark matter haloes and subhaloes"
+    ],
+    [
+     "1903.11427v2",
+     "Halo Substructure Boosts to the Signatures of Dark Matter Annihilation"
+    ],
+    [
+     "1809.09971v1",
+     "Possible Couplings of Dark Matter"
+    ],
+    [
+     "1910.08177v1",
+     "Twelve Years of Galaxy Zoo"
+    ],
+    [
+     "9910026v1",
+     "Structure, dynamics and evolution of disk galaxies in a hierarchical formation scenario"
+    ],
+    [
+     "2103.14095v2",
+     "First-order perturbations of G\u00f6del-type metrics in non-dynamical Chern-Simons modified gravity"
+    ],
+    [
+     "1409.4147v1",
+     "The SAMI Galaxy Survey: first 1000 galaxies"
+    ]
+   ],
+   "wikipedia": "Dark matter",
+   "takeaways": [
+    "The study suggests that dark matter halos in low-mass dwarf galaxies maintain cuspy profiles, which could challenge models that predict cored profiles, indicating that dark matter heating may not significantly affect these systems.",
+    "The Bose-Einstein Condensate (BEC) model provides a good fit to rotation curves of various galaxies, similar to the NFW model, suggesting that BEC could be a viable alternative to standard dark matter models.",
+    "The self-interacting dark matter (SIDM) model explains the diverse rotation curves of spiral galaxies by reducing dark matter densities in the cores, aligning with observed data and addressing the cusp-core problem.",
+    "The Dark Energy Survey aims to measure dark energy and dark matter densities using multiple methods, highlighting the importance of multi-pronged approaches in cosmological studies."
+   ],
+   "next_test": "Test sidm",
+   "dataset_queries": [
+    "SPARC galaxy rotation curves dataset",
+    "Gaia DR3 halo star data",
+    "Fuzzy dark matter simulation results"
+   ]
+  }
+ ],
+ "feeds_done_queries": [
+  "SPARC galaxy rotation curves dataset"
+ ]
 }

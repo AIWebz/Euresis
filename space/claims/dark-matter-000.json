@@ -1366,7 +1366,7 @@
    }
   },
   "source": "dm_tests.py",
-  "statement": "Held-out likelihood comparison (free \u03a5): best model by total held-out likelihood = MOND / RAR (no dark matter), by galaxy votes = NFW (cold dark matter cusp), by median \u03c7\u00b2/N = Burkert (cored)",
+  "statement": "Held-out likelihood comparison (free \u03a5): the best model by total held-out likelihood is MOND / RAR (no dark matter) (galaxy votes favour NFW (cold dark matter cusp), median \u03c7\u00b2/N favours Burkert (cored); totals are dominated by a few badly fitted galaxies)",
   "status": "verified-numeric",
   "verifier": "held-out-half"
  },
@@ -1527,59 +1527,55 @@
  },
  {
   "evidence": {
-   "matched_gaps": [],
+   "matched_gaps": [
+    -19.0
+   ],
    "replication": {
     "bin_deg": 2.0,
     "gaps": [
      {
+      "count": 5,
+      "expected": 12.1781789254079,
+      "p": 0.01818529095591403,
+      "phi1": -41.0
+     },
+     {
       "count": 3,
-      "expected": 10.535020332047422,
-      "p": 0.0069636819231366515,
-      "phi1": -21.40981877335402
+      "expected": 10.373622755724277,
+      "p": 0.007850033139297802,
+      "phi1": -21.0
      }
     ],
     "phi1_range": [
-     -80.40981877335402,
-     9.639344069297172
+     -80.0,
+     8.0
     ],
     "stars": 445
    }
   },
-  "id": "dar-758a79036467",
+  "id": "dar-6d0a4e7ecdd1",
   "kind": "dark-matter",
   "novelty": "KNOWN: GD-1 gaps and spur (Price-Whelan & Bonaca 2018; Bonaca et al. 2019), possibly from a dark subhalo encounter; gaps alone do not fix the dark-matter type",
   "payload": {
    "bin_deg": 2.0,
    "gaps": [
     {
-     "count": 1,
-     "expected": 6.927464378047172,
-     "p": 0.0077727508376881,
-     "phi1": -64.20083728525779
-    },
-    {
-     "count": 2,
-     "expected": 9.113400449501261,
-     "p": 0.005689712991895102,
-     "phi1": -18.20083728525779
-    },
-    {
-     "count": 2,
-     "expected": 8.376676433716595,
-     "p": 0.010233758691699364,
-     "phi1": 5.799162714742209
+     "count": 3,
+     "expected": 9.276488067537082,
+     "p": 0.017442072417170988,
+     "phi1": -19.0
     }
    ],
    "phi1_range": [
-    -81.20083728525779,
-    7.870583761481992
+    -80.0,
+    8.0
    ],
    "stars": 489,
    "test": "cand-gd1"
   },
   "source": "dm_tests.py",
-  "statement": "GD-1 stellar stream (Gaia members): underdense gaps at \u03c61 \u2248 -64\u00b0, -18\u00b0, 6\u00b0 in the discovery half of 489 member stars",
-  "status": "refuted",
+  "statement": "GD-1 stellar stream (Gaia members): underdense gaps at \u03c61 \u2248 -19\u00b0 in the discovery half of 489 member stars",
+  "status": "verified-numeric",
   "verifier": "held-out-half"
  },
  {
