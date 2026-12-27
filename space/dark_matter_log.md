@@ -140,3 +140,4 @@
 - 2026-12-27 17:08 THINKING: Dark matter may exhibit a core-cusp transition with a sharp density profile, and self-interactions could explain some observed structures without requiring additional particles. — needs: High-resolution simulations of dark matter halos with core-cusp transitions; More precise measurements of dwarf galaxy mass-to-light ratios; Observations of dark matter subhalos in stellar streams — read 2 new arXiv papers (151 s)
 - 2026-12-27 17:12 dark-matter data feeds: 1718 datasets read so far, 2 confirmed relations this slice
 - 2026-12-27 17:29 segment end: 3064 halo shapes tried, 37 beat the standard models on half A (1414 s)
+- 2026-12-27 17:29 segment start (budget 30 min; 3064 halo shapes tried so far)
