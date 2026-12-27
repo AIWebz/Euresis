@@ -421179,10 +421179,15 @@
   "verifier": "held-out-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "doi": "10.5281/zenodo.17957444",
+   "held_out_r2": 0.9467,
+   "held_out_rows": 75,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
   "id": "emp-753e5008c9cb",
   "kind": "empirical",
-  "novelty": "not checked",
+  "novelty": "KNOWN: astrometric uncertainties (Gaia-type errors all scale with source brightness) \u2014 not a discovery",
   "payload": {
    "dataset": "d4f03e53b811d31b.csv",
    "doi": "10.5281/zenodo.17957444",
@@ -421197,7 +421202,331 @@
   },
   "source": "datafeeds.py",
   "statement": "In 'Gaia Wide Binaries (5 kpc)' (Zenodo, doi 10.5281/zenodo.17957444): 'age1_err_bot' is linear in 'age1_err_top' (R\u00b2 = 0.954 on the discovery half)",
-  "status": "candidate",
-  "verifier": null
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.17957444",
+   "held_out_r2": 0.9656,
+   "held_out_rows": 75,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-6215641256ea",
+  "kind": "empirical",
+  "novelty": "KNOWN: astrometric uncertainties (Gaia-type errors all scale with source brightness) \u2014 not a discovery",
+  "payload": {
+   "dataset": "d4f03e53b811d31b.csv",
+   "doi": "10.5281/zenodo.17957444",
+   "form": "linear",
+   "params": [
+    -0.028218683510418927,
+    0.9817013041412213
+   ],
+   "seed": 2052280951,
+   "x": "age2_err_top",
+   "y": "age2_err_bot"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Gaia Wide Binaries (5 kpc)' (Zenodo, doi 10.5281/zenodo.17957444): 'age2_err_bot' is linear in 'age2_err_top' (R\u00b2 = 0.974 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.15164171",
+   "held_out_r2": 0.896,
+   "held_out_rows": 500,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-08f041320233",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "efe20d28526b3a3c.csv",
+   "doi": "10.5281/zenodo.15164171",
+   "form": "logarithmic",
+   "params": [
+    0.0012598126280666865,
+    0.001992554167208292
+   ],
+   "seed": 3143678321,
+   "x": "P_F_MIN",
+   "y": "DELTA_Z_C20_DES_2"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Figure Data for \"A Unified Photometric Redshift Calibration for Weak Lensing Surveys using' (Zenodo, doi 10.5281/zenodo.15164171): 'DELTA_Z_C20_DES_2' grows logarithmically in 'P_F_MIN' (R\u00b2 = 0.904 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.15025832",
+   "held_out_r2": 0.9631,
+   "held_out_rows": 161,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-92c56553ca5b",
+  "kind": "empirical",
+  "novelty": "KNOWN: telescope photometry pipeline quantities (flux, background, centroids \u2014 instrument systematics) \u2014 not a discovery",
+  "payload": {
+   "dataset": "d719793f966d355b.csv",
+   "doi": "10.5281/zenodo.15025832",
+   "form": "linear",
+   "params": [
+    -1.3286448699370195e-05,
+    1.0013166493404793
+   ],
+   "seed": 4076878879,
+   "x": "centre_0_max_lh",
+   "y": "centre_0_median_pdf"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Euclid Quick Data Release (Q1): The Strong Lensing Discovery Engine' (Zenodo, doi 10.5281/zenodo.15025832): 'centre_0_median_pdf' is linear in 'centre_0_max_lh' (R\u00b2 = 1.000 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.15025832",
+   "held_out_r2": 0.9699,
+   "held_out_rows": 161,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-991ef5a42554",
+  "kind": "empirical",
+  "novelty": "KNOWN: telescope photometry pipeline quantities (flux, background, centroids \u2014 instrument systematics) \u2014 not a discovery",
+  "payload": {
+   "dataset": "d719793f966d355b.csv",
+   "doi": "10.5281/zenodo.15025832",
+   "form": "linear",
+   "params": [
+    8.700419202039312e-06,
+    1.0003296161399047
+   ],
+   "seed": 4076878879,
+   "x": "centre_1_max_lh",
+   "y": "centre_1_median_pdf"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Euclid Quick Data Release (Q1): The Strong Lensing Discovery Engine' (Zenodo, doi 10.5281/zenodo.15025832): 'centre_1_median_pdf' is linear in 'centre_1_max_lh' (R\u00b2 = 1.000 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.15025832",
+   "held_out_r2": 0.9724,
+   "held_out_rows": 1206,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-213ab96f0d9f",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "2995fb97f7eb8f7b.csv",
+   "doi": "10.5281/zenodo.15025832",
+   "form": "linear",
+   "params": [
+    -160109.22212502075,
+    0.001569864299480288
+   ],
+   "seed": 3949666176,
+   "x": "tile_index",
+   "y": "right_ascension"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Euclid Quick Data Release (Q1): The Strong Lensing Discovery Engine' (Zenodo, doi 10.5281/zenodo.15025832): 'right_ascension' is linear in 'tile_index' (R\u00b2 = 0.974 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.15025832",
+   "held_out_r2": 0.9691,
+   "held_out_rows": 1206,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-2b88f6ee6f0c",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "2995fb97f7eb8f7b.csv",
+   "doi": "10.5281/zenodo.15025832",
+   "form": "linear",
+   "params": [
+    -72.52470152354492,
+    0.5121878963771264
+   ],
+   "seed": 3949666176,
+   "x": "right_ascension",
+   "y": "declination"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Euclid Quick Data Release (Q1): The Strong Lensing Discovery Engine' (Zenodo, doi 10.5281/zenodo.15025832): 'declination' is linear in 'right_ascension' (R\u00b2 = 0.971 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.15025832",
+   "held_out_r2": 0.4839,
+   "held_out_rows": 1206,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-5bf58a4d38a3",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "2995fb97f7eb8f7b.csv",
+   "doi": "10.5281/zenodo.15025832",
+   "form": "linear",
+   "params": [
+    3.6556974774115822,
+    0.0007138884037241131
+   ],
+   "seed": 3949666176,
+   "x": "segmentation_area",
+   "y": "flux_vis_1fwhm_aper"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Euclid Quick Data Release (Q1): The Strong Lensing Discovery Engine' (Zenodo, doi 10.5281/zenodo.15025832): 'flux_vis_1fwhm_aper' is linear in 'segmentation_area' (R\u00b2 = 0.937 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.15025832",
+   "held_out_r2": 0.9564,
+   "held_out_rows": 151,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-4d584de6fa09",
+  "kind": "empirical",
+  "novelty": "KNOWN: telescope photometry pipeline quantities (flux, background, centroids \u2014 instrument systematics) \u2014 not a discovery",
+  "payload": {
+   "dataset": "5f648a24cd93f6a0.csv",
+   "doi": "10.5281/zenodo.15025832",
+   "form": "linear",
+   "params": [
+    3423.2922154629186,
+    358.13168282826075
+   ],
+   "seed": 3152820972,
+   "x": "vis_total_lens_flux_max_lh",
+   "y": "nir_y_total_lens_flux_max_lh"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Euclid Quick Data Release (Q1): The Strong Lensing Discovery Engine' (Zenodo, doi 10.5281/zenodo.15025832): 'nir_y_total_lens_flux_max_lh' is linear in 'vis_total_lens_flux_max_lh' (R\u00b2 = 0.948 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.15025832",
+   "held_out_r2": 0.9568,
+   "held_out_rows": 151,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-6bdd74c36c98",
+  "kind": "empirical",
+  "novelty": "KNOWN: telescope photometry pipeline quantities (flux, background, centroids \u2014 instrument systematics) \u2014 not a discovery",
+  "payload": {
+   "dataset": "5f648a24cd93f6a0.csv",
+   "doi": "10.5281/zenodo.15025832",
+   "form": "linear",
+   "params": [
+    3430.066872889493,
+    357.8190489414221
+   ],
+   "seed": 3152820972,
+   "x": "vis_total_lens_flux_max_lh",
+   "y": "nir_y_total_lens_flux_median_pdf"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Euclid Quick Data Release (Q1): The Strong Lensing Discovery Engine' (Zenodo, doi 10.5281/zenodo.15025832): 'nir_y_total_lens_flux_median_pdf' is linear in 'vis_total_lens_flux_max_lh' (R\u00b2 = 0.948 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.15025832",
+   "held_out_r2": 0.9561,
+   "held_out_rows": 151,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-b2ed7ee3a684",
+  "kind": "empirical",
+  "novelty": "KNOWN: telescope photometry pipeline quantities (flux, background, centroids \u2014 instrument systematics) \u2014 not a discovery",
+  "payload": {
+   "dataset": "5f648a24cd93f6a0.csv",
+   "doi": "10.5281/zenodo.15025832",
+   "form": "linear",
+   "params": [
+    3424.434815163797,
+    358.0750919573058
+   ],
+   "seed": 3152820972,
+   "x": "vis_total_lens_flux_median_pdf",
+   "y": "nir_y_total_lens_flux_max_lh"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Euclid Quick Data Release (Q1): The Strong Lensing Discovery Engine' (Zenodo, doi 10.5281/zenodo.15025832): 'nir_y_total_lens_flux_max_lh' is linear in 'vis_total_lens_flux_median_pdf' (R\u00b2 = 0.948 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.15025832",
+   "held_out_r2": 0.9565,
+   "held_out_rows": 151,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-9f517be4b5a5",
+  "kind": "empirical",
+  "novelty": "KNOWN: telescope photometry pipeline quantities (flux, background, centroids \u2014 instrument systematics) \u2014 not a discovery",
+  "payload": {
+   "dataset": "5f648a24cd93f6a0.csv",
+   "doi": "10.5281/zenodo.15025832",
+   "form": "linear",
+   "params": [
+    3431.19535631203,
+    357.76287805396714
+   ],
+   "seed": 3152820972,
+   "x": "vis_total_lens_flux_median_pdf",
+   "y": "nir_y_total_lens_flux_median_pdf"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Euclid Quick Data Release (Q1): The Strong Lensing Discovery Engine' (Zenodo, doi 10.5281/zenodo.15025832): 'nir_y_total_lens_flux_median_pdf' is linear in 'vis_total_lens_flux_median_pdf' (R\u00b2 = 0.949 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18938310",
+   "held_out_r2": 0.984,
+   "held_out_rows": 6791,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-eead1395e5c2",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "ec3dca72e721cbd5.csv",
+   "doi": "10.5281/zenodo.18938310",
+   "form": "power law",
+   "params": [
+    1.4154727712910866,
+    0.979175839648447
+   ],
+   "seed": 4010487519,
+   "x": "bayes.agn.accretion_power",
+   "y": "bayes.agn.luminosity"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Catalogue of Merger Classifications and Physical Properties in the COSMOS-Web Field' (Zenodo, doi 10.5281/zenodo.18938310): 'bayes.agn.luminosity' follows a power law in 'bayes.agn.accretion_power' (R\u00b2 = 0.983 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
