@@ -421042,5 +421042,54 @@
   "statement": "In 'M68 stellar stream' (Zenodo, doi 10.5281/zenodo.23728706): 'phot_g_mean_mag' grows logarithmically in 'pmdec_error' (R\u00b2 = 0.993 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.19736686",
+   "held_out_r2": 0.9284,
+   "held_out_rows": 648,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-fccc586f7add",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "6c07cb8ba1f1f948.csv",
+   "doi": "10.5281/zenodo.19736686",
+   "form": "linear",
+   "params": [
+    0.6667732295531398,
+    64.74515061045066
+   ],
+   "seed": 3645791520,
+   "x": "Plx",
+   "y": "PM"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Gaia-Sausage-Enceladus: Lithium evolution from early red-giant-branch and main-sequence st' (Zenodo, doi 10.5281/zenodo.19736686): 'PM' is linear in 'Plx' (R\u00b2 = 0.969 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": null,
+  "id": "emp-852846b32a9a",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "cc1e17bfbabc851e.csv",
+   "doi": "10.5281/zenodo.6584250",
+   "form": "power law",
+   "params": [
+    0.15628823509973544,
+    1.0211423617383013
+   ],
+   "seed": 838140600,
+   "x": "ra_error",
+   "y": "dec_error"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Gaia EDR3 in nearby galaxies' (Zenodo, doi 10.5281/zenodo.6584250): 'dec_error' follows a power law in 'ra_error' (R\u00b2 = 0.992 on the discovery half)",
+  "status": "candidate",
+  "verifier": null
  }
 ]
