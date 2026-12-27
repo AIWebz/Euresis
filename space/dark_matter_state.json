@@ -8969,6 +8969,78 @@
    "median": 3.564,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm Fuzzy Halo #1512": {
+   "expr": "1/(x*(1 + x**1.2)**0.6*(1 + x**0.8)**0.4*(1 + x**1.8)**0.2*(1 + x**0.3)**0.5)",
+   "median": 2.537,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Baryonic Feedback Halo #1513": {
+   "expr": "1/(x*(1 + x**1.1)**0.5*(1 + x**0.9)**0.5*(1 + x**2)**0.3*(1 + x**0.5)**0.2)",
+   "median": 2.052,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Cold Dark Matter Halo": {
+   "expr": "1/(x*(1 + x**1.3)**0.5*(1 + x**0.7)**0.5*(1 + x**1.5)**0.3*(1 + x**0.4)**0.2)",
+   "median": 2.576,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.61,3.01,0.78)": {
+   "expr": "x**(-0.78)*(1+x**5.61)**((0.78-3.01)/5.61)",
+   "median": 3.397,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Einasto \u03b1=0.351": {
+   "expr": "exp(-(2/0.351)*(x**0.351-1))",
+   "median": 2.943,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Einasto \u03b1=1.029": {
+   "expr": "exp(-(2/1.029)*(x**1.029-1))",
+   "median": 4.404,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3.68,2.23,0.2)": {
+   "expr": "x**(-0.2)*(1+x**3.68)**((0.2-2.23)/3.68)",
+   "median": 2.187,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(4.15,2.87,0.75) with cut-off at 20.2 r_s": {
+   "expr": "x**(-0.75)*(1+x**4.15)**((0.75-2.87)/4.15)*exp(-x/20.2)",
+   "median": 3.305,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3.01,3.1,0.49)": {
+   "expr": "x**(-0.49)*(1+x**3.01)**((0.49-3.1)/3.01)",
+   "median": 2.794,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(4.54,3.52,0.18)": {
+   "expr": "x**(-0.18)*(1+x**4.54)**((0.18-3.52)/4.54)",
+   "median": 5.122,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1.26,3.0,0.68)": {
+   "expr": "x**(-0.68)*(1+x**1.26)**((0.68-3.0)/1.26)",
+   "median": 2.756,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(4.56,2.02,0.21)": {
+   "expr": "x**(-0.21)*(1+x**4.56)**((0.21-2.02)/4.56)",
+   "median": 1.523,
+   "ok_A": true,
+   "why": "beats standard models on half A"
   }
  },
  "done": {
@@ -10507,7 +10579,85 @@
   "10.5281/zenodo.22308802ABIOTIC_HYDRA_BS.csv",
   "10.5281/zenodo.3517025dataset.sw.t-5d.ft.flare_t2d.csv",
   "10.5281/zenodo.3517025dataset.sw.t-5d.ft.flare_t1d.csv",
-  "10.5281/zenodo.3517025dataset.sw.t-5d.ft.flare_t3d.csv"
+  "10.5281/zenodo.3517025dataset.sw.t-5d.ft.flare_t3d.csv",
+  "10.5281/zenodo.24783628gaia_dr4_v35_zero_points.csv",
+  "10.5281/zenodo.24783628gaia_dr4_200pc_ucd_candidates_with_parallax.csv",
+  "10.5281/zenodo.24783628gaia_dr4_v35_passbands.csv",
+  "10.5281/zenodo.23201969CSPN_for_15PNe.csv",
+  "10.5281/zenodo.23201969distance_for_1066PNe.csv",
+  "10.5281/zenodo.25270669velocities.csv",
+  "10.5281/zenodo.25270669orbit.csv",
+  "10.5281/zenodo.23396698CHI2_WDMS.csv",
+  "10.5281/zenodo.23749288diagnostic_image_manifest.csv",
+  "10.5281/zenodo.23749288cluster_to_batch.csv",
+  "10.5281/zenodo.19412352gaia_lsp_750pc_sed_fit_machine_readable.csv",
+  "10.5281/zenodo.25269728table1.csv",
+  "10.5281/zenodo.25269728corrected.csv",
+  "10.5281/zenodo.24432646lightcurve_masked.csv",
+  "10.5281/zenodo.24432646analysis__ztf_20607_lightcurves.csv",
+  "10.5281/zenodo.24432646lightcurve.csv",
+  "10.5281/zenodo.24429673analysis__ztf_18651_lightcurves.csv",
+  "10.5281/zenodo.24429673lightcurve.csv",
+  "10.5281/zenodo.24429673lightcurve_masked.csv",
+  "10.5281/zenodo.3776500ts_cities.csv",
+  "10.5281/zenodo.3776500tg_ens_mean_0.1deg_reg_v20.0e_Paris_daily.csv",
+  "10.5281/zenodo.3540705diamonds.csv",
+  "10.5281/zenodo.17641587observed_Kepler_Wolniewicz21_best.csv",
+  "10.5281/zenodo.17641587total_Kepler_Wolniewicz21_best.csv",
+  "10.5281/zenodo.17641587obs_frac_Kepler_Wolniewicz21.csv",
+  "10.5281/zenodo.24355675mcmicro_dummy_quantification.csv",
+  "10.5281/zenodo.24355675mcmicro_dummy_markers.csv",
+  "10.5281/zenodo.24355675seqfish_dummy_TranscriptList.csv",
+  "10.5281/zenodo.24355675curio_dummy_Metrics.csv",
+  "10.5281/zenodo.24355675seqfish_dummy_CellCoordinates.csv",
+  "10.5281/zenodo.24355675seqfish_dummy_CellxGene.csv",
+  "10.5281/zenodo.10717903Subj_10.csv",
+  "10.5281/zenodo.10717903Subj_9.csv",
+  "10.5281/zenodo.10717903Subj_20.csv",
+  "10.5281/zenodo.10717903Subj_18.csv",
+  "10.5281/zenodo.10717903Subj_17.csv",
+  "10.5281/zenodo.10717903Subj_11.csv",
+  "10.5281/zenodo.10717903Subj_3.csv",
+  "10.5281/zenodo.10717903Subj_14.csv",
+  "10.5281/zenodo.10717903Subj_5.csv",
+  "10.5281/zenodo.10717903Subj_19.csv",
+  "10.5281/zenodo.10717903Subj_15.csv",
+  "10.5281/zenodo.10717903Subj_7.csv",
+  "10.5281/zenodo.10717903Subj_12.csv",
+  "10.5281/zenodo.10717903Subj_4.csv",
+  "10.5281/zenodo.10717903Subj_6.csv",
+  "10.5281/zenodo.10717903Subj_2.csv",
+  "10.5281/zenodo.10717903Subj_1.csv",
+  "10.5281/zenodo.10717903Subj_13.csv",
+  "10.5281/zenodo.10717903Subj_16.csv",
+  "10.5281/zenodo.10717903Subj_8.csv",
+  "10.5281/zenodo.15097974A194_class.csv",
+  "10.5281/zenodo.23174909DEBASS_DR05_master.csv",
+  "10.5281/zenodo.23174909Foundation_master.csv",
+  "10.5281/zenodo.13732784allmarkers.csv",
+  "10.5281/zenodo.13732784conserved_markers.csv",
+  "10.5281/zenodo.13732784markers.csv",
+  "10.5281/zenodo.13732784markersDESeq2.csv",
+  "10.5281/zenodo.13732784markersMAST.csv",
+  "10.5281/zenodo.13732784markersLimma.csv",
+  "10.5281/zenodo.21931967sdss_galaxy_table.csv",
+  "10.5281/zenodo.18940513markersDESeq2.csv",
+  "10.5281/zenodo.18940513markersLimma.csv",
+  "10.5281/zenodo.18940513allmarkers.csv",
+  "10.5281/zenodo.18940513conserved_markers.csv",
+  "10.5281/zenodo.18940513markersMAST.csv",
+  "10.5281/zenodo.18940513markers.csv",
+  "10.5281/zenodo.21355312accessions.csv",
+  "10.5281/zenodo.24351915lemur_dr1_objects.csv",
+  "10.5281/zenodo.24351915lemur_dr1_obsids.csv",
+  "10.5281/zenodo.24351915lemur_dr1_neighbors.csv",
+  "10.5281/zenodo.19711065nIG_HI_catalog.csv",
+  "10.5281/zenodo.17653091jolines_minijpas_zenodo.csv",
+  "10.5281/zenodo.17653091jolines_edr_zenodo.csv",
+  "10.5281/zenodo.17653091jolines_jnep_zenodo.csv",
+  "10.5281/zenodo.20985690r0_rar_residual_4.3_summary.csv",
+  "10.5281/zenodo.24620390lightcurve_masked.csv",
+  "10.5281/zenodo.24620390lightcurve.csv"
  ],
- "feeds_query": 34
+ "feeds_query": 42
 }
