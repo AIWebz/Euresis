@@ -420971,7 +420971,7 @@
   },
   "id": "emp-6a7a0024dd7c",
   "kind": "empirical",
-  "novelty": "not checked",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
   "payload": {
    "dataset": "a46844a5a10b2889.csv",
    "doi": "10.5281/zenodo.23728706",
@@ -420986,6 +420986,60 @@
   },
   "source": "datafeeds.py",
   "statement": "In 'M68 stellar stream' (Zenodo, doi 10.5281/zenodo.23728706): 'phot_g_mean_mag' grows logarithmically in 'parallax_error' (R\u00b2 = 0.993 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23728706",
+   "held_out_r2": 0.9677,
+   "held_out_rows": 79,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-5554306a7821",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "a46844a5a10b2889.csv",
+   "doi": "10.5281/zenodo.23728706",
+   "form": "logarithmic",
+   "params": [
+    20.684386332955736,
+    1.4117508235567282
+   ],
+   "seed": 3099284030,
+   "x": "pmra_error",
+   "y": "phot_g_mean_mag"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'M68 stellar stream' (Zenodo, doi 10.5281/zenodo.23728706): 'phot_g_mean_mag' grows logarithmically in 'pmra_error' (R\u00b2 = 0.993 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23728706",
+   "held_out_r2": 0.9677,
+   "held_out_rows": 79,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-c619ed117237",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "a46844a5a10b2889.csv",
+   "doi": "10.5281/zenodo.23728706",
+   "form": "logarithmic",
+   "params": [
+    20.89063270743514,
+    1.4117508235567313
+   ],
+   "seed": 3099284030,
+   "x": "pmdec_error",
+   "y": "phot_g_mean_mag"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'M68 stellar stream' (Zenodo, doi 10.5281/zenodo.23728706): 'phot_g_mean_mag' grows logarithmically in 'pmdec_error' (R\u00b2 = 0.993 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
  }
