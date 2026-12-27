@@ -12511,3 +12511,4 @@ A Structure–Property Machine Learni' (Figshare, doi 10.1021/acs.jcim.6c01153.s
 - 2026-12-27 00:32 FINDING (confirmed on held-out rows): In 'Snaps of a tiny amphipod push the boundary of ultrafast, repeatable movement' (Zenodo, doi 10.5061/dryad.15dv41nvp): 'vid_dactyl_length_mm' follows a power law in 'dactyl_px' (R² = 0.939 on the discovery half); held-out R² = 0.937 [emp-3177f42e4eec]
 - 2026-12-27 00:32 FINDING (confirmed on held-out rows): In 'Snaps of a tiny amphipod push the boundary of ultrafast, repeatable movement' (Zenodo, doi 10.5061/dryad.15dv41nvp): 'vid_dactyl_length_mm' follows a power law in 'propodus_px' (R² = 0.961 on the discovery half); held-out R² = 0.942 [emp-a7f7423132cd]
 - 2026-12-27 00:32 data feeds: 76301 datasets analysed so far, 10980 confirmed findings
+- 2026-12-27 03:40 data feeds: online
