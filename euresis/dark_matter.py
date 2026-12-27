@@ -167,8 +167,9 @@ def shape_mass(expr: str):
             rho = np.asarray(f(X), dtype=float) * np.ones_like(X)
     except Exception:
         return None
-    if not np.all(np.isfinite(rho)) or np.any(rho <= 0):
+    if not np.all(np.isfinite(rho)) or np.any(rho < 0) or rho[0] <= 0:
         return None
+    rho = np.maximum(rho, 1e-300)                       # steep outer cut-offs underflow far out; that is not invalid
     lr = np.log(rho)
     slope0 = -(lr[1] - lr[0]) / (LX[1] - LX[0])
     if slope0 >= 2.9:                                   # infinite mass at the centre
@@ -618,6 +619,32 @@ def _grid_shapes() -> list[tuple[str, str]]:
     return out
 
 
+def _norm(expr: str) -> str:
+    return re.sub(r"\s+", "", str(expr))
+
+
+def _random_shapes(n=3) -> list[tuple[str, str]]:
+    """Continuous random draws from broad profile families, used once the fixed grid is exhausted and when the
+    model only repeats itself: generalised Zhao, Einasto, and Zhao cores with an exponential outer cut-off."""
+    import random
+    out = []
+    for _ in range(n):
+        k = random.random()
+        a_, b_, g_ = round(random.uniform(0.5, 6), 2), round(random.uniform(1.6, 4.5), 2), round(random.uniform(0, 1.3), 2)
+        if b_ <= g_ + 0.3:
+            b_ = round(g_ + 1.5, 2)
+        if k < 0.55:
+            out.append((f"Zhao (α,β,γ)=({a_},{b_},{g_})", f"x**(-{g_})*(1+x**{a_})**(({g_}-{b_})/{a_})"))
+        elif k < 0.8:
+            al = round(random.uniform(0.05, 1.5), 3)
+            out.append((f"Einasto α={al}", f"exp(-(2/{al})*(x**{al}-1))"))
+        else:
+            c_ = round(random.uniform(2, 30), 1)
+            out.append((f"Zhao (α,β,γ)=({a_},{b_},{g_}) with cut-off at {c_} r_s",
+                        f"x**(-{g_})*(1+x**{a_})**(({g_}-{b_})/{a_})*exp(-x/{c_})"))
+    return out
+
+
 def _propose_llm(st, n=4, echo=print) -> list[tuple[str, str]]:
     from . import local_llm
     if not local_llm.available() or local_llm.chat_active():
@@ -625,6 +652,9 @@ def _propose_llm(st, n=4, echo=print) -> list[tuple[str, str]]:
     tried = sorted(st["tried"].items(), key=lambda kv: kv[1].get("median", 1e9))
     best = "\n".join(f"  {k}: median outer chi2/N {v.get('median', float('nan')):.2f}" for k, v in tried[:6])
     bad = "\n".join(f"  {k} [{v.get('why', 'worse')}]" for k, v in tried[-4:]) if len(tried) > 6 else ""
+    recent = [v.get("expr") for k, v in list(st["tried"].items())[-40:] if k.startswith("model:")][-12:]
+    if recent:
+        bad += "\nAlready tried — do NOT repeat these or trivial rescalings of them:\n" + "\n".join(f"  {e}" for e in recent)
     msg = ("Dark matter halos of galaxies. rho(x) is the halo density in units of a scale density, x = r/r_s.\n"
            "Standard shapes: NFW 1/(x*(1+x)**2); Burkert 1/((1+x)*(1+x**2)); isothermal 1/(1+x**2).\n"
            f"Best tried so far (lower is better, predicting outer rotation curves of 175 galaxies):\n{best}\n"
@@ -664,20 +694,17 @@ def open_search(reg: Registry, st: dict, deadline: float, echo=print):
             except Exception as e:
                 echo(f"  model proposals failed: {type(e).__name__}: {e}")
         llm_turn = not llm_turn
+        seen = {_norm(v.get("expr")) for v in st["tried"].values()}
+        batch = [b for b in batch if _norm(b[1]) not in seen]          # the model often repeats itself
         if not batch:
             batch, queue = queue[:3], queue[3:]
         if not batch:
-            llm_turn = True
-            from . import local_llm
-            if not local_llm.available():
-                log("open search: grid exhausted and no local model — waiting for new data", echo)
-                return
-            continue
+            batch = _random_shapes(3)                                  # grid exhausted: keep exploring continuously
         for name, expr in batch:
             if time.time() > deadline - 20:
                 return
             key = name if name not in st["tried"] else f"{name} #{len(st['tried'])}"
-            if expr in {v.get("expr") for v in st["tried"].values()}:
+            if _norm(expr) in {_norm(v.get("expr")) for v in st["tried"].values()}:
                 continue
             lm = shape_mass(expr)
             if lm is None:
