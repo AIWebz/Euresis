@@ -94,3 +94,4 @@
 - 2026-12-27 13:16 segment end: 1923 halo shapes tried, 34 beat the standard models on half A (1791 s)
 - 2026-12-27 13:16 segment start (budget 23 min; 1923 halo shapes tried so far)
 - 2026-12-27 13:21 dark-matter data feeds: 1355 datasets read so far, 13 confirmed relations this slice
+- 2026-12-27 13:40 segment end: 2048 halo shapes tried, 34 beat the standard models on half A (1397 s)
