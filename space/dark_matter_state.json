@@ -2693,6 +2693,102 @@
    "median": 13.823,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm Feedback Halo #466": {
+   "expr": "1/(x**1.8 * (1 + x**2)**0.6)",
+   "median": 11.937,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Baryonic Oscillation Halo": {
+   "expr": "1/(x**2 + x**1.3 + x**0.8 + 1)",
+   "median": 2.275,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.19,3.03,0.07)": {
+   "expr": "x**(-0.07)*(1+x**5.19)**((0.07-3.03)/5.19)",
+   "median": 4.478,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3.43,4.21,0.61)": {
+   "expr": "x**(-0.61)*(1+x**3.43)**((0.61-4.21)/3.43)",
+   "median": 3.9,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3.37,3.73,0.09) with cut-off at 3.7 r_s": {
+   "expr": "x**(-0.09)*(1+x**3.37)**((0.09-3.73)/3.37)*exp(-x/3.7)",
+   "median": 5.801,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Self-Interacting Halo #471": {
+   "expr": "1/(x**2 * (1 + x**2)**0.5 * (1 + x**1.5))",
+   "median": 23.399,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Fuzzy Wave Halo #472": {
+   "expr": "1/(x**1.8 * (1 + x**2)**0.6 * (1 + x**0.8))",
+   "median": 12.956,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm Feedback Halo #473": {
+   "expr": "1/(x**1.5 * (1 + x**2)**0.7 * (1 + x**1.2))",
+   "median": 4.043,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Baryonic Wave Halo #474": {
+   "expr": "1/(x**2 * (1 + x**2)**0.5 * (1 + x**1.3))",
+   "median": 23.542,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.72,2.28,0.66)": {
+   "expr": "x**(-0.66)*(1+x**5.72)**((0.66-2.28)/5.72)",
+   "median": 2.175,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.71,4.39,0.09)": {
+   "expr": "x**(-0.09)*(1+x**5.71)**((0.09-4.39)/5.71)",
+   "median": 12.579,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2.16,2.29,0.27) with cut-off at 29.7 r_s": {
+   "expr": "x**(-0.27)*(1+x**2.16)**((0.27-2.29)/2.16)*exp(-x/29.7)",
+   "median": 2.784,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Interacting Warm Halo": {
+   "expr": "1/(x**1.5 * (1 + x**2)**0.5 * (1 + x**1.8))",
+   "median": 3.847,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(4.54,3.83,0.27)": {
+   "expr": "x**(-0.27)*(1+x**4.54)**((0.27-3.83)/4.54)",
+   "median": 5.417,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2.76,3.39,0.64)": {
+   "expr": "x**(-0.64)*(1+x**2.76)**((0.64-3.39)/2.76)",
+   "median": 3.555,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1.45,2.58,0.03) with cut-off at 13.6 r_s": {
+   "expr": "x**(-0.03)*(1+x**1.45)**((0.03-2.58)/1.45)*exp(-x/13.6)",
+   "median": 2.489,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
@@ -3648,7 +3744,30 @@
   "10.5281/zenodo.16919342Fig11_D.csv",
   "10.5281/zenodo.16919342Fig13_Read2019.csv",
   "10.5281/zenodo.16919342Fig12.csv",
-  "10.5281/zenodo.16919342Fig1-2.csv"
+  "10.5281/zenodo.16919342Fig1-2.csv",
+  "10.5281/zenodo.4914484lc_fullsample.csv",
+  "10.5281/zenodo.10065891Tables_1_3_star_planet_systems.csv",
+  "10.5281/zenodo.10065891Table_4_tidal_interaction.csv",
+  "10.5281/zenodo.10065891Table_2_flares.csv",
+  "10.5061/dryad.v8n3gv3Sigurdsson_2019_ValgusMomentClusterAnalysis.csv",
+  "10.5281/zenodo.23890877Catalog_of_3p4um_Variable_WDs_Guidry+2024.csv",
+  "10.5281/zenodo.23890877Full_Variable_WDs_in_WISE_Sample_Guidry+2024.csv",
+  "10.5281/zenodo.23875628GaiaDR3_NearbySources.csv",
+  "10.5281/zenodo.23875628BailerXMatch_results.csv",
+  "10.5281/zenodo.23875628Gaia_MOCA_results.csv",
+  "10.5281/zenodo.23875628Gaia_designations_MOCA.csv",
+  "10.5281/zenodo.23875628SRSC_GaiaGSPhot.csv",
+  "10.5281/zenodo.23875628SRSC_TARS.csv",
+  "10.5281/zenodo.23875628SRSC_GaiaEDR3Dist.csv",
+  "10.5281/zenodo.23875628SRSC_eROSITA.csv",
+  "10.5281/zenodo.23875628SRSC_WISE.csv",
+  "10.5281/zenodo.23875628Simbad_designations_MOCA.csv",
+  "10.5281/zenodo.23875628Simbad_MOCA_results.csv",
+  "10.5281/zenodo.23875628StarsTable_forXMatch.csv",
+  "10.5281/zenodo.23875628ROSAT_info.csv",
+  "10.5281/zenodo.23875628SRSC_ROSAT.csv",
+  "10.5281/zenodo.23875628WISE_XMatch_results.csv",
+  "10.5281/zenodo.23875628SRSC_GaiaDR3.csv"
  ],
- "feeds_query": 15
+ "feeds_query": 17
 }
