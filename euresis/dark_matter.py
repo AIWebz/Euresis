@@ -283,6 +283,14 @@ def verify_claim(p: dict) -> tuple[str, dict]:
         base["RAR / MOND"] = score_rar(gals, p["a0"], "B")
         mine = score_shape(gals, lm, "B")
         ok, ev = _beats(mine, base)
+        # every half-A pass gets one try on half B; correct the significance for how many tries were made
+        n_b = max(1, int(p.get("replication_tries", 1)))
+        ev["replication_tries"] = n_b
+        ev["p_threshold"] = round(0.05 / n_b, 5)
+        if ok and ev.get("wilcoxon_p", 1.0) >= 0.05 / n_b:
+            ok = False
+            ev["reason"] = (f"Wilcoxon p = {ev.get('wilcoxon_p')} is not below 0.05/{n_b} after correcting for "
+                            f"{n_b} replication tries")
         return ("verified-numeric" if ok else "refuted"), ev
     if t == "surface-density":
         rep = _surface_density(sparc(), "B")
@@ -724,7 +732,8 @@ def open_search(reg: Registry, st: dict, deadline: float, echo=print):
                               f"rotation curves of SPARC galaxies better than {ev['best_standard']} (median χ²/N "
                               f"{ev['median_outer_chi2']} vs {ev['best_standard_median']}, wins "
                               f"{ev['head_to_head_win_rate']:.0%} head-to-head)",
-                              {"test": "new-shape", "expr": expr, "name": name, "a0": a0, "discovery": ev},
+                              {"test": "new-shape", "expr": expr, "name": name, "a0": a0, "discovery": ev,
+                               "replication_tries": 1 + sum(1 for v in st["tried"].values() if v.get("ok_A"))},
                               source="dark_matter.py")
                 s = gate.check(reg, cid, log=lambda *a: None)
                 rep = reg.get(cid)["evidence"]
