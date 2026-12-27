@@ -1212,5 +1212,694 @@
   "statement": "New halo density shape \u03c1(x) = x**(-0.18)*(1+x**3.09)**((0.18-1.94)/3.09) (Zhao (\u03b1,\u03b2,\u03b3)=(3.09,1.94,0.18)) predicts held-out outer rotation curves of SPARC galaxies better than pseudo-isothermal (cored) (median \u03c7\u00b2/N 1.732 vs 1.874, wins 60% head-to-head)",
   "status": "verified-numeric",
   "verifier": "held-out-half"
+ },
+ {
+  "evidence": {
+   "replication": {
+    "a0": 9.966176578193422e-11,
+    "best_lnL": "MOND / RAR (no dark matter)",
+    "best_median": "Zhao (3.09,1.94,0.18) \u2014 Euresis shape",
+    "best_votes": "Burkert (cored)",
+    "core_vs_cusp": {
+     "cored_wins": 0.6521739130434783,
+     "wilcoxon_p": 0.014000842180395424
+    },
+    "galaxies": 69,
+    "median_chi2": {
+     "Burkert (cored)": 3.069273485504215,
+     "MOND / RAR (no dark matter)": 2.74944363998684,
+     "NFW (cold dark matter cusp)": 2.8197179512055373,
+     "Zhao (3.09,1.94,0.18) \u2014 Euresis shape": 2.054779217153015,
+     "pseudo-isothermal (cored)": 2.5538545431450546
+    },
+    "median_ups": 0.48932812880558363,
+    "total_lnL": {
+     "Burkert (cored)": -33183.58345052866,
+     "MOND / RAR (no dark matter)": -4494.642805232439,
+     "NFW (cold dark matter cusp)": -6829.441612757388,
+     "Zhao (3.09,1.94,0.18) \u2014 Euresis shape": -45493.19244975098,
+     "pseudo-isothermal (cored)": -23827.32671589449
+    },
+    "votes": {
+     "Burkert (cored)": 17,
+     "MOND / RAR (no dark matter)": 17,
+     "NFW (cold dark matter cusp)": 10,
+     "Zhao (3.09,1.94,0.18) \u2014 Euresis shape": 16,
+     "pseudo-isothermal (cored)": 9
+    }
+   }
+  },
+  "id": "dar-3c25a3dcb69b",
+  "kind": "dark-matter",
+  "novelty": "KNOWN: the core-cusp problem (Flores & Primack 1994; Moore 1994; de Blok 2010); checked here with free stellar mass-to-light ratios",
+  "payload": {
+   "a0": 9.966176578193422e-11,
+   "best_lnL": "MOND / RAR (no dark matter)",
+   "best_median": "Burkert (cored)",
+   "best_votes": "NFW (cold dark matter cusp)",
+   "core_vs_cusp": {
+    "cored_wins": 0.5161290322580645,
+    "wilcoxon_p": 0.48182570328925006
+   },
+   "galaxies": 62,
+   "median_chi2": {
+    "Burkert (cored)": 1.586594102217357,
+    "MOND / RAR (no dark matter)": 4.000285471492727,
+    "NFW (cold dark matter cusp)": 2.0927737778047693,
+    "Zhao (3.09,1.94,0.18) \u2014 Euresis shape": 1.7329594016732444,
+    "pseudo-isothermal (cored)": 1.9270174885149132
+   },
+   "median_ups": 0.49861055037654317,
+   "test": "cand-free-ml",
+   "total_lnL": {
+    "Burkert (cored)": -4856.020115744907,
+    "MOND / RAR (no dark matter)": -3711.3388548596745,
+    "NFW (cold dark matter cusp)": -7142.373443664093,
+    "Zhao (3.09,1.94,0.18) \u2014 Euresis shape": -3824.7390263039897,
+    "pseudo-isothermal (cored)": -4812.887258988993
+   },
+   "verdict": "no-preference",
+   "votes": {
+    "Burkert (cored)": 16,
+    "MOND / RAR (no dark matter)": 14,
+    "NFW (cold dark matter cusp)": 20,
+    "Zhao (3.09,1.94,0.18) \u2014 Euresis shape": 9,
+    "pseudo-isothermal (cored)": 3
+   }
+  },
+  "source": "dm_tests.py",
+  "statement": "With each galaxy's stellar mass-to-light ratio fitted (prior 0.5 \u00b1 0.1 dex), the preference for cored halos over cold-dark-matter NFW cusps disappears: cored wins 52% of 62 galaxies (one-sided Wilcoxon p = 0.48)",
+  "status": "refuted",
+  "verifier": "held-out-half"
+ },
+ {
+  "evidence": {
+   "replication": {
+    "a0": 9.966176578193422e-11,
+    "best_lnL": "MOND / RAR (no dark matter)",
+    "best_median": "Zhao (3.09,1.94,0.18) \u2014 Euresis shape",
+    "best_votes": "Burkert (cored)",
+    "core_vs_cusp": {
+     "cored_wins": 0.6521739130434783,
+     "wilcoxon_p": 0.014000842180395424
+    },
+    "galaxies": 69,
+    "median_chi2": {
+     "Burkert (cored)": 3.069273485504215,
+     "MOND / RAR (no dark matter)": 2.74944363998684,
+     "NFW (cold dark matter cusp)": 2.8197179512055373,
+     "Zhao (3.09,1.94,0.18) \u2014 Euresis shape": 2.054779217153015,
+     "pseudo-isothermal (cored)": 2.5538545431450546
+    },
+    "median_ups": 0.48932812880558363,
+    "total_lnL": {
+     "Burkert (cored)": -33183.58345052866,
+     "MOND / RAR (no dark matter)": -4494.642805232439,
+     "NFW (cold dark matter cusp)": -6829.441612757388,
+     "Zhao (3.09,1.94,0.18) \u2014 Euresis shape": -45493.19244975098,
+     "pseudo-isothermal (cored)": -23827.32671589449
+    },
+    "votes": {
+     "Burkert (cored)": 17,
+     "MOND / RAR (no dark matter)": 17,
+     "NFW (cold dark matter cusp)": 10,
+     "Zhao (3.09,1.94,0.18) \u2014 Euresis shape": 16,
+     "pseudo-isothermal (cored)": 9
+    }
+   }
+  },
+  "id": "dar-3c7d6b1e702a",
+  "kind": "dark-matter",
+  "novelty": "method: held-out predictive likelihood per galaxy (standard practice, e.g. Katz et al. 2017; Li et al. 2020 for SPARC)",
+  "payload": {
+   "a0": 9.966176578193422e-11,
+   "best_lnL": "MOND / RAR (no dark matter)",
+   "best_median": "Burkert (cored)",
+   "best_votes": "NFW (cold dark matter cusp)",
+   "core_vs_cusp": {
+    "cored_wins": 0.5161290322580645,
+    "wilcoxon_p": 0.48182570328925006
+   },
+   "galaxies": 62,
+   "median_chi2": {
+    "Burkert (cored)": 1.586594102217357,
+    "MOND / RAR (no dark matter)": 4.000285471492727,
+    "NFW (cold dark matter cusp)": 2.0927737778047693,
+    "Zhao (3.09,1.94,0.18) \u2014 Euresis shape": 1.7329594016732444,
+    "pseudo-isothermal (cored)": 1.9270174885149132
+   },
+   "median_ups": 0.49861055037654317,
+   "test": "cand-likelihood",
+   "total_lnL": {
+    "Burkert (cored)": -4856.020115744907,
+    "MOND / RAR (no dark matter)": -3711.3388548596745,
+    "NFW (cold dark matter cusp)": -7142.373443664093,
+    "Zhao (3.09,1.94,0.18) \u2014 Euresis shape": -3824.7390263039897,
+    "pseudo-isothermal (cored)": -4812.887258988993
+   },
+   "votes": {
+    "Burkert (cored)": 16,
+    "MOND / RAR (no dark matter)": 14,
+    "NFW (cold dark matter cusp)": 20,
+    "Zhao (3.09,1.94,0.18) \u2014 Euresis shape": 9,
+    "pseudo-isothermal (cored)": 3
+   }
+  },
+  "source": "dm_tests.py",
+  "statement": "Held-out likelihood comparison (free \u03a5): best model by total held-out likelihood = MOND / RAR (no dark matter), by galaxy votes = NFW (cold dark matter cusp), by median \u03c7\u00b2/N = Burkert (cored)",
+  "status": "verified-numeric",
+  "verifier": "held-out-half"
+ },
+ {
+  "evidence": {
+   "replication": {
+    "galaxies": 64,
+    "median_sigma_m": 0.07057203908379532,
+    "median_vmean": 185.54605104061187,
+    "p16_84": [
+     0.017907396280851775,
+     0.4408181492241943
+    ],
+    "sigma_m_at_100kms": 0.15573595436073834,
+    "slope": -0.9387809902049908,
+    "slope_se": 0.43469721680052764
+   }
+  },
+  "id": "dar-c7fa77f07d3d",
+  "kind": "dark-matter",
+  "novelty": "KNOWN METHOD: Kaplinghat, Tulin & Yu 2016 (PRL 116, 041302) found \u03c3/m ~ 0.5\u20135 cm\u00b2/g for dwarfs and LSBs, falling at cluster velocities; assumes cores are not made by baryonic feedback",
+  "payload": {
+   "galaxies": 59,
+   "median_sigma_m": 0.12253664750202409,
+   "median_vmean": 198.06376265812398,
+   "p16_84": [
+    0.015409785479760359,
+    0.40258767613465646
+   ],
+   "sigma_m_at_100kms": 0.19283532336978168,
+   "slope": -0.9938226152990793,
+   "slope_se": 0.4450016323757504,
+   "test": "cand-sidm"
+  },
+  "source": "dm_tests.py",
+  "statement": "If galaxy cores are made by dark-matter self-interactions, SPARC rotation curves imply \u03c3/m \u2248 0.12 cm\u00b2/g (median, 16\u201384%: 0.015\u20130.4) at \u27e8v\u27e9 \u2248 198 km/s, scaling as v^-0.99\u00b10.45",
+  "status": "verified-numeric",
+  "verifier": "held-out-half"
+ },
+ {
+  "evidence": {
+   "replication": {
+    "dwarfs": {
+     "dwarfs": 26,
+     "m22_16_84": [
+      7.042733348641535,
+      61.40335616942849
+     ],
+     "median_m22": 21.18244404823497
+    },
+    "mass_ratio": 260.14689619274856,
+    "spirals": {
+     "fdm_slope": -0.3333333333333333,
+     "galaxies": 57,
+     "m22_16_84": [
+      0.03281032022986646,
+      0.31662951028215924
+     ],
+     "median_m22": 0.08142493475125082,
+     "sigma_from_fdm": 6.931813340678771,
+     "slope_rc_vs_M": 0.21100246080542495,
+     "slope_se": 0.07852718580062866
+    }
+   }
+  },
+  "id": "dar-4ce3237664ef",
+  "kind": "dark-matter",
+  "novelty": "KNOWN TENSION: Bar et al. 2018 (PRD 98, 083027), Robles et al. 2019, Safarzadeh & Spergel 2020 \u2014 simple soliton-only estimates; feedback and the outer NFW envelope are ignored",
+  "payload": {
+   "dwarfs": {
+    "dwarfs": 18,
+    "m22_16_84": [
+     2.763008731199271,
+     48.78541111350051
+    ],
+    "median_m22": 4.71537242985219
+   },
+   "mass_ratio": 51.519028860114986,
+   "spirals": {
+    "fdm_slope": -0.3333333333333333,
+    "galaxies": 51,
+    "m22_16_84": [
+     0.0275284161374782,
+     0.22156693818438528
+    ],
+    "median_m22": 0.09152681124202514,
+    "sigma_from_fdm": 6.810961898761827,
+    "slope_rc_vs_M": 0.18683806738583744,
+    "slope_se": 0.07637267811081624
+   },
+   "test": "cand-fdm"
+  },
+  "source": "dm_tests.py",
+  "statement": "Fuzzy dark matter test: spiral-galaxy core radii scale with halo mass as M^0.19\u00b10.08, not M^-1/3 as the soliton core-halo relation predicts (6.8\u03c3), and the implied particle mass differs between dwarfs (m \u2248 4.7e-22 eV) and spirals (m \u2248 0.092e-22 eV) by \u00d752",
+  "status": "verified-numeric",
+  "verifier": "held-out-half"
+ },
+ {
+  "evidence": {
+   "replication": {
+    "density_slope": -1.6522325990076723,
+    "dwarfs": 26,
+    "frac_ML_over_10": 1.0,
+    "median_ML": 401.5975830384357,
+    "slope_M_vs_r": 1.3477674009923277,
+    "slope_se": 0.22400861309256984
+   }
+  },
+  "id": "dar-93810d1c9c8c",
+  "kind": "dark-matter",
+  "novelty": "KNOWN: Mateo 1998; Walker et al. 2009 (M \u221d r^~2, a common mass profile); Wolf et al. 2010 estimator",
+  "payload": {
+   "density_slope": -1.5491953365343651,
+   "dwarfs": 18,
+   "frac_ML_over_10": 0.9444444444444444,
+   "median_ML": 203.5302989326159,
+   "slope_M_vs_r": 1.4508046634656349,
+   "slope_se": 0.2503728860776536,
+   "test": "cand-dwarfs"
+  },
+  "source": "dm_tests.py",
+  "statement": "Milky Way dwarf spheroidals are dark-matter dominated: median dynamical mass-to-light ratio within the half-light radius = 204 (94% above 10); M(r1/2) \u221d r1/2^1.45\u00b10.25",
+  "status": "verified-numeric",
+  "verifier": "held-out-half"
+ },
+ {
+  "evidence": {
+   "replication": {
+    "dwarfs": 26,
+    "expected": 3.08,
+    "hits": [
+     "Sagittarius"
+    ],
+    "observed": 1,
+    "p_excess": 0.9541554979895122,
+    "radius_deg": 0.5
+   }
+  },
+  "id": "dar-77a9b8d94b09",
+  "kind": "dark-matter",
+  "novelty": "KNOWN: Fermi-LAT dwarf stacking finds no significant annihilation signal (Ackermann et al. 2015; McDaniel et al. 2024); this is a catalogue-coincidence check, not a photon-level analysis",
+  "payload": {
+   "dwarfs": 18,
+   "expected": 2.39,
+   "hits": [
+    "Hydrus I",
+    "Sculptor"
+   ],
+   "observed": 2,
+   "p_excess": 0.688827486184681,
+   "radius_deg": 0.5,
+   "test": "cand-gamma"
+  },
+  "source": "dm_tests.py",
+  "statement": "Fermi-LAT 4FGL-DR4: 2 catalogued gamma-ray sources lie within 0.5\u00b0 of 18 Milky Way dwarf galaxies vs 2.39 expected by chance (p = 0.69) \u2014 no excess from dark-matter annihilation",
+  "status": "verified-numeric",
+  "verifier": "held-out-half"
+ },
+ {
+  "evidence": {
+   "matched_gaps": [],
+   "replication": {
+    "bin_deg": 2.0,
+    "gaps": [
+     {
+      "count": 3,
+      "expected": 10.535020332047422,
+      "p": 0.0069636819231366515,
+      "phi1": -21.40981877335402
+     }
+    ],
+    "phi1_range": [
+     -80.40981877335402,
+     9.639344069297172
+    ],
+    "stars": 445
+   }
+  },
+  "id": "dar-758a79036467",
+  "kind": "dark-matter",
+  "novelty": "KNOWN: GD-1 gaps and spur (Price-Whelan & Bonaca 2018; Bonaca et al. 2019), possibly from a dark subhalo encounter; gaps alone do not fix the dark-matter type",
+  "payload": {
+   "bin_deg": 2.0,
+   "gaps": [
+    {
+     "count": 1,
+     "expected": 6.927464378047172,
+     "p": 0.0077727508376881,
+     "phi1": -64.20083728525779
+    },
+    {
+     "count": 2,
+     "expected": 9.113400449501261,
+     "p": 0.005689712991895102,
+     "phi1": -18.20083728525779
+    },
+    {
+     "count": 2,
+     "expected": 8.376676433716595,
+     "p": 0.010233758691699364,
+     "phi1": 5.799162714742209
+    }
+   ],
+   "phi1_range": [
+    -81.20083728525779,
+    7.870583761481992
+   ],
+   "stars": 489,
+   "test": "cand-gd1"
+  },
+  "source": "dm_tests.py",
+  "statement": "GD-1 stellar stream (Gaia members): underdense gaps at \u03c61 \u2248 -64\u00b0, -18\u00b0, 6\u00b0 in the discovery half of 489 member stars",
+  "status": "refuted",
+  "verifier": "held-out-half"
+ },
+ {
+  "evidence": {
+   "replication": {
+    "10000": {
+     "lz_limit": 2.884421626978188e-46,
+     "rate_ratio": 1.007826822410118,
+     "reweighted_limit": 2.8620210961248084e-46
+    },
+    "1008": {
+     "lz_limit": 2.9420174519256495e-47,
+     "rate_ratio": 1.0107463063457538,
+     "reweighted_limit": 2.910737772134139e-47
+    },
+    "11": {
+     "lz_limit": 2.7574936853333923e-47,
+     "rate_ratio": 0.8162531722905583,
+     "reweighted_limit": 3.3782333459058446e-47
+    },
+    "129": {
+     "lz_limit": 3.8815261565995756e-48,
+     "rate_ratio": 1.0366439548633835,
+     "reweighted_limit": 3.7443194824891554e-48
+    },
+    "13": {
+     "lz_limit": 1.2291221601112764e-47,
+     "rate_ratio": 0.8280623076868466,
+     "reweighted_limit": 1.4843353558076707e-47
+    },
+    "16": {
+     "lz_limit": 6.00362024779195e-48,
+     "rate_ratio": 0.851256341992006,
+     "reweighted_limit": 7.052658466829172e-48
+    },
+    "17": {
+     "lz_limit": 5.3348205653471906e-48,
+     "rate_ratio": 0.860180510542617,
+     "reweighted_limit": 6.201977956908012e-48
+    },
+    "182": {
+     "lz_limit": 5.594168215658859e-48,
+     "rate_ratio": 1.0287327529738142,
+     "reweighted_limit": 5.4379217532323046e-48
+    },
+    "19": {
+     "lz_limit": 3.896848454379515e-48,
+     "rate_ratio": 0.8787280575374681,
+     "reweighted_limit": 4.4346466702110025e-48
+    },
+    "2000": {
+     "lz_limit": 5.819333597956092e-47,
+     "rate_ratio": 1.0090977987127498,
+     "reweighted_limit": 5.766867795549146e-47
+    },
+    "21": {
+     "lz_limit": 3.323727092028127e-48,
+     "rate_ratio": 0.8972042881608898,
+     "reweighted_limit": 3.704537679864616e-48
+    },
+    "23": {
+     "lz_limit": 2.968490798015544e-48,
+     "rate_ratio": 0.9145813993931061,
+     "reweighted_limit": 3.2457371208132617e-48
+    },
+    "256": {
+     "lz_limit": 7.656920668880268e-48,
+     "rate_ratio": 1.0220885426964939,
+     "reweighted_limit": 7.491445553904392e-48
+    },
+    "26": {
+     "lz_limit": 2.6155789945448642e-48,
+     "rate_ratio": 0.9375696797992933,
+     "reweighted_limit": 2.78974357949031e-48
+    },
+    "29": {
+     "lz_limit": 2.368424326343989e-48,
+     "rate_ratio": 0.9565096440724294,
+     "reweighted_limit": 2.476111287556078e-48
+    },
+    "32": {
+     "lz_limit": 2.287306921114239e-48,
+     "rate_ratio": 0.9718464085367455,
+     "reweighted_limit": 2.353568322136528e-48
+    },
+    "36": {
+     "lz_limit": 2.104230188726472e-48,
+     "rate_ratio": 0.9878648833267584,
+     "reweighted_limit": 2.1300789452502998e-48
+    },
+    "361": {
+     "lz_limit": 1.0628391162129717e-47,
+     "rate_ratio": 1.0173942499566602,
+     "reweighted_limit": 1.0446679016106563e-47
+    },
+    "40": {
+     "lz_limit": 2.115332912193402e-48,
+     "rate_ratio": 1.0001043335897033,
+     "reweighted_limit": 2.115112234941305e-48
+    },
+    "43": {
+     "lz_limit": 2.2352757396556997e-48,
+     "rate_ratio": 1.0074419559892756,
+     "reweighted_limit": 2.2187637971268834e-48
+    },
+    "46": {
+     "lz_limit": 2.1976972131899662e-48,
+     "rate_ratio": 1.0135503149384797,
+     "reweighted_limit": 2.168315850529198e-48
+    },
+    "5000": {
+     "lz_limit": 1.422698125240569e-46,
+     "rate_ratio": 1.0081376259028436,
+     "reweighted_limit": 1.4112141920766654e-46
+    },
+    "508": {
+     "lz_limit": 1.4393418129001175e-47,
+     "rate_ratio": 1.0142612541109022,
+     "reweighted_limit": 1.4191036156279473e-47
+    },
+    "65": {
+     "lz_limit": 2.505718637217682e-48,
+     "rate_ratio": 1.034913310533884,
+     "reweighted_limit": 2.4211869841784614e-48
+    },
+    "9": {
+     "lz_limit": 1.0199214818092348e-46,
+     "rate_ratio": 0.8060316715637207,
+     "reweighted_limit": 1.2653615456952985e-46
+    },
+    "91": {
+     "lz_limit": 3.195915359877079e-48,
+     "rate_ratio": 1.0411572301408152,
+     "reweighted_limit": 3.0695799513824017e-48
+    }
+   },
+   "replication_max_rel_diff": 0.0026575280416794023
+  },
+  "id": "dar-c98c51c74ec8",
+  "kind": "dark-matter",
+  "novelty": "method known (Evans, O'Hare & McCabe 2019; Buch, Fan & Leung 2020); LZ curve and efficiency from HEPData (ins2841863); debris velocities from this run's Gaia DR3 fit",
+  "payload": {
+   "eta": 0.2,
+   "table": {
+    "10000": {
+     "lz_limit": 2.884421626978188e-46,
+     "rate_ratio": 1.0076483935674059,
+     "reweighted_limit": 2.8625278870999728e-46
+    },
+    "1008": {
+     "lz_limit": 2.9420174519256495e-47,
+     "rate_ratio": 1.010552238108351,
+     "reweighted_limit": 2.9112967553590314e-47
+    },
+    "11": {
+     "lz_limit": 2.7574936853333923e-47,
+     "rate_ratio": 0.8168106300865939,
+     "reweighted_limit": 3.3759277655838754e-47
+    },
+    "129": {
+     "lz_limit": 3.8815261565995756e-48,
+     "rate_ratio": 1.0357988720870528,
+     "reweighted_limit": 3.747374380490112e-48
+    },
+    "13": {
+     "lz_limit": 1.2291221601112764e-47,
+     "rate_ratio": 0.8291053106368916,
+     "reweighted_limit": 1.4824680825733764e-47
+    },
+    "16": {
+     "lz_limit": 6.00362024779195e-48,
+     "rate_ratio": 0.8531191286833565,
+     "reweighted_limit": 7.03725897818926e-48
+    },
+    "17": {
+     "lz_limit": 5.3348205653471906e-48,
+     "rate_ratio": 0.8622639852017138,
+     "reweighted_limit": 6.186992216889574e-48
+    },
+    "182": {
+     "lz_limit": 5.594168215658859e-48,
+     "rate_ratio": 1.0281611248801616,
+     "reweighted_limit": 5.440945081745717e-48
+    },
+    "19": {
+     "lz_limit": 3.896848454379515e-48,
+     "rate_ratio": 0.8810695245055106,
+     "reweighted_limit": 4.422861472329977e-48
+    },
+    "2000": {
+     "lz_limit": 5.819333597956092e-47,
+     "rate_ratio": 1.0089136194437136,
+     "reweighted_limit": 5.767920549198957e-47
+    },
+    "21": {
+     "lz_limit": 3.323727092028127e-48,
+     "rate_ratio": 0.8995657213570358,
+     "reweighted_limit": 3.6948129670994285e-48
+    },
+    "23": {
+     "lz_limit": 2.968490798015544e-48,
+     "rate_ratio": 0.9167998030803464,
+     "reweighted_limit": 3.2378833285541094e-48
+    },
+    "256": {
+     "lz_limit": 7.656920668880268e-48,
+     "rate_ratio": 1.021717117500786,
+     "reweighted_limit": 7.49416892183406e-48
+    },
+    "26": {
+     "lz_limit": 2.6155789945448642e-48,
+     "rate_ratio": 0.9393894468166573,
+     "reweighted_limit": 2.784339342333865e-48
+    },
+    "29": {
+     "lz_limit": 2.368424326343989e-48,
+     "rate_ratio": 0.9578861612898598,
+     "reweighted_limit": 2.472553025669295e-48
+    },
+    "32": {
+     "lz_limit": 2.287306921114239e-48,
+     "rate_ratio": 0.9728509303209547,
+     "reweighted_limit": 2.351138134143152e-48
+    },
+    "36": {
+     "lz_limit": 2.104230188726472e-48,
+     "rate_ratio": 0.9884712510564105,
+     "reweighted_limit": 2.1287722697828736e-48
+    },
+    "361": {
+     "lz_limit": 1.0628391162129717e-47,
+     "rate_ratio": 1.0171226235269821,
+     "reweighted_limit": 1.044946884110652e-47
+    },
+    "40": {
+     "lz_limit": 2.115332912193402e-48,
+     "rate_ratio": 1.000398994688225,
+     "reweighted_limit": 2.1144892422174482e-48
+    },
+    "43": {
+     "lz_limit": 2.2352757396556997e-48,
+     "rate_ratio": 1.0075522942520732,
+     "reweighted_limit": 2.2185208176365583e-48
+    },
+    "46": {
+     "lz_limit": 2.1976972131899662e-48,
+     "rate_ratio": 1.0135181737557308,
+     "reweighted_limit": 2.1683846132192156e-48
+    },
+    "5000": {
+     "lz_limit": 1.422698125240569e-46,
+     "rate_ratio": 1.0079579283386717,
+     "reweighted_limit": 1.4114657816973343e-46
+    },
+    "508": {
+     "lz_limit": 1.4393418129001175e-47,
+     "rate_ratio": 1.0140347758440424,
+     "reweighted_limit": 1.419420563463483e-47
+    },
+    "65": {
+     "lz_limit": 2.505718637217682e-48,
+     "rate_ratio": 1.0343072721184152,
+     "reweighted_limit": 2.4226056460819397e-48
+    },
+    "9": {
+     "lz_limit": 1.0199214818092348e-46,
+     "rate_ratio": 0.8062829161950823,
+     "reweighted_limit": 1.2649672482487054e-46
+    },
+    "91": {
+     "lz_limit": 3.195915359877079e-48,
+     "rate_ratio": 1.040253380227924,
+     "reweighted_limit": 3.0722470319460444e-48
+    }
+   },
+   "test": "cand-lz"
+  },
+  "source": "dm_tests.py",
+  "statement": "LZ 2024 spin-independent WIMP limit re-weighted for the Gaia-measured collision debris (\u03b7 = 0.2 of local dark matter): limit changes by 9 GeV \u00d71.24, 11 GeV \u00d71.22, 16 GeV \u00d71.17, 21 GeV \u00d71.11, 40 GeV \u00d71.00",
+  "status": "verified-numeric",
+  "verifier": "held-out-half"
+ },
+ {
+  "evidence": {
+   "replication": {
+    "ci95": [
+     0.9726174724112475,
+     1.101612098844267
+    ],
+    "close": 2472,
+    "median_vtilde_close": 0.5611723546491525,
+    "median_vtilde_wide": 0.5810544236997004,
+    "mond_expected": 1.18,
+    "newton": 1.0,
+    "ratio": 1.03542952336449,
+    "wide": 731
+   },
+   "verdict": "newtonian"
+  },
+  "id": "dar-7e714f539fe3",
+  "kind": "dark-matter",
+  "novelty": "KNOWN QUESTION, contested: Chae 2023/2024 (MOND-like boost) vs Banik et al. 2024 and Cookson 2024 (Newtonian); this is a simple median-ratio version",
+  "payload": {
+   "ci95": [
+    0.9643457362792145,
+    1.1198120307853978
+   ],
+   "close": 2614,
+   "median_vtilde_close": 0.5501271400290274,
+   "median_vtilde_wide": 0.5627379071277796,
+   "mond_expected": 1.18,
+   "newton": 1.0,
+   "ratio": 1.0229233684018695,
+   "test": "cand-wide-binaries",
+   "verdict": "newtonian",
+   "wide": 752
+  },
+  "source": "dm_tests.py",
+  "statement": "Gaia wide binaries: median scaled velocity \u1e7d at 5\u201320 kAU (low acceleration) over 1\u20132 kAU (Newtonian regime) = 1.023 (95% CI 0.964\u20131.120); Newton predicts 1.00, MOND \u2248 1.18 \u2192 newtonian",
+  "status": "verified-numeric",
+  "verifier": "held-out-half"
  }
 ]

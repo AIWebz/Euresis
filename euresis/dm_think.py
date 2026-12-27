@@ -1,0 +1,163 @@
+"""Euresis thinking out loud about dark matter, and fetching from the internet what it says it needs.
+
+Each slice the local model reads a summary of every result so far, writes down what it thinks is going on and what
+information would help most, and names searches. Euresis then runs those searches (arXiv papers, Wikipedia,
+dataset archives), lets the model read the top abstracts, and records everything in space/dark_matter_thinking.md
+so people can see its reasoning and supply what it asks for.
+"""
+from __future__ import annotations
+
+import json
+import re
+import time
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
+
+from . import dark_matter as dm
+
+THINK = dm.ROOT / "space" / "dark_matter_thinking.md"
+UA = {"User-Agent": "euresis-research/1.0 (dark-matter study)"}
+
+
+def _get(url, timeout=40) -> bytes:
+    return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout).read()
+
+
+def arxiv(query: str, n=5) -> list[dict]:
+    q = urllib.parse.quote(f"all:{query}")
+    x = ET.fromstring(_get(f"https://export.arxiv.org/api/query?search_query={q}&max_results={n}&sortBy=relevance"))
+    ns = {"a": "http://www.w3.org/2005/Atom"}
+    out = []
+    for e in x.findall("a:entry", ns):
+        out.append({"id": (e.findtext("a:id", "", ns) or "").rsplit("/", 1)[-1],
+                    "title": " ".join((e.findtext("a:title", "", ns) or "").split()),
+                    "summary": " ".join((e.findtext("a:summary", "", ns) or "").split()),
+                    "published": (e.findtext("a:published", "", ns) or "")[:10]})
+    return out
+
+
+def wikipedia(topic: str) -> str:
+    t = urllib.parse.quote(topic.strip().replace(" ", "_"))
+    try:
+        return json.loads(_get(f"https://en.wikipedia.org/api/rest_v1/page/summary/{t}")).get("extract", "")
+    except Exception:
+        return ""
+
+
+def summary(st: dict) -> str:
+    d = st.get("done", {})
+    L = []
+    if "baseline" in d:
+        m = d["baseline"]["A"]["median_outer_chi2"]
+        L.append("Rotation curves (175 SPARC galaxies, outer 30% predicted, fixed stellar M/L): median chi2/N "
+                 + ", ".join(f"{k.split(' (')[0]} {v:.2f}" for k, v in m.items()) + f"; MOND a0 = {d['baseline']['a0']:.3g}")
+    if "merger" in d:
+        m = d["merger"]
+        L.append(f"Gaia DR3: Gaia-Sausage-Enceladus collision debris is {m['fraction']:.0%} of fast halo stars, beta "
+                 f"{m['beta']:.2f}")
+    tried = [v for v in st.get("tried", {}).values() if v.get("median") is not None]
+    if tried:
+        L.append(f"Open search: {len(st['tried'])} halo shapes tried; {sum(1 for v in tried if v.get('ok_A'))} beat the "
+                 "standard models on half A; almost all failed replication; the recurring winner is a near-flat core "
+                 "with a sharp turn to rho ~ r^-2 (Zhao alpha 3-5, beta ~2, gamma ~0)")
+    for k, v in d.get("tests", {}).items():
+        if isinstance(v, dict) and v.get("line"):
+            L.append(f"Test {k}: {v['line'][:300]}")
+    return "\n".join(f"- {x}" for x in L)
+
+
+def _json(text: str):
+    m = re.search(r"\{.*\}", text or "", re.S)
+    if not m:
+        return None
+    try:
+        return json.loads(m.group(0))
+    except Exception:
+        return None
+
+
+def think(st: dict, minutes: float = 4, echo=print) -> dict | None:
+    from . import local_llm
+    if not local_llm.available() or local_llm.chat_active():
+        return None
+    t0 = time.time()
+    papers = st.setdefault("papers", [])
+    read = "\n".join(f"- {p['title']}" for p in papers[-8:]) or "- (none yet)"
+    msg = ("You are Euresis, an AI scientist whose one task is the mystery of dark matter (what it is). "
+           "Everything you have measured so far, on real data, each verified on a held-out half:\n"
+           f"{summary(st)}\n\nPapers you have already read:\n{read}\n\n"
+           "Think like a physicist. Reply with JSON only, keys: "
+           '"thinking" (3-5 sentences: what the results together suggest about what dark matter is, and what is still '
+           'ambiguous), "hypothesis" (one testable sentence), "needs" (list of 2-4 specific pieces of data or '
+           'information you lack), "arxiv_queries" (2-3 short search phrases for papers), "dataset_queries" (1-3 '
+           'phrases to find public datasets), "wikipedia" (one article title).')
+    r = local_llm.complete("You are a careful dark-matter physicist. Reply with JSON only.",
+                           [{"role": "user", "content": msg}], think=False, max_tokens=500, temperature=0.6, log=echo)
+    j = _json(r.get("text") or r.get("raw"))
+    if not j:
+        echo("  thinking: model reply was not JSON — skipped")
+        return None
+    found = []
+    for q in [str(x)[:80] for x in (j.get("arxiv_queries") or [])][:3]:
+        if time.time() - t0 > minutes * 60:
+            break
+        try:
+            for p in arxiv(q, 4):
+                if p["id"] not in {x["id"] for x in papers} and p["id"] not in {x["id"] for x in found}:
+                    found.append({**p, "query": q})
+        except Exception as e:
+            echo(f"  arXiv search '{q}' failed: {type(e).__name__}")
+        time.sleep(3)                                     # arXiv asks for ≥3 s between requests
+    wiki = wikipedia(str(j.get("wikipedia") or "")) if j.get("wikipedia") else ""
+    take = None
+    if found and time.time() - t0 < minutes * 60:
+        top = found[:4]
+        msg2 = ("You asked for information about dark matter. Abstracts found:\n" + "\n\n".join(
+            f"[{i + 1}] {p['title']} ({p['published']}): {p['summary'][:700]}" for i, p in enumerate(top))
+            + (f"\n\nWikipedia ({j.get('wikipedia')}): {wiki[:600]}" if wiki else "")
+            + "\n\nYour measurements:\n" + summary(st)
+            + '\n\nReply with JSON only: {"takeaways": [one sentence per abstract: what it means for YOUR results], '
+              '"next_test": "the single most useful test to run next with public data"}')
+        r2 = local_llm.complete("You are a careful dark-matter physicist. Reply with JSON only.",
+                                [{"role": "user", "content": msg2}], think=False, max_tokens=450, temperature=0.4, log=echo)
+        take = _json(r2.get("text") or r2.get("raw"))
+    papers += [{"id": p["id"], "title": p["title"], "query": p["query"]} for p in found]
+    st["papers"] = papers[-200:]
+    pend = st.setdefault("pending_queries", [])
+    for q in [str(x)[:80] for x in (j.get("dataset_queries") or [])][:3]:
+        if q and q not in pend and q not in st.get("feeds_done_queries", []):
+            pend.append(q)
+    entry = {"time": f"{datetime.now(timezone.utc):%Y-%m-%d %H:%M}", "thinking": j.get("thinking"),
+             "hypothesis": j.get("hypothesis"), "needs": j.get("needs"), "arxiv": [(p["id"], p["title"]) for p in found],
+             "wikipedia": j.get("wikipedia"), "takeaways": (take or {}).get("takeaways"),
+             "next_test": (take or {}).get("next_test"), "dataset_queries": j.get("dataset_queries")}
+    st.setdefault("thoughts", []).append(entry)
+    st["thoughts"] = st["thoughts"][-60:]
+    _write(st)
+    dm.log(f"THINKING: {str(j.get('hypothesis') or '')[:200]} — needs: "
+           + "; ".join(str(x)[:80] for x in (j.get("needs") or [])[:3]) + f" — read {len(found)} new arXiv papers "
+           f"({time.time() - t0:.0f} s)", echo)
+    return entry
+
+
+def _write(st: dict):
+    L = ["# What Euresis is thinking about dark matter", "",
+         "_Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis "
+         "fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its "
+         "own reasoning, not verified results — verified results are in `space/dark_matter.md`._", ""]
+    for e in reversed(st.get("thoughts", [])):
+        L += [f"## {e['time']} UTC", "", f"**Thinking:** {e.get('thinking') or '—'}", "",
+              f"**Hypothesis:** {e.get('hypothesis') or '—'}", "",
+              "**What it needs:** " + ("; ".join(str(x) for x in (e.get("needs") or [])) or "—"), ""]
+        if e.get("arxiv"):
+            L.append("**Papers it read:** " + "; ".join(f"[{t}](https://arxiv.org/abs/{i})" for i, t in e["arxiv"]))
+            L.append("")
+        if e.get("takeaways"):
+            L += ["**Its takeaways:**", ""] + [f"- {t}" for t in e["takeaways"]] + [""]
+        if e.get("next_test"):
+            L += [f"**Next test it wants:** {e['next_test']}", ""]
+        if e.get("dataset_queries"):
+            L += ["**Datasets it went looking for:** " + "; ".join(str(x) for x in e["dataset_queries"]), ""]
+    dm.atomic_write(THINK, "\n".join(L) + "\n")

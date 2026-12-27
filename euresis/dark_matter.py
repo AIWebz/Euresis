@@ -119,7 +119,8 @@ def sparc() -> list[dict]:
         vbar2 = vg * np.abs(vg) + UPS_DISK * vd * np.abs(vd) + UPS_BUL * vb * np.abs(vb)
         o = np.argsort(r)
         gals.append({"name": name, **table[name], "r": r[o], "v": v[o], "e": np.maximum(e[o], 1.0),
-                     "vbar2": vbar2[o]})
+                     "vbar2": vbar2[o], "vg2": (vg * np.abs(vg))[o], "vd2": (vd * np.abs(vd))[o],
+                     "vb2": (vb * np.abs(vb))[o]})
     return gals
 
 
@@ -267,6 +268,9 @@ def summarise(scores: dict[str, dict]) -> dict:
 def verify_claim(p: dict) -> tuple[str, dict]:
     """Re-run the test on the replication half of the galaxies (or stars) — never the half it was found on."""
     t = p.get("test")
+    if str(t).startswith("cand-"):
+        from .dm_tests import verify
+        return verify(p)
     if t == "missing-mass":
         gals = [g for g in sparc() if usable(g) and half(g["name"]) == "B"]
         f = float(np.mean([_discrepant(g) for g in gals]))
@@ -767,9 +771,14 @@ def feeds(reg: Registry, st: dict, minutes: float, echo=print):
     t0 = time.time()
     n = 0
     while time.time() - t0 < minutes * 60:
-        q = FEED_QUERIES[st["feeds_query"] % len(FEED_QUERIES)]
-        page = 1 + st["feeds_query"] // len(FEED_QUERIES)
-        st["feeds_query"] += 1
+        if st.get("pending_queries"):                     # datasets Euresis itself asked for (dm_think)
+            q, page = st["pending_queries"].pop(0), 1
+            st.setdefault("feeds_done_queries", []).append(q)
+            echo(f"  searching datasets Euresis asked for: {q}")
+        else:
+            q = FEED_QUERIES[st["feeds_query"] % len(FEED_QUERIES)]
+            page = 1 + st["feeds_query"] // len(FEED_QUERIES)
+            st["feeds_query"] += 1
         items = []
         for src in (datafeeds.search_zenodo, datafeeds.search_figshare):
             try:
@@ -790,7 +799,7 @@ def feeds(reg: Registry, st: dict, minutes: float, echo=print):
             except Exception as e:
                 echo(f"  skipped {it['file'][:40]}: {type(e).__name__}: {str(e)[:80]}")
         save_state(st)
-        if st["feeds_query"] > 10 * len(FEED_QUERIES):
+        if st["feeds_query"] > 10 * len(FEED_QUERIES) and not st.get("pending_queries"):
             break
     log(f"dark-matter data feeds: {len(st['feeds_seen'])} datasets read so far, {n} confirmed relations this slice", echo)
 
@@ -825,6 +834,14 @@ def write_report(st: dict):
         for eta, row in d["detection"].items():
             L.append(f"| {eta} | " + " | ".join(f"×{v:.2f}" for v in row.values()) + " |")
         L.append("")
+    tests = d.get("tests", {})
+    if tests:
+        L += ["## What each kind of dark matter predicts — tested on held-out data", ""]
+        for k, v in tests.items():
+            if isinstance(v, dict) and v.get("line"):
+                for ln in v.get("lines") or [v["line"]]:
+                    L.append(f"- **{k}**: {ln[17:]}")
+        L += ["", "What Euresis is thinking and asking for: `space/dark_matter_thinking.md`.", ""]
     tried = sorted(((k, v) for k, v in st.get("tried", {}).items() if v.get("median") is not None),
                    key=lambda kv: kv[1]["median"])
     if tried:
@@ -850,6 +867,17 @@ def run(minutes: float = 30, echo=print, reg: Registry | None = None) -> dict:
                 collision(reg, st, echo)
             except Exception as e:
                 log(f"collision analysis failed: {type(e).__name__}: {e} — will retry next slice", echo)
+        try:                                                     # what each dark-matter candidate predicts
+            from . import dm_tests
+            dm_tests.run_tests(reg, st, t0 + minutes * 60 * 0.6, echo)
+        except Exception as e:
+            log(f"candidate tests failed: {type(e).__name__}: {str(e)[:200]}", echo)
+        if time.time() < deadline - 300:                         # think out loud; fetch what it needs online
+            try:
+                from . import dm_think
+                dm_think.think(st, 4, echo)
+            except Exception as e:
+                echo(f"  thinking step failed: {type(e).__name__}: {str(e)[:120]}")
         feed_min = min(5.0, max(0.0, (deadline - time.time()) / 60 * 0.2))
         if feed_min >= 1:
             feeds(reg, st, feed_min, echo)
