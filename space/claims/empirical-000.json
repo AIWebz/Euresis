@@ -420539,7 +420539,7 @@
   },
   "id": "emp-22b8ea26836e",
   "kind": "empirical",
-  "novelty": "not checked",
+  "novelty": "KNOWN: astrometric uncertainties (Gaia-type errors all scale with source brightness) \u2014 not a discovery",
   "payload": {
    "dataset": "18b41f366766f9b7.csv",
    "doi": "10.5281/zenodo.24863117",
@@ -420554,6 +420554,438 @@
   },
   "source": "datafeeds.py",
   "statement": "In 'The Hierarchical Structure of the Milky Way II: Digital Catalogue of 1,409 Uncatalogued Ga' (Zenodo, doi 10.5281/zenodo.24863117): 'pmdec_error' follows a power law in 'parallax_error' (R\u00b2 = 0.974 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24863117",
+   "held_out_r2": 0.97,
+   "held_out_rows": 1237,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-57f31663957c",
+  "kind": "empirical",
+  "novelty": "KNOWN: astrometric uncertainties (Gaia-type errors all scale with source brightness) \u2014 not a discovery",
+  "payload": {
+   "dataset": "18b41f366766f9b7.csv",
+   "doi": "10.5281/zenodo.24863117",
+   "form": "power law",
+   "params": [
+    -0.16843664939952652,
+    0.9730585791684654
+   ],
+   "seed": 3675706773,
+   "x": "pmra_error",
+   "y": "pmdec_error"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The Hierarchical Structure of the Milky Way II: Digital Catalogue of 1,409 Uncatalogued Ga' (Zenodo, doi 10.5281/zenodo.24863117): 'pmdec_error' follows a power law in 'pmra_error' (R\u00b2 = 0.969 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.25122768",
+   "held_out_r2": 0.963,
+   "held_out_rows": 591,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-6e36c3a46b0b",
+  "kind": "empirical",
+  "novelty": "KNOWN: equation of state of a simulated fluid (pressure, density, temperature, chemical potential, kinetic energy) \u2014 not a discovery",
+  "payload": {
+   "dataset": "100154487d1accc0.csv",
+   "doi": "10.5281/zenodo.25122768",
+   "form": "power law",
+   "params": [
+    -10.070355201685778,
+    1.8058311473081607
+   ],
+   "seed": 29940991,
+   "x": "kep_P_days",
+   "y": "kep_P_err"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Companion candidates without official orbits in Gaia DR4 epoch astrometry: vetted candidat' (Zenodo, doi 10.5281/zenodo.25122768): 'kep_P_err' follows a power law in 'kep_P_days' (R\u00b2 = 0.964 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.25108288",
+   "held_out_r2": -1.2798,
+   "held_out_rows": 49,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-43bc00da58e9",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "2013819abe6ac13d.csv",
+   "doi": "10.5281/zenodo.25108288",
+   "form": "linear",
+   "params": [
+    -33334.02035917965,
+    2230.2928506391895
+   ],
+   "seed": 3458070260,
+   "x": "g_mag",
+   "y": "g_flux_error"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data and reproduction code for \"Gaia DR4 5256805503783961472: A Candidate Lower-Mass-Gap B' (Zenodo, doi 10.5281/zenodo.25108288): 'g_flux_error' is linear in 'g_mag' (R\u00b2 = 0.961 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.25077138",
+   "held_out_r2": -5.4274,
+   "held_out_rows": 101,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-876d3a72438e",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "9a397f6447c8c629.csv",
+   "doi": "10.5281/zenodo.25077138",
+   "form": "linear",
+   "params": [
+    -0.0013146603729446594,
+    0.18725309113570843
+   ],
+   "seed": 1228307775,
+   "x": "periodogram_Cchi2",
+   "y": "periodogram_rms"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Figures and tables related to the Gaia DR4 Nearest Stars Dynamics catalogue' (Zenodo, doi 10.5281/zenodo.25077138): 'periodogram_rms' is linear in 'periodogram_Cchi2' (R\u00b2 = 0.976 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.25077138",
+   "held_out_r2": 0.98,
+   "held_out_rows": 465,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-41ceaecbc718",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "1959d07cb41bb47a.csv",
+   "doi": "10.5281/zenodo.25077138",
+   "form": "power law",
+   "params": [
+    6.642964853191014,
+    -0.34873549408045806
+   ],
+   "seed": 2091155151,
+   "x": "sys",
+   "y": "parallax"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Figures and tables related to the Gaia DR4 Nearest Stars Dynamics catalogue' (Zenodo, doi 10.5281/zenodo.25077138): 'parallax' follows a power law in 'sys' (R\u00b2 = 0.945 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.25077138",
+   "held_out_r2": 0.98,
+   "held_out_rows": 465,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-7b464fa7c405",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "1959d07cb41bb47a.csv",
+   "doi": "10.5281/zenodo.25077138",
+   "form": "power law",
+   "params": [
+    0.2647904257431408,
+    0.3487354952973539
+   ],
+   "seed": 2091155151,
+   "x": "sys",
+   "y": "distance_pc"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Figures and tables related to the Gaia DR4 Nearest Stars Dynamics catalogue' (Zenodo, doi 10.5281/zenodo.25077138): 'distance_pc' follows a power law in 'sys' (R\u00b2 = 0.945 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.25077138",
+   "held_out_r2": 0.9756,
+   "held_out_rows": 465,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-c40dac2c2cc9",
+  "kind": "empirical",
+  "novelty": "KNOWN: astrometric uncertainties (Gaia-type errors all scale with source brightness) \u2014 not a discovery",
+  "payload": {
+   "dataset": "1959d07cb41bb47a.csv",
+   "doi": "10.5281/zenodo.25077138",
+   "form": "power law",
+   "params": [
+    -0.20657018024505572,
+    0.9777989585242755
+   ],
+   "seed": 2091155151,
+   "x": "ra_error",
+   "y": "dec_error"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Figures and tables related to the Gaia DR4 Nearest Stars Dynamics catalogue' (Zenodo, doi 10.5281/zenodo.25077138): 'dec_error' follows a power law in 'ra_error' (R\u00b2 = 0.977 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.25077138",
+   "held_out_r2": 0.9367,
+   "held_out_rows": 465,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-246f8f9f8963",
+  "kind": "empirical",
+  "novelty": "KNOWN: astrometric uncertainties (Gaia-type errors all scale with source brightness) \u2014 not a discovery",
+  "payload": {
+   "dataset": "1959d07cb41bb47a.csv",
+   "doi": "10.5281/zenodo.25077138",
+   "form": "power law",
+   "params": [
+    -0.13949451617473596,
+    0.9479792210484365
+   ],
+   "seed": 2091155151,
+   "x": "ra_error",
+   "y": "parallax_error"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Figures and tables related to the Gaia DR4 Nearest Stars Dynamics catalogue' (Zenodo, doi 10.5281/zenodo.25077138): 'parallax_error' follows a power law in 'ra_error' (R\u00b2 = 0.970 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.25077138",
+   "held_out_r2": 0.9511,
+   "held_out_rows": 465,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-9bc3da2ca950",
+  "kind": "empirical",
+  "novelty": "KNOWN: astrometric uncertainties (Gaia-type errors all scale with source brightness) \u2014 not a discovery",
+  "payload": {
+   "dataset": "1959d07cb41bb47a.csv",
+   "doi": "10.5281/zenodo.25077138",
+   "form": "power law",
+   "params": [
+    0.015512260359558648,
+    0.9575183588221683
+   ],
+   "seed": 2091155151,
+   "x": "dec_error",
+   "y": "parallax_error"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Figures and tables related to the Gaia DR4 Nearest Stars Dynamics catalogue' (Zenodo, doi 10.5281/zenodo.25077138): 'parallax_error' follows a power law in 'dec_error' (R\u00b2 = 0.968 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23728706",
+   "held_out_r2": 0.9859,
+   "held_out_rows": 146,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-98cff0bf6ce9",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "8ac29aa2f930b99f.csv",
+   "doi": "10.5281/zenodo.23728706",
+   "form": "linear",
+   "params": [
+    107.01645870204098,
+    0.9297496484148546
+   ],
+   "seed": 3642454136,
+   "x": "rv_orb_est",
+   "y": "phi_1"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'M68 stellar stream' (Zenodo, doi 10.5281/zenodo.23728706): 'phi_1' is linear in 'rv_orb_est' (R\u00b2 = 0.989 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23728706",
+   "held_out_r2": 0.9595,
+   "held_out_rows": 143,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-483a64f3fcc2",
+  "kind": "empirical",
+  "novelty": "KNOWN: astrometric uncertainties (Gaia-type errors all scale with source brightness) \u2014 not a discovery",
+  "payload": {
+   "dataset": "c305605e6aa2764a.csv",
+   "doi": "10.5281/zenodo.23728706",
+   "form": "power law",
+   "params": [
+    0.14018928526654842,
+    0.9429130655405571
+   ],
+   "seed": 1989576541,
+   "x": "ra_error",
+   "y": "parallax_error"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'M68 stellar stream' (Zenodo, doi 10.5281/zenodo.23728706): 'parallax_error' follows a power law in 'ra_error' (R\u00b2 = 0.957 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23728706",
+   "held_out_r2": 0.9013,
+   "held_out_rows": 143,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-d6b50bcd5298",
+  "kind": "empirical",
+  "novelty": "KNOWN: astrometric uncertainties (Gaia-type errors all scale with source brightness) \u2014 not a discovery",
+  "payload": {
+   "dataset": "c305605e6aa2764a.csv",
+   "doi": "10.5281/zenodo.23728706",
+   "form": "power law",
+   "params": [
+    0.2586047948244809,
+    0.995764327415216
+   ],
+   "seed": 1989576541,
+   "x": "ra_error",
+   "y": "pmdec_error"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'M68 stellar stream' (Zenodo, doi 10.5281/zenodo.23728706): 'pmdec_error' follows a power law in 'ra_error' (R\u00b2 = 0.910 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23728706",
+   "held_out_r2": 0.9224,
+   "held_out_rows": 143,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-699c61be868f",
+  "kind": "empirical",
+  "novelty": "KNOWN: astrometric uncertainties (Gaia-type errors all scale with source brightness) \u2014 not a discovery",
+  "payload": {
+   "dataset": "c305605e6aa2764a.csv",
+   "doi": "10.5281/zenodo.23728706",
+   "form": "power law",
+   "params": [
+    0.21499436963030788,
+    1.0869984983314926
+   ],
+   "seed": 1989576541,
+   "x": "parallax_error",
+   "y": "pmra_error"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'M68 stellar stream' (Zenodo, doi 10.5281/zenodo.23728706): 'pmra_error' follows a power law in 'parallax_error' (R\u00b2 = 0.925 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23728706",
+   "held_out_r2": 0.9677,
+   "held_out_rows": 79,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-77610083c264",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "a46844a5a10b2889.csv",
+   "doi": "10.5281/zenodo.23728706",
+   "form": "logarithmic",
+   "params": [
+    21.041139088744732,
+    1.4117508234830871
+   ],
+   "seed": 3099284030,
+   "x": "ra_error",
+   "y": "phot_g_mean_mag"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'M68 stellar stream' (Zenodo, doi 10.5281/zenodo.23728706): 'phot_g_mean_mag' grows logarithmically in 'ra_error' (R\u00b2 = 0.993 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23728706",
+   "held_out_r2": 0.9677,
+   "held_out_rows": 79,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-4683d25b6172",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "a46844a5a10b2889.csv",
+   "doi": "10.5281/zenodo.23728706",
+   "form": "logarithmic",
+   "params": [
+    21.229652142211158,
+    1.4117508235567342
+   ],
+   "seed": 3099284030,
+   "x": "dec_error",
+   "y": "phot_g_mean_mag"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'M68 stellar stream' (Zenodo, doi 10.5281/zenodo.23728706): 'phot_g_mean_mag' grows logarithmically in 'dec_error' (R\u00b2 = 0.993 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23728706",
+   "held_out_r2": 0.9677,
+   "held_out_rows": 79,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-6a7a0024dd7c",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "a46844a5a10b2889.csv",
+   "doi": "10.5281/zenodo.23728706",
+   "form": "logarithmic",
+   "params": [
+    20.726115996363596,
+    1.4117508235567269
+   ],
+   "seed": 3099284030,
+   "x": "parallax_error",
+   "y": "phot_g_mean_mag"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'M68 stellar stream' (Zenodo, doi 10.5281/zenodo.23728706): 'phot_g_mean_mag' grows logarithmically in 'parallax_error' (R\u00b2 = 0.993 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
  }
