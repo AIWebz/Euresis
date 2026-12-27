@@ -429223,5 +429223,32 @@
   "statement": "In 'Changing eclipse depths in Gaia DR4 eclipsing binaries: a systematic search with ZTF, ATLA' (Zenodo, doi 10.5281/zenodo.25292580): 'late_epoch' grows exponentially in 'early_depth' (R\u00b2 = 0.935 on the discovery half)",
   "status": "refuted",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24815787",
+   "held_out_r2": 0.6177,
+   "held_out_rows": 31,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-3820ce1e52c1",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "ff68091eb495a347.csv",
+   "doi": "10.5281/zenodo.24815787",
+   "form": "linear",
+   "params": [
+    -2.091857030726709e-07,
+    0.000145415032619905
+   ],
+   "seed": 139401026,
+   "x": "psf_mag_err",
+   "y": "psf_flux_err_jy"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data for \"WDJ083231.55-040806.97: A 7.20 hr Rotating Cool DQ White Dwarf with Phase-Modula' (Zenodo, doi 10.5281/zenodo.24815787): 'psf_flux_err_jy' is linear in 'psf_mag_err' (R\u00b2 = 0.938 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
  }
 ]
