@@ -7559,6 +7559,42 @@
    "median": 2.112,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Einasto \u03b1=1.159": {
+   "expr": "exp(-(2/1.159)*(x**1.159-1))",
+   "median": 5.474,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3.84,1.74,0.11) with cut-off at 14.4 r_s": {
+   "expr": "x**(-0.11)*(1+x**3.84)**((0.11-1.74)/3.84)*exp(-x/14.4)",
+   "median": 1.498,
+   "ok_A": true,
+   "why": "beats standard models on half A"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(4.53,2.26,0.47)": {
+   "expr": "x**(-0.47)*(1+x**4.53)**((0.47-2.26)/4.53)",
+   "median": 2.554,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(0.66,1.91,0.49)": {
+   "expr": "x**(-0.49)*(1+x**0.66)**((0.49-1.91)/0.66)",
+   "median": 3.497,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Einasto \u03b1=0.287": {
+   "expr": "exp(-(2/0.287)*(x**0.287-1))",
+   "median": 3.347,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3.45,4.08,0.97)": {
+   "expr": "x**(-0.97)*(1+x**3.45)**((0.97-4.08)/3.45)",
+   "median": 3.617,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
