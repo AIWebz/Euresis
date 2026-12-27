@@ -12587,3 +12587,4 @@ A Structure–Property Machine Learni' (Figshare, doi 10.1021/acs.jcim.6c01153.s
 - 2026-12-27 04:10 FINDING (confirmed on held-out rows): In 'Biological size as a predictor of physiological performance and evolution: Evidence from l' (Zenodo, doi 10.5061/dryad.r2280gbh6): 'pred.bsi1' grows logarithmically in 'svl' (R² = 0.920 on the discovery half); held-out R² = 0.898 [emp-78a87b7af903]
 - 2026-12-27 04:10 FINDING (confirmed on held-out rows): In 'Biological size as a predictor of physiological performance and evolution: Evidence from l' (Zenodo, doi 10.5061/dryad.r2280gbh6): 'pred.bsi2' grows logarithmically in 'svl' (R² = 0.920 on the discovery half); held-out R² = 0.898 [emp-7fd3695a1341]
 - 2026-12-27 04:10 data feeds: 77035 datasets analysed so far, 11054 confirmed findings
+- 2026-12-27 05:04 data feeds: online
