@@ -2,6 +2,26 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-27 17:08 UTC
+
+**Thinking:** The data suggests dark matter may have a core-like structure with a sharp transition to a power-law density profile, but the results are not conclusive. While MOND performs better in some aspects, the evidence for dark matter remains strong in certain contexts. The findings hint at a possible self-interacting nature but lack definitive confirmation.
+
+**Hypothesis:** Dark matter may exhibit a core-cusp transition with a sharp density profile, and self-interactions could explain some observed structures without requiring additional particles.
+
+**What it needs:** High-resolution simulations of dark matter halos with core-cusp transitions; More precise measurements of dwarf galaxy mass-to-light ratios; Observations of dark matter subhalos in stellar streams
+
+**Papers it read:** [Effective Field Theory for a Baryon-Correlated Dark Matter Profile](https://arxiv.org/abs/2605.20217v2); [The structure of dark matter halos. Observation versus theory](https://arxiv.org/abs/9703057v1)
+
+**Its takeaways:**
+
+- This abstract suggests that an empirical correlation between dark matter and baryonic gravitational potential can explain observed rotation curves and resolve small-scale issues, which aligns with findings showing that models with cored halos perform better in some cases.
+- The abstract highlights that dark matter halos are a one-parameter family with self-similar density profiles, which is consistent with the observed cored structures in some galaxies, though simulations contradict this in certain aspects.
+- The Wikipedia entry provides a general overview of dark matter, emphasizing its gravitational effects and role in the universe, which supports the need for dark matter models to explain observed phenomena like galaxy rotation curves.
+
+**Next test it wants:** Conduct a detailed analysis of the gamma-ray emission from dwarf galaxies to further test the dark matter annihilation hypothesis against the null results observed.
+
+**Datasets it went looking for:** Gaia DR3 stellar stream data; SPARC galaxy rotation curve data; LZ dark matter detection limits
+
 ## 2026-12-27 16:37 UTC
 
 **Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and observational methods, leaving the nature of dark matter ambiguous. The failure of fuzzy dark matter and the lack of gamma-ray signals challenge existing models.
