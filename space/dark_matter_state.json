@@ -1703,6 +1703,92 @@
    "median": 1.516,
    "ok_A": true,
    "why": "beats standard models on half A"
+  },
+  "model: Self-Interacting Halo #294": {
+   "expr": "1/(x**2 + x**3 + 1) * exp(-x**2 / 5) * (1 + x**0.5) ** -1.2",
+   "why": "not a valid halo density"
+  },
+  "model: Fuzzy Wave Halo #295": {
+   "expr": "1/(x**2 + 1) * (1 + x**0.7) ** -1.5 * exp(-x**1.2 / 10) * (1 + x**-0.5) ** 0.8",
+   "why": "not a valid halo density"
+  },
+  "model: Warm Dark Matter Halo #296": {
+   "expr": "1/(x**2 + x**3 + 1) * (1 + x**0.6) ** -1.3 * exp(-x**1.1 / 8) * (1 + x**-0.4) ** 0.7",
+   "why": "not a valid halo density"
+  },
+  "model: Feedback-Enhanced Halo": {
+   "expr": "1/(x**2 + x**3 + 1) * (1 + x**0.5) ** -1.1 * exp(-x**1.3 / 9) * (1 + x**-0.3) ** 0.9",
+   "why": "not a valid halo density"
+  },
+  "model: Fuzzy Wave Halo #298": {
+   "expr": "1/(x**1.5*(1+x**2)**0.5)",
+   "median": 3.045,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm Dark Matter Halo #299": {
+   "expr": "1/(x**1.2*(1+x)**2.5)",
+   "median": 2.401,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Feedback-Enhanced Halo #300": {
+   "expr": "1/(x**1.8*(1+x**1.5)**1.2)",
+   "median": 12.09,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Baryonic-Feedback-Enhanced": {
+   "expr": "1/(x**2 + x**3 + 0.5*x**4 + 1.5)",
+   "median": 3.177,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Self-Interacting Halo #302": {
+   "expr": "1/(x**2 + 1.5*x + 0.5) * exp(-x**1.2)",
+   "why": "not a valid halo density"
+  },
+  "model: Fuzzy Wave Halo #303": {
+   "expr": "1/(x**2 + 0.8*x + 0.2) * (1 + sqrt(x))**(-1.5)",
+   "median": 2.154,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm Dark Matter Halo #304": {
+   "expr": "1/(x**2 + 0.6*x + 0.3) * (1 + x**0.8)**(-2.5)",
+   "median": 3.474,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Feedback-Enhanced Halo #305": {
+   "expr": "1/(x**2 + 1.2*x + 0.4) * (1 + log(x + 1))**(-1.8)",
+   "median": 2.034,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm Dark Matter Halo #306": {
+   "expr": "1/(x**2 + log(1 + x))",
+   "median": 2.405,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Fuzzy Wave Halo #307": {
+   "expr": "1/(x**2 + 1 + 0.3*x**4)",
+   "median": 3.503,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm Dark Matter Halo #308": {
+   "expr": "1/(x**2 + 1 + 0.2*x**3)",
+   "median": 1.625,
+   "ok_A": true,
+   "why": "beats standard models on half A"
+  },
+  "model: Baryonic Feedback Halo #309": {
+   "expr": "1/(x**2 + 1 + 0.1*x**5)",
+   "median": 4.935,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
