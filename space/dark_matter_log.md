@@ -206,3 +206,4 @@
 - 2026-12-27 23:42 segment end: 5496 halo shapes tried, 49 beat the standard models on half A (1810 s)
 - 2026-12-27 23:42 segment start (budget 30 min; 5496 halo shapes tried so far)
 - 2026-12-27 23:44 THINKING: Dark matter may have a cored structure with a sharp transition to a power-law density profile, and some form of self-interaction could explain certain observations. — needs: Detailed velocity dispersion profiles of dwarf galaxies; High-resolution simulations of cored dark matter halos; Observations of dark matter substructure in galaxy clusters — read 0 new arXiv papers (64 s)
+- 2026-12-27 23:44 dark-matter data feeds: 2307 datasets read so far, 0 confirmed relations this slice
