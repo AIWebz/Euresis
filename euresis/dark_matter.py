@@ -714,6 +714,10 @@ FEED_QUERIES = ["dark matter", "rotation curve", "galaxy rotation curves", "dark
                 "velocity dispersion galaxies", "direct detection dark matter", "Milky Way mass", "satellite galaxies"]
 
 
+ASTRO = re.compile(r"galax|dark matter|halo|rotation curve|stellar|\bstars?\b|gaia|lensing|cluster|dwarf|milky way|"
+                   r"astro|cosmo|kinematic|velocity dispersion|satellite|stream|wimp|axion|neutrino|redshift", re.I)
+
+
 def feeds(reg: Registry, st: dict, minutes: float, echo=print):
     from . import datafeeds
     t0 = time.time()
@@ -725,7 +729,8 @@ def feeds(reg: Registry, st: dict, minutes: float, echo=print):
         items = []
         for src in (datafeeds.search_zenodo, datafeeds.search_figshare):
             try:
-                items += [it for it in src(q, page=page) if (it["doi"] + it["file"]) not in st["feeds_seen"]]
+                items += [it for it in src(q, page=page) if (it["doi"] + it["file"]) not in st["feeds_seen"]
+                          and ASTRO.search(it.get("title", ""))]       # keyword searches also return off-topic data
             except Exception as e:
                 echo(f"  {src.__name__}: unavailable ({type(e).__name__})")
         for it in items:
