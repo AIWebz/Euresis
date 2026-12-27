@@ -3599,6 +3599,174 @@
    "median": 3.328,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Self-Interacting Wave Halo #617": {
+   "expr": "1/(x * (1 + x**2)**0.5 * (1 + x**1.2)**0.6)",
+   "median": 2.287,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Fuzzy Feedback Halo #618": {
+   "expr": "1/(x * (1 + x**2)**0.5 * (1 + x**1.3)**0.7)",
+   "median": 2.382,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm-Interacting Halo #619": {
+   "expr": "1/(x * (1 + x**2)**0.6 * (1 + x**1.4)**0.5)",
+   "median": 2.409,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Baryonic Wave Halo #620": {
+   "expr": "1/(x * (1 + x**2)**0.5 * (1 + x**1.1)**0.7)",
+   "median": 2.243,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(0.86,4.16,0.19)": {
+   "expr": "x**(-0.19)*(1+x**0.86)**((0.19-4.16)/0.86)",
+   "median": 2.759,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.02,4.42,1.16)": {
+   "expr": "x**(-1.16)*(1+x**5.02)**((1.16-4.42)/5.02)",
+   "median": 3.196,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2.53,2.99,1.08)": {
+   "expr": "x**(-1.08)*(1+x**2.53)**((1.08-2.99)/2.53)",
+   "median": 2.524,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Self-Interacting Halo #624": {
+   "expr": "1/(x * (1 + x**2)**0.5 * (1 + x**1.5)**0.6 * (1 + x**0.8)**0.7)",
+   "median": 2.581,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Fuzzy Wave Halo #625": {
+   "expr": "1/(x * (1 + x**2)**0.5 * (1 + x**1.2)**0.6 * (1 + x**0.7)**0.8)",
+   "median": 2.212,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm Feedback Halo #626": {
+   "expr": "1/(x * (1 + x**2)**0.5 * (1 + x**1.3)**0.6 * (1 + x**0.9)**0.7)",
+   "median": 2.415,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Baryonic Resonant Halo": {
+   "expr": "1/(x * (1 + x**2)**0.5 * (1 + x**1.4)**0.6 * (1 + x**0.6)**0.8)",
+   "median": 2.4,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Einasto \u03b1=0.698": {
+   "expr": "exp(-(2/0.698)*(x**0.698-1))",
+   "median": 4.395,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1.14,2.19,0.35) with cut-off at 7.5 r_s": {
+   "expr": "x**(-0.35)*(1+x**1.14)**((0.35-2.19)/1.14)*exp(-x/7.5)",
+   "median": 2.598,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.15,3.31,0.71)": {
+   "expr": "x**(-0.71)*(1+x**5.15)**((0.71-3.31)/5.15)",
+   "median": 3.852,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Fuzzy Wave Halo II": {
+   "expr": "1/(x * (1 + x**2)**0.6 * (1 + x**1.3)**0.7 * (1 + x**0.5)**0.8)",
+   "median": 2.503,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(4.6,1.95,0.01)": {
+   "expr": "x**(-0.01)*(1+x**4.6)**((0.01-1.95)/4.6)",
+   "median": 1.27,
+   "ok_A": true,
+   "why": "beats standard models on half A"
+  },
+  "Einasto \u03b1=0.059": {
+   "expr": "exp(-(2/0.059)*(x**0.059-1))",
+   "median": 3.076,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2.59,3.95,1.07)": {
+   "expr": "x**(-1.07)*(1+x**2.59)**((1.07-3.95)/2.59)",
+   "median": 2.836,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.1,2.77,0.35)": {
+   "expr": "x**(-0.35)*(1+x**5.1)**((0.35-2.77)/5.1)",
+   "median": 3.552,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.7,2.92,0.82) with cut-off at 11.8 r_s": {
+   "expr": "x**(-0.82)*(1+x**5.7)**((0.82-2.92)/5.7)*exp(-x/11.8)",
+   "median": 3.43,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(0.61,1.85,0.83) with cut-off at 16.5 r_s": {
+   "expr": "x**(-0.83)*(1+x**0.61)**((0.83-1.85)/0.61)*exp(-x/16.5)",
+   "median": 3.017,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2.62,2.9,0.28) with cut-off at 23.6 r_s": {
+   "expr": "x**(-0.28)*(1+x**2.62)**((0.28-2.9)/2.62)*exp(-x/23.6)",
+   "median": 2.851,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2.8,2.29,1.19)": {
+   "expr": "x**(-1.19)*(1+x**2.8)**((1.19-2.29)/2.8)",
+   "median": 2.096,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.02,2.17,0.01)": {
+   "expr": "x**(-0.01)*(1+x**5.02)**((0.01-2.17)/5.02)",
+   "median": 1.993,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Self-Interacting Wave Halo #641": {
+   "expr": "1/(x*(1 + x**2)**0.5*(1 + x**1.5)**0.4)",
+   "median": 2.324,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2.85,4.25,0.96)": {
+   "expr": "x**(-0.96)*(1+x**2.85)**((0.96-4.25)/2.85)",
+   "median": 3.848,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1.55,3.01,0.62)": {
+   "expr": "x**(-0.62)*(1+x**1.55)**((0.62-3.01)/1.55)",
+   "median": 2.819,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.01,2.51,0.7)": {
+   "expr": "x**(-0.7)*(1+x**5.01)**((0.7-2.51)/5.01)",
+   "median": 2.348,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
@@ -4609,7 +4777,87 @@
   "10.5281/zenodo.23236377sources.csv",
   "10.5281/zenodo.23236377targets.csv",
   "10.5281/zenodo.23236377units.csv",
-  "10.5281/zenodo.25486820candidates_and_controls.csv"
+  "10.5281/zenodo.25486820candidates_and_controls.csv",
+  "10.5281/zenodo.25295652ELSWR_candidates.csv",
+  "10.5281/zenodo.25295652ELSWR_sidelists.csv",
+  "10.5281/zenodo.25295652ELSWR_columns.csv",
+  "10.5281/zenodo.25295652ELSWR_v2_spherex_line_table.csv",
+  "10.5281/zenodo.25402338GDOR_Catalogz_V14.csv",
+  "10.5281/zenodo.25402338EB_Pul_Catalogz_Full.csv",
+  "10.5281/zenodo.24948677StarGateDemoData-Gates_XYZ.csv",
+  "10.5281/zenodo.24948677StarGateDemoData-AllGatedData_UVW_XYZ.csv",
+  "10.5281/zenodo.24948677StarGateDemoData-LogicallyGatedData_XYZ_UVW.csv",
+  "10.5281/zenodo.24948677StarGateDemoData-GateParameters_UVW.csv",
+  "10.5281/zenodo.24948677StarGateDemoData-AllGatedData_XYZ.csv",
+  "10.5281/zenodo.24948677StarGateDemoData-LogicallyGatedData_UVW_XYZ.csv",
+  "10.5281/zenodo.24948677StarGateDemoData-GateParameters_XYZ.csv",
+  "10.5281/zenodo.24948677StarGateDemoData-GateParameters_XYZ_UVW.csv",
+  "10.5281/zenodo.24948677StarGateDemoData-Gates_UVW_XYZ.csv",
+  "10.5281/zenodo.24948677StarGateDemoData-Gates_XYZ_UVW.csv",
+  "10.5281/zenodo.24948677StarGateDemoData-LogicallyGatedData_UVW.csv",
+  "10.5281/zenodo.24948677StarGateDemoData-AllGatedData_UVW.csv",
+  "10.5281/zenodo.24948677StarGateDemoData-LogicallyGatedData_XYZ.csv",
+  "10.5281/zenodo.24948677StarGateDemoData-GateParameters_UVW_XYZ.csv",
+  "10.5281/zenodo.24948677StarGateDemoData-Gates_UVW.csv",
+  "10.5281/zenodo.24948677StarGateDemoData-AllGatedData_XYZ_UVW.csv",
+  "10.5281/zenodo.20075066glt12_1.csv",
+  "10.5281/zenodo.20075066glt10_1.csv",
+  "10.5281/zenodo.20075066glt8_1.csv",
+  "10.5281/zenodo.25062458gaia_dr4_lc_4604243565955888768.csv",
+  "10.5281/zenodo.25062458gaia_dr4_lc_781229197952319616.csv",
+  "10.5281/zenodo.4545019lamost_bhbs_vickers_2021.csv",
+  "10.5281/zenodo.6336049Pleiades.csv",
+  "10.5281/zenodo.17262756d8-cni2024.csv",
+  "10.5281/zenodo.17262756d8-cic2024.csv",
+  "10.5281/zenodo.6597815C-19_fullmember.csv",
+  "10.5281/zenodo.25380537dbf_gaia_dr4_epoch_rvs.csv",
+  "10.5281/zenodo.25380537dbf_gaia_dr4_rvs_spectrum.csv",
+  "10.5281/zenodo.25380537dbf_multiband_ellipsoidal_summary.csv",
+  "10.5281/zenodo.25380537dbf_broadband_sed.csv",
+  "10.5281/zenodo.25380537dbf_spherex_dr1_spectrum.csv",
+  "10.5281/zenodo.3592942met_station_time_series.csv",
+  "10.5281/zenodo.3592942wind_function_parameters_from_literature.csv",
+  "10.5281/zenodo.3592942stream_properties.csv",
+  "10.5281/zenodo.3592942evaporation_modelling.csv",
+  "10.5281/zenodo.3592942evaporation.csv",
+  "10.5281/zenodo.21058470p_and_q_pv_PV+BESS.csv",
+  "10.5281/zenodo.20927801transformer_parameters_anon.csv",
+  "10.5281/zenodo.21058503community_battery_soc.csv",
+  "10.5281/zenodo.13625095ce_census_2000_2023.csv",
+  "10.5281/zenodo.7680135SWPhytoplankton_combined_DEH 21June22_edited.csv",
+  "10.5281/zenodo.7680135SW_DNA_meta_jess_040822.csv",
+  "10.5281/zenodo.7680135SW_fcm_full_bac_chla.csv",
+  "10.5281/zenodo.7680135SWclusters_jess_som_050722.csv",
+  "10.5281/zenodo.7680135mld_sept21_sw_pcg_corrected090622.csv",
+  "10.5281/zenodo.7680135sept_sw_all_transects.csv",
+  "10.5281/zenodo.7680135SW_bacteria_analysis_29April22_DEH_edited.csv",
+  "10.5281/zenodo.768013520220131_nutstoUCSD_data.csv",
+  "10.5281/zenodo.7680135NCP_AKN_08162022.csv",
+  "10.5281/zenodo.23615059data.csv",
+  "10.5281/zenodo.7223257training_catchments.csv",
+  "10.5281/zenodo.2631774data_share_csv.csv",
+  "10.5281/zenodo.55750403Woodward June.csv",
+  "10.5281/zenodo.55750404Woodward Aug.csv",
+  "10.5281/zenodo.55750402Woodward Apr.csv",
+  "10.5281/zenodo.55750405Woodward Dec.csv",
+  "10.5281/zenodo.55750401Woodward Feb.csv",
+  "10.5281/zenodo.55750406Woodward Oct.csv",
+  "10.5281/zenodo.5575040abundances_clean.csv",
+  "10.5281/zenodo.15484621WCR_2018_2023.csv",
+  "10.5061/dryad.crjdfn391bnp_data_June2022_V5.csv",
+  "10.5061/dryad.crjdfn391bnp_data_preds_June2022_V5.csv",
+  "10.6078/D1TM66NREI_input_Elder_Porter_2018.csv",
+  "10.6078/D1TM662018_Velocity_Depth.csv",
+  "10.6078/D1TM66Elder_Porter_Flow.csv",
+  "10.6078/D1TM662018_Photosynthesis.csv",
+  "10.6078/D1TM662018_invert_Drift.csv",
+  "10.6078/D1TM662018_InvertCobble.csv",
+  "10.6078/D1TM662018_Chl-a.csv",
+  "10.6078/D1TM66Elder_Porter_Dissolved_Oxygen_Temp.csv",
+  "10.6078/D1TM662018_AFD.csv",
+  "10.6078/D1TM66README.csv",
+  "10.5281/zenodo.14189967Dataset_S2_BGnetwork_2023_utm.csv",
+  "10.5281/zenodo.8298053USGS_groundwater_level_Susannaberg_DPW_well_3.csv"
  ],
- "feeds_query": 18
+ "feeds_query": 20
 }
