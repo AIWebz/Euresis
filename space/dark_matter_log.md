@@ -154,3 +154,4 @@
 - 2026-12-27 18:31 THINKING: Dark matter may consist of self-interacting particles with a cross-section of approximately 0.12 cm²/g at velocities around 198 km/s. — needs: High-resolution data on dark matter distribution in galaxy clusters; More precise measurements of gamma-ray emissions from dwarf galaxies; Detailed observations of stellar streams to detect dark matter subhalos — read 2 new arXiv papers (109 s)
 - 2026-12-27 18:36 dark-matter data feeds: 1795 datasets read so far, 11 confirmed relations this slice
 - 2026-12-27 18:59 segment end: 3514 halo shapes tried, 39 beat the standard models on half A (1793 s)
+- 2026-12-27 19:00 segment start (budget 24 min; 3514 halo shapes tried so far)
