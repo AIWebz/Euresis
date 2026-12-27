@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-27 16:37 UTC
+
+**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and observational methods, leaving the nature of dark matter ambiguous. The failure of fuzzy dark matter and the lack of gamma-ray signals challenge existing models.
+
+**Hypothesis:** Dark matter halos exhibit a universal cusp-to-core transition influenced by baryonic processes and galaxy formation history.
+
+**What it needs:** Detailed kinematic data on dwarf galaxy cores; High-resolution simulations of dark matter halo evolution with baryonic feedback; Cross-correlation of Gaia data with dark matter subhalo distributions
+
+**Papers it read:** [On the structure and nature of dark matter halos](https://arxiv.org/abs/9904159v1); [The Gaia mission](https://arxiv.org/abs/1609.04153v1); [Gaia Data Release 1. Summary of the astrometric, photometric, and survey properties](https://arxiv.org/abs/1609.04172v1); [Gaia Data Release 3: The Galaxy in your preferred colours. Synthetic photometry from Gaia low-resolution spectra](https://arxiv.org/abs/2206.06215v2); [Gaia Data Release 2. Summary of the contents and survey properties](https://arxiv.org/abs/1804.09365v2)
+
+**Its takeaways:**
+
+- Dark matter halos have a universal density profile, but observed rotation curves do not align with predicted dark matter distributions.
+- Gaia is a critical mission for astrometric and photometric data, enabling detailed studies of stellar motions and galaxy structures.
+- Gaia DR1 provides extensive astrometric and photometric data, though it has limitations due to its preliminary nature.
+- Gaia DR3 offers synthetic photometry from low-resolution spectra, enhancing the ability to study galaxy properties across various wavelengths.
+
+**Next test it wants:** Analyze the kinematics of dwarf galaxy stellar streams to detect potential dark matter subhalos using Gaia data.
+
+**Datasets it went looking for:** Gaia DR3 stellar kinematics dataset; SPARC galaxy rotation curve data; Dark matter halo simulation catalogs
+
 ## 2026-12-27 16:07 UTC
 
 **Thinking:** The data suggests dark matter may have a core-like structure with a sharp transition to a power-law density profile, but the results are not conclusive. The preference for cores in some cases and cusps in others remains unresolved. MOND performs poorly in median fits but has the best total likelihood, indicating a possible need for a hybrid approach. The data does not confirm dark matter annihilation or self-interaction, but it does support the existence of a massive dark matter halo in dwarf galaxies.
