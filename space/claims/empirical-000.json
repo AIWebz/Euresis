@@ -421530,10 +421530,15 @@
   "verifier": "held-out-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "doi": "10.5281/zenodo.23086601",
+   "held_out_r2": 0.9349,
+   "held_out_rows": 34,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
   "id": "emp-c24bbd273327",
   "kind": "empirical",
-  "novelty": "not checked",
+  "novelty": "KNOWN: equation of state of a simulated fluid (pressure, density, temperature, chemical potential, kinetic energy) \u2014 not a discovery",
   "payload": {
    "dataset": "a2aee2b1cb99f377.csv",
    "doi": "10.5281/zenodo.23086601",
@@ -421548,7 +421553,115 @@
   },
   "source": "datafeeds.py",
   "statement": "In 'The data for \"An outer Galactic halo dwarf galaxy candidate discovered with ZVAR\"' (Zenodo, doi 10.5281/zenodo.23086601): 'distance error (kpc)' is linear in 'distance helio (kpc)' (R\u00b2 = 0.938 on the discovery half)",
-  "status": "candidate",
-  "verifier": null
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23086601",
+   "held_out_r2": 0.9526,
+   "held_out_rows": 34,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-da1b0fcf46be",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "a2aee2b1cb99f377.csv",
+   "doi": "10.5281/zenodo.23086601",
+   "form": "linear",
+   "params": [
+    0.0023425978748396006,
+    0.002237530384938153
+   ],
+   "seed": 516050892,
+   "x": "distance helio (kpc)",
+   "y": "<r_error> (mag)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The data for \"An outer Galactic halo dwarf galaxy candidate discovered with ZVAR\"' (Zenodo, doi 10.5281/zenodo.23086601): '<r_error> (mag)' is linear in 'distance helio (kpc)' (R\u00b2 = 0.929 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23086601",
+   "held_out_r2": 0.9851,
+   "held_out_rows": 34,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-26d2dd33f15a",
+  "kind": "empirical",
+  "novelty": "KNOWN: astrometric uncertainties (Gaia-type errors all scale with source brightness) \u2014 not a discovery",
+  "payload": {
+   "dataset": "a2aee2b1cb99f377.csv",
+   "doi": "10.5281/zenodo.23086601",
+   "form": "linear",
+   "params": [
+    0.004077762643406681,
+    0.02587713972156459
+   ],
+   "seed": 516050892,
+   "x": "distance error (kpc)",
+   "y": "<r_error> (mag)"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The data for \"An outer Galactic halo dwarf galaxy candidate discovered with ZVAR\"' (Zenodo, doi 10.5281/zenodo.23086601): '<r_error> (mag)' is linear in 'distance error (kpc)' (R\u00b2 = 0.974 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.20142437",
+   "held_out_r2": 0.9425,
+   "held_out_rows": 805,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-44bbddaf46b9",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "605b9c1d32af1622.csv",
+   "doi": "10.5281/zenodo.20142437",
+   "form": "exponential",
+   "params": [
+    -14.454465867375484,
+    0.6848358311957309
+   ],
+   "seed": 62963303,
+   "x": "gmag",
+   "y": "pmra_error"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Stellar catalogs for Draco and Ursa Minor used in the work 'Multi-component axisymmetric d' (Zenodo, doi 10.5281/zenodo.20142437): 'pmra_error' grows exponentially in 'gmag' (R\u00b2 = 0.949 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.20142437",
+   "held_out_r2": 0.9411,
+   "held_out_rows": 805,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-682b7a69d03d",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "605b9c1d32af1622.csv",
+   "doi": "10.5281/zenodo.20142437",
+   "form": "exponential",
+   "params": [
+    -14.29556142031762,
+    0.6832248436238398
+   ],
+   "seed": 62963303,
+   "x": "gmag",
+   "y": "pmdec_error"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Stellar catalogs for Draco and Ursa Minor used in the work 'Multi-component axisymmetric d' (Zenodo, doi 10.5281/zenodo.20142437): 'pmdec_error' grows exponentially in 'gmag' (R\u00b2 = 0.949 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
