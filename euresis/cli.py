@@ -505,7 +505,7 @@ def cmd_subjects(a):
 
 def cmd_daemon(a):
     from . import daemon
-    daemon.run(hours=a.hours or None, slice_minutes=a.slice, git_push=a.git_push)
+    daemon.run(hours=a.hours or None, slice_minutes=a.slice, git_push=a.git_push, focus=a.focus)
 
 
 def cmd_feeds(a):
@@ -562,7 +562,12 @@ def main(argv=None):
     dm.add_argument("--hours", type=float, default=0, help="stop after this many hours (default: forever)")
     dm.add_argument("--slice", type=float, default=30, help="minutes per engine per cycle")
     dm.add_argument("--git-push", action="store_true", help="commit and push results after every slice")
+    dm.add_argument("--focus", choices=["dark-matter"], default=None,
+                    help="work on one mystery only (every slice goes to it) instead of rotating all engines")
     dm.set_defaults(fn=cmd_daemon)
+    dmx = sub.add_parser("dark-matter", help="the dark-matter mystery on real data (SPARC galaxies, Gaia DR3)")
+    dmx.add_argument("--minutes", type=float, default=30)
+    dmx.set_defaults(fn=lambda a: __import__("euresis.dark_matter", fromlist=["run"]).run(minutes=a.minutes))
     fd = sub.add_parser("feeds", help="analyse published research datasets (Zenodo, Figshare; offline: on disk)")
     fd.add_argument("--minutes", type=float, default=30); fd.set_defaults(fn=cmd_feeds)
     sub.add_parser("claude-ping", help="one test call to the Claude API").set_defaults(fn=cmd_claude_ping)

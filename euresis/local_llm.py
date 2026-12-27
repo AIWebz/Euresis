@@ -240,8 +240,16 @@ def complete(system: str, messages: list[dict], tools: list[dict] | None = None,
     llm = load(log=log)
     prompt = render(system, messages, tools, think)
     t0 = time.time()
-    r = llm.create_completion(prompt, max_tokens=max_tokens, temperature=temperature, top_p=0.95, top_k=20,
-                              stop=["<|im_end|>", "<|endoftext|>"])
+    try:
+        r = llm.create_completion(prompt, max_tokens=max_tokens, temperature=temperature, top_p=0.95, top_k=20,
+                                  stop=["<|im_end|>", "<|endoftext|>"])
+    except ValueError as e:                      # prompt longer than a small (fast) context: reload with the full one
+        if "context" not in str(e).lower():
+            raise
+        unload()
+        llm = load(n_ctx=12288, log=log)
+        r = llm.create_completion(prompt, max_tokens=max_tokens, temperature=temperature, top_p=0.95, top_k=20,
+                                  stop=["<|im_end|>", "<|endoftext|>"])
     text = r["choices"][0]["text"]
     visible, calls = parse(text)
     u = r.get("usage", {})

@@ -14609,3 +14609,12 @@
 - 2026-12-27 04:23 round 13102: Cournot duopoly
 - 2026-12-27 04:26 round 13103: insurance and risk
 - 2026-12-27 04:33 segment end: 13103 rounds, 6 discoveries, 2 known laws rediscovered
+- 2026-12-27 05:34 segment start (budget 30 min; model: Qwen3-8B; 6 discoveries so far)
+- 2026-12-27 05:34 round 13104: auction with a reserve price
+- 2026-12-27 05:36 round 13105: two-body decay
+- 2026-12-27 05:37 round 13106: collision
+- 2026-12-27 05:39 round 13107: driven oscillator
+- 2026-12-27 05:40 round 13108: velocity addition
+- 2026-12-27 05:41 round 13109: Compton scattering
+- 2026-12-27 05:48 round 13110: Cournot duopoly
+- 2026-12-27 05:50 round 13111: insurance and risk

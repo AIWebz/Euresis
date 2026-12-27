@@ -242,7 +242,13 @@ def verify_ml(p: dict) -> tuple[str, dict]:
     return verify_claim(p)
 
 
+def verify_dark_matter(p: dict) -> tuple[str, dict]:
+    from .dark_matter import verify_claim
+    return verify_claim(p)
+
+
 VERIFIERS = {
+    "dark-matter": ("held-out-half", verify_dark_matter),
     "game": ("guy-smith-periodicity", verify_game),
     "ml": ("fresh-seed-replication", verify_ml),
     "music": ("exhaustive-z12", verify_music),

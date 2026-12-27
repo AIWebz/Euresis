@@ -36,7 +36,7 @@ SHARD_SIZE = 20000                              # claims per shard file (~20 MB 
 
 STATUSES = ("candidate", "proved", "verified-numeric", "refuted", "unverified")
 KINDS = ("inequality", "z3", "identity", "constant", "orbit", "lean", "physics-relation", "music", "game",
-         "empirical", "ml")
+         "empirical", "ml", "dark-matter")
 
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS claims (

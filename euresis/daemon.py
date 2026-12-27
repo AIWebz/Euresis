@@ -17,6 +17,7 @@ To keep it running on your own computer:
 """
 from __future__ import annotations
 
+import os
 import subprocess
 import sys
 import time
@@ -84,20 +85,28 @@ def _stage_in_child(call: str, minutes: float, log=print):
         raise RuntimeError(f"{call} process exited with code {r.returncode}")
 
 
-def run(hours: float | None = None, slice_minutes: float = 30, git_push: bool = False, log=print):
+def run(hours: float | None = None, slice_minutes: float = 30, git_push: bool = False, focus: str | None = None,
+        log=print):
     from . import datafeeds, local_llm, rank
+    # speed: the stages send short prompts, so a small context and no prompt disk cache are much faster on this CPU
+    # (measured: ~17-20 s per model call instead of 80-140 s); the chat keeps its own large context
+    os.environ.setdefault("EURESIS_LOCAL_CTX", "4096")
+    os.environ.setdefault("EURESIS_NO_PROMPT_CACHE", "1")
     t_end = time.time() + hours * 3600 if hours else None
     cycle = 0
     log(f"Euresis daemon started ({'forever' if not hours else f'{hours} h'}; slices of {slice_minutes:.0f} min; "
-        f"local model {'available' if local_llm.available() else 'not installed'})")
+        + (f"focus: {focus}; " if focus else "")
+        + f"local model {'available' if local_llm.available() else 'not installed'})")
     while True:
         cycle += 1
         stages = [("data feeds", lambda m: _stage_in_child("datafeeds.run", m, log)),
                   ("physics + economics", lambda m: _stage_in_child("physics_discover2.run", m, log)),
                   ("AI research", lambda m: _stage_in_child("ml_research.run", m, log)),
                   ("music + games", lambda m: _stage_in_child("subjects.run_segment", m, log))]
+        if focus == "dark-matter":                   # one task: every slice goes to the dark-matter mystery
+            stages = [("dark matter", lambda m: _stage_in_child("dark_matter.run", m, log))]
         if cycle == 1:
-            rot = _rotation()                            # each run starts at the next stage, so all get time
+            rot = _rotation(len(stages)) if len(stages) > 1 else 0   # each run starts at the next stage
         for name, step in stages[rot:] + stages[:rot]:
             if STOP.exists():
                 log("STOP file found — daemon stopping")

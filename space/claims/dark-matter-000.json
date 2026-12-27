@@ -1,0 +1,223 @@
+[
+ {
+  "evidence": {
+   "galaxies": 69,
+   "replication_fraction": 0.986
+  },
+  "id": "dar-64522a1a5992",
+  "kind": "dark-matter",
+  "novelty": "KNOWN: the galaxy rotation-curve problem (Rubin, Ford & Thonnard 1980; Bosma 1981; SPARC 2016) \u2014 recovered here as validation, not a discovery",
+  "payload": {
+   "fraction_A": 0.967741935483871,
+   "test": "missing-mass"
+  },
+  "source": "dark_matter.py",
+  "statement": "In SPARC, 97% of galaxies (discovery half) rotate faster at their outer radii than their visible stars and gas allow (by more than 3\u03c3): the missing-mass problem",
+  "status": "verified-numeric",
+  "verifier": "held-out-half"
+ },
+ {
+  "evidence": {
+   "replication": {
+    "a0": 1.155687086983952e-10,
+    "best": "pseudo-isothermal (cored)",
+    "galaxies": 69,
+    "median_outer_chi2": {
+     "Burkert (cored)": 2.863034437002765,
+     "NFW (cold dark matter cusp)": 2.7857487960713163,
+     "RAR / MOND": 8.080087436345476,
+     "pseudo-isothermal (cored)": 1.881109851268538
+    },
+    "wins": {
+     "Burkert (cored)": 23,
+     "NFW (cold dark matter cusp)": 14,
+     "RAR / MOND": 12,
+     "pseudo-isothermal (cored)": 20
+    }
+   }
+  },
+  "id": "dar-f4a3dae60ab9",
+  "kind": "dark-matter",
+  "novelty": "KNOWN: cored halos fit galaxy rotation curves better than cold-dark-matter cusps (the cusp-core problem; de Blok 2010; Li et al. 2020 on SPARC), and the radial acceleration relation with a0 \u2248 1.2e-10 m/s\u00b2 (McGaugh, Lelli & Schombert 2016) \u2014 recovered as validation",
+  "payload": {
+   "a0": 1.155687086983952e-10,
+   "best": "pseudo-isothermal (cored)",
+   "discovery": {
+    "a0": 1.155687086983952e-10,
+    "best": "pseudo-isothermal (cored)",
+    "galaxies": 62,
+    "median_outer_chi2": {
+     "Burkert (cored)": 2.3965409850270785,
+     "NFW (cold dark matter cusp)": 2.5735171868213076,
+     "RAR / MOND": 7.11651878282056,
+     "pseudo-isothermal (cored)": 1.8736438882179134
+    },
+    "wins": {
+     "Burkert (cored)": 17,
+     "NFW (cold dark matter cusp)": 20,
+     "RAR / MOND": 15,
+     "pseudo-isothermal (cored)": 10
+    }
+   },
+   "test": "model-comparison"
+  },
+  "source": "dark_matter.py",
+  "statement": "Predicting the outer 30% of SPARC rotation curves from the inner 70%: best model is pseudo-isothermal (cored) (median outer \u03c7\u00b2/N 1.87); NFW (cold dark matter cusp) 2.57, Burkert (cored) 2.40, pseudo-isothermal (cored) 1.87, RAR / MOND 7.12; global a0 = 1.16e-10 m/s\u00b2",
+  "status": "verified-numeric",
+  "verifier": "held-out-half"
+ },
+ {
+  "evidence": {
+   "replication": {
+    "galaxies": 60,
+    "median_log_sigma": 2.3672389996958456,
+    "scatter_dex": 0.3137025333972378,
+    "slope_95ci": [
+     0.09617440417352152,
+     0.2256450971586857
+    ],
+    "slope_vs_logL": 0.15993897420327186
+   }
+  },
+  "id": "dar-4698f80d6ce9",
+  "kind": "dark-matter",
+  "novelty": "KNOWN QUESTION: Donato et al. 2009 report a universal \u03c10\u00b7r0 \u2248 10^2.15 Msun/pc\u00b2; later work finds a weak rise with luminosity \u2014 here the data favour a trend with luminosity (fixed mass-to-light ratios; a hint about dark-matter physics, not an explanation)",
+  "payload": {
+   "galaxies": 56,
+   "median_log_sigma": 2.226654947744918,
+   "scatter_dex": 0.2788621685330628,
+   "slope_95ci": [
+    0.09932535427054616,
+    0.18965951676428797
+   ],
+   "slope_vs_logL": 0.1433375917676278,
+   "test": "surface-density"
+  },
+  "source": "dark_matter.py",
+  "statement": "Burkert halo surface density in SPARC: log10(\u03c10\u00b7r0) = 2.23 (Msun/pc\u00b2), scatter 0.28 dex over 56 galaxies; slope against log luminosity 0.143 (95% CI 0.099\u20260.190)",
+  "status": "verified-numeric",
+  "verifier": "held-out-half"
+ },
+ {
+  "evidence": {
+   "replication": {
+    "beta": 0.8689554586208833,
+    "fraction": 0.5649319698623314,
+    "mean": [
+     -23.50655069577386,
+     -3.751604683477895,
+     -1.0536698419755781
+    ],
+    "other_beta": 0.6681363774139761,
+    "other_mean": [
+     11.974833798611156,
+     1.0352026520193507,
+     -3.301737683344764
+    ],
+    "other_sigma": [
+     181.78329444224207,
+     108.47772817288525,
+     100.82439971385614
+    ],
+    "sigma": [
+     165.3207714464354,
+     40.776959631794085,
+     74.16458142425289
+    ],
+    "stars": 11315
+   }
+  },
+  "id": "dar-d30a131d982f",
+  "kind": "dark-matter",
+  "novelty": "KNOWN: the radial 'Gaia Sausage' halo population (Belokurov et al. 2018, \u03b2 \u2248 0.9; Helmi et al. 2018) \u2014 recovered from Gaia DR3 as validation",
+  "payload": {
+   "beta": 0.8604951737174967,
+   "fraction": 0.6138713105733291,
+   "mean": [
+    -23.473775976488316,
+    -4.54736583235459,
+    -1.77164736199912
+   ],
+   "other_beta": 0.6173771889475022,
+   "other_mean": [
+    19.380563536546877,
+    6.482516932876886,
+    -4.2026813719865865
+   ],
+   "other_sigma": [
+    179.5372334652182,
+    114.70239926806106,
+    107.28464388983012
+   ],
+   "sigma": [
+    164.89960760723258,
+    43.65286015908041,
+    75.37390102458001
+   ],
+   "stars": 10898,
+   "test": "merger"
+  },
+  "source": "dark_matter.py",
+  "statement": "Gaia DR3 local stellar halo (10898 stars, discovery half): a radial component holds 61% of halo stars with anisotropy \u03b2 = 0.86 (\u03c3R, \u03c3\u03c6, \u03c3z = 165, 44, 75 km/s, mean v\u03c6 = -5 km/s) \u2014 the debris of the Gaia-Sausage-Enceladus collision",
+  "status": "verified-numeric",
+  "verifier": "held-out-half"
+ },
+ {
+  "evidence": {
+   "best_standard": "pseudo-isothermal (cored)",
+   "best_standard_median": 1.881,
+   "galaxies": 69,
+   "head_to_head_win_rate": 0.478,
+   "median_outer_chi2": 1.287
+  },
+  "id": "dar-71caec82ccae",
+  "kind": "dark-matter",
+  "novelty": "new functional form proposed by the model; check the literature (Zhao, Einasto, DC14, coreNFW, SIDM and soliton profiles) before claiming novelty \u2014 a better fit is evidence about the halo shape, not about what dark matter is",
+  "payload": {
+   "a0": 1.155687086983952e-10,
+   "discovery": {
+    "best_standard": "pseudo-isothermal (cored)",
+    "best_standard_median": 1.874,
+    "galaxies": 62,
+    "head_to_head_win_rate": 0.581,
+    "median_outer_chi2": 1.42
+   },
+   "expr": "1/(x**2 + exp(-x**2))",
+   "name": "model: Baryonic Feedback Halo",
+   "test": "new-shape"
+  },
+  "source": "dark_matter.py",
+  "statement": "New halo density shape \u03c1(x) = 1/(x**2 + exp(-x**2)) (model: Baryonic Feedback Halo) predicts held-out outer rotation curves of SPARC galaxies better than pseudo-isothermal (cored) (median \u03c7\u00b2/N 1.42 vs 1.874, wins 58% head-to-head)",
+  "status": "refuted",
+  "verifier": "held-out-half"
+ },
+ {
+  "evidence": {
+   "best_standard": "pseudo-isothermal (cored)",
+   "best_standard_median": 1.881,
+   "galaxies": 69,
+   "head_to_head_win_rate": 0.478,
+   "median_outer_chi2": 2.47
+  },
+  "id": "dar-cb846da5ca37",
+  "kind": "dark-matter",
+  "novelty": "KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) \u2014 these exact parameters may not be",
+  "payload": {
+   "a0": 1.155687086983952e-10,
+   "discovery": {
+    "best_standard": "pseudo-isothermal (cored)",
+    "best_standard_median": 1.874,
+    "galaxies": 62,
+    "head_to_head_win_rate": 0.597,
+    "median_outer_chi2": 1.515
+   },
+   "expr": "x**(-0)*(1+x**2)**((0-2.5)/2)",
+   "name": "Zhao (\u03b1,\u03b2,\u03b3)=(2,2.5,0)",
+   "test": "new-shape"
+  },
+  "source": "dark_matter.py",
+  "statement": "New halo density shape \u03c1(x) = x**(-0)*(1+x**2)**((0-2.5)/2) (Zhao (\u03b1,\u03b2,\u03b3)=(2,2.5,0)) predicts held-out outer rotation curves of SPARC galaxies better than pseudo-isothermal (cored) (median \u03c7\u00b2/N 1.515 vs 1.874, wins 60% head-to-head)",
+  "status": "refuted",
+  "verifier": "held-out-half"
+ }
+]

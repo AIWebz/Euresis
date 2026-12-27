@@ -1,0 +1,739 @@
+{
+ "tried": {
+  "model: Self-Interacting Halo": {
+   "expr": "1/(x**2 + x**3 + 1)",
+   "median": 1.943,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Fuzzy Dark Matter": {
+   "expr": "1/(x**2 * (1 + x**0.5))",
+   "median": 25.402,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm Dark Matter": {
+   "expr": "1/(x**2 + log(1 + x**2))",
+   "median": 13.892,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Baryonic Feedback Halo": {
+   "expr": "1/(x**2 + exp(-x**2))",
+   "median": 1.42,
+   "ok_A": true,
+   "why": "beats standard models on half A"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(0.5,2.5,0)": {
+   "expr": "x**(-0)*(1+x**0.5)**((0-2.5)/0.5)",
+   "median": 2.949,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(0.5,3,0)": {
+   "expr": "x**(-0)*(1+x**0.5)**((0-3)/0.5)",
+   "median": 2.842,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(0.5,3.5,0)": {
+   "expr": "x**(-0)*(1+x**0.5)**((0-3.5)/0.5)",
+   "median": 2.708,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Self-Interacting Hybrid": {
+   "expr": "1/(x*(1+x)**1.5*(1+x**2)**0.5)",
+   "median": 2.223,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Fuzzy Wave Core": {
+   "expr": "1/(x**0.5*(1+x)**2*(1+x**2)**0.5)",
+   "median": 3.381,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm Feedback Halo": {
+   "expr": "1/(x*(1+x)**1.2*(1+x**2)**0.8)",
+   "median": 2.481,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Baryonic Feedback Core": {
+   "expr": "1/(x**0.7*(1+x)**2.5*(1+x**2)**0.3)",
+   "median": 3.078,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(0.5,4,0)": {
+   "expr": "x**(-0)*(1+x**0.5)**((0-4)/0.5)",
+   "median": 2.902,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(0.5,5,0)": {
+   "expr": "x**(-0)*(1+x**0.5)**((0-5)/0.5)",
+   "median": 2.785,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1,2.5,0)": {
+   "expr": "x**(-0)*(1+x**1)**((0-2.5)/1)",
+   "median": 1.93,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Fuzzy-Feedback Halo": {
+   "expr": "1/(x*(1+x)**1.3*(1+x**2)**0.7)",
+   "median": 2.553,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm-Interacting Halo": {
+   "expr": "1/(x*(1+x)**1.1*(1+x**2)**0.6)",
+   "median": 2.411,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1,3,0)": {
+   "expr": "x**(-0)*(1+x**1)**((0-3)/1)",
+   "median": 2.738,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1,3.5,0)": {
+   "expr": "x**(-0)*(1+x**1)**((0-3.5)/1)",
+   "median": 3.454,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1,4,0)": {
+   "expr": "x**(-0)*(1+x**1)**((0-4)/1)",
+   "median": 3.543,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Wave-Interacting Halo": {
+   "expr": "1/(x**2 + (1+x)**2)",
+   "median": 2.079,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Feedback-Adaptive Halo": {
+   "expr": "1/(x**2 + (1+x)**(1.5))",
+   "median": 2.081,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Hybrid-Warm Halo": {
+   "expr": "1/(x**2 + (1+x)**2 * x)",
+   "median": 2.459,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Fuzzy-Feedback Halo #22": {
+   "expr": "1/(x**2 + (1+x)**(1.2))",
+   "median": 1.817,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1,5,0)": {
+   "expr": "x**(-0)*(1+x**1)**((0-5)/1)",
+   "median": 3.506,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2,2.5,0)": {
+   "expr": "x**(-0)*(1+x**2)**((0-2.5)/2)",
+   "median": 1.515,
+   "ok_A": true,
+   "why": "beats standard models on half A"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2,3,0)": {
+   "expr": "x**(-0)*(1+x**2)**((0-3)/2)",
+   "median": 2.013,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2,3.5,0)": {
+   "expr": "x**(-0)*(1+x**2)**((0-3.5)/2)",
+   "median": 2.97,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2,4,0)": {
+   "expr": "x**(-0)*(1+x**2)**((0-4)/2)",
+   "median": 3.415,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2,5,0)": {
+   "expr": "x**(-0)*(1+x**2)**((0-5)/2)",
+   "median": 3.829,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3,2.5,0)": {
+   "expr": "x**(-0)*(1+x**3)**((0-2.5)/3)",
+   "median": 1.408,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3,3,0)": {
+   "expr": "x**(-0)*(1+x**3)**((0-3)/3)",
+   "median": 2.408,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3,3.5,0)": {
+   "expr": "x**(-0)*(1+x**3)**((0-3.5)/3)",
+   "median": 3.226,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Wave-Feedback Halo": {
+   "expr": "1/(x**2 + 1 + 0.5*x**(-1))",
+   "why": "not a valid halo density"
+  },
+  "model: Self-Interacting Core": {
+   "expr": "1/(x**2 + 1 + 0.3*x**(-1))",
+   "why": "not a valid halo density"
+  },
+  "model: Fuzzy-Feedback Halo #34": {
+   "expr": "1/(x**2 + 1 + 0.4*x**(-1))",
+   "why": "not a valid halo density"
+  },
+  "model: Warm-Feedback Halo": {
+   "expr": "1/(x**2 + 1 + 0.2*x**(-1))",
+   "why": "not a valid halo density"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3,4,0)": {
+   "expr": "x**(-0)*(1+x**3)**((0-4)/3)",
+   "median": 4.285,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3,5,0)": {
+   "expr": "x**(-0)*(1+x**3)**((0-5)/3)",
+   "median": 6.546,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(0.5,2.5,0.5)": {
+   "expr": "x**(-0.5)*(1+x**0.5)**((0.5-2.5)/0.5)",
+   "median": 3.015,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Wave-Feedback Halo #39": {
+   "expr": "1/(x**2 + sqrt(x))",
+   "median": 2.44,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Fuzzy-Feedback Halo #40": {
+   "expr": "1/(x**2 + log(1+x))",
+   "median": 2.405,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm-Feedback Halo #41": {
+   "expr": "1/(x**2 + exp(-x))",
+   "why": "not a valid halo density"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(0.5,3,0.5)": {
+   "expr": "x**(-0.5)*(1+x**0.5)**((0.5-3)/0.5)",
+   "median": 2.482,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(0.5,3.5,0.5)": {
+   "expr": "x**(-0.5)*(1+x**0.5)**((0.5-3.5)/0.5)",
+   "median": 2.526,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(0.5,4,0.5)": {
+   "expr": "x**(-0.5)*(1+x**0.5)**((0.5-4)/0.5)",
+   "median": 2.958,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Wave-Feedback Halo #45": {
+   "expr": "1/(x**2 + x**3 + sqrt(x))",
+   "median": 3.359,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm-Interacting Halo #46": {
+   "expr": "1/(x**2 + exp(-x) + log(1 + x))",
+   "median": 1.805,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Fuzzy-Clump Halo": {
+   "expr": "1/(x**2 + x**1.5 + sqrt(x**3))",
+   "median": 3.441,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Baryonic-Resonant Halo": {
+   "expr": "1/(x**2 + log(x**2 + 1) + x**1.2)",
+   "median": 2.249,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(0.5,5,0.5)": {
+   "expr": "x**(-0.5)*(1+x**0.5)**((0.5-5)/0.5)",
+   "median": 2.059,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1,2.5,0.5)": {
+   "expr": "x**(-0.5)*(1+x**1)**((0.5-2.5)/1)",
+   "median": 2.688,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1,3,0.5)": {
+   "expr": "x**(-0.5)*(1+x**1)**((0.5-3)/1)",
+   "median": 2.68,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Fuzzy-Wave Halo": {
+   "expr": "1/(x**2 + sqrt(x) + 1)",
+   "median": 1.857,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm-Feedback Halo #53": {
+   "expr": "1/(x**2 + x**1.5 + 1)",
+   "median": 2.161,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Baryonic-Resonant Halo #54": {
+   "expr": "1/(x**2 + log(1 + x) + 1)",
+   "median": 2.015,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1,3.5,0.5)": {
+   "expr": "x**(-0.5)*(1+x**1)**((0.5-3.5)/1)",
+   "median": 2.855,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1,4,0.5)": {
+   "expr": "x**(-0.5)*(1+x**1)**((0.5-4)/1)",
+   "median": 3.15,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1,5,0.5)": {
+   "expr": "x**(-0.5)*(1+x**1)**((0.5-5)/1)",
+   "median": 3.213,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm-Interacting Halo #58": {
+   "expr": "1/(x**2 + x**3 + 0.5*x**4)",
+   "median": 23.965,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Fuzzy-Wave Halo #59": {
+   "expr": "1/(x**2 + x**3 + 0.5*x**4 + log(1 + x))",
+   "median": 2.942,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Baryonic-Feedback Halo": {
+   "expr": "1/(x**2 + x**3 + 0.5*x**4 + exp(-x))",
+   "why": "not a valid halo density"
+  },
+  "model: Self-Interacting Core #61": {
+   "expr": "1/(x**2 + x**3 + 0.5*x**4 + sqrt(x))",
+   "median": 3.436,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  }
+ },
+ "done": {
+  "baseline": {
+   "a0": 1.155687086983952e-10,
+   "A": {
+    "galaxies": 62,
+    "median_outer_chi2": {
+     "NFW (cold dark matter cusp)": 2.5735171868213076,
+     "Burkert (cored)": 2.3965409850270785,
+     "pseudo-isothermal (cored)": 1.8736438882179134,
+     "RAR / MOND": 7.11651878282056
+    },
+    "wins": {
+     "NFW (cold dark matter cusp)": 20,
+     "Burkert (cored)": 17,
+     "pseudo-isothermal (cored)": 10,
+     "RAR / MOND": 15
+    },
+    "best": "pseudo-isothermal (cored)",
+    "a0": 1.155687086983952e-10
+   },
+   "B": {
+    "a0": 1.155687086983952e-10,
+    "best": "pseudo-isothermal (cored)",
+    "galaxies": 69,
+    "median_outer_chi2": {
+     "Burkert (cored)": 2.863034437002765,
+     "NFW (cold dark matter cusp)": 2.7857487960713163,
+     "RAR / MOND": 8.080087436345476,
+     "pseudo-isothermal (cored)": 1.881109851268538
+    },
+    "wins": {
+     "Burkert (cored)": 23,
+     "NFW (cold dark matter cusp)": 14,
+     "RAR / MOND": 12,
+     "pseudo-isothermal (cored)": 20
+    }
+   }
+  },
+  "surface_density": {
+   "galaxies": 56,
+   "median_log_sigma": 2.226654947744918,
+   "scatter_dex": 0.2788621685330628,
+   "slope_vs_logL": 0.1433375917676278,
+   "slope_95ci": [
+    0.09932535427054616,
+    0.18965951676428797
+   ]
+  },
+  "merger": {
+   "stars": 10898,
+   "fraction": 0.6138713105733291,
+   "beta": 0.8604951737174967,
+   "mean": [
+    -23.473775976488316,
+    -4.54736583235459,
+    -1.77164736199912
+   ],
+   "sigma": [
+    164.89960760723258,
+    43.65286015908041,
+    75.37390102458001
+   ],
+   "other_beta": 0.6173771889475022,
+   "other_mean": [
+    19.380563536546877,
+    6.482516932876886,
+    -4.2026813719865865
+   ],
+   "other_sigma": [
+    179.5372334652182,
+    114.70239926806106,
+    107.28464388983012
+   ]
+  },
+  "detection": {
+   "0.1": {
+    "5": 0.9041883111367435,
+    "10": 0.959002849291486,
+    "20": 0.9926823071202274,
+    "50": 1.0102852481555211,
+    "100": 1.014335779962943,
+    "1000": 1.0030393877626398
+   },
+   "0.2": {
+    "5": 0.8070386816119196,
+    "10": 0.9164423054141377,
+    "20": 0.9843759098074067,
+    "50": 1.020336012928713,
+    "100": 1.0290622483352398,
+    "1000": 1.0071353523459643
+   },
+   "0.3": {
+    "5": 0.7112810296484595,
+    "10": 0.8747487596591885,
+    "20": 0.9763963248730955,
+    "50": 1.0303563225061285,
+    "100": 1.0435454435333968,
+    "1000": 1.0109186543712887
+   }
+  },
+  "base_scores": {
+   "NFW (cold dark matter cusp)": {
+    "CamB": 14.421297473220188,
+    "DDO064": 0.11761770407919803,
+    "DDO161": 4.617623717393402,
+    "DDO168": 1.5199694737706864,
+    "DDO170": 0.9153860747799326,
+    "ESO079-G014": 20.33429613180856,
+    "F568-3": 0.046691858339289766,
+    "F568-V1": 1.0796938164118126,
+    "F571-8": 8.82663237224289,
+    "IC4202": 9.475755264466626,
+    "NGC0300": 0.1587799769503502,
+    "NGC0801": 24.79450155957166,
+    "NGC1090": 0.6524038593790203,
+    "NGC2403": 2.7840983154960433,
+    "NGC2683": 0.03734892683611223,
+    "NGC2903": 43.59348143892339,
+    "NGC2955": 2.632797994267244,
+    "NGC2998": 5.93570563696541,
+    "NGC3109": 10.913186585289393,
+    "NGC3521": 19.55692376744791,
+    "NGC3726": 1.6075014863819852,
+    "NGC3741": 0.7565038890163865,
+    "NGC3769": 0.9484761737973827,
+    "NGC4013": 3.408242413536771,
+    "NGC4088": 7.886018459932444,
+    "NGC4217": 9.962103280804934,
+    "NGC5005": 1.007977416748952,
+    "NGC5033": 27.89243925581677,
+    "NGC6503": 0.2885581460056811,
+    "NGC6674": 82.50925331726206,
+    "NGC7331": 0.772673265883627,
+    "UGC00128": 4.164760575776865,
+    "UGC00731": 1.1097864363957923,
+    "UGC01281": 1.9053678920729111,
+    "UGC02487": 2.9108107441749915,
+    "UGC02885": 3.097497182356513,
+    "UGC02916": 13.099055470100579,
+    "UGC03546": 44.330956088545875,
+    "UGC03580": 40.81377998577149,
+    "UGC04278": 2.4087279572239626,
+    "UGC04483": 1.4970380539342416,
+    "UGC05005": 0.8241558485073956,
+    "UGC05716": 5.884984386836444,
+    "UGC05721": 2.5142363793753715,
+    "UGC05750": 1.226107285216839,
+    "UGC05829": 0.03070028932966078,
+    "UGC06399": 2.837051796667992,
+    "UGC06667": 7.3167002451997885,
+    "UGC06787": 955.0199527239276,
+    "UGC06930": 0.051936388464828155,
+    "UGC07089": 0.11684130629573368,
+    "UGC07125": 1.0002083724177238,
+    "UGC07323": 0.8470175987681703,
+    "UGC07524": 6.801499341415763,
+    "UGC07577": 1.1695220490533258,
+    "UGC07603": 4.987563740740932,
+    "UGC08490": 0.04373026826268557,
+    "UGC09037": 0.20594033820794952,
+    "UGC11455": 12.280488621061188,
+    "UGC12506": 0.1600577099980795,
+    "UGC12732": 0.7858054144554873,
+    "UGCA442": 20.830199668868573
+   },
+   "Burkert (cored)": {
+    "CamB": 14.421296555247798,
+    "DDO064": 1.6783327581201979,
+    "DDO161": 0.8815735757669656,
+    "DDO168": 39.20532712125996,
+    "DDO170": 7.778057736345139,
+    "ESO079-G014": 29.553275207366433,
+    "F568-3": 14.860667861951294,
+    "F568-V1": 0.10219844697289704,
+    "F571-8": 177.54886752444085,
+    "IC4202": 0.4149312736931478,
+    "NGC0300": 6.4339757084664395,
+    "NGC0801": 56.801745890439776,
+    "NGC1090": 12.006623391142195,
+    "NGC2403": 44.507880697396274,
+    "NGC2683": 0.4113801091119895,
+    "NGC2903": 3.2941394515232063,
+    "NGC2955": 85.58664976203704,
+    "NGC2998": 12.9800059046996,
+    "NGC3109": 0.08898343555667783,
+    "NGC3521": 23.463548241425077,
+    "NGC3726": 4.708804695501047,
+    "NGC3741": 5.241918634208484,
+    "NGC3769": 0.7007801136231828,
+    "NGC4013": 8.18754288811122,
+    "NGC4088": 0.7071682845790334,
+    "NGC4217": 0.4515139431654912,
+    "NGC5005": 0.7257021026871233,
+    "NGC5033": 11.395499296452764,
+    "NGC6503": 3.1088552457896204,
+    "NGC6674": 109.35521094721564,
+    "NGC7331": 0.14004654504526692,
+    "UGC00128": 13.88441045639351,
+    "UGC00731": 0.4512385666584316,
+    "UGC01281": 5.688030148552831,
+    "UGC02487": 6.849122280992587,
+    "UGC02885": 6.8784267731126265,
+    "UGC02916": 234.46132405120738,
+    "UGC03546": 8.436517778622097,
+    "UGC03580": 1363.1615109770514,
+    "UGC04278": 0.5717445215293405,
+    "UGC04483": 0.059396746209577925,
+    "UGC05005": 0.05630243182069689,
+    "UGC05716": 0.7277016332366001,
+    "UGC05721": 0.13218406491531465,
+    "UGC05750": 1.6842267242645363,
+    "UGC05829": 1.254852909727665,
+    "UGC06399": 0.08302337308273185,
+    "UGC06667": 0.22999351542841498,
+    "UGC06787": 301.4095382813512,
+    "UGC06930": 0.29488939413833365,
+    "UGC07089": 0.16153174465787992,
+    "UGC07125": 0.14993309147106496,
+    "UGC07323": 0.12985633939764882,
+    "UGC07524": 0.30010100533170864,
+    "UGC07577": 1.4933460820010886,
+    "UGC07603": 0.11412623061459724,
+    "UGC08490": 1.5828545657506274,
+    "UGC09037": 7.316296173722915,
+    "UGC11455": 4.374204675625916,
+    "UGC12506": 0.288659793485425,
+    "UGC12732": 7.563437566371988,
+    "UGCA442": 0.8435468121608021
+   },
+   "pseudo-isothermal (cored)": {
+    "CamB": 14.421220215761165,
+    "DDO064": 1.6204387047711921,
+    "DDO161": 1.9851230738043282,
+    "DDO168": 35.48081799804743,
+    "DDO170": 1.3406871506640485,
+    "ESO079-G014": 37.72962338637241,
+    "F568-3": 12.678125391615,
+    "F568-V1": 0.5771494081432658,
+    "F571-8": 183.36290402290953,
+    "IC4202": 1.1096186725083634,
+    "NGC0300": 2.0807927997387505,
+    "NGC0801": 13.582648432785485,
+    "NGC1090": 0.37206775998436875,
+    "NGC2403": 8.415694126560178,
+    "NGC2683": 0.7707926741874503,
+    "NGC2903": 15.591239396160187,
+    "NGC2955": 15.927471518435095,
+    "NGC2998": 4.652578923386443,
+    "NGC3109": 0.10537187605580112,
+    "NGC3521": 13.797125794810157,
+    "NGC3726": 3.0388446684772688,
+    "NGC3741": 3.4953779084284236,
+    "NGC3769": 0.6337479905550449,
+    "NGC4013": 4.821359858986028,
+    "NGC4088": 0.6365588517905599,
+    "NGC4217": 0.4977286326904243,
+    "NGC5005": 0.7578568635047129,
+    "NGC5033": 37.163771758639754,
+    "NGC6503": 0.5990065285154361,
+    "NGC6674": 21.071977525463247,
+    "NGC7331": 0.1865487195869699,
+    "UGC00128": 1.04154803198119,
+    "UGC00731": 0.18951514784755044,
+    "UGC01281": 3.7450759556835713,
+    "UGC02487": 13.075558419080853,
+    "UGC02885": 5.1402603587391535,
+    "UGC02916": 248.82200959842726,
+    "UGC03546": 16.776547397972212,
+    "UGC03580": 1428.1821803568166,
+    "UGC04278": 0.7185600659255548,
+    "UGC04483": 0.0808468632616386,
+    "UGC05005": 0.19964428469944742,
+    "UGC05716": 2.72605458493148,
+    "UGC05721": 2.3441896730905496,
+    "UGC05750": 1.7621647026314984,
+    "UGC05829": 0.8168437248270228,
+    "UGC06399": 0.33959443256471245,
+    "UGC06667": 1.1118365297054158,
+    "UGC06787": 433.7954474343257,
+    "UGC06930": 0.04521074837884753,
+    "UGC07089": 0.13011646918582662,
+    "UGC07125": 0.6509706032992814,
+    "UGC07323": 0.07415889576877947,
+    "UGC07524": 0.9667424106046556,
+    "UGC07577": 1.3573531053543308,
+    "UGC07603": 0.7248643058552502,
+    "UGC08490": 0.34581435970977314,
+    "UGC09037": 5.567195548384362,
+    "UGC11455": 7.240740682197528,
+    "UGC12506": 0.8744710451274732,
+    "UGC12732": 2.320871131372484,
+    "UGCA442": 2.942703535492014
+   },
+   "RAR / MOND": {
+    "CamB": 96.62145554129214,
+    "DDO064": 0.46692773906766305,
+    "DDO161": 211.02763189954442,
+    "DDO168": 2.420506098187144,
+    "DDO170": 221.6155177994346,
+    "ESO079-G014": 17.99286763481265,
+    "F568-3": 0.20251540610214983,
+    "F568-V1": 0.777868986578425,
+    "F571-8": 75.70572614822703,
+    "IC4202": 0.39446188459271236,
+    "NGC0300": 7.037247826337597,
+    "NGC0801": 137.11511926609342,
+    "NGC1090": 89.32703516316815,
+    "NGC2403": 17.961292460188098,
+    "NGC2683": 2.1150991578698424,
+    "NGC2903": 1.7407797621878622,
+    "NGC2955": 3.7980657629582386,
+    "NGC2998": 33.61807216790882,
+    "NGC3109": 9.522326447832322,
+    "NGC3521": 1.2363034019821948,
+    "NGC3726": 0.5844514899910004,
+    "NGC3741": 2.0193452932449976,
+    "NGC3769": 2.4302762161518072,
+    "NGC4013": 0.312085029426829,
+    "NGC4088": 28.39313817753538,
+    "NGC4217": 8.599471635502914,
+    "NGC5005": 0.07850031336622801,
+    "NGC5033": 5.440617672507063,
+    "NGC6503": 0.3342840800747981,
+    "NGC6674": 21.036574454478473,
+    "NGC7331": 7.473582473310136,
+    "UGC00128": 18.324201839378635,
+    "UGC00731": 18.075860202234878,
+    "UGC01281": 0.15501083160449822,
+    "UGC02487": 276.4326148701531,
+    "UGC02885": 0.4181400503501159,
+    "UGC02916": 7.195789739303521,
+    "UGC03546": 8.70120915309449,
+    "UGC03580": 29.57722366129226,
+    "UGC04278": 4.566136844528264,
+    "UGC04483": 19.17475285753263,
+    "UGC05005": 2.871873871910255,
+    "UGC05716": 51.90211766912544,
+    "UGC05721": 7.755712404454648,
+    "UGC05750": 3.9095316189752123,
+    "UGC05829": 6.708387379297368,
+    "UGC06399": 0.25334237224656186,
+    "UGC06667": 14.978951243947868,
+    "UGC06787": 294.7444826971702,
+    "UGC06930": 3.695572553013651,
+    "UGC07089": 4.828538824719328,
+    "UGC07125": 162.1794968869574,
+    "UGC07323": 5.034716181076579,
+    "UGC07524": 14.876111788271269,
+    "UGC07577": 22.87439109522346,
+    "UGC07603": 9.193668923138022,
+    "UGC08490": 2.030460996976962,
+    "UGC09037": 10.04982464290372,
+    "UGC11455": 4.228488992743262,
+    "UGC12506": 0.4418320077499247,
+    "UGC12732": 9.09263789716049,
+    "UGCA442": 3.111288726899997
+   }
+  }
+ },
+ "feeds_seen": [
+  "10.5281/zenodo.15833569astrometric_gaps_gaiaedr3_12232020.csv",
+  "10.5281/zenodo.15833569astrometric_gaps_gaiadr2_08252020.csv",
+  "10.5281/zenodo.15833569HD145675_gost.csv",
+  "10.5281/zenodo.675765452_Velocity_correlation_function_R65.csv",
+  "10.5281/zenodo.675765477_Velocity_structure_function_S5LP.csv",
+  "10.5281/zenodo.675765413_Longitudinal_velocity_generalized_kurtosis_K6.csv",
+  "10.5281/zenodo.675765412_Longitudinal_velocity_generalized_kurtosis_K5.csv",
+  "10.5281/zenodo.675765466_Velocity_moment_function_uL6.csv",
+  "10.5281/zenodo.675765465_Velocity_moment_function_uL5.csv",
+  "10.5281/zenodo.675765414_Longitudinal_velocity_generalized_kurtosis_K7.csv",
+  "10.5281/zenodo.675765415_Longitudinal_velocity_generalized_kurtosis_K8.csv",
+  "10.5281/zenodo.675765416_Longitudinal_velocity_sum_generalized_kurtosis_K4.csv",
+  "10.5281/zenodo.675765411_Longitudinal_velocity_generalized_kurtosis_K4.csv"
+ ],
+ "feeds_query": 1
+}

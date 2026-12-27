@@ -76,6 +76,9 @@ def score(c: dict) -> tuple[float, str] | None:
             s -= 3                                   # near-exact: probably one column is computed from the other
         if "unlabelled" in c["statement"] or "no column names" in low:
             s -= 3
+    elif kind == "dark-matter":
+        cat = "dark-matter finding"
+        s += 7
     elif kind == "game":
         cat = "solved game"
         s += 0.5
