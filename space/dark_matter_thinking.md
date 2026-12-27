@@ -2,6 +2,33 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-27 22:51 UTC
+
+**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law profile. However, the results are mixed, with some models like MOND performing better on certain metrics but failing on others. The ambiguity remains in whether dark matter is a standard particle or if it requires modifications to gravity.
+
+**Hypothesis:** Dark matter halos exhibit a cored structure with a sharp transition to a power-law density profile due to self-interactions or non-standard interactions.
+
+**What it needs:** Detailed velocity dispersion profiles of dwarf galaxies; High-resolution simulations of dark matter halo formation with varying interaction cross-sections; Observations of dark matter halo structures in galaxy clusters with different mass ranges
+
+**Papers it read:** [Weak lensing: Dark Matter, Dark Energy and Dark Gravity](https://arxiv.org/abs/0911.0350v1)
+
+**Its takeaways:**
+
+- Weak lensing can provide insights into the dark sector, including dark matter, dark energy, and dark gravity, by analyzing the distribution of mass and its effects on light paths.
+- The results suggest that MOND performs worse in median fit compared to dark matter models, but it still has the best total held-out likelihood in some cases.
+- The recurring winner in halo shape tests is a near-flat core with a sharp turn to rho ~ r^-2, which challenges the standard dark matter halo profiles.
+- There is no clear consensus on cored vs. cuspy halos, with some data preferring cores and others showing no preference.
+- Self-interacting dark matter is consistent with a specific cross-section, but it is not a proof.
+- Fuzzy dark matter fails to explain galaxy cores growing with halo mass, suggesting a contradiction with its soliton prediction.
+- Newtonian gravity at low accelerations is supported by wide binary stars, which favours real dark matter over modified gravity.
+- No dark matter annihilation signal is detected in dwarf galaxies, which is consistent with the null result.
+- Milky Way dwarf galaxies are dominated by dark matter, with high mass-to-light ratios.
+- The LZ detector's limit is weaker below ~20 GeV, but the results are unchanged above that threshold.
+
+**Next test it wants:** Conduct a detailed analysis of the GD-1 stellar stream to determine if the density gap at phi1 ~ -20 deg is indeed caused by a dark subhalo encounter or another astrophysical phenomenon.
+
+**Datasets it went looking for:** SDSS DR18 galaxy velocity dispersion data; Euclid simulated dark matter halo profiles; Dark Energy Survey galaxy cluster data
+
 ## 2026-12-27 22:21 UTC
 
 **Thinking:** The data suggests that dark matter halos may have cored structures rather than cuspy ones, with some evidence supporting modified gravity theories like MOND. However, the results are inconsistent, and no single model consistently outperforms others across all datasets. The lack of clear evidence for dark matter annihilation or self-interaction complicates the identification of its nature.
