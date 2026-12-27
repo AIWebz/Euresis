@@ -184782,6 +184782,31 @@
    "family": "Cournot duopoly",
    "expr": "sqrt((1 - c1)**2 + (1 - c2)**2 + (-c1 - c2 + 1)**2)/sqrt((-2*c1 + c2 + 1)**2 + (c1 - 2*c2 + 1)**2 + ",
    "why": "affine combination of known quantities (output of firm 1, Quality Factor of Market Competition [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "(-L*p + 1)**2/(L**2*p*(1 - p) + (p*sqrt(1 - L) - p + 1)**2 + 1/(p*sqrt(1 - L) - p + 1))",
+   "why": "affine combination of known quantities (expected wealth, Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "(-L*p + 1)**2/(L**2*p*(1 - p) + (p*sqrt(1 - L) - p + 1)**2 + 1/(p*sqrt(1 - L) - p + 1))",
+   "why": "affine combination of known quantities (expected wealth, Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "(-L*p + 1)**2/(L**2*p*(1 - p) + (p*sqrt(1 - L) - p + 1)**2 + 1/(p*sqrt(1 - L) - p + 1))",
+   "why": "affine combination of known quantities (expected wealth, Insurance Quality Factor Adjusted Squared [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "insurance and risk",
+   "expr": "sqrt(-L*p + 1)/(p*sqrt(1 - L) - p + 1 + 1/(p*sqrt(1 - L) - p + 1))",
+   "why": "affine combination of known quantities (expected wealth, Insurance Efficiency Ratio [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "auction with a reserve price",
+   "expr": "(-2*r**3/3 + r**2*v + 2/3)/(2*r**3/3 + r**2*v - r**2 + 1/3)",
+   "why": "affine combination of known quantities (expected revenue, 1/(Bidder Surplus Efficiency with Seller Value and Reserve Ratio [model-proposed; physical meaning unverified]))"
   }
  ],
  "tried": [
@@ -203828,7 +203853,31 @@
   "Cournot duopoly|Profit Symmetry Ratio [model-proposed; physical meaning unverified]|Quality Factor of Market Competition [model-proposed; physical meaning unverified]",
   "Cournot duopoly|Quality Factor of Market Competition [model-proposed; physical meaning unverified]|output of firm 1",
   "Cournot duopoly|Quality Factor of Market Competition [model-proposed; physical meaning unverified]|output of firm 2",
-  "Cournot duopoly|Quality Factor of Market Competition [model-proposed; physical meaning unverified]|market price"
+  "Cournot duopoly|Quality Factor of Market Competition [model-proposed; physical meaning unverified]|market price",
+  "insurance and risk|Relative Risk Sensitivity Index [model-proposed; physical meaning unverified]|Insurance Quality Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Relative Risk Sensitivity Index [model-proposed; physical meaning unverified]|Insurance Quality Index Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Exposure Ratio [model-proposed; physical meaning unverified]|Insurance Quality Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Exposure Ratio [model-proposed; physical meaning unverified]|Insurance Quality Index Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Risk Sensitivity Ratio [model-proposed; physical meaning unverified]|Insurance Quality Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Risk Sensitivity Ratio [model-proposed; physical meaning unverified]|Insurance Quality Index Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Relative Risk Adjustment Index [model-proposed; physical meaning unverified]|Insurance Quality Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Relative Risk Adjustment Index [model-proposed; physical meaning unverified]|Insurance Quality Index Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared [model-proposed; physical meaning unverified]|Insurance Quality Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Adjustment Ratio Squared [model-proposed; physical meaning unverified]|Insurance Quality Index Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Coverage Ratio Adjusted [model-proposed; physical meaning unverified]|Insurance Quality Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Coverage Ratio Adjusted [model-proposed; physical meaning unverified]|Insurance Quality Index Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Coverage Ratio Adjusted Squared [model-proposed; physical meaning unverified]|Insurance Quality Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Coverage Ratio Adjusted Squared [model-proposed; physical meaning unverified]|Insurance Quality Index Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Sensitivity Ratio Adjusted [model-proposed; physical meaning unverified]|Insurance Quality Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Sensitivity Ratio Adjusted [model-proposed; physical meaning unverified]|Insurance Quality Index Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Exposure Ratio Adjusted [model-proposed; physical meaning unverified]|Insurance Quality Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Risk Exposure Ratio Adjusted [model-proposed; physical meaning unverified]|Insurance Quality Index Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Relative Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]|Insurance Quality Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Relative Risk Sensitivity Index Adjusted [model-proposed; physical meaning unverified]|Insurance Quality Index Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Coverage Sensitivity [model-proposed; physical meaning unverified]|Insurance Quality Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Insurance Coverage Sensitivity [model-proposed; physical meaning unverified]|Insurance Quality Index Adjusted [model-proposed; physical meaning unverified]",
+  "insurance and risk|Relative Risk Adjustment Index Adjusted [model-proposed; physical meaning unverified]|Insurance Quality Index [model-proposed; physical meaning unverified]",
+  "insurance and risk|Relative Risk Adjustment Index Adjusted [model-proposed; physical meaning unverified]|Insurance Quality Index Adjusted [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -231034,9 +231083,21 @@
    "f": "Quality Factor of Market Competition [model-proposed; physical meaning unverified]",
    "g": "market price",
    "k": "3/2"
+  },
+  {
+   "family": "insurance and risk",
+   "f": "Insurance Risk Exposure Ratio [model-proposed; physical meaning unverified]",
+   "g": "Insurance Quality Index Adjusted [model-proposed; physical meaning unverified]",
+   "k": "1"
+  },
+  {
+   "family": "insurance and risk",
+   "f": "Relative Risk Adjustment Index [model-proposed; physical meaning unverified]",
+   "g": "Insurance Quality Index Adjusted [model-proposed; physical meaning unverified]",
+   "k": "2"
   }
  ],
- "rounds": 13094,
+ "rounds": 13096,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",

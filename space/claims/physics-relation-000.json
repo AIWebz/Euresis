@@ -126486,10 +126486,16 @@
   "verifier": "z3-sqrt"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "domain": [
+    "p < 1",
+    "L < 1"
+   ],
+   "z3": "proved"
+  },
   "id": "phy-26643cd505b2",
   "kind": "physics-relation",
-  "novelty": "not checked",
+  "novelty": "follows from proved bounds: follows from bounds through 'expected utility'",
   "payload": {
    "assumptions": [
     "p < 1",
@@ -126503,7 +126509,7 @@
   },
   "source": "physics_discover2 round 13095",
   "statement": "[economics: insurance and risk] Relative Risk Adjustment Index [model-proposed; physical meaning unverified] \u2265 2 \u00d7 Insurance Quality Index Adjusted [model-proposed; physical meaning unverified]   on p > 0, L > 0, p < 1, L < 1 (tight only at the edge of the domain, near (1.2e-24, 0.000132))",
-  "status": "candidate",
-  "verifier": null
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
