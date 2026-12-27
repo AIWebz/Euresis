@@ -421071,10 +421071,15 @@
   "verifier": "held-out-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "doi": "10.5281/zenodo.6584250",
+   "held_out_r2": 0.9909,
+   "held_out_rows": 2294,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
   "id": "emp-852846b32a9a",
   "kind": "empirical",
-  "novelty": "not checked",
+  "novelty": "KNOWN: astrometric uncertainties (Gaia-type errors all scale with source brightness) \u2014 not a discovery",
   "payload": {
    "dataset": "cc1e17bfbabc851e.csv",
    "doi": "10.5281/zenodo.6584250",
@@ -421089,6 +421094,109 @@
   },
   "source": "datafeeds.py",
   "statement": "In 'Gaia EDR3 in nearby galaxies' (Zenodo, doi 10.5281/zenodo.6584250): 'dec_error' follows a power law in 'ra_error' (R\u00b2 = 0.992 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.6584250",
+   "held_out_r2": 0.6384,
+   "held_out_rows": 2294,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-402d92cd7bd1",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "cc1e17bfbabc851e.csv",
+   "doi": "10.5281/zenodo.6584250",
+   "form": "linear",
+   "params": [
+    -3.9483151531454794,
+    0.02232834854917351
+   ],
+   "seed": 838140600,
+   "x": "astrometric_chi2_al",
+   "y": "astrometric_excess_noise_sig"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Gaia EDR3 in nearby galaxies' (Zenodo, doi 10.5281/zenodo.6584250): 'astrometric_excess_noise_sig' is linear in 'astrometric_chi2_al' (R\u00b2 = 0.952 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.6584250",
+   "held_out_r2": 0.9061,
+   "held_out_rows": 552,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-6f1697e21988",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "f233435544daf9fd.csv",
+   "doi": "10.5281/zenodo.6584250",
+   "form": "linear",
+   "params": [
+    117.60741407779037,
+    -96.18797266164616
+   ],
+   "seed": 2654517909,
+   "x": "b/a",
+   "y": "inc"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Gaia EDR3 in nearby galaxies' (Zenodo, doi 10.5281/zenodo.6584250): 'inc' is linear in 'b/a' (R\u00b2 = 0.904 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.6584250",
+   "held_out_r2": 0.9495,
+   "held_out_rows": 552,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-bd580088c9a6",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "f233435544daf9fd.csv",
+   "doi": "10.5281/zenodo.6584250",
+   "form": "linear",
+   "params": [
+    3.04837532173913,
+    -0.3569026858233246
+   ],
+   "seed": 2654517909,
+   "x": "Bmag",
+   "y": "logLK"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Gaia EDR3 in nearby galaxies' (Zenodo, doi 10.5281/zenodo.6584250): 'logLK' is linear in 'Bmag' (R\u00b2 = 0.950 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": null,
+  "id": "emp-753e5008c9cb",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "d4f03e53b811d31b.csv",
+   "doi": "10.5281/zenodo.17957444",
+   "form": "linear",
+   "params": [
+    0.014357093088405545,
+    0.952920486737768
+   ],
+   "seed": 2052280951,
+   "x": "age1_err_top",
+   "y": "age1_err_bot"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Gaia Wide Binaries (5 kpc)' (Zenodo, doi 10.5281/zenodo.17957444): 'age1_err_bot' is linear in 'age1_err_top' (R\u00b2 = 0.954 on the discovery half)",
   "status": "candidate",
   "verifier": null
  }
