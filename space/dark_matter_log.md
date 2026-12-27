@@ -188,3 +188,4 @@
 - 2026-12-27 22:18 segment end: 4799 halo shapes tried, 43 beat the standard models on half A (1802 s)
 - 2026-12-27 22:19 segment start (budget 30 min; 4799 halo shapes tried so far)
 - 2026-12-27 22:21 THINKING: Dark matter may exhibit a combination of self-interactions and non-cuspy halo profiles, which could explain the observed rotation curves and halo structures in galaxies. — needs: Detailed kinematic data from dwarf galaxies; High-resolution dark matter subhalo observations in galaxy clusters; Long-term tracking of stellar streams for dark matter subhalo interactions — read 4 new arXiv papers (115 s)
+- 2026-12-27 22:21 dark-matter data feeds: 2220 datasets read so far, 0 confirmed relations this slice
