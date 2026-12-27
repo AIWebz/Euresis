@@ -12469,3 +12469,4 @@ A Structure–Property Machine Learni' (Figshare, doi 10.1021/acs.jcim.6c01153.s
 - 2026-12-26 23:04 FINDING (confirmed on held-out rows): In '2746-node Polish Energy System Data of Transmission and Voltage Constraints Contribution t' (Zenodo, doi 10.5281/zenodo.1182758): ' SUM_PBF_C58' is linear in ' LAM_P' (R² = 0.954 on the discovery half); held-out R² = 0.928 [emp-de731fffe332]
 - 2026-12-26 23:05 FINDING (confirmed on held-out rows): In '2746-node Polish Energy System Data of Transmission and Voltage Constraints Contribution t' (Zenodo, doi 10.5281/zenodo.1182758): ' SUM_PBF_C2096' is linear in ' LAM_P' (R² = 0.985 on the discovery half); held-out R² = 0.971 [emp-5b73ab1c254d]
 - 2026-12-26 23:07 data feeds: 75934 datasets analysed so far, 10940 confirmed findings
+- 2026-12-27 00:02 data feeds: online
