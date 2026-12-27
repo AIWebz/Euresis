@@ -133,6 +133,8 @@ def think(st: dict, minutes: float = 4, echo=print) -> dict | None:
     t0 = time.time()
     papers = st.setdefault("papers", [])
     read = "\n".join(f"- {p['title']}" for p in papers[-8:]) or "- (none yet)"
+    asked = sorted({p.get("query", "") for p in papers if p.get("query")})[-15:]
+    read += ("\n\nSearches you already ran (ask for something DIFFERENT): " + "; ".join(asked)) if asked else ""
     msg = ("You are Euresis, an AI scientist whose one task is the mystery of dark matter (what it is). "
            "Everything you have measured so far, on real data, each verified on a held-out half:\n"
            f"{summary(st)}\n\nPapers you have already read:\n{read}\n\n"
@@ -152,9 +154,9 @@ def think(st: dict, minutes: float = 4, echo=print) -> dict | None:
         if time.time() - t0 > minutes * 60:
             break
         try:
-            for p in arxiv(q, 4):
-                if p["id"] not in {x["id"] for x in papers} and p["id"] not in {x["id"] for x in found}:
-                    found.append({**p, "query": q})
+            seen = {x["id"] for x in papers} | {x["id"] for x in found}
+            new = [p for p in arxiv(q, 10) if p["id"] not in seen][:4]   # skip papers it already read
+            found += [{**p, "query": q} for p in new]
         except Exception as e:
             echo(f"  arXiv search '{q}' failed: {type(e).__name__}")
         time.sleep(3)                                     # arXiv asks for ≥3 s between requests
