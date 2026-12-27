@@ -35,3 +35,4 @@
 - 2026-12-27 07:31 segment end: 320 halo shapes tried, 13 beat the standard models on half A (1772 s)
 - 2026-12-27 07:32 segment start (budget 24 min; 320 halo shapes tried so far)
 - 2026-12-27 07:37 dark-matter data feeds: 385 datasets read so far, 10 confirmed relations this slice
+- 2026-12-27 07:41 CANDIDATE (refuted): halo shape ρ(x) = 1/(1+x**2.3) [model: Baryonic Feedback Halo] — half A: 1.477 vs pseudo-isothermal (cored) 1.874; replication half B: 1.775 vs pseudo-isothermal (cored) 1.881 (wins 0.42) [dar-bc0605ef56ae] — new functional form proposed by the model; check the literature (Zhao, Einasto, DC14, coreNFW, SIDM and soliton profiles) before claiming novelty — a better fit is evidence about the halo shape, not about what dark matter is
