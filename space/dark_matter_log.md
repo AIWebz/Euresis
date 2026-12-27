@@ -47,3 +47,4 @@
 - 2026-12-27 08:22 CANDIDATE (refuted): halo shape ρ(x) = 1/(x**2 + x**3 + 1) ** 0.75 [model: Warm-Interacting Halo] — half A: 1.471 vs pseudo-isothermal (cored) 1.874; replication half B: 1.71 vs pseudo-isothermal (cored) 1.881 (wins 0.464) [dar-d4782eb5cad9] — new functional form proposed by the model; check the literature (Zhao, Einasto, DC14, coreNFW, SIDM and soliton profiles) before claiming novelty — a better fit is evidence about the halo shape, not about what dark matter is
 - 2026-12-27 08:26 segment end: 451 halo shapes tried, 19 beat the standard models on half A (1798 s)
 - 2026-12-27 08:27 segment start (budget 30 min; 451 halo shapes tried so far)
+- 2026-12-27 08:32 dark-matter data feeds: 492 datasets read so far, 1 confirmed relations this slice
