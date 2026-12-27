@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-27 20:27 UTC
+
+**Thinking:** The data suggests dark matter may have a core-cusp transition, with some evidence for a near-flat core and a sharp turn to a power-law density profile. However, the results are inconsistent across different galaxy types and datasets, making it difficult to draw a definitive conclusion. The preference for MOND in some cases and dark matter in others highlights the ambiguity in the underlying physics.
+
+**Hypothesis:** Dark matter halos exhibit a core-cusp transition that depends on the galaxy's stellar mass and environment, with a near-flat core and a sharp transition to a power-law density profile.
+
+**What it needs:** Detailed analysis of galaxy cluster dynamics under different dark matter models; High-resolution observations of dwarf galaxy rotation curves; Data on dark matter distribution in merging systems like the Gaia-Sausage-Enceladus collision
+
+**Papers it read:** [Gravitational, lensing, and stability properties of Bose-Einstein condensate dark matter halos](https://arxiv.org/abs/1505.00944v3); [Star Clusters in Local Group Galaxies](https://arxiv.org/abs/9912529v2); [Optical Radii of Galaxy Clusters](https://arxiv.org/abs/9408090v1); [Simulating Galaxy Clusters](https://arxiv.org/abs/1005.1100v1); [Warm gas in the outskirts of galaxy clusters -- The cluster soft excess phenomenon](https://arxiv.org/abs/0404405v1); [Dark Halos and Galaxy Evolution](https://arxiv.org/abs/9810267v1); [A dynamics-based density profile for dark haloes. I. Algorithm and basic results](https://arxiv.org/abs/2112.03921v2)
+
+**Its takeaways:**
+
+- The Bose-Einstein Condensate dark matter model could provide observational signatures that help distinguish between dark matter models, which may inform our understanding of dark matter's astrophysical properties.
+- The properties of star clusters in Local Group galaxies are influenced by their galactic environment, which may have implications for understanding the formation and evolution of dark matter structures.
+- The density profiles of galaxy clusters are consistent with hydrostatic equilibrium, supporting the idea that galaxies are in balance with the cluster's gravitational potential, which is relevant to dark matter distribution models.
+- Simulations of galaxy clusters provide insights into the dynamics of dark matter and the effects of various physical processes, which can refine our understanding of dark matter behavior in large-scale structures.
+
+**Next test it wants:** Conduct a detailed analysis of the kinematics of dwarf galaxies to further test the predictions of dark matter models against observational data.
+
+**Datasets it went looking for:** Gaia DR3 halo star distribution; SPARC galaxy rotation curves; Dark matter halo mass profiles in galaxy clusters
+
 ## 2026-12-27 19:56 UTC
 
 **Thinking:** The data suggests that dark matter halos may have a cored structure rather than a cuspy one, with a sharp transition in density profiles. However, the results are mixed, with some preferring dark matter models and others favoring MOND. The consistency of self-interacting dark matter and the failure of fuzzy dark matter indicate a need for further exploration of alternative candidates.
