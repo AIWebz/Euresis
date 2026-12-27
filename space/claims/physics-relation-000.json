@@ -126781,5 +126781,86 @@
   "statement": "[economics: Cournot duopoly] Quality Factor of Market Competition [model-proposed; physical meaning unverified] \u2265 72/25 \u00d7 Market Price Variance [model-proposed; physical meaning unverified]   on c1 > 0, c2 > 0, c1 < 1/2, c2 < 1/2 (tight only at the edge of the domain, near (0.5, 0.5))",
   "status": "proved",
   "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-1e444d211869",
+  "kind": "physics-relation",
+  "novelty": "equality holds along a whole curve \u2014 a one-variable inequality in disguise; proved, not counted",
+  "payload": {
+   "assumptions": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "claim": "sqrt((1 - c1)**2 + (1 - c2)**2 + (-c1 - c2 + 1)**2)/sqrt((-2*c1 + c2 + 1)**2 + (-c1 - c2 + 1)**2 + (c1 - 2*c2 + 1)**2) >= 2*((-c1 - c2 + 2)**2/(2*(-2*c1 + c2 + 1)**2 + (-c1 - c2 + 2)**2 + 2*(c1 - 2*c2 + 1)**2))",
+   "symbols": [
+    "c1",
+    "c2"
+   ]
+  },
+  "source": "physics_discover2 round 13102",
+  "statement": "[economics: Cournot duopoly] Quality Factor of Market Competition [model-proposed; physical meaning unverified] \u2265 2 \u00d7 Consumer Surplus to Total Welfare Ratio [model-proposed; physical meaning unverified]   on c1 > 0, c2 > 0, c1 < 1/2, c2 < 1/2 (equality at (c1, c2) \u2248 (0.427207, 0.427207))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-df9fb2324983",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'Consumer Surplus to Total Welfare Ratio [model-proposed; physical meaning unverified]'",
+  "payload": {
+   "assumptions": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "claim": "sqrt((1 - c1)**2 + (1 - c2)**2 + (-c1 - c2 + 1)**2)/sqrt((-2*c1 + c2 + 1)**2 + (-c1 - c2 + 1)**2 + (c1 - 2*c2 + 1)**2) >= 8*((-c1 - c2 + 1)**2/(9*(1 - c1)**2/2 + 9*(1 - c2)**2/2 - (-c1 - c2 + 1)**2))",
+   "symbols": [
+    "c1",
+    "c2"
+   ]
+  },
+  "source": "physics_discover2 round 13102",
+  "statement": "[economics: Cournot duopoly] Quality Factor of Market Competition [model-proposed; physical meaning unverified] \u2265 8 \u00d7 Consumer Surplus Efficiency Ratio [model-proposed; physical meaning unverified]   on c1 > 0, c2 > 0, c1 < 1/2, c2 < 1/2 (tight only at the edge of the domain, near (1.11e-16, 2.08e-16))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
+ },
+ {
+  "evidence": {
+   "domain": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "z3": "proved"
+  },
+  "id": "phy-2ae331ab2dba",
+  "kind": "physics-relation",
+  "novelty": "follows from proved bounds: follows from bounds through 'market price'",
+  "payload": {
+   "assumptions": [
+    "c1 < 1/2",
+    "c2 < 1/2"
+   ],
+   "claim": "sqrt((1 - c1)**2 + (1 - c2)**2 + (-c1 - c2 + 1)**2)/sqrt((-2*c1 + c2 + 1)**2 + (-c1 - c2 + 1)**2 + (c1 - 2*c2 + 1)**2) >= 9/8*((-5*c1/6 - 5*c2/6 + 1/6)**2/((1 - c1)**2 + (1 - c2)**2))",
+   "symbols": [
+    "c1",
+    "c2"
+   ]
+  },
+  "source": "physics_discover2 round 13102",
+  "statement": "[economics: Cournot duopoly] Quality Factor of Market Competition [model-proposed; physical meaning unverified] \u2265 9/8 \u00d7 Cournot Price Deviation Index [model-proposed; physical meaning unverified]   on c1 > 0, c2 > 0, c1 < 1/2, c2 < 1/2 (tight only at the edge of the domain, near (0.5, 0.5))",
+  "status": "proved",
+  "verifier": "z3-sqrt"
  }
 ]
