@@ -415102,5 +415102,81 @@
   "statement": "In 'Data Sheet 4_Remote sensing of leaf area index as an indicator of ecosystem resilience to ' (Figshare, doi 10.3389/fenvs.2026.2011954.s004): 'r_min80_bonf28' follows a power law in 'n_eff' (R\u00b2 = 0.999 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.19019034",
+   "held_out_r2": 0.9308,
+   "held_out_rows": 63,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-8c32ac2722fe",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "1925062efdea302f.csv",
+   "doi": "10.5281/zenodo.19019034",
+   "form": "linear",
+   "params": [
+    3.6291714133657047,
+    1.2995449580972447
+   ],
+   "seed": 118222461,
+   "x": "Males",
+   "y": "Specimens"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'OzButterflies' (Zenodo, doi 10.5281/zenodo.19019034): 'Specimens' is linear in 'Males' (R\u00b2 = 0.972 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.14201693",
+   "held_out_r2": 0.964,
+   "held_out_rows": 1197,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-6dbaa334f4bf",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "9246acceacdf0f56.csv",
+   "doi": "10.5281/zenodo.14201693",
+   "form": "linear",
+   "params": [
+    -0.1652556355729571,
+    1.0856434637347872
+   ],
+   "seed": 239393265,
+   "x": "dice_score_mean",
+   "y": "jaccard_score_mean"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'IMA++: ISIC Archive Multi-Annotator Dermoscopic Skin Lesion Segmentation Dataset' (Zenodo, doi 10.5281/zenodo.14201693): 'jaccard_score_mean' is linear in 'dice_score_mean' (R\u00b2 = 0.964 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": null,
+  "id": "emp-131c27a72bd4",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "9246acceacdf0f56.csv",
+   "doi": "10.5281/zenodo.14201693",
+   "form": "power law",
+   "params": [
+    -0.9078555375595648,
+    1.0010381271143203
+   ],
+   "seed": 239393265,
+   "x": "hd95_score_mean",
+   "y": "assd_score_mean"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'IMA++: ISIC Archive Multi-Annotator Dermoscopic Skin Lesion Segmentation Dataset' (Zenodo, doi 10.5281/zenodo.14201693): 'assd_score_mean' follows a power law in 'hd95_score_mean' (R\u00b2 = 0.947 on the discovery half)",
+  "status": "candidate",
+  "verifier": null
  }
 ]
