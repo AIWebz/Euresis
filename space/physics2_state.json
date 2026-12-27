@@ -184685,6 +184685,26 @@
    "family": "velocity addition",
    "expr": "sqrt((1 - u**2)*(1 - v**2) + (u + v)**2/(u*v + 1)**2)/(sqrt(1 - u**2) + sqrt(1 - v**2) + 2) - 1",
    "why": "not positive on the physical domain"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "c*x**2/(c*x**2 + c*x + 1)**3 + 1/(c*x**2 + c*x + 1)**3 - 1/(c*x**2 + c*x + 1)**6",
+   "why": "affine combination of known quantities (scattered photon energy / initial energy, Photon Energy Transfer Efficiency Normalized Cubed [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "sqrt(c**2*x**2 + 1)/(c*x + 1) - 1/(c*x + 1) + 1/(c*x + 1)**2",
+   "why": "affine combination of known quantities (scattered photon energy / initial energy, Compton Scattering Quality Factor Squared [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "c*x**2/(c*x + 1)**2 + c*x/(c*x + 1)**2",
+   "why": "affine combination of known quantities (scattered photon energy / initial energy, Electron kinetic energy to scattered photon energy ratio (alternative) [model-proposed; physical meaning unverified])"
+  },
+  {
+   "family": "Compton scattering",
+   "expr": "c*x/(c*x**2 + c*x + 1)**3 + 1/(c*x**2 + c*x + 1)**3 - 1/(c*x**2 + c*x + 1)**6",
+   "why": "affine combination of known quantities (scattered photon energy / initial energy, Compton Scattering Efficiency Normalized Cubed [model-proposed; physical meaning unverified])"
   }
  ],
  "tried": [
@@ -203587,7 +203607,31 @@
   "collision|Momentum Reflection Coefficient [model-proposed; physical meaning unverified]|Kinetic energy ratio after collision [model-proposed; physical meaning unverified]",
   "collision|Momentum Reflection Coefficient [model-proposed; physical meaning unverified]|Ratio of kinetic energy transferred to the target over initial kinetic energy [model-proposed; physical meaning unverified]",
   "collision|Momentum Reflection Coefficient [model-proposed; physical meaning unverified]|Fraction of kinetic energy retained by projectile relative to target [model-proposed; physical meaning unverified]",
-  "collision|Momentum Reflection Coefficient [model-proposed; physical meaning unverified]|Kinetic energy ratio of the target to the projectile after collision [model-proposed; physical meaning unverified]"
+  "collision|Momentum Reflection Coefficient [model-proposed; physical meaning unverified]|Kinetic energy ratio of the target to the projectile after collision [model-proposed; physical meaning unverified]",
+  "Compton scattering|Scattered photon wavelength / Compton wavelength [model-proposed; physical meaning unverified]|Photon Energy Transfer Efficiency Normalized Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|Scattered photon wavelength / Compton wavelength [model-proposed; physical meaning unverified]|Compton Scattering Efficiency Normalized Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron recoil angle (sine squared) [model-proposed; physical meaning unverified]|Photon Energy Transfer Efficiency Normalized Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron recoil angle (sine squared) [model-proposed; physical meaning unverified]|Compton Scattering Efficiency Normalized Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron momentum fraction [model-proposed; physical meaning unverified]|Photon Energy Transfer Efficiency Normalized Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron momentum fraction [model-proposed; physical meaning unverified]|Compton Scattering Efficiency Normalized Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy fraction [model-proposed; physical meaning unverified]|Photon Energy Transfer Efficiency Normalized Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy fraction [model-proposed; physical meaning unverified]|Compton Scattering Efficiency Normalized Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy / initial photon energy [model-proposed; physical meaning unverified]|Photon Energy Transfer Efficiency Normalized Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|Electron kinetic energy / initial photon energy [model-proposed; physical meaning unverified]|Compton Scattering Efficiency Normalized Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering factor [model-proposed; physical meaning unverified]|Photon Energy Transfer Efficiency Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering factor [model-proposed; physical meaning unverified]|Electron Kinetic Energy to Scattered Photon Energy Ratio Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering factor [model-proposed; physical meaning unverified]|Compton Scattering Efficiency Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering factor [model-proposed; physical meaning unverified]|Photon Energy Transfer Efficiency Cubed Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering factor [model-proposed; physical meaning unverified]|Electron Kinetic Energy to Scattered Photon Energy Ratio Cubed Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering factor [model-proposed; physical meaning unverified]|Compton Scattering Efficiency Cubed Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering factor [model-proposed; physical meaning unverified]|Photon Energy Transfer Efficiency Normalized Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering factor [model-proposed; physical meaning unverified]|Compton Scattering Efficiency Normalized Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering cross-section factor [model-proposed; physical meaning unverified]|Compton Scattering Quality Factor Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering cross-section factor [model-proposed; physical meaning unverified]|Photon Energy Transfer Efficiency Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering cross-section factor [model-proposed; physical meaning unverified]|Electron Kinetic Energy to Scattered Photon Energy Ratio Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering cross-section factor [model-proposed; physical meaning unverified]|Compton Scattering Efficiency Cubed [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering cross-section factor [model-proposed; physical meaning unverified]|Photon Energy Transfer Efficiency Cubed Normalized [model-proposed; physical meaning unverified]",
+  "Compton scattering|Compton scattering cross-section factor [model-proposed; physical meaning unverified]|Electron Kinetic Energy to Scattered Photon Energy Ratio Cubed Normalized [model-proposed; physical meaning unverified]"
  ],
  "edges": [
   {
@@ -230655,9 +230699,21 @@
    "f": "Momentum Reflection Coefficient [model-proposed; physical meaning unverified]",
    "g": "Fraction of kinetic energy retained by the target [model-proposed; physical meaning unverified]",
    "k": "4/3"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Electron kinetic energy / initial photon energy [model-proposed; physical meaning unverified]",
+   "g": "Compton Scattering Efficiency Normalized Cubed [model-proposed; physical meaning unverified]",
+   "k": "1/6"
+  },
+  {
+   "family": "Compton scattering",
+   "f": "Compton scattering cross-section factor [model-proposed; physical meaning unverified]",
+   "g": "Electron Kinetic Energy to Scattered Photon Energy Ratio Cubed Normalized [model-proposed; physical meaning unverified]",
+   "k": "2"
   }
  ],
- "rounds": 13084,
+ "rounds": 13085,
  "discoveries": [
   {
    "claim": "phy-3ee0aeffbd83",
