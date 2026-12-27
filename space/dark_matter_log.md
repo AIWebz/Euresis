@@ -27,3 +27,4 @@
 - 2026-12-27 07:02 segment end: 249 halo shapes tried, 8 beat the standard models on half A (1776 s)
 - 2026-12-27 07:02 segment start (budget 30 min; 249 halo shapes tried so far)
 - 2026-12-27 07:07 dark-matter data feeds: 207 datasets read so far, 18 confirmed relations this slice
+- 2026-12-27 07:12 CANDIDATE (refuted): halo shape ρ(x) = 1/(x**2 + exp(-x**2) + log(1 + x**2)) [model: Fuzzy Dark Matter Wave] — half A: 1.469 vs pseudo-isothermal (cored) 1.874; replication half B: 2.18 vs pseudo-isothermal (cored) 1.881 (wins 0.507) [dar-4c7129d2b799] — new functional form proposed by the model; check the literature (Zhao, Einasto, DC14, coreNFW, SIDM and soliton profiles) before claiming novelty — a better fit is evidence about the halo shape, not about what dark matter is

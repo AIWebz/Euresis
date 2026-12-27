@@ -393,5 +393,34 @@
   "statement": "New halo density shape \u03c1(x) = 1/(x**2 + x**2.5 + 1.2) (model: Baryonic Feedback Halo) predicts held-out outer rotation curves of SPARC galaxies better than pseudo-isothermal (cored) (median \u03c7\u00b2/N 1.49 vs 1.874, wins 55% head-to-head)",
   "status": "refuted",
   "verifier": "held-out-half"
+ },
+ {
+  "evidence": {
+   "best_standard": "pseudo-isothermal (cored)",
+   "best_standard_median": 1.881,
+   "galaxies": 69,
+   "head_to_head_win_rate": 0.507,
+   "median_outer_chi2": 2.18
+  },
+  "id": "dar-4c7129d2b799",
+  "kind": "dark-matter",
+  "novelty": "new functional form proposed by the model; check the literature (Zhao, Einasto, DC14, coreNFW, SIDM and soliton profiles) before claiming novelty \u2014 a better fit is evidence about the halo shape, not about what dark matter is",
+  "payload": {
+   "a0": 1.155687086983952e-10,
+   "discovery": {
+    "best_standard": "pseudo-isothermal (cored)",
+    "best_standard_median": 1.874,
+    "galaxies": 62,
+    "head_to_head_win_rate": 0.581,
+    "median_outer_chi2": 1.469
+   },
+   "expr": "1/(x**2 + exp(-x**2) + log(1 + x**2))",
+   "name": "model: Fuzzy Dark Matter Wave",
+   "test": "new-shape"
+  },
+  "source": "dark_matter.py",
+  "statement": "New halo density shape \u03c1(x) = 1/(x**2 + exp(-x**2) + log(1 + x**2)) (model: Fuzzy Dark Matter Wave) predicts held-out outer rotation curves of SPARC galaxies better than pseudo-isothermal (cored) (median \u03c7\u00b2/N 1.469 vs 1.874, wins 58% head-to-head)",
+  "status": "refuted",
+  "verifier": "held-out-half"
  }
 ]
