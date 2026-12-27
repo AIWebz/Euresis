@@ -176,3 +176,4 @@
 - 2026-12-27 20:56 THINKING: Dark matter halos have a near-flat core with a sharp transition to a power-law density profile, and its interactions are weak and velocity-dependent. — needs: Detailed velocity dispersion measurements of dwarf galaxies; High-resolution simulations of core-cusp transitions; New dark matter detection experiments targeting low-mass particles — read 2 new arXiv papers (96 s)
 - 2026-12-27 20:57 dark-matter data feeds: 2205 datasets read so far, 0 confirmed relations this slice
 - 2026-12-27 21:18 segment end: 4366 halo shapes tried, 41 beat the standard models on half A (1373 s)
+- 2026-12-27 21:18 segment start (budget 30 min; 4366 halo shapes tried so far)
