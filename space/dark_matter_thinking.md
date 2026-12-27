@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-27 14:15 UTC
+
+**Thinking:** The results suggest that dark matter may have a cored structure with a sharp transition to a power-law density profile, which challenges the standard NFW cusps. However, the ambiguity remains in reconciling these findings with MOND and the role of stellar mass-to-light ratios. The recurring winner in halo shapes and the success of SIDM and FDM in specific tests indicate a need for more nuanced models.
+
+**Hypothesis:** Dark matter may exhibit a cored density profile with a sharp transition to a power-law distribution, influenced by self-interactions or quantum coherence effects.
+
+**What it needs:** Detailed analysis of dark matter halo shapes in different galaxy types; More precise measurements of stellar mass-to-light ratios in diverse environments; High-resolution data on dwarf galaxy dynamics and their dark matter content
+
+**Papers it read:** [Testing the parametric model for self-interacting dark matter using matched halos in cosmological simulations](https://arxiv.org/abs/2406.10753v2); [Dwarf Galaxies without Dark Matter: constraints on Modified Gravity](https://arxiv.org/abs/1912.08592v2); [Neutral Hydrogen in Nearby Dwarf Galaxies](https://arxiv.org/abs/2002.07310v1); [Wave Dark Matter and Dwarf Spheroidal Galaxies](https://arxiv.org/abs/1311.6087v1); [Galaxies lacking dark matter in the Illustris simulation](https://arxiv.org/abs/1905.03258v2); [Direct dark matter detection: the next decade](https://arxiv.org/abs/1211.7222v1); [Large Synoptic Survey Telescope: Dark Energy Science Collaboration](https://arxiv.org/abs/1211.0310v1)
+
+**Its takeaways:**
+
+- The SIDM model shows reasonable agreement with simulations for most halos, suggesting it could be a viable alternative to CDM in describing dark matter dynamics.
+- The discovery of dwarf galaxies without dark matter supports the standard ΛCDM model, highlighting the need for modified gravity theories to explain such observations.
+- The study of neutral hydrogen in dwarf galaxies provides insights into their gas content and star formation, which is crucial for understanding their dark matter halo properties.
+- Wave dark matter models, when compared to dwarf spheroidal galaxies, offer a promising framework for dark matter that could explain observed phenomena.
+
+**Next test it wants:** Test MOND predictions against new data from the Local Volume HI Survey to validate or refute modified gravity theories.
+
+**Datasets it went looking for:** Gaia DR3 halo star distribution data; SPARC galaxy rotation curve data; Dark matter halo shape simulations
+
 ## 2026-12-27 13:45 UTC
 
 **Thinking:** The results suggest that dark matter may have a cored structure with a sharp transition to a power-law density profile, which challenges the standard NFW cusps. However, the discrepancies between halves and the ambiguous results in some tests indicate the need for more detailed analysis. The recurring winner in halo shapes and the success of cored halos with free stellar mass-to-light ratios point toward a non-standard dark matter distribution.
