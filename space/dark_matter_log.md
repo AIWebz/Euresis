@@ -125,3 +125,4 @@
 - 2026-12-27 15:37 THINKING: Dark matter halos may have a core-like structure with a sharp transition to a power-law density profile, which could be explained by self-interacting dark matter or modified gravity. — needs: Detailed analysis of the density profiles of dark matter halos in different gala; High-resolution simulations of dark matter halo formation with varying interacti; Observational data on the kinematics of dwarf galaxies to test core vs. cusp pre — read 2 new arXiv papers (120 s)
 - 2026-12-27 15:42 dark-matter data feeds: 1643 datasets read so far, 6 confirmed relations this slice
 - 2026-12-27 16:04 segment end: 2644 halo shapes tried, 34 beat the standard models on half A (1782 s)
+- 2026-12-27 16:05 segment start (budget 30 min; 2644 halo shapes tried so far)
