@@ -170,3 +170,4 @@
 - 2026-12-27 20:24 segment end: 4021 halo shapes tried, 41 beat the standard models on half A (1814 s)
 - 2026-12-27 20:25 segment start (budget 30 min; 4021 halo shapes tried so far)
 - 2026-12-27 20:27 THINKING: Dark matter halos exhibit a core-cusp transition that depends on the galaxy's stellar mass and environment, with a near-flat core and a sharp transition to a power-law density profile. — needs: Detailed analysis of galaxy cluster dynamics under different dark matter models; High-resolution observations of dwarf galaxy rotation curves; Data on dark matter distribution in merging systems like the Gaia-Sausage-Encela — read 7 new arXiv papers (148 s)
+- 2026-12-27 20:29 dark-matter data feeds: 2205 datasets read so far, 0 confirmed relations this slice
