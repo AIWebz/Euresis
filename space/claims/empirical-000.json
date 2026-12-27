@@ -428197,5 +428197,32 @@
   "statement": "In 'The highest mass Kepler red giants\u2014 I. Global asteroseismic parameters of 48 stars' (Zenodo, doi 10.5281/zenodo.10652481): 'dnu' follows a power law in 'numax' (R\u00b2 = 0.991 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.25465802",
+   "held_out_r2": 0.9007,
+   "held_out_rows": 33,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-e40d736ec0d9",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "cf81812a6c728bb6.csv",
+   "doi": "10.5281/zenodo.25465802",
+   "form": "linear",
+   "params": [
+    17.350917822561023,
+    -0.013416741487398407
+   ],
+   "seed": 158720784,
+   "x": "rp_flux_over_error",
+   "y": "rp_mag"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'JJS-ML-OCTO-K J193359.84-003736.7: a previously unreported microlensing event candidate of' (Zenodo, doi 10.5281/zenodo.25465802): 'rp_mag' is linear in 'rp_flux_over_error' (R\u00b2 = 0.908 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
