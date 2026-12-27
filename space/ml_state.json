@@ -3381,6 +3381,22 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Optimal Learning Rate Schedules under Functional Scaling Laws: Power Decay and Warmup-Stab (https://arxiv.org/abs/2602.06797v3)",
    "transfer_holds": false
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "schedule": "constant",
+    "weight_decay": 0.3
+   },
+   "claim": "ml-3a87e0358cf7",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -30.3064,
+    "hist": -12.3867,
+    "sort": -9.5951
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Your LR Schedule May Not Be Principled: Effective Learning Rate Scheduling in Weight-Norma (https://arxiv.org/abs/2610.40362v2)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -3497,7 +3513,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 5154,
+ "seed_counter": 5167,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -7429,6 +7445,15 @@
     "weight_decay": 0.01
    },
    "outcome": "hurts: replicated (held-out loss +104.4% sort, held-out loss +34.0% hist); does NOT hold at 2\u00d7 width (held-out loss +3.3%) \u2014 may not scale",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "schedule": "constant",
+    "weight_decay": 0.3
+   },
+   "outcome": "hurts: replicated (held-out loss +959.5% sort, held-out loss +1238.7% hist); holds at 2\u00d7 width (held-out loss +3030.6%)",
    "source": "grid"
   }
  ]
