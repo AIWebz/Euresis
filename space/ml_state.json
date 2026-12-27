@@ -3512,6 +3512,21 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Training Transformers Together (https://arxiv.org/abs/2207.03481v1)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "237f6ee00c",
+   "change": {
+    "batch": 64
+   },
+   "claim": "ml-397ed9d683d2",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -0.5694,
+    "hist": -1.5517,
+    "sort": -0.9272
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Automated Learning Rate Scheduler for Large-batch Training (https://arxiv.org/abs/2107.05855v1)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -3642,7 +3657,7 @@
    "when": "2026-12-27 02:37"
   }
  ],
- "seed_counter": 5300,
+ "seed_counter": 5313,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -7707,6 +7722,14 @@
     "init_scale": 2.0
    },
    "outcome": "hurts: replicated (held-out loss +17460.9% sort, held-out loss +2967.8% hist); holds at 2\u00d7 width (held-out loss +2298.5%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "237f6ee00c",
+   "change": {
+    "batch": 64
+   },
+   "outcome": "hurts: replicated (held-out loss +92.7% sort, held-out loss +155.2% hist); holds at 2\u00d7 width (held-out loss +56.9%)",
    "source": "grid"
   }
  ]
