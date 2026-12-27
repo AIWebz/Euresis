@@ -426822,10 +426822,15 @@
   "verifier": "held-out-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "doi": "10.5281/zenodo.8373233",
+   "held_out_r2": 0.8986,
+   "held_out_rows": 3332,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
   "id": "emp-22a161f3cb51",
   "kind": "empirical",
-  "novelty": "not checked",
+  "novelty": "KNOWN: astrometric uncertainties (Gaia-type errors all scale with source brightness) \u2014 not a discovery",
   "payload": {
    "dataset": "184830c67c0339e3.csv",
    "doi": "10.5281/zenodo.8373233",
@@ -426840,7 +426845,61 @@
   },
   "source": "datafeeds.py",
   "statement": "In 'The APO-K2 Catalog. I. ~7,500 Red Giants with Fundamental Stellar Parameters from APOGEE D' (Zenodo, doi 10.5281/zenodo.8373233): 'meh_err' is linear in 'teff_err' (R\u00b2 = 0.918 on the discovery half)",
-  "status": "candidate",
-  "verifier": null
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.8373233",
+   "held_out_r2": 0.9127,
+   "held_out_rows": 3332,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-a83132725a65",
+  "kind": "empirical",
+  "novelty": "KNOWN: astrometric uncertainties (Gaia-type errors all scale with source brightness) \u2014 not a discovery",
+  "payload": {
+   "dataset": "184830c67c0339e3.csv",
+   "doi": "10.5281/zenodo.8373233",
+   "form": "linear",
+   "params": [
+    -0.00039608552512558544,
+    0.29853646966023345
+   ],
+   "seed": 2769114013,
+   "x": "logg_err",
+   "y": "meh_err"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The APO-K2 Catalog. I. ~7,500 Red Giants with Fundamental Stellar Parameters from APOGEE D' (Zenodo, doi 10.5281/zenodo.8373233): 'meh_err' is linear in 'logg_err' (R\u00b2 = 0.963 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.8373233",
+   "held_out_r2": 0.9218,
+   "held_out_rows": 3332,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-16f040fcd1fe",
+  "kind": "empirical",
+  "novelty": "KNOWN: astrometric uncertainties (Gaia-type errors all scale with source brightness) \u2014 not a discovery",
+  "payload": {
+   "dataset": "184830c67c0339e3.csv",
+   "doi": "10.5281/zenodo.8373233",
+   "form": "power law",
+   "params": [
+    -0.9899801743241773,
+    0.7654334041137232
+   ],
+   "seed": 2769114013,
+   "x": "meh_err",
+   "y": "feh_err"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The APO-K2 Catalog. I. ~7,500 Red Giants with Fundamental Stellar Parameters from APOGEE D' (Zenodo, doi 10.5281/zenodo.8373233): 'feh_err' follows a power law in 'meh_err' (R\u00b2 = 0.919 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
