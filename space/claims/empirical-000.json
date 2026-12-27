@@ -421646,7 +421646,7 @@
   },
   "id": "emp-682b7a69d03d",
   "kind": "empirical",
-  "novelty": "not checked",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
   "payload": {
    "dataset": "605b9c1d32af1622.csv",
    "doi": "10.5281/zenodo.20142437",
@@ -421661,6 +421661,438 @@
   },
   "source": "datafeeds.py",
   "statement": "In 'Stellar catalogs for Draco and Ursa Minor used in the work 'Multi-component axisymmetric d' (Zenodo, doi 10.5281/zenodo.20142437): 'pmdec_error' grows exponentially in 'gmag' (R\u00b2 = 0.949 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.20142437",
+   "held_out_r2": 0.9584,
+   "held_out_rows": 805,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-8aefb69cfa1c",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "605b9c1d32af1622.csv",
+   "doi": "10.5281/zenodo.20142437",
+   "form": "power law",
+   "params": [
+    0.10265798210815356,
+    0.9769541933029869
+   ],
+   "seed": 62963303,
+   "x": "pmra_error",
+   "y": "pmdec_error"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Stellar catalogs for Draco and Ursa Minor used in the work 'Multi-component axisymmetric d' (Zenodo, doi 10.5281/zenodo.20142437): 'pmdec_error' follows a power law in 'pmra_error' (R\u00b2 = 0.959 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18622956",
+   "held_out_r2": 0.9091,
+   "held_out_rows": 46,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-b4f83f5d6f2e",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "894c097a1e9ad499.csv",
+   "doi": "10.5281/zenodo.18622956",
+   "form": "linear",
+   "params": [
+    -0.0005452130863425398,
+    7.655598352113941
+   ],
+   "seed": 4142397994,
+   "x": "py_L",
+   "y": "glon_L"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Astrometric microlensing probes of the isolated neutron star population with Roman' (Zenodo, doi 10.5281/zenodo.18622956): 'glon_L' is linear in 'py_L' (R\u00b2 = 0.990 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24983715",
+   "held_out_r2": 0.9759,
+   "held_out_rows": 260,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-1ede707cb2e1",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "f7174ea42faeeeb1.csv",
+   "doi": "10.5281/zenodo.24983715",
+   "form": "linear",
+   "params": [
+    -5.156569857790872,
+    0.9480413805485534
+   ],
+   "seed": 4121322561,
+   "x": "mass",
+   "y": "sfr"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Cool CGM Mg II Absorption Across the Star-Forming, Green Valley, and Quiescent Transition:' (Zenodo, doi 10.5281/zenodo.24983715): 'sfr' is linear in 'mass' (R\u00b2 = 0.983 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22803842",
+   "held_out_r2": 0.9193,
+   "held_out_rows": 90,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-0bce281f401d",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "bef1485600f3be75.csv",
+   "doi": "10.5281/zenodo.22803842",
+   "form": "logarithmic",
+   "params": [
+    694375.2777076631,
+    -131994.52188896615
+   ],
+   "seed": 1254602980,
+   "x": "ra",
+   "y": "t_exp_s"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'JWST/MIRI WFSS Spectral Atlas of Galaxies at z = 0\u20134 in the GOODS-N/S Fields (Data Release' (Zenodo, doi 10.5281/zenodo.22803842): 't_exp_s' grows logarithmically in 'ra' (R\u00b2 = 0.955 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22803842",
+   "held_out_r2": 0.9193,
+   "held_out_rows": 90,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-5c85319a2f90",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "bef1485600f3be75.csv",
+   "doi": "10.5281/zenodo.22803842",
+   "form": "linear",
+   "params": [
+    118271.71704419039,
+    -1862.5062326193843
+   ],
+   "seed": 1254602980,
+   "x": "dec",
+   "y": "t_exp_s"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'JWST/MIRI WFSS Spectral Atlas of Galaxies at z = 0\u20134 in the GOODS-N/S Fields (Data Release' (Zenodo, doi 10.5281/zenodo.22803842): 't_exp_s' is linear in 'dec' (R\u00b2 = 0.955 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23523124",
+   "held_out_r2": 0.9783,
+   "held_out_rows": 1063,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-91abe573858d",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "f4cfdb1b20cd6594.csv",
+   "doi": "10.5281/zenodo.23523124",
+   "form": "power law",
+   "params": [
+    1.4429069200878017,
+    0.9977728742089866
+   ],
+   "seed": 2128370041,
+   "x": "Hbeta",
+   "y": "Halpha"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'HII properties for the TYPHOON galaxies (Grasha et al. 2026)' (Zenodo, doi 10.5281/zenodo.23523124): 'Halpha' follows a power law in 'Hbeta' (R\u00b2 = 0.980 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23523124",
+   "held_out_r2": 0.9592,
+   "held_out_rows": 1063,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-568a5f49ca90",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "f4cfdb1b20cd6594.csv",
+   "doi": "10.5281/zenodo.23523124",
+   "form": "linear",
+   "params": [
+    79.682313337705,
+    0.6222445008436255
+   ],
+   "seed": 2128370041,
+   "x": "Hbeta",
+   "y": "SII6717"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'HII properties for the TYPHOON galaxies (Grasha et al. 2026)' (Zenodo, doi 10.5281/zenodo.23523124): 'SII6717' is linear in 'Hbeta' (R\u00b2 = 0.945 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23523124",
+   "held_out_r2": 0.9456,
+   "held_out_rows": 1063,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-cfbdece10fd8",
+  "kind": "empirical",
+  "novelty": "KNOWN: astrometric uncertainties (Gaia-type errors all scale with source brightness) \u2014 not a discovery",
+  "payload": {
+   "dataset": "f4cfdb1b20cd6594.csv",
+   "doi": "10.5281/zenodo.23523124",
+   "form": "power law",
+   "params": [
+    -1.104208255278067,
+    0.9576412302369031
+   ],
+   "seed": 2128370041,
+   "x": "Hbeta_err",
+   "y": "OIII4959_err"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'HII properties for the TYPHOON galaxies (Grasha et al. 2026)' (Zenodo, doi 10.5281/zenodo.23523124): 'OIII4959_err' follows a power law in 'Hbeta_err' (R\u00b2 = 0.938 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23523124",
+   "held_out_r2": 0.9456,
+   "held_out_rows": 1063,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-b3cc0ab23bcf",
+  "kind": "empirical",
+  "novelty": "KNOWN: astrometric uncertainties (Gaia-type errors all scale with source brightness) \u2014 not a discovery",
+  "payload": {
+   "dataset": "f4cfdb1b20cd6594.csv",
+   "doi": "10.5281/zenodo.23523124",
+   "form": "power law",
+   "params": [
+    0.02719385621303354,
+    0.9576412302369038
+   ],
+   "seed": 2128370041,
+   "x": "Hbeta_err",
+   "y": "OIII5007_err"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'HII properties for the TYPHOON galaxies (Grasha et al. 2026)' (Zenodo, doi 10.5281/zenodo.23523124): 'OIII5007_err' follows a power law in 'Hbeta_err' (R\u00b2 = 0.938 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23523124",
+   "held_out_r2": 0.9726,
+   "held_out_rows": 1063,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-8ad3761119ed",
+  "kind": "empirical",
+  "novelty": "KNOWN: astrometric uncertainties (Gaia-type errors all scale with source brightness) \u2014 not a discovery",
+  "payload": {
+   "dataset": "f4cfdb1b20cd6594.csv",
+   "doi": "10.5281/zenodo.23523124",
+   "form": "linear",
+   "params": [
+    -3.7077008277691754,
+    1.4242503253487202
+   ],
+   "seed": 2128370041,
+   "x": "Hbeta_err",
+   "y": "Halpha_err"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'HII properties for the TYPHOON galaxies (Grasha et al. 2026)' (Zenodo, doi 10.5281/zenodo.23523124): 'Halpha_err' is linear in 'Hbeta_err' (R\u00b2 = 0.973 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23523124",
+   "held_out_r2": 0.9445,
+   "held_out_rows": 1063,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-e2d4cd0fb752",
+  "kind": "empirical",
+  "novelty": "KNOWN: astrometric uncertainties (Gaia-type errors all scale with source brightness) \u2014 not a discovery",
+  "payload": {
+   "dataset": "f4cfdb1b20cd6594.csv",
+   "doi": "10.5281/zenodo.23523124",
+   "form": "power law",
+   "params": [
+    -0.3028266479140521,
+    1.049558513749938
+   ],
+   "seed": 2128370041,
+   "x": "Hbeta_err",
+   "y": "NII6584_err"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'HII properties for the TYPHOON galaxies (Grasha et al. 2026)' (Zenodo, doi 10.5281/zenodo.23523124): 'NII6584_err' follows a power law in 'Hbeta_err' (R\u00b2 = 0.943 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23523124",
+   "held_out_r2": 0.968,
+   "held_out_rows": 1063,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-d0a9a172dfbf",
+  "kind": "empirical",
+  "novelty": "KNOWN: astrometric uncertainties (Gaia-type errors all scale with source brightness) \u2014 not a discovery",
+  "payload": {
+   "dataset": "f4cfdb1b20cd6594.csv",
+   "doi": "10.5281/zenodo.23523124",
+   "form": "power law",
+   "params": [
+    -0.19391346423737738,
+    0.9782970048273927
+   ],
+   "seed": 2128370041,
+   "x": "Hbeta_err",
+   "y": "SII6717_err"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'HII properties for the TYPHOON galaxies (Grasha et al. 2026)' (Zenodo, doi 10.5281/zenodo.23523124): 'SII6717_err' follows a power law in 'Hbeta_err' (R\u00b2 = 0.967 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23523124",
+   "held_out_r2": 0.9466,
+   "held_out_rows": 1063,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-8d415b54f613",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "f4cfdb1b20cd6594.csv",
+   "doi": "10.5281/zenodo.23523124",
+   "form": "power law",
+   "params": [
+    -0.6773595829385696,
+    0.8740231709031859
+   ],
+   "seed": 2128370041,
+   "x": "Halpha",
+   "y": "SII6717"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'HII properties for the TYPHOON galaxies (Grasha et al. 2026)' (Zenodo, doi 10.5281/zenodo.23523124): 'SII6717' follows a power law in 'Halpha' (R\u00b2 = 0.947 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23523124",
+   "held_out_r2": 0.9548,
+   "held_out_rows": 1063,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-78a3b53aba00",
+  "kind": "empirical",
+  "novelty": "KNOWN: astrometric uncertainties (Gaia-type errors all scale with source brightness) \u2014 not a discovery",
+  "payload": {
+   "dataset": "f4cfdb1b20cd6594.csv",
+   "doi": "10.5281/zenodo.23523124",
+   "form": "linear",
+   "params": [
+    0.9917267981614838,
+    0.6664697638506455
+   ],
+   "seed": 2128370041,
+   "x": "Halpha_err",
+   "y": "NII6584_err"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'HII properties for the TYPHOON galaxies (Grasha et al. 2026)' (Zenodo, doi 10.5281/zenodo.23523124): 'NII6584_err' is linear in 'Halpha_err' (R\u00b2 = 0.958 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23523124",
+   "held_out_r2": 0.9525,
+   "held_out_rows": 1063,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-31e22358a111",
+  "kind": "empirical",
+  "novelty": "KNOWN: astrometric uncertainties (Gaia-type errors all scale with source brightness) \u2014 not a discovery",
+  "payload": {
+   "dataset": "f4cfdb1b20cd6594.csv",
+   "doi": "10.5281/zenodo.23523124",
+   "form": "power law",
+   "params": [
+    0.027444433684605158,
+    0.8497765227583259
+   ],
+   "seed": 2128370041,
+   "x": "Halpha_err",
+   "y": "SII6717_err"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'HII properties for the TYPHOON galaxies (Grasha et al. 2026)' (Zenodo, doi 10.5281/zenodo.23523124): 'SII6717_err' follows a power law in 'Halpha_err' (R\u00b2 = 0.954 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23523124",
+   "held_out_r2": 0.9695,
+   "held_out_rows": 1063,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-f2ce524919e3",
+  "kind": "empirical",
+  "novelty": "KNOWN: astrometric uncertainties (Gaia-type errors all scale with source brightness) \u2014 not a discovery",
+  "payload": {
+   "dataset": "f4cfdb1b20cd6594.csv",
+   "doi": "10.5281/zenodo.23523124",
+   "form": "power law",
+   "params": [
+    0.15673966037681605,
+    0.9056209183766666
+   ],
+   "seed": 2128370041,
+   "x": "NII6584_err",
+   "y": "SII6717_err"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'HII properties for the TYPHOON galaxies (Grasha et al. 2026)' (Zenodo, doi 10.5281/zenodo.23523124): 'SII6717_err' follows a power law in 'NII6584_err' (R\u00b2 = 0.969 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
  }

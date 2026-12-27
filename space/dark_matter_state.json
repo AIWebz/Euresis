@@ -2165,6 +2165,108 @@
    "median": 2.491,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm-Feedback Hybrid Halo": {
+   "expr": "1/(x**2 + 1.4*x + 1.05)",
+   "median": 2.054,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Baryonic-Wave Halo": {
+   "expr": "1/(x**2 + 1.2*x + 1.15)",
+   "median": 1.96,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(0.5,2,0)": {
+   "expr": "x**(-0)*(1+x**0.5)**((0-2)/0.5)",
+   "median": 4.559,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1,2,0)": {
+   "expr": "x**(-0)*(1+x**1)**((0-2)/1)",
+   "median": 2.261,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2,2,0)": {
+   "expr": "x**(-0)*(1+x**2)**((0-2)/2)",
+   "median": 1.874,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3,2,0)": {
+   "expr": "x**(-0)*(1+x**3)**((0-2)/3)",
+   "median": 1.397,
+   "ok_A": true,
+   "why": "beats standard models on half A"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(0.5,2,0.5)": {
+   "expr": "x**(-0.5)*(1+x**0.5)**((0.5-2)/0.5)",
+   "median": 3.441,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1,2,0.5)": {
+   "expr": "x**(-0.5)*(1+x**1)**((0.5-2)/1)",
+   "median": 3.152,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2,2,0.5)": {
+   "expr": "x**(-0.5)*(1+x**2)**((0.5-2)/2)",
+   "median": 2.01,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3,2,0.5)": {
+   "expr": "x**(-0.5)*(1+x**3)**((0.5-2)/3)",
+   "median": 2.242,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(0.5,2,1)": {
+   "expr": "x**(-1)*(1+x**0.5)**((1-2)/0.5)",
+   "median": 2.585,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1,2,1)": {
+   "expr": "x**(-1)*(1+x**1)**((1-2)/1)",
+   "median": 2.568,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2,2,1)": {
+   "expr": "x**(-1)*(1+x**2)**((1-2)/2)",
+   "median": 2.036,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3,2,1)": {
+   "expr": "x**(-1)*(1+x**3)**((1-2)/3)",
+   "median": 1.54,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(0.5,2,1.5)": {
+   "expr": "x**(-1.5)*(1+x**0.5)**((1.5-2)/0.5)",
+   "median": 3.778,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1,2,1.5)": {
+   "expr": "x**(-1.5)*(1+x**1)**((1.5-2)/1)",
+   "median": 3.378,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2,2,1.5)": {
+   "expr": "x**(-1.5)*(1+x**2)**((1.5-2)/2)",
+   "median": 3.326,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
@@ -2911,7 +3013,83 @@
   "10.5281/zenodo.23961665Fig23_BH_mass_function_all_z_10_sim.csv",
   "10.5281/zenodo.23961665Result_tableB1.csv",
   "10.5281/zenodo.23961665Fig22_BH_mass_function_all_z_7_sim_ref_duty_cycle_2.csv",
-  "10.5281/zenodo.23961665FigA1_Fig27_SMBH_Yita_Gama_plot_2.csv"
+  "10.5281/zenodo.23961665FigA1_Fig27_SMBH_Yita_Gama_plot_2.csv",
+  "10.5281/zenodo.16326635Scl_dSph_members.csv",
+  "10.5281/zenodo.23086601All_Dwarf_RRLyrae.csv",
+  "10.5281/zenodo.20142437draco_W23_dataset.csv",
+  "10.5281/zenodo.20142437umi_G26_dataset.csv",
+  "10.5281/zenodo.20142437umi_W23_dataset.csv",
+  "10.5281/zenodo.20142437draco_G26_dataset.csv",
+  "10.5281/zenodo.19704211galaxies_all_v1.0.1.csv",
+  "10.5281/zenodo.23693139galaxy_classification_unseen.csv",
+  "10.5281/zenodo.18622956gbtds_ns_kick_150.csv",
+  "10.5281/zenodo.18622956gbtds_ns_kick_450.csv",
+  "10.5281/zenodo.18622956gbtds_ns_kick_350.csv",
+  "10.5281/zenodo.18622956gbtds_ns_kick_250.csv",
+  "10.5281/zenodo.18622956gbtds_bh_kick_100.csv",
+  "10.5281/zenodo.18622956gbtds_star_wd.csv",
+  "10.5281/zenodo.6107457IMOS-National_Reef_Monitoring_Network_Sub-Facility-Global_reef_fish_abundance_and_biomass.csv",
+  "10.5281/zenodo.14205500metadata_dataset.csv",
+  "10.5281/zenodo.11684814df_enc.csv",
+  "10.5281/zenodo.11684814df_plain.csv",
+  "10.5281/zenodo.8177125merger_candidates_catalogue.csv",
+  "10.48550/arXiv.2210.14760best_importances_0.80_0.6.csv",
+  "10.48550/arXiv.2210.14760english_anon.csv",
+  "10.48550/arXiv.2210.14760english_annotations_cleaned.csv",
+  "10.48550/arXiv.2210.14760results_overviews.csv",
+  "10.48550/arXiv.2210.14760mock_catalogue.csv",
+  "10.48550/arXiv.2210.14760expert_classifications.csv",
+  "10.48550/arXiv.2210.14760english_annotations.csv",
+  "10.48550/arXiv.2210.14760expert_classifications_anon.csv",
+  "10.6084/m9.figshare.32304966.v1dSphs.csv",
+  "10.6084/m9.figshare.32304966.v1BlankFields.csv",
+  "10.6084/m9.figshare.24058650.v2blank_fields.csv",
+  "10.6084/m9.figshare.24058650.v2dSphs.csv",
+  "10.5281/zenodo.21710933TFR_MaNGA_Interacting_Galaxies_Kinematic_Morphological_Catalog.csv",
+  "10.5281/zenodo.17781020Fig4_0.csv",
+  "10.5281/zenodo.17781020Fig4_2.csv",
+  "10.5281/zenodo.17781020Fig4_1.csv",
+  "10.5281/zenodo.17781020Fig3_0.csv",
+  "10.5281/zenodo.17781020Fig3_1.csv",
+  "10.5281/zenodo.17781020Fig1.csv",
+  "10.5281/zenodo.17781020Fig3_3.csv",
+  "10.5281/zenodo.17781020Fig3_2.csv",
+  "10.5281/zenodo.17781020Fig3_4.csv",
+  "10.5281/zenodo.17781020Fig4_3.csv",
+  "10.5281/zenodo.23961665FigA2_Fig28_SMBH_a_vs_eta_gamma_2.csv",
+  "10.5281/zenodo.23961665Fig26_LB_MBH_EDD_My_LIMIT_2.csv",
+  "10.5281/zenodo.23961665Fig18_L_star_vs_z_shen_4.csv",
+  "10.5281/zenodo.23961665Fig21_mean_eddington_ratio_vs_a.csv",
+  "10.5281/zenodo.23961665Fig12_Yita_Gama_plot_6.csv",
+  "10.5281/zenodo.23961665TableB1_printed.csv",
+  "10.5281/zenodo.23961665Fig19_BH_lum_function_all_z_8_SDSS.csv",
+  "10.5281/zenodo.23961665Fig24_Eddington_ratio_distribution_function_all_z_paramters_SDSS.csv",
+  "10.5281/zenodo.23961665Fig05_Fig4_gas_mean_kv_vs_r_all_z_6.csv",
+  "10.5281/zenodo.23961665Fig16_Fig16_BH_mass_function_all_z_comp.csv",
+  "10.5281/zenodo.23961665Fig02_fig11_eps_b_PDF.csv",
+  "10.5281/zenodo.23961665Fig25_Eddington_ratio_distribution_function_all_z_4_alpha_a0.667_SDSS_2.csv",
+  "10.5281/zenodo.23961665Fig12_SDSS_DR7_=0.csv",
+  "10.5281/zenodo.23961665Fig10_Bulg_size_vs_z_ref_2.csv",
+  "10.5281/zenodo.23961665Fig12_SDSS_DR7_=4.6.csv",
+  "10.5281/zenodo.23961665Fig06_rate_of_cascade_vs_r_z=0_6.csv",
+  "10.5281/zenodo.23961665Fig08_Rate_of_cascade_vs_a_all_z.csv",
+  "10.5281/zenodo.23961665Fig09_Bulg_size_vs_mass_z0_2.csv",
+  "10.5281/zenodo.23961665FigA3_Fig28_SMBH_evolution_vs_z_4_4.csv",
+  "10.5281/zenodo.23961665Fig14_BH_mass_bulge_mass_ratio_Illustris_all_z.csv",
+  "10.5281/zenodo.23961665Fig15_BH_mass_sigma_relation_Illustris_5.csv",
+  "10.5281/zenodo.23961665FigA4_SMBH_Eddington_ratio_vs_a_3.csv",
+  "10.5281/zenodo.23961665Fig04_Total_Baryonic_DM_Star_mass_vs_r_z=0_2.csv",
+  "10.5281/zenodo.23961665Fig07_Rate_of_cascade_vs_halo_mass_all_z_3.csv",
+  "10.5281/zenodo.23961665Fig12_SDSS_DR7_=1.5.csv",
+  "10.5281/zenodo.24983715archival_data.csv",
+  "10.5281/zenodo.24983715wu2026.csv",
+  "10.5281/zenodo.22803842atlas_source_table.csv",
+  "10.5281/zenodo.16756799DES_SN5YR_HOST_GALAXIES_FOR_UDT.csv",
+  "10.5281/zenodo.23523124TYPHOON_HIIregions_all16.csv",
+  "10.5281/zenodo.23963170Fig21_Dark_Energy_fluctuation_comp2.csv",
+  "10.5281/zenodo.23963170Fig14_varepsilon_u__vel_disp_mh_all_z.csv",
+  "10.5281/zenodo.23963170Fig19_BTFR_fitting_lines.csv",
+  "10.5281/zenodo.23963170Table1_relevant_quantities_small_X_and_large_A.csv"
  ],
- "feeds_query": 9
+ "feeds_query": 11
 }

@@ -41,3 +41,5 @@
 - 2026-12-27 07:54 RECHECK: halo shape ρ(x) = 1/(x**2 + sqrt(1 + x**4)) [dar-4951814a20f8] re-tested galaxy by galaxy — replication half: 37/69 wins vs pseudo-isothermal, one-sided Wilcoxon p = 0.19 (not significant); the published Zhao (4,2,0) profile does as well (median 1.29 vs 1.41) → status now refuted; the gate now also requires a significant galaxy-by-galaxy improvement (Wilcoxon p < 0.05), and the grid now includes Zhao profiles with outer slope -2
 - 2026-12-27 07:56 segment end: 376 halo shapes tried, 16 beat the standard models on half A (1450 s)
 - 2026-12-27 07:56 segment start (budget 30 min; 376 halo shapes tried so far)
+- 2026-12-27 08:01 dark-matter data feeds: 461 datasets read so far, 16 confirmed relations this slice
+- 2026-12-27 08:02 CANDIDATE (refuted): halo shape ρ(x) = x**(-0)*(1+x**3)**((0-2)/3) [Zhao (α,β,γ)=(3,2,0)] — half A: 1.397 vs pseudo-isothermal (cored) 1.874; replication half B: 1.658 vs pseudo-isothermal (cored) 1.881 (wins 0.536) [dar-15b3044f38b0] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
