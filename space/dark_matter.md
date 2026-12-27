@@ -1,6 +1,6 @@
 # Dark matter — what Euresis has found so far
 
-_Updated 2026-12-27 22:48 UTC. Full log: `space/dark_matter_log.md`._
+_Updated 2026-12-27 23:12 UTC. Full log: `space/dark_matter_log.md`._
 
 ## Halo models, tested by predicting the outer 30% of each rotation curve
 
@@ -42,7 +42,7 @@ Global MOND/RAR constant a0 = 1.16e-10 m/s² (literature: 1.2e-10).
 
 What Euresis is thinking and asking for: `space/dark_matter_thinking.md`.
 
-## Open search: 5076 halo shapes tried
+## Open search: 5249 halo shapes tried
 
 | shape | ρ(x) | median outer χ²/N (A) | passes A |
 |---|---|---|---|
@@ -59,6 +59,6 @@ What Euresis is thinking and asking for: `space/dark_matter_thinking.md`.
 | model: Baryonic Feedback Halo | `1/(x**2 + exp(-x**2))` | 1.42 | yes |
 | model: Warm Dark Matter Halo #214 | `1/(x**2 + x**4 + 1) ** 0.5` | 1.43 | yes |
 | Zhao (α,β,γ)=(5.54,2.24,0.15) | `x**(-0.15)*(1+x**5.54)**((0.15-2.24)/5.54)` | 1.43 | no |
-| Zhao (α,β,γ)=(2.92,1.99,0.05) | `x**(-0.05)*(1+x**2.92)**((0.05-1.99)/2.92)` | 1.47 | yes |
-| model: Fuzzy Dark Matter Wave #265 | `1/(x**2 + exp(-x**2) + log(1 + x**2))` | 1.47 | yes |
+| Zhao (α,β,γ)=(4.05,1.89,0.06) | `x**(-0.06)*(1+x**4.05)**((0.06-1.89)/4.05)` | 1.44 | yes |
+| Zhao (α,β,γ)=(3.56,2.3,0.06) | `x**(-0.06)*(1+x**3.56)**((0.06-2.3)/3.56)` | 1.45 | no |
 
