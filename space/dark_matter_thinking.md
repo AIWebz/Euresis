@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-27 14:45 UTC
+
+**Thinking:** The data suggests dark matter may have a core with a sharp transition to a power-law density profile, but the results are ambiguous between dark matter models and modified gravity. The best overall fit is MOND/RAR, but individual galaxies prefer dark matter halos. The evidence for self-interacting dark matter is weak, and fuzzy dark matter fails to explain galaxy cores. More data on galaxy dynamics and dark matter interactions is needed.
+
+**Hypothesis:** Dark matter has a near-flat core with a sharp transition to a power-law density profile, and its interactions are weak and velocity-dependent.
+
+**What it needs:** Detailed velocity distribution of dark matter in galaxy halos; High-resolution simulations of dark matter core formation; Dark matter annihilation signals from dwarf galaxies
+
+**Papers it read:** [Galaxy Formation and Dark Matter](https://arxiv.org/abs/0603209v1); [Galaxy Structure, Dark Matter, and Galaxy Formation](https://arxiv.org/abs/9610003v1); [Vacuum Modified Gravity as an explanation for flat galaxy rotation curves](https://arxiv.org/abs/0712.1110v9); [Modified gravity as a common cause for cosmic acceleration and flat galaxy rotation curves](https://arxiv.org/abs/1205.3088v2); [Understanding Galaxy Rotation Curves with Verlinde's Emergent Gravity](https://arxiv.org/abs/2206.11685v3); [Galaxy rotation curves in modified gravity models](https://arxiv.org/abs/1805.11067v3)
+
+**Its takeaways:**
+
+- The review highlights the importance of dark matter in galaxy formation and the need for both observational and theoretical approaches to detect it, which aligns with the ongoing search for dark matter signatures in galaxy dynamics.
+- The conference summary emphasizes the interconnection between dark matter, galaxy structure, and formation, which is consistent with the current findings on dark matter's role in galaxy dynamics and halo shapes.
+- This theory proposes an alternative to dark matter by modifying gravity to explain flat galaxy rotation curves, which challenges the need for dark matter and suggests a reevaluation of gravitational theories.
+- The essay suggests a unified approach to explain both galactic and cosmic acceleration through modified gravity, which could challenge the conventional dark matter and dark energy paradigms.
+
+**Next test it wants:** Conduct a detailed analysis of the gamma-ray emissions from dwarf galaxies to further test the hypothesis of dark matter annihilation, as no excess has been observed thus far.
+
+**Datasets it went looking for:** Gaia DR3 halo star velocity data; SDSS galaxy rotation curve measurements; LZ dark matter detection limits
+
 ## 2026-12-27 14:15 UTC
 
 **Thinking:** The results suggest that dark matter may have a cored structure with a sharp transition to a power-law density profile, which challenges the standard NFW cusps. However, the ambiguity remains in reconciling these findings with MOND and the role of stellar mass-to-light ratios. The recurring winner in halo shapes and the success of SIDM and FDM in specific tests indicate a need for more nuanced models.

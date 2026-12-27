@@ -114,3 +114,4 @@
 - 2026-12-27 14:20 dark-matter data feeds: 1516 datasets read so far, 6 confirmed relations this slice
 - 2026-12-27 14:41 segment end: 2298 halo shapes tried, 34 beat the standard models on half A (1821 s)
 - 2026-12-27 14:41 segment start (budget 30 min; 2298 halo shapes tried so far)
+- 2026-12-27 14:45 THINKING: Dark matter has a near-flat core with a sharp transition to a power-law density profile, and its interactions are weak and velocity-dependent. — needs: Detailed velocity distribution of dark matter in galaxy halos; High-resolution simulations of dark matter core formation; Dark matter annihilation signals from dwarf galaxies — read 6 new arXiv papers (194 s)
