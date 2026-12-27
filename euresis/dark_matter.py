@@ -757,8 +757,9 @@ FEED_QUERIES = ["dark matter", "rotation curve", "galaxy rotation curves", "dark
                 "velocity dispersion galaxies", "direct detection dark matter", "Milky Way mass", "satellite galaxies"]
 
 
-ASTRO = re.compile(r"galax|dark matter|halo|rotation curve|stellar|\bstars?\b|gaia|lensing|cluster|dwarf|milky way|"
-                   r"astro|cosmo|kinematic|velocity dispersion|satellite|stream|wimp|axion|neutrino|redshift", re.I)
+ASTRO = re.compile(r"galax|dark matter|dark-matter|rotation curve|stellar|\bstars?\b|gaia|lensing|galaxy cluster|"
+                   r"star cluster|globular|open cluster|dwarf|milky way|astro|cosmolog|velocity dispersion|"
+                   r"tidal stream|wimp|axion|redshift|\bhalos?\b", re.I)   # 'stream', 'cluster', 'satellite' alone match hydrology, ML, remote sensing
 
 
 def feeds(reg: Registry, st: dict, minutes: float, echo=print):

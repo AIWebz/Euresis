@@ -425156,7 +425156,7 @@
   },
   "id": "emp-4f83945a08a4",
   "kind": "empirical",
-  "novelty": "not checked",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
   "payload": {
    "dataset": "6d0cee922b879b61.csv",
    "doi": "10.5281/zenodo.10913112",
@@ -425171,6 +425171,87 @@
   },
   "source": "datafeeds.py",
   "statement": "In 'Streamflow, precipitation, soil moisture, and ephemeral stream nitrogen data for St. Croix' (Zenodo, doi 10.5281/zenodo.10913112): 'sr1.sb.vwc_30_cm_m3_m3' grows exponentially in 'sr1.hs.vwc_30_cm_m3_m3' (R\u00b2 = 0.926 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10913112",
+   "held_out_r2": 0.9478,
+   "held_out_rows": 10000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-6066e372d21a",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "6d0cee922b879b61.csv",
+   "doi": "10.5281/zenodo.10913112",
+   "form": "exponential",
+   "params": [
+    -3.0254068645228274,
+    6.03070508151371
+   ],
+   "seed": 2913906373,
+   "x": "sr1.hs.vwc_30_cm_m3_m3",
+   "y": "sr1.sb.vwc_50_cm_m3_m3"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Streamflow, precipitation, soil moisture, and ephemeral stream nitrogen data for St. Croix' (Zenodo, doi 10.5281/zenodo.10913112): 'sr1.sb.vwc_50_cm_m3_m3' grows exponentially in 'sr1.hs.vwc_30_cm_m3_m3' (R\u00b2 = 0.949 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10913112",
+   "held_out_r2": 0.9453,
+   "held_out_rows": 10000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-7ae7d9f7be90",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "6d0cee922b879b61.csv",
+   "doi": "10.5281/zenodo.10913112",
+   "form": "linear",
+   "params": [
+    -2.099255898054892,
+    414.2029891818824
+   ],
+   "seed": 2913906373,
+   "x": "sr1.hs.vwc_30_cm_m3_m3",
+   "y": "hs.first.layer"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Streamflow, precipitation, soil moisture, and ephemeral stream nitrogen data for St. Croix' (Zenodo, doi 10.5281/zenodo.10913112): 'hs.first.layer' is linear in 'sr1.hs.vwc_30_cm_m3_m3' (R\u00b2 = 0.945 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10913112",
+   "held_out_r2": 0.943,
+   "held_out_rows": 10000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-7e9e641ec151",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "6d0cee922b879b61.csv",
+   "doi": "10.5281/zenodo.10913112",
+   "form": "logarithmic",
+   "params": [
+    659.0125822708737,
+    275.6927977847853
+   ],
+   "seed": 2913906373,
+   "x": "sr1.hs.vwc_30_cm_m3_m3",
+   "y": "hs.third.layer"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Streamflow, precipitation, soil moisture, and ephemeral stream nitrogen data for St. Croix' (Zenodo, doi 10.5281/zenodo.10913112): 'hs.third.layer' grows logarithmically in 'sr1.hs.vwc_30_cm_m3_m3' (R\u00b2 = 0.944 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
  }
