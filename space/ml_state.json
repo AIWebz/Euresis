@@ -3482,6 +3482,21 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Accelerating Vision Transformer Training via a Patch Sampling Schedule (https://arxiv.org/abs/2208.09520v1)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "237f6ee00c",
+   "change": {
+    "batch": 128
+   },
+   "claim": "ml-a3a3e91c2179",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -0.7042,
+    "hist": -122.1893,
+    "sort": -6.2932
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Automated Learning Rate Scheduler for Large-batch Training (https://arxiv.org/abs/2107.05855v1)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -3612,7 +3627,7 @@
    "when": "2026-12-27 02:37"
   }
  ],
- "seed_counter": 5270,
+ "seed_counter": 5283,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -7653,6 +7668,14 @@
     "schedule": "constant"
    },
    "outcome": "hurts: replicated (held-out loss +2120.2% sort, held-out loss +2192.6% hist); holds at 2\u00d7 width (held-out loss +3407.1%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "237f6ee00c",
+   "change": {
+    "batch": 128
+   },
+   "outcome": "hurts: replicated (held-out loss +629.3% sort, held-out loss +12218.9% hist); holds at 2\u00d7 width (held-out loss +70.4%)",
    "source": "grid"
   }
  ]
