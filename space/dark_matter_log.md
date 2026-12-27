@@ -168,3 +168,4 @@
 - 2026-12-27 19:56 THINKING: Dark matter halos may exhibit a near-flat core with a sharp density transition, which could explain the observed rotation curves and galaxy dynamics. — needs: More detailed observations of dark matter halo profiles in galaxy clusters; High-resolution data on the velocity dispersion of stars in dwarf galaxies; Improved constraints on dark matter self-interaction cross-sections — read 5 new arXiv papers (118 s)
 - 2026-12-27 20:01 dark-matter data feeds: 2105 datasets read so far, 9 confirmed relations this slice
 - 2026-12-27 20:24 segment end: 4021 halo shapes tried, 41 beat the standard models on half A (1814 s)
+- 2026-12-27 20:25 segment start (budget 30 min; 4021 halo shapes tried so far)
