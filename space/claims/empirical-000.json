@@ -419316,10 +419316,15 @@
   "verifier": "held-out-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "doi": "10.5281/zenodo.16364877",
+   "held_out_r2": 0.9491,
+   "held_out_rows": 51,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
   "id": "emp-fb775512cea3",
   "kind": "empirical",
-  "novelty": "not checked",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
   "payload": {
    "dataset": "0c5f3bad79fe760d.csv",
    "doi": "10.5281/zenodo.16364877",
@@ -419334,7 +419339,61 @@
   },
   "source": "datafeeds.py",
   "statement": "In '3D velocities of YSO-MC associations within 3.5 kpc from the Sun' (Zenodo, doi 10.5281/zenodo.16364877): 'd_err' follows a power law in 'd' (R\u00b2 = 0.946 on the discovery half)",
-  "status": "candidate",
-  "verifier": null
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.16364877",
+   "held_out_r2": 0.9368,
+   "held_out_rows": 51,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-f107557fecd1",
+  "kind": "empirical",
+  "novelty": "KNOWN: astrometric uncertainties (Gaia-type errors all scale with source brightness) \u2014 not a discovery",
+  "payload": {
+   "dataset": "0c5f3bad79fe760d.csv",
+   "doi": "10.5281/zenodo.16364877",
+   "form": "linear",
+   "params": [
+    -0.0004255989911727679,
+    1.0256935687263562
+   ],
+   "seed": 1562667414,
+   "x": "pml_err",
+   "y": "pmb_err"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '3D velocities of YSO-MC associations within 3.5 kpc from the Sun' (Zenodo, doi 10.5281/zenodo.16364877): 'pmb_err' is linear in 'pml_err' (R\u00b2 = 0.963 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.16364877",
+   "held_out_r2": 0.9573,
+   "held_out_rows": 51,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-4eaa91336a01",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "0c5f3bad79fe760d.csv",
+   "doi": "10.5281/zenodo.16364877",
+   "form": "linear",
+   "params": [
+    -9.970442653902735,
+    29.29779178992764
+   ],
+   "seed": 1562667414,
+   "x": "yg",
+   "y": "vx"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '3D velocities of YSO-MC associations within 3.5 kpc from the Sun' (Zenodo, doi 10.5281/zenodo.16364877): 'vx' is linear in 'yg' (R\u00b2 = 0.963 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
