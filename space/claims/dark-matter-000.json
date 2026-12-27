@@ -567,5 +567,64 @@
   "statement": "New halo density shape \u03c1(x) = 1/(1+x**2.3) (model: Baryonic Feedback Halo) predicts held-out outer rotation curves of SPARC galaxies better than pseudo-isothermal (cored) (median \u03c7\u00b2/N 1.477 vs 1.874, wins 53% head-to-head)",
   "status": "refuted",
   "verifier": "held-out-half"
+ },
+ {
+  "evidence": {
+   "best_standard": "pseudo-isothermal (cored)",
+   "best_standard_median": 1.881,
+   "galaxies": 69,
+   "head_to_head_win_rate": 0.536,
+   "median_outer_chi2": 1.414,
+   "wilcoxon_p": 0.1857
+  },
+  "id": "dar-4951814a20f8",
+  "kind": "dark-matter",
+  "novelty": "did not replicate under the stricter test: on the replication half the median improves (1.41 vs 1.88) but galaxy by galaxy it is no better than the pseudo-isothermal halo (37/69 wins, one-sided Wilcoxon p = 0.19); it is also matched by the published Zhao (\u03b1,\u03b2,\u03b3) = (4,2,0) profile (1+x^4)^(-1/2) (median 1.29) \u2014 a cored halo with a sharp transition to \u03c1 \u221d r^-2, not a new law",
+  "payload": {
+   "a0": 1.155687086983952e-10,
+   "discovery": {
+    "best_standard": "pseudo-isothermal (cored)",
+    "best_standard_median": 1.874,
+    "galaxies": 62,
+    "head_to_head_win_rate": 0.661,
+    "median_outer_chi2": 1.364
+   },
+   "expr": "1/(x**2 + sqrt(1 + x**4))",
+   "name": "model: Fuzzy Wave Halo",
+   "test": "new-shape"
+  },
+  "source": "dark_matter.py",
+  "statement": "New halo density shape \u03c1(x) = 1/(x**2 + sqrt(1 + x**4)) (model: Fuzzy Wave Halo) predicts held-out outer rotation curves of SPARC galaxies better than pseudo-isothermal (cored) (median \u03c7\u00b2/N 1.364 vs 1.874, wins 66% head-to-head)",
+  "status": "refuted",
+  "verifier": "held-out-half"
+ },
+ {
+  "evidence": {
+   "best_standard": "pseudo-isothermal (cored)",
+   "best_standard_median": 1.881,
+   "galaxies": 69,
+   "head_to_head_win_rate": 0.507,
+   "median_outer_chi2": 2.116
+  },
+  "id": "dar-14b702d14ea8",
+  "kind": "dark-matter",
+  "novelty": "new functional form proposed by the model; check the literature (Zhao, Einasto, DC14, coreNFW, SIDM and soliton profiles) before claiming novelty \u2014 a better fit is evidence about the halo shape, not about what dark matter is",
+  "payload": {
+   "a0": 1.155687086983952e-10,
+   "discovery": {
+    "best_standard": "pseudo-isothermal (cored)",
+    "best_standard_median": 1.874,
+    "galaxies": 62,
+    "head_to_head_win_rate": 0.565,
+    "median_outer_chi2": 1.575
+   },
+   "expr": "1/(x**2 + (1 + x**3)**0.5)",
+   "name": "model: Baryonic Feedback Halo",
+   "test": "new-shape"
+  },
+  "source": "dark_matter.py",
+  "statement": "New halo density shape \u03c1(x) = 1/(x**2 + (1 + x**3)**0.5) (model: Baryonic Feedback Halo) predicts held-out outer rotation curves of SPARC galaxies better than pseudo-isothermal (cored) (median \u03c7\u00b2/N 1.575 vs 1.874, wins 56% head-to-head)",
+  "status": "refuted",
+  "verifier": "held-out-half"
  }
 ]

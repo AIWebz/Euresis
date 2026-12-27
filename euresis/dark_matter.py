@@ -302,10 +302,17 @@ def _beats(mine: dict | None, base: dict) -> tuple[bool, dict]:
     meds = {k: float(np.median([b[n] for n in names])) for k, b in base.items()}
     best_k = min(meds, key=meds.get)
     head = float(np.mean([mine[n] < base[best_k][n] for n in names]))
-    ok = med_m <= (1 - MIN_GAIN) * meds[best_k] and head > 0.5
+    # galaxy-by-galaxy significance: a better median alone can come from a few galaxies (seen in practice)
+    from scipy.stats import wilcoxon
+    dl = np.array([math.log(max(mine[n], 1e-9)) - math.log(max(base[best_k][n], 1e-9)) for n in names])
+    try:
+        p = float(wilcoxon(dl, alternative="less").pvalue)
+    except ValueError:
+        p = 1.0
+    ok = med_m <= (1 - MIN_GAIN) * meds[best_k] and head > 0.5 and p < 0.05
     return ok, {"median_outer_chi2": round(med_m, 3), "best_standard": best_k,
                 "best_standard_median": round(meds[best_k], 3), "head_to_head_win_rate": round(head, 3),
-                "galaxies": len(names)}
+                "wilcoxon_p": round(p, 4), "galaxies": len(names)}
 
 
 # ------------------------------------------------------------------ 1. the mystery
@@ -599,7 +606,7 @@ def _grid_shapes() -> list[tuple[str, str]]:
     out = []
     for g_ in (0, 0.5, 1, 1.5):
         for a_ in (0.5, 1, 2, 3):
-            for b_ in (2.5, 3, 3.5, 4, 5):
+            for b_ in (2, 2.5, 3, 3.5, 4, 5):
                 if b_ <= g_:
                     continue
                 out.append((f"Zhao (α,β,γ)=({a_},{b_},{g_})", f"x**(-{g_})*(1+x**{a_})**(({g_}-{b_})/{a_})"))
