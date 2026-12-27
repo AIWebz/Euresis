@@ -21652,7 +21652,8 @@
   "10.5281/zenodo.22735038unbound_population_by_realization.csv",
   "10.5281/zenodo.22735038regression_robustness_timeseries.csv",
   "10.5281/zenodo.22735038ensemble_by_realization.csv",
-  "10.5281/zenodo.22735038structural_radii_by_realization.csv"
+  "10.5281/zenodo.22735038structural_radii_by_realization.csv",
+  "10.5281/zenodo.7823630DHC_Mapped.csv"
  ],
  "feeds_query": 89,
  "papers": [
@@ -21865,9 +21866,16 @@
    "id": "0910.4802v1",
    "title": "Dwarf Galaxies, MOND, and Relativistic Gravitation",
    "query": "MOND vs dark matter in dwarf galaxies"
+  },
+  {
+   "id": "9610031v1",
+   "title": "Baryonic dark matter",
+   "query": "Baryonic effects on dark matter distribution"
   }
  ],
- "pending_queries": [],
+ "pending_queries": [
+  "Dark matter annihilation gamma-ray observations"
+ ],
  "thoughts": [
   {
    "time": "2026-12-27 13:45",
@@ -22263,6 +22271,43 @@
     "SPARC galaxy rotation curve data",
     "LZ dark matter detection limits"
    ]
+  },
+  {
+   "time": "2026-12-27 18:02",
+   "thinking": "The data suggests dark matter may have a cored profile with a sharp transition to a cuspy halo, but the results are ambiguous. MOND performs poorly in median fits but is favored in model comparison. The need for more data on dark matter interactions and structure is clear.",
+   "hypothesis": "Dark matter may have a cored profile with a sharp transition to a cuspy halo, influenced by baryonic interactions.",
+   "needs": [
+    "Measurements of dark matter interactions in different environments",
+    "High-resolution data on dark matter halo structures",
+    "Observations of dark matter in low-acceleration regions"
+   ],
+   "arxiv": [
+    [
+     "9610031v1",
+     "Baryonic dark matter"
+    ]
+   ],
+   "wikipedia": "Dark matter",
+   "takeaways": [
+    "The evidence for baryonic dark matter in galactic halos is not conclusive, suggesting the need for further investigation into non-baryonic candidates.",
+    "The rotation curves suggest that MOND performs worse than dark matter halo models, indicating a possible preference for dark matter in galaxy dynamics.",
+    "The recurring winner in halo shape analysis is a near-flat core with a sharp turn, challenging the standard cuspy NFW halo models.",
+    "The preference for cored halos is not settled, with some galaxies favoring cores and others not showing a preference.",
+    "MOND/ RAR has the best total held-out likelihood, but individual galaxies prefer dark-matter halos, suggesting a mixed picture.",
+    "Self-interacting dark matter is consistent with certain cross-section values, but this is not definitive proof.",
+    "Fuzzy dark matter fails to match observations, as galaxy cores grow with halo mass, contrary to its soliton prediction.",
+    "Newtonian gravity at low accelerations is supported by wide binary stars, which favors dark matter over modified gravity.",
+    "No gamma-ray excess is detected from dwarf galaxies, which is not supportive of dark-matter annihilation.",
+    "Milky Way dwarf galaxies are dominated by dark matter, indicating a significant dark matter component.",
+    "The LZ detector limit is not significantly affected by Gaia-Enceladus debris, suggesting no strong dark matter signal.",
+    "The GD-1 stellar stream shows a density gap, possibly due to a dark subhalo encounter, supporting the existence of dark matter structures."
+   ],
+   "next_test": "Conduct a detailed analysis of the kinematics of dwarf galaxy satellites to test for deviations from Newtonian gravity and assess the implications for dark matter or modified gravity models.",
+   "dataset_queries": [
+    "Gaia DR3 dark matter halo data",
+    "SDSS galaxy rotation curve measurements",
+    "Dark matter annihilation gamma-ray observations"
+   ]
   }
  ],
  "feeds_done_queries": [
@@ -22282,6 +22327,7 @@
   "Gaia DR3 halo star distribution",
   "Gaia DR3 stellar kinematics dataset",
   "Dark matter halo simulation catalogs",
-  "Gaia DR3 stellar stream data"
+  "Gaia DR3 stellar stream data",
+  "Gaia DR3 dark matter halo data"
  ]
 }
