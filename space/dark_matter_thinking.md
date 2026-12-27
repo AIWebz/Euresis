@@ -2,6 +2,25 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-27 18:31 UTC
+
+**Thinking:** The data suggests dark matter may have a cored profile with a sharp transition to a power-law distribution, but the results are not conclusive. MOND performs poorly in median fits but has the best total likelihood, implying a possible tension between modified gravity and dark matter. The results are ambiguous regarding the nature of dark matter, with some evidence for self-interacting dark matter and others against ultra-light dark matter.
+
+**Hypothesis:** Dark matter may consist of self-interacting particles with a cross-section of approximately 0.12 cm²/g at velocities around 198 km/s.
+
+**What it needs:** High-resolution data on dark matter distribution in galaxy clusters; More precise measurements of gamma-ray emissions from dwarf galaxies; Detailed observations of stellar streams to detect dark matter subhalos
+
+**Papers it read:** [Galaxy Cluster Masses Without Non-Baryonic Dark Matter](https://arxiv.org/abs/0507222v1); [The dark matter halos of spheroidal galaxies and clusters of galaxies](https://arxiv.org/abs/0311052v1)
+
+**Its takeaways:**
+
+- The study suggests that galaxy cluster masses can be explained without non-baryonic dark matter by modifying the acceleration law, which could challenge current dark matter models.
+- The research indicates that dark matter halos in spheroidal galaxies and clusters can be measured through lensing and dynamics, providing insights into their distribution and evolution.
+
+**Next test it wants:** Conduct a detailed analysis of the gamma-ray emissions from dwarf galaxies to further test the dark matter annihilation hypothesis.
+
+**Datasets it went looking for:** Gaia DR3 galaxy cluster data; Fermi LAT gamma-ray observations; SDSS galaxy cluster catalog
+
 ## 2026-12-27 18:02 UTC
 
 **Thinking:** The data suggests dark matter may have a cored profile with a sharp transition to a cuspy halo, but the results are ambiguous. MOND performs poorly in median fits but is favored in model comparison. The need for more data on dark matter interactions and structure is clear.
