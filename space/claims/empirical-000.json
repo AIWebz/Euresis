@@ -422286,10 +422286,15 @@
   "verifier": "held-out-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "doi": "10.5281/zenodo.18500082",
+   "held_out_r2": 0.9673,
+   "held_out_rows": 10000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
   "id": "emp-439ef6ed6a27",
   "kind": "empirical",
-  "novelty": "not checked",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
   "payload": {
    "dataset": "d7417b5ae4bd2495.csv",
    "doi": "10.5281/zenodo.18500082",
@@ -422304,7 +422309,250 @@
   },
   "source": "datafeeds.py",
   "statement": "In '21,864 Unresolved, Low-mass Binaries Identified via their Overluminosity in Gaia DR3 and a' (Zenodo, doi 10.5281/zenodo.18500082): 'pabsG_dr' grows exponentially in 'g_rp_dr' (R\u00b2 = 0.968 on the discovery half)",
-  "status": "candidate",
-  "verifier": null
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18500082",
+   "held_out_r2": 0.9686,
+   "held_out_rows": 10000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-4be07124a5f5",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "d7417b5ae4bd2495.csv",
+   "doi": "10.5281/zenodo.18500082",
+   "form": "logarithmic",
+   "params": [
+    -0.9493329810066442,
+    0.8999628696426291
+   ],
+   "seed": 301014654,
+   "x": "pabsG_dr",
+   "y": "pg_rp_dr"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '21,864 Unresolved, Low-mass Binaries Identified via their Overluminosity in Gaia DR3 and a' (Zenodo, doi 10.5281/zenodo.18500082): 'pg_rp_dr' grows logarithmically in 'pabsG_dr' (R\u00b2 = 0.969 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.20428851",
+   "held_out_r2": 0.9807,
+   "held_out_rows": 4448,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-aa3ada10d1ae",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "5af38f10784dc670.csv",
+   "doi": "10.5281/zenodo.20428851",
+   "form": "linear",
+   "params": [
+    1.5793872493081524,
+    0.07201554577400121
+   ],
+   "seed": 871803449,
+   "x": "numax",
+   "y": "Dnu"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Data presented in the paper 'Asteroseismic ages for 17,000 stars in Kepler, K2 and TESS'' (Zenodo, doi 10.5281/zenodo.20428851): 'Dnu' is linear in 'numax' (R\u00b2 = 0.982 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22229107",
+   "held_out_r2": 0.9499,
+   "held_out_rows": 2577,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-9843eb453bcc",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "64670bc27334b98f.csv",
+   "doi": "10.5281/zenodo.22229107",
+   "form": "exponential",
+   "params": [
+    24.515170807808673,
+    -4.723804929259056
+   ],
+   "seed": 3248490637,
+   "x": "logT",
+   "y": "Rt"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Hot blue progenitors of stellar-mass black holes' (Zenodo, doi 10.5281/zenodo.22229107): 'Rt' grows exponentially in 'logT' (R\u00b2 = 0.949 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22229107",
+   "held_out_r2": 0.9314,
+   "held_out_rows": 2577,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-b6d4e42b47b9",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "64670bc27334b98f.csv",
+   "doi": "10.5281/zenodo.22229107",
+   "form": "exponential",
+   "params": [
+    7.0854705573500985,
+    -1.2774397618509663
+   ],
+   "seed": 3248490637,
+   "x": "logg",
+   "y": "Rt"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Hot blue progenitors of stellar-mass black holes' (Zenodo, doi 10.5281/zenodo.22229107): 'Rt' grows exponentially in 'logg' (R\u00b2 = 0.929 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22229107",
+   "held_out_r2": 0.9093,
+   "held_out_rows": 2577,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-c8968ca0b565",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "64670bc27334b98f.csv",
+   "doi": "10.5281/zenodo.22229107",
+   "form": "power law",
+   "params": [
+    -0.6717723763964658,
+    0.7663931662530514
+   ],
+   "seed": 3248490637,
+   "x": "ZC",
+   "y": "ZO"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Hot blue progenitors of stellar-mass black holes' (Zenodo, doi 10.5281/zenodo.22229107): 'ZO' follows a power law in 'ZC' (R\u00b2 = 0.913 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.22229107",
+   "held_out_r2": 0.9281,
+   "held_out_rows": 2577,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-f8e03277fcf1",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "64670bc27334b98f.csv",
+   "doi": "10.5281/zenodo.22229107",
+   "form": "linear",
+   "params": [
+    -0.5105528467970477,
+    0.9727743339242081
+   ],
+   "seed": 3248490637,
+   "x": "progF225W",
+   "y": "binF225W"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Hot blue progenitors of stellar-mass black holes' (Zenodo, doi 10.5281/zenodo.22229107): 'binF225W' is linear in 'progF225W' (R\u00b2 = 0.937 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.6726520",
+   "held_out_r2": 0.9732,
+   "held_out_rows": 614,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-cc46e5106b4d",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "66d0f78d603b7eda.csv",
+   "doi": "10.5281/zenodo.6726520",
+   "form": "linear",
+   "params": [
+    0.5863212689466751,
+    0.7977223196210635
+   ],
+   "seed": 3196734454,
+   "x": "N_NS",
+   "y": "Nmat"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'NED and SIMBAD in nearby galaxies' (Zenodo, doi 10.5281/zenodo.6726520): 'Nmat' is linear in 'N_NS' (R\u00b2 = 0.928 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.6726520",
+   "held_out_r2": 0.9732,
+   "held_out_rows": 614,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-57702c89407b",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "66d0f78d603b7eda.csv",
+   "doi": "10.5281/zenodo.6726520",
+   "form": "linear",
+   "params": [
+    0.5863212689466751,
+    0.7977223196210635
+   ],
+   "seed": 3196734454,
+   "x": "NComp",
+   "y": "Nmat"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'NED and SIMBAD in nearby galaxies' (Zenodo, doi 10.5281/zenodo.6726520): 'Nmat' is linear in 'NComp' (R\u00b2 = 0.928 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.6726520",
+   "held_out_r2": 0.9792,
+   "held_out_rows": 614,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-1fbe62703b7f",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "66d0f78d603b7eda.csv",
+   "doi": "10.5281/zenodo.6726520",
+   "form": "linear",
+   "params": [
+    -0.5936325158624345,
+    0.9851995850901328
+   ],
+   "seed": 3196734454,
+   "x": "Nweak",
+   "y": "Ngen"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'NED and SIMBAD in nearby galaxies' (Zenodo, doi 10.5281/zenodo.6726520): 'Ngen' is linear in 'Nweak' (R\u00b2 = 0.993 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
