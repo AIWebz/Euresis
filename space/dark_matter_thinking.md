@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-27 19:56 UTC
+
+**Thinking:** The data suggests that dark matter halos may have a cored structure rather than a cuspy one, with a sharp transition in density profiles. However, the results are mixed, with some preferring dark matter models and others favoring MOND. The consistency of self-interacting dark matter and the failure of fuzzy dark matter indicate a need for further exploration of alternative candidates.
+
+**Hypothesis:** Dark matter halos may exhibit a near-flat core with a sharp density transition, which could explain the observed rotation curves and galaxy dynamics.
+
+**What it needs:** More detailed observations of dark matter halo profiles in galaxy clusters; High-resolution data on the velocity dispersion of stars in dwarf galaxies; Improved constraints on dark matter self-interaction cross-sections
+
+**Papers it read:** [Dynamics of Galaxies in Clusters](https://arxiv.org/abs/9811064v1); [Clusters of galaxies in a Weyl geometric approach to gravity](https://arxiv.org/abs/1506.09138v5); [Lopsidedness of cluster galaxies in modified gravity](https://arxiv.org/abs/1005.4629v1); [SUSY Tools for Dark Matter and at the Colliders](https://arxiv.org/abs/1003.4748v1); [Direct detection of dark matter in universal bound states](https://arxiv.org/abs/1311.6386v2)
+
+**Its takeaways:**
+
+- Galaxy cluster simulations show dark matter halos truncate and galaxies morphologically transform, supporting dark matter's role in galaxy evolution.
+- Weyl geometric gravity models predict dark halo masses from baryonic data, offering an alternative to standard dark matter models.
+- MOND predicts lopsidedness in cluster galaxies, which could test modified gravity versus dark matter theories.
+- SUSY tools are crucial for dark matter and collider studies, emphasizing the need for accurate calculations.
+
+**Next test it wants:** Measure the gravitational lensing of galaxy clusters to determine the distribution of dark matter and test MOND predictions.
+
+**Datasets it went looking for:** Gaia DR3 stellar kinematics data; SDSS galaxy rotation curve measurements; Dark matter halo profiles in galaxy clusters
+
 ## 2026-12-27 19:26 UTC
 
 **Thinking:** The data suggests that dark matter halos may have near-flat cores with a sharp transition to a power-law density profile, which challenges the standard NFW cuspy halo model. While MOND performs better on aggregate data, individual galaxies often prefer dark matter. The results are ambiguous regarding the nature of dark matter, with self-interacting dark matter being consistent under certain conditions, but fuzzy dark matter failing to match observations. The lack of a clear, universally accepted model highlights the need for further investigation.
