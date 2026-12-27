@@ -420097,5 +420097,59 @@
   "statement": "In 'The data behind the ApJ article \"Environmental Dependence of Type Ia Supernovae in Low-Red' (Zenodo, doi 10.5281/zenodo.10150675): 'Host z (HD)' grows exponentially in 'mu' (R\u00b2 = 0.939 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.10150675",
+   "held_out_r2": 0.9866,
+   "held_out_rows": 51,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-6fa753078be7",
+  "kind": "empirical",
+  "novelty": "KNOWN: equation of state of a simulated fluid (pressure, density, temperature, chemical potential, kinetic energy) \u2014 not a discovery",
+  "payload": {
+   "dataset": "054e73d5112690bd.csv",
+   "doi": "10.5281/zenodo.10150675",
+   "form": "linear",
+   "params": [
+    -0.0005464430330132472,
+    1.017998980582189
+   ],
+   "seed": 1200603297,
+   "x": "Cluster z",
+   "y": "Host/SN z"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The data behind the ApJ article \"Environmental Dependence of Type Ia Supernovae in Low-Red' (Zenodo, doi 10.5281/zenodo.10150675): 'Host/SN z' is linear in 'Cluster z' (R\u00b2 = 0.991 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.17272317",
+   "held_out_r2": 0.9877,
+   "held_out_rows": 2058,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-b230794cf95a",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "356eceb907db31ce.csv",
+   "doi": "10.5281/zenodo.17272317",
+   "form": "power law",
+   "params": [
+    0.09782406694049317,
+    0.9465575736275406
+   ],
+   "seed": 1567224430,
+   "x": "GAIAmag",
+   "y": "Tmag"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Classification of Variable Stars using Convolutional Neural Network Final Catalog' (Zenodo, doi 10.5281/zenodo.17272317): 'Tmag' follows a power law in 'GAIAmag' (R\u00b2 = 0.988 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
