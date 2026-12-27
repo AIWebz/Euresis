@@ -426793,5 +426793,54 @@
   "statement": "In 'On the Presence of Angular-Velocity Offsets in Disk Galaxies' (Zenodo, doi 10.5281/zenodo.17392323): 'dlw' follows a power law in 'duw' (R\u00b2 = 0.955 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.8373233",
+   "held_out_r2": 0.9269,
+   "held_out_rows": 3332,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-64ecaa6bc066",
+  "kind": "empirical",
+  "novelty": "KNOWN: astrometric uncertainties (Gaia-type errors all scale with source brightness) \u2014 not a discovery",
+  "payload": {
+   "dataset": "184830c67c0339e3.csv",
+   "doi": "10.5281/zenodo.8373233",
+   "form": "linear",
+   "params": [
+    0.00751712373604684,
+    0.001965872664057545
+   ],
+   "seed": 2769114013,
+   "x": "teff_err",
+   "y": "logg_err"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The APO-K2 Catalog. I. ~7,500 Red Giants with Fundamental Stellar Parameters from APOGEE D' (Zenodo, doi 10.5281/zenodo.8373233): 'logg_err' is linear in 'teff_err' (R\u00b2 = 0.951 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": null,
+  "id": "emp-22a161f3cb51",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "184830c67c0339e3.csv",
+   "doi": "10.5281/zenodo.8373233",
+   "form": "linear",
+   "params": [
+    0.001838763225633628,
+    0.0005876751595904939
+   ],
+   "seed": 2769114013,
+   "x": "teff_err",
+   "y": "meh_err"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The APO-K2 Catalog. I. ~7,500 Red Giants with Fundamental Stellar Parameters from APOGEE D' (Zenodo, doi 10.5281/zenodo.8373233): 'meh_err' is linear in 'teff_err' (R\u00b2 = 0.918 on the discovery half)",
+  "status": "candidate",
+  "verifier": null
  }
 ]
