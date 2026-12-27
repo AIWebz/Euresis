@@ -109,3 +109,4 @@
 - 2026-12-27 13:45 THINKING: Dark matter may exhibit a cored density profile with a sharp transition to a power-law, which could be explained by self-interacting dark matter or modified gravity. — needs: More detailed analysis of the cored halo profiles across different galaxy types; Independent verification of the self-interacting dark matter results across mult; Further investigation into the discrepancies between the halves of the datasets — read 11 new arXiv papers (213 s)
 - 2026-12-27 13:50 dark-matter data feeds: 1457 datasets read so far, 10 confirmed relations this slice
 - 2026-12-27 14:10 segment end: 2187 halo shapes tried, 34 beat the standard models on half A (1820 s)
+- 2026-12-27 14:11 segment start (budget 30 min; 2187 halo shapes tried so far)
