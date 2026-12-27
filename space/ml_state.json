@@ -3301,6 +3301,22 @@
    },
    "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Your LR Schedule May Not Be Principled: Effective Learning Rate Scheduling in Weight-Norma (https://arxiv.org/abs/2610.40362v2)",
    "transfer_holds": true
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "lr": 0.0003,
+    "schedule": "constant"
+   },
+   "claim": "ml-f29cbc8ef9fa",
+   "direction": "hurts",
+   "effect": {
+    "2x_width": -4.4026,
+    "hist": -4.1995,
+    "sort": -25.1993
+   },
+   "literature": "literature: related work exists \u2014 read the closest papers before claiming novelty; closest paper: Your LR Schedule May Not Be Principled: Effective Learning Rate Scheduling in Weight-Norma (https://arxiv.org/abs/2610.40362v2)",
+   "transfer_holds": true
   }
  ],
  "progress": [
@@ -3417,7 +3433,7 @@
    "when": "2026-12-23 04:36"
   }
  ],
- "seed_counter": 5089,
+ "seed_counter": 5102,
  "tested": [
   {
    "base_hash": "e16957f2e9",
@@ -7304,6 +7320,15 @@
     "warmup": 0.05
    },
    "outcome": "no consistent effect in screening (3/4 seeds better, held-out loss +3.0%)",
+   "source": "grid"
+  },
+  {
+   "base_hash": "af2baef999",
+   "change": {
+    "lr": 0.0003,
+    "schedule": "constant"
+   },
+   "outcome": "hurts: replicated (held-out loss +2519.9% sort, held-out loss +419.9% hist); holds at 2\u00d7 width (held-out loss +440.3%)",
    "source": "grid"
   }
  ]
