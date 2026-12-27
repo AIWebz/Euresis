@@ -423958,5 +423958,32 @@
   "statement": "In 'Seasonal growth potential of Oncorhynchus mykiss in streams with contrasting prey phenolog' (Zenodo, doi 10.6078/D1TM66): 'AFD_Weight_g' is linear in 'Dry_Weight_g' (R\u00b2 = 0.986 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.15693253",
+   "held_out_r2": 0.9723,
+   "held_out_rows": 111,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-2374e54ad63f",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "2b174e81ee05b373.csv",
+   "doi": "10.5281/zenodo.15693253",
+   "form": "power law",
+   "params": [
+    -3.949013898814649,
+    0.6659967379049326
+   ],
+   "seed": 601657402,
+   "x": "pl_orbper",
+   "y": "pl_orbsmax"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Planet-to-star radius ratios measured with TESS-Gaia Light Curves.' (Zenodo, doi 10.5281/zenodo.15693253): 'pl_orbsmax' follows a power law in 'pl_orbper' (R\u00b2 = 0.959 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
