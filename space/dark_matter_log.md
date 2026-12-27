@@ -73,3 +73,5 @@
 - 2026-12-27 11:18 RECHECK: halo shape Zhao (α,β,γ)=(5.08,1.88,0.16) [dar-24e39b4e02a3] passed half B at Wilcoxon p = 0.009, but it was one of 25 half-A passes sent to half B; corrected threshold 0.05/25 = 0.002 → status now refuted. Clean single test of the half-A champion Zhao (4.6,1.95,0.01) on half B: median 1.36 vs 1.88, wins 58%, p = 0.054 (not significant). The gate now corrects replication significance for the number of tries.
 - 2026-12-27 11:21 segment end: 1177 halo shapes tried, 26 beat the standard models on half A (1777 s)
 - 2026-12-27 11:21 segment start (budget 23 min; 1177 halo shapes tried so far)
+- 2026-12-27 11:26 dark-matter data feeds: 1128 datasets read so far, 13 confirmed relations this slice
+- 2026-12-27 11:33 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.01)*(1+x**5.87)**((0.01-2.03)/5.87)*exp(-x/26.0) [Zhao (α,β,γ)=(5.87,2.03,0.01) with cut-off at 26.0 r_s] — half A: 1.69 vs pseudo-isothermal (cored) 1.874; replication half B: 1.596 vs pseudo-isothermal (cored) 1.881 (wins 0.449) [dar-eb8b9835dfc3] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
