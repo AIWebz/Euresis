@@ -422230,5 +422230,81 @@
   "statement": "In 'Data for \"Testing Ultra-Wide Binary Star Survival Against the Galactic Jacobi Radius\"' (Zenodo, doi 10.5281/zenodo.24245424): 'P_Kep (Ga)' follows a power law in 'a~1.26s (pc)' (R\u00b2 = 0.973 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18500082",
+   "held_out_r2": 0.949,
+   "held_out_rows": 10000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-a0a1ed9608e8",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "d7417b5ae4bd2495.csv",
+   "doi": "10.5281/zenodo.18500082",
+   "form": "logarithmic",
+   "params": [
+    -0.9086413893500651,
+    0.8865634808920833
+   ],
+   "seed": 301014654,
+   "x": "absG_dr",
+   "y": "g_rp_dr"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '21,864 Unresolved, Low-mass Binaries Identified via their Overluminosity in Gaia DR3 and a' (Zenodo, doi 10.5281/zenodo.18500082): 'g_rp_dr' grows logarithmically in 'absG_dr' (R\u00b2 = 0.947 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18500082",
+   "held_out_r2": 0.9479,
+   "held_out_rows": 10000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-a8ee26a7b488",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "d7417b5ae4bd2495.csv",
+   "doi": "10.5281/zenodo.18500082",
+   "form": "logarithmic",
+   "params": [
+    -0.9023776405276265,
+    0.8839579662585819
+   ],
+   "seed": 301014654,
+   "x": "absG_dr",
+   "y": "pg_rp_dr"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '21,864 Unresolved, Low-mass Binaries Identified via their Overluminosity in Gaia DR3 and a' (Zenodo, doi 10.5281/zenodo.18500082): 'pg_rp_dr' grows logarithmically in 'absG_dr' (R\u00b2 = 0.947 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": null,
+  "id": "emp-439ef6ed6a27",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "d7417b5ae4bd2495.csv",
+   "doi": "10.5281/zenodo.18500082",
+   "form": "exponential",
+   "params": [
+    1.098650472225993,
+    1.072729665804292
+   ],
+   "seed": 301014654,
+   "x": "g_rp_dr",
+   "y": "pabsG_dr"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '21,864 Unresolved, Low-mass Binaries Identified via their Overluminosity in Gaia DR3 and a' (Zenodo, doi 10.5281/zenodo.18500082): 'pabsG_dr' grows exponentially in 'g_rp_dr' (R\u00b2 = 0.968 on the discovery half)",
+  "status": "candidate",
+  "verifier": null
  }
 ]
