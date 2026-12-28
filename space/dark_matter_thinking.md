@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-28 00:45 UTC
+
+**Thinking:** The data suggests that dark matter halos may have cored structures rather than cusps, with some evidence supporting modified gravity models like MOND. However, the results are inconsistent, and the lack of clear evidence for dark matter annihilation or self-interaction complicates the picture. The recurring pattern of cored halos with sharp transitions hints at a possible alternative to standard dark matter models.
+
+**Hypothesis:** Dark matter halos exhibit a cored structure with a sharp transition to a power-law profile, which could be explained by self-interacting dark matter or a modified gravity framework.
+
+**What it needs:** Observational data on dark matter halo profiles in galaxy clusters; More precise measurements of gamma-ray emissions from dwarf galaxies; Detailed kinematic data of stellar streams affected by dark matter subhalos
+
+**Papers it read:** [Continuous Symmetry Breaking and Multi-partite Entanglement Witness](https://arxiv.org/abs/2612.41417v1); [Classifying transversal non-Clifford gates on quantum LDPC codes via cohomology operation and topology: generating the full diagonal Clifford hierarchies](https://arxiv.org/abs/2612.41411v1); [A spectator-oscillator proof of a spectral gap for the bosonic Moore-Read parent Hamiltonian](https://arxiv.org/abs/2612.41373v1); [RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents](https://arxiv.org/abs/2612.41368v1); [Multivariable Post-Training Robustness Inheritance Certification for Neural Network Controllers](https://arxiv.org/abs/2612.41403v1); [Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses](https://arxiv.org/abs/2612.41397v1); [Naturalness and the hierarchy problems](https://arxiv.org/abs/2612.41363v1); [A bound tertiary to a dormant black hole. Relative astrometry from epoch images of Gaia BH42](https://arxiv.org/abs/2612.41350v1); [Motion World Models for Robot Control](https://arxiv.org/abs/2612.41448v1); [PixRenderer: VAE-Free Streaming Generative Reference Rendering](https://arxiv.org/abs/2612.41443v1); [Anti-symplectic involutions, traceless $SU(2)$ character varieties of punctured surfaces, and instanton homology of webs](https://arxiv.org/abs/2612.41442v1); [Near-Minimum Cuts and Minimum Cuts in Weighted Graphs: Structure and Deterministic Linear-Time Algorithms](https://arxiv.org/abs/2612.41440v1)
+
+**Its takeaways:**
+
+- The study of quantum Fisher information in systems with broken symmetries provides a nonperturbative bound related to Goldstone modes, which could inform numerical calculations on finite-size clusters.
+- The classification of transversal non-Clifford gates on quantum LDPC codes using cohomology operations and topology offers a framework for understanding logical gates in quantum computing.
+- The use of a spectator-oscillator formalism to analyze the spectral gap of the bosonic Moore-Read parent Hamiltonian provides a method for establishing gaps without explicit zero-mode knowledge.
+- RSI-Galaxy introduces a framework for improving the execution of long-horizon LLM agents in complex environments through recursive self-improvement and modular optimization.
+
+**Next test it wants:** Conduct a detailed analysis of the gamma-ray excess from dwarf galaxies using the latest datasets to further constrain dark-matter annihilation models.
+
+**Datasets it went looking for:** Gaia DR3 stellar stream data; Dark matter halo profiles from SDSS; Gamma-ray emission data from dwarf galaxies
+
 ## 2026-12-28 00:16 UTC
 
 **Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and data sets. MOND performs poorly in median fits but is favored in some cases. The evidence for self-interacting dark matter is weak, and fuzzy dark matter fails to match observations. The overall picture remains ambiguous.
