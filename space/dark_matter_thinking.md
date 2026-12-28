@@ -2,6 +2,18 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-28 11:42 UTC
+
+**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law profile. However, the results are mixed, with some models preferring dark matter and others favoring MOND. The evidence for self-interacting dark matter is weak, and fuzzy dark matter fails to explain galaxy cores. The role of modified gravity remains ambiguous, as it does not align with all observations.
+
+**Hypothesis:** Dark matter halos have a core-like structure with a sharp transition to a power-law density profile, which could be explained by a combination of self-interacting dark matter and modified gravity effects.
+
+**What it needs:** Observational data on dark matter halo profiles in galaxy clusters; More precise measurements of gamma-ray emissions from dwarf galaxies; Detailed analysis of the GD-1 stellar stream's density gaps
+
+**Papers it read:** [Joint FAST and VLA observations of J1351+0039: An isolated RELHIC candidate](https://arxiv.org/abs/2612.06403v1); [Cosmological N-Body Simulations of Dissipative Self-Interacting Dark Matter](https://arxiv.org/abs/2612.02780v2); [Impact of a fermionic dark-matter core on the structure, tidal deformability, and moment of inertia of neutron stars](https://arxiv.org/abs/2611.39452v1); [Effect of dark matter and scalar-cut potential on the macroscopic properties of neutron stars: A chiral quark mean field approach](https://arxiv.org/abs/2611.30434v1)
+
+**Datasets it went looking for:** Gaia DR3 stellar stream data; Dark matter halo profiles in galaxy clusters; Gamma-ray emission from dwarf galaxies
+
 ## 2026-12-28 11:10 UTC
 
 **Thinking:** The data suggests that dark matter halos may have cores rather than cusps, and MOND performs better in some cases but has worse median fits. However, the results are mixed, with no clear consensus on dark matter's nature. The recurring winner in halo shapes is a near-flat core with a sharp turn to rho ~ r^-2.
