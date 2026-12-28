@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-28 23:38 UTC
+
+**Thinking:** The data suggests dark matter may have a core-cusp problem, with some evidence for cored halos. However, the results are inconsistent, and MOND performs poorly in median fits. The recurring winner in halo shapes is a near-flat core with a sharp turn to rho ~ r^-2, which could hint at a new dark matter model. The ambiguity remains in whether dark matter is a particle or a modified gravity phenomenon.
+
+**Hypothesis:** Dark matter may consist of self-interacting particles with a velocity-dependent cross-section that can explain the core-cusp problem and the observed halo shapes.
+
+**What it needs:** Dark matter velocity dispersion measurements in galaxy clusters; Detailed dark matter halo profiles from high-resolution simulations; Observations of dark matter substructure in dwarf galaxies
+
+**Papers it read:** [Scalar-Mediated Inelastic Dark Matter as a Solution to Small-Scale Structure Anomalies](https://arxiv.org/abs/2512.18959v2); [p-Wave Dominant Majorana Dark Matter and Its Self-Interactions in a Gauged $U(1)_{L_μ- L_τ}$ Model](https://arxiv.org/abs/2512.05694v5); [Role of prompt cusps in driving the core collapse of SIDM halos](https://arxiv.org/abs/2512.00145v3); [Axionic Dark Matter Halos in the Gravitational Field of Baryonic Matter](https://arxiv.org/abs/2006.06306v1); [Gravitational Wave Resonance in Ultra-Light Dark Matter Halos](https://arxiv.org/abs/2309.09946v2); [Quantum fluctuations masquerade as halos: Bounds on ultra-light dark matter from quadruply-imaged quasars](https://arxiv.org/abs/2206.11269v2); [Using HI observations of low-mass galaxies to test ultra-light axion dark matter](https://arxiv.org/abs/2403.04956v1); [What X-rays tell us about dark matter halos](https://arxiv.org/abs/0310534v1); [The Nature of Dark Matter in Elliptical Galaxies: Chandra Observations of NGC 4636](https://arxiv.org/abs/0205359v1); [The Phase-Space Density Profiles of Cold Dark Matter Halos](https://arxiv.org/abs/0104002v1); [Simulating Observations of Dark Matter Dominated Galaxies: Towards the Optimal Halo Profile](https://arxiv.org/abs/0212102v2)
+
+**Its takeaways:**
+
+- The scalar-mediated SIDM model with a pseudo-Dirac dark matter candidate and kinematic threshold suppression could explain small-scale structure anomalies, aligning with the observed preference for cored halos in some galaxies.
+- The p-wave dominant Majorana DM in a $U(1)_{L_μ- L_τ}$ model with significant elastic self-interactions provides a mechanism to resolve small-scale structure anomalies, which is consistent with the observed cored halo profiles.
+- Prompt cusps in SIDM halos may influence the core collapse of dark matter halos, offering an explanation for the observed cored profiles, particularly in the context of small-scale structure anomalies.
+- Axionic dark matter halos interacting with baryonic matter can form stable structures, but the model fails to replicate observed galaxy core properties, suggesting limitations in axion-based dark matter explanations.
+
+**Next test it wants:** Investigate the impact of self-interacting dark matter on the formation and evolution of dwarf galaxy halos using high-resolution N-body simulations with embedded prompt cusps.
+
+**Datasets it went looking for:** Dark matter halo profiles from N-body simulations; Gaia DR3 data on stellar kinematics in dwarf galaxies; Gamma ray excess data from dwarf galaxies
+
 ## 2026-12-28 23:08 UTC
 
 **Thinking:** The data suggests that dark matter may have a core-cusp transition, with some evidence favoring cored halos. However, the results are mixed, and MOND performs poorly in median fits. The recurring pattern of a near-flat core with a sharp turn to rho ~ r^-2 is intriguing but not conclusive. The lack of clear gamma-ray signals and the failure of fuzzy dark matter to match observations add complexity.
@@ -1131,14 +1152,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Next test it wants:** Measure the velocity dispersion of stars in the GD-1 stellar stream to test for dark matter subhalo interactions, which could provide direct evidence of dark matter's gravitational influence.
 
 **Datasets it went looking for:** Gaia DR3 stellar stream data; SDSS galaxy cluster lensing data; LZ dark matter detection limits
-
-## 2026-12-27 19:01 UTC
-
-**Thinking:** The data suggests dark matter may have a core-like structure with a sharp transition to a power-law density profile, but the results are not conclusive. While MOND performs better in some aspects, the lack of a unified explanation remains. The results hint at non-cuspy halos, but the nature of dark matter is still ambiguous.
-
-**Hypothesis:** Dark matter may consist of self-interacting particles that form cored halos with a sharp transition to a power-law density profile, but further verification is needed.
-
-**What it needs:** Detailed analysis of dark matter halo profiles in different galaxy types; More precise measurements of dark matter distribution in dwarf galaxies; High-resolution data on dark matter interactions in galaxy clusters
-
-**Datasets it went looking for:** Gaia DR3 halo star distribution data; Dark matter halo profiles in spiral galaxies; Gamma ray data from dwarf galaxies
 
