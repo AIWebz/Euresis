@@ -446,3 +446,4 @@
 - 2026-12-28 20:11 THINKING: Dark matter halos have cored structures with a sharp transition to a power-law density profile, which may be explained by self-interacting dark matter or modified gravity theories. — needs: Detailed velocity anisotropy measurements in galaxy clusters; Observations of dark matter halo structure in isolated dwarf galaxies; High-resolution simulations of cored vs cuspy dark matter halos under different  — read 4 new arXiv papers (152 s)
 - 2026-12-28 20:11 dark-matter data feeds: 2551 datasets read so far, 0 confirmed relations this slice
 - 2026-12-28 20:38 segment end: 13330 halo shapes tried, 115 beat the standard models on half A (1781 s)
+- 2026-12-28 20:39 segment start (budget 30 min; 13330 halo shapes tried so far)
