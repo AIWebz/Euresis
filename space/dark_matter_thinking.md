@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-28 07:21 UTC
+
+**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law profile. However, the results are mixed, with some preferring dark matter and others MOND. The lack of clear evidence for dark matter annihilation or self-interaction complicates the picture.
+
+**Hypothesis:** Dark matter halos exhibit a core-cusp transition with a sharp density profile, which can be explained by self-interacting dark matter or alternative gravity theories.
+
+**What it needs:** Detailed analysis of core-cusp transition in galaxy clusters; Observations of dark matter subhalos in stellar streams; High-resolution simulations of cored dark matter halos
+
+**Papers it read:** [Cusp-to-Core Transition of Dark Matter Halos across Galaxy Mass Scales](https://arxiv.org/abs/2507.22155v2); [Embedding globular clusters in dark matter minihalos solves the cusp-core and timing problems in the Fornax dwarf galaxy](https://arxiv.org/abs/1909.07404v2); [Cusp-to-core transition in low-mass dwarf galaxies induced by dynamical heating of cold dark matter by primordial black holes](https://arxiv.org/abs/1909.07395v3); [The Characteristic Mass and Energy Conversion Efficiency in the Cusp-Core Transition of Dark Matter Haloes: Implications for Scaling Relations and Supernova feedbacks](https://arxiv.org/abs/2601.13868v3); [X-Ray Constraints on Dark Matter in Galaxy Clusters and Elliptical Galaxies: A View from Chandra and XMM](https://arxiv.org/abs/0310579v1); [Hints of self-interacting dark matter from strong gravitational lensing](https://arxiv.org/abs/2610.40766v1); [Super Interacting Dark Sector: An Improvement on Self-Interacting Dark Matter via Scaling Relations of Galaxy Clusters](https://arxiv.org/abs/2011.07718v2); [Examining the Self-Interaction of Dark Matter through Central Cluster Galaxy Offsets](https://arxiv.org/abs/2304.10128v1); [Halo models in modified gravity theories with self-accelerated expansion](https://arxiv.org/abs/1108.2346v2); [Density profiles and voids in modified gravity models](https://arxiv.org/abs/0911.1829v1); [An emulator-based halo model in modified gravity -- I. The halo concentration-mass relation and density profile](https://arxiv.org/abs/2301.02970v1); [Halo Scale Predictions of Symmetron Modified Gravity](https://arxiv.org/abs/1110.2177v1)
+
+**Its takeaways:**
+
+- This study suggests that dark matter density profiles in galaxies vary significantly, indicating a possible cusp-to-core transition, which aligns with findings from other studies on dark matter halo structures.
+- The presence of dark matter minihalos in globular clusters can resolve the cusp-core and timing problems in the Fornax dwarf galaxy, supporting the idea that dark matter structures can dynamically evolve.
+- Primordial black holes may induce a cusp-to-core transition in low-mass dwarf galaxies, offering an alternative explanation for the cusp-core problem without requiring baryonic feedback.
+- The cusp-core transition is influenced by supernova feedback and energy conversion efficiency, which could help explain the observed dark matter halo profiles in nearby galaxies.
+
+**Next test it wants:** Investigate the correlation between dark matter halo profiles and galaxy formation scenarios using high-resolution simulations incorporating baryonic feedback and dark matter interactions.
+
+**Datasets it went looking for:** Gaia DR3 stellar stream data; SDSS galaxy rotation curves; Dark Energy Survey dark matter distribution
+
 ## 2026-12-28 06:51 UTC
 
 **Thinking:** The data suggests that dark matter halos may have cored structures rather than cusps, with a sharp transition to a power-law density profile. While MOND performs better in some aspects, the results remain inconclusive. The ambiguity lies in the lack of definitive evidence for or against dark matter models.
