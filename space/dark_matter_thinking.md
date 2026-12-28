@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-28 22:06 UTC
+
+**Thinking:** The data suggests that dark matter may have a core-cusp transition, with some evidence favoring cored halos. However, the results are inconclusive, and MOND performs poorly in fit metrics despite being the best in total likelihood. The lack of dark matter annihilation signals and Newtonian gravity at low accelerations challenge dark matter models.
+
+**Hypothesis:** Dark matter halos exhibit a core-cusp transition influenced by stellar feedback and galaxy mass, requiring further verification through high-resolution simulations and direct detection experiments.
+
+**What it needs:** Dark matter velocity anisotropy in galaxy clusters; Dark matter self-interaction cross-section measurements; High-resolution dark matter halo profiles from simulations
+
+**Papers it read:** [Cusp-to-core transition in low-mass dwarf galaxies induced by dynamical heating of cold dark matter by primordial black holes](https://arxiv.org/abs/1909.07395v3); [Fuzzy Dark Matter and Dark Matter Halo Cores](https://arxiv.org/abs/2006.11111v4); [Central densities of dark matter halos in FIRE-2 simulations of low-mass galaxies with cold dark matter and self-interacting dark matter](https://arxiv.org/abs/2501.16602v2); [Core-Cusp revisited and Dark Matter Phase Transition Constrained at O(0.1) eV with LSB Rotation Curve](https://arxiv.org/abs/1107.5560v2); [Do intervening clusters significantly enhance the millilensing probability for distant compact radio sources?](https://arxiv.org/abs/2612.25326v1); [How heavy can thermal self-interacting dark matter be?](https://arxiv.org/abs/2612.19291v1)
+
+**Its takeaways:**
+
+- Primordial black holes can induce a cusp-to-core transition in dark matter profiles in dwarf galaxies, consistent with LIGO detections but requiring a minimum PBH mass fraction.
+- Fuzzy dark matter may explain the core-cusp problem in galaxies with specific mass ranges, showing core scaling relations.
+- Both baryonic feedback and self-interacting dark matter can convert dark matter cusps into cores in low-mass galaxies.
+- Bound dark matter models with relativistic and nonrelativistic phases can explain core profiles in galaxies, with parameters that can be tested against observations.
+
+**Next test it wants:** Testing the predicted core density profiles from fuzzy dark matter models against high-resolution rotation curve data from SPARC galaxies.
+
+**Datasets it went looking for:** Gaia DR3 halo star velocity data; Dark matter halo profiles from N-body simulations; Gamma ray excess data from dwarf galaxies
+
 ## 2026-12-28 21:42 UTC
 
 **Thinking:** The data suggests that dark matter may have a core-cusp structure with a sharp transition, and MOND performs better in some contexts but not universally. However, the nature of dark matter remains ambiguous, especially regarding self-interactions and alternative gravity theories.
@@ -1128,32 +1149,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Next test it wants:** Conduct a detailed analysis of the kinematics of dwarf galaxy satellites to test for deviations from Newtonian gravity and assess the implications for dark matter or modified gravity models.
 
 **Datasets it went looking for:** Gaia DR3 dark matter halo data; SDSS galaxy rotation curve measurements; Dark matter annihilation gamma-ray observations
-
-## 2026-12-27 17:33 UTC
-
-**Thinking:** The data suggests dark matter may have a cored structure rather than a cuspy one, with some support for MOND-like effects. However, the results are inconsistent, and no single model fits all observations. More data is needed to resolve these ambiguities.
-
-**Hypothesis:** Dark matter may consist of self-interacting particles with a specific cross-section that allows for cored halo structures while explaining galaxy rotation curves.
-
-**What it needs:** Detailed observations of dwarf galaxy rotation curves; High-resolution simulations of dark matter halo formation; Independent verification of the Gaia-Sausage-Enceladus debris impact on halo structure
-
-**Papers it read:** [Galaxy Galaxy Lensing as a Probe of Galaxy Dark Matter Halos](https://arxiv.org/abs/0606447v1); [Two mysterious universal dark matter-baryon relations in galaxies and galaxy clusters](https://arxiv.org/abs/2212.01018v1); [Dwarf Galaxies, MOND, and Relativistic Gravitation](https://arxiv.org/abs/0910.4802v1)
-
-**Its takeaways:**
-
-- Galaxy-galaxy lensing provides a method to map dark matter halos by analyzing the gravitational lensing effect on background galaxies, which aligns with the need for dark matter models in explaining observed mass distributions.
-- The discovery of two universal dark matter-baryon relations across galaxies and galaxy clusters suggests a consistent underlying mechanism, supporting the existence of dark matter in both systems.
-- MOND successfully explains the dynamics of dwarf galaxies without dark matter, but it fails in galaxy clusters, indicating that dark matter might still be necessary for larger structures.
-- The recurring winner in halo shape models is a near-flat core with a sharp transition to a power-law density profile, which challenges traditional dark matter halo models like NFW.
-- While MOND has the best total held-out likelihood, most galaxies individually prefer dark-matter halos, suggesting a mixed picture where both theories have strengths and weaknesses.
-- Self-interacting dark matter is consistent with certain parameters, but it remains unproven and requires further testing.
-- Fuzzy dark matter fails to match observations of galaxy cores and stellar mass distributions, indicating it may not be the correct candidate for dark matter.
-- Wide binary stars suggest Newtonian gravity at low accelerations, favoring dark matter over modified gravity theories like MOND.
-- The absence of gamma-ray excess from dwarf galaxies suggests no evidence for dark-matter annihilation, casting doubt on certain dark-matter models.
-- Milky Way dwarf galaxies are dominated by dark matter, reinforcing the need for dark matter to explain their mass-to-light ratios.
-- The LZ detector's limits suggest no significant dark-matter signal below ~20 GeV, but the results are not conclusive.
-
-**Next test it wants:** Conduct a detailed analysis of the GD-1 stellar stream's density gap to determine if it is caused by a dark subhalo encounter or other phenomena, which could provide further evidence for dark matter's existence.
-
-**Datasets it went looking for:** Gaia DR3 halo star distribution data; SPARC galaxy rotation curve data; LZ dark matter detection limits
 
