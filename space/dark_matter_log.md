@@ -370,3 +370,4 @@
 - 2026-12-28 13:35 dark-matter data feeds: 2501 datasets read so far, 0 confirmed relations this slice
 - 2026-12-28 14:01 segment end: 10888 halo shapes tried, 94 beat the standard models on half A (1776 s)
 - 2026-12-28 14:02 segment start (budget 24 min; 10888 halo shapes tried so far)
+- 2026-12-28 14:04 THINKING: Dark matter halos exhibit a near-flat core with a sharp transition to a power-law density profile, which can explain galaxy rotation curves without requiring dark matter. — needs: Observations of galaxy cluster cores to determine their density profiles; More data on dwarf galaxy velocity dispersions to test cored vs cuspy models; High-resolution simulations of dark matter halos with varying core structures — read 4 new arXiv papers (154 s)
