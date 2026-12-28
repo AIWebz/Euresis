@@ -2,6 +2,26 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-28 14:59 UTC
+
+**Thinking:** The data suggests that dark matter may have a cored structure rather than a cuspy one, with some evidence supporting modified gravity theories like MOND. However, the results are inconsistent across different galaxy types and scales. The lack of clear evidence for dark matter annihilation or self-interaction complicates the picture.
+
+**Hypothesis:** Dark matter may consist of self-interacting particles that form cored halos, with a cross-section that varies with velocity.
+
+**What it needs:** Detailed dark matter halo profiles from high-resolution simulations; Direct detection experiments targeting low-mass dark matter particles; Observations of dark matter substructure in galaxy clusters
+
+**Papers it read:** [A test of invariance of halo surface density for FIRE-2 simulations with cold dark matter and self-interacting dark matter](https://arxiv.org/abs/2510.26545v2); [Dynamics of Dark Matter Cusps](https://arxiv.org/abs/0205140v1); [Comparing the dark matter models, modified Newtonian dynamics and modified gravity in accounting for the galaxy rotation curves](https://arxiv.org/abs/1703.06282v1)
+
+**Its takeaways:**
+
+- The surface density of dark matter halos remains nearly constant across different models and galaxy masses, supporting the consistency of dark matter behavior in both CDM and SIDM scenarios.
+- Dark matter cusps can be disrupted by baryonic processes, leading to core formation, which may explain observed dark matter structures in dwarf galaxies and the Milky Way's dark matter annihilation predictions.
+- Dark matter models and modified gravity theories are compared for galaxy rotation curves, with dark matter models showing better fit in some cases, though MOND and RAR have significant challenges in median fit.
+
+**Next test it wants:** Measure dark matter distribution in dwarf galaxies using gravitational lensing to test the cored vs cuspy halo predictions and assess dark matter self-interaction effects.
+
+**Datasets it went looking for:** Dark matter halo profiles from SDSS; Gaia DR3 dark matter subhalo data; COSMOS galaxy cluster dark matter maps
+
 ## 2026-12-28 14:28 UTC
 
 **Thinking:** The data suggests that dark matter halos may have a cored structure rather than a cuspy one, with a sharp transition to a power-law profile. However, the results are not conclusive, and there are conflicting signals between different galaxy types and models. MOND performs better in some aspects, but it fails in others, such as the binary star dynamics and gamma-ray observations.
