@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-28 00:16 UTC
+
+**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and data sets. MOND performs poorly in median fits but is favored in some cases. The evidence for self-interacting dark matter is weak, and fuzzy dark matter fails to match observations. The overall picture remains ambiguous.
+
+**Hypothesis:** Dark matter halos exhibit a near-flat core with a sharp transition to a power-law density profile, which could be explained by self-interacting dark matter or modified gravity.
+
+**What it needs:** Observations of dark matter halo profiles in galaxy clusters with high-resolution data; More precise measurements of dark matter distribution in dwarf galaxies; Data on dark matter annihilation signals from dwarf galaxies
+
+**Papers it read:** [Spherical reduction of five-dimensional torsionless Chern-Simons gravity: eternal and evaporating BTZ black holes](https://arxiv.org/abs/2612.41452v1); [Nonlinearity-induced active cooling](https://arxiv.org/abs/2612.41444v1); [Quantum optics with native excitations of a quantum magnet](https://arxiv.org/abs/2612.41438v1); [Resolving Higgs-Goldstone coupling with two-dimensional spectroscopy](https://arxiv.org/abs/2612.41426v1); [Automating Coherent-Error Compensation with a Learned Quantum Compiler](https://arxiv.org/abs/2612.41425v1); [Worldsheet constructions and multiplet splitting in MSW theory](https://arxiv.org/abs/2612.41418v1); [Conformal reconstructions of scalar-tensor gravity](https://arxiv.org/abs/2612.41415v1); [Distance based feature selection for microRNA-cancer classification](https://arxiv.org/abs/2612.41404v1); [Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions](https://arxiv.org/abs/2612.41457v1); [WorldShop: Training-Free Scene Editing for Interactive World Models](https://arxiv.org/abs/2612.41455v1); [WAM Beats VLA on Most Tasks in a Controlled Comparison](https://arxiv.org/abs/2612.41454v1); [RGBX-SR: RGB-Guided Intrinsic Super-Resolution](https://arxiv.org/abs/2612.41449v1)
+
+**Its takeaways:**
+
+- The dimensional reduction of five-dimensional Chern-Simons gravity provides a framework for understanding black hole solutions, which may offer insights into the gravitational effects attributed to dark matter.
+- Nonlinear forces in active baths can lead to autonomous cooling, which may have implications for understanding energy transfer mechanisms in dark matter environments.
+- Quantum optics with native excitations in quantum magnets can provide new ways to probe spin dynamics, potentially offering tools to study dark matter interactions.
+- Two-dimensional spectroscopy can isolate Higgs-Goldstone coupling, which may help in understanding the decay processes of collective excitations relevant to dark matter models.
+
+**Next test it wants:** Measure the gravitational lensing effects of dark matter in galaxy clusters using high-resolution imaging data from the James Webb Space Telescope.
+
+**Datasets it went looking for:** Gaia DR3 halo star distribution; Dark matter halo profiles in galaxy clusters; Gamma ray data from dwarf galaxies
+
 ## 2026-12-27 23:44 UTC
 
 **Thinking:** The data suggests dark matter may have a cored structure rather than a cuspy one, with some support for modified gravity models like MOND. However, the results are inconsistent across different galaxy types and observations, and the evidence is not conclusive. The lack of a clear dark matter signal in gamma rays and the failure of ultra-light dark matter models add complexity.
