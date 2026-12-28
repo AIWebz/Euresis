@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-28 23:08 UTC
+
+**Thinking:** The data suggests that dark matter may have a core-cusp transition, with some evidence favoring cored halos. However, the results are mixed, and MOND performs poorly in median fits. The recurring pattern of a near-flat core with a sharp turn to rho ~ r^-2 is intriguing but not conclusive. The lack of clear gamma-ray signals and the failure of fuzzy dark matter to match observations add complexity.
+
+**Hypothesis:** Dark matter may consist of a self-interacting component that produces cored halos while maintaining a subdominant non-interacting component.
+
+**What it needs:** Precise measurements of dark matter velocity dispersion in galaxy clusters; High-resolution simulations of dark matter halo formation with self-interaction; Detailed kinematic data from dwarf galaxy streams to detect subhalo encounters
+
+**Papers it read:** [Evolution of galactic halos with collisionless and self-interacting dark matter](https://arxiv.org/abs/2612.23149v1); [Beyond the Inner Slope $γ$: A Schwarzschild-based Probe of the Core-Cusp Problem in the Milky Way Dwarf Spheroidal Galaxies](https://arxiv.org/abs/2611.17835v1); [A giant dark matter core extending far beyond the stars of a dwarf galaxy](https://arxiv.org/abs/2611.15528v1); [Through Ups and Downs: the Transient Lensing Behaviour of SIDM halos undergoing Core Collapse](https://arxiv.org/abs/2611.09546v1); [Dark matter haloes and subhaloes](https://arxiv.org/abs/1907.11775v1); [DarkSUSY 6 : An Advanced Tool to Compute Dark Matter Properties Numerically](https://arxiv.org/abs/1802.03399v2); [Simulating the complexity of the dark matter sheet II: halo and subhalo mass functions for non-cold dark matter models](https://arxiv.org/abs/2109.09760v2); [Ultra-Light Axion Dark Matter and its impacts on dark halo structure in $N$-body simulation](https://arxiv.org/abs/1611.00892v6)
+
+**Its takeaways:**
+
+- Abstract 1 suggests that even a small fraction of self-interacting dark matter (SIDM) can significantly influence the central density of galactic halos, which aligns with findings showing that dark matter halos can exhibit cored profiles.
+- Abstract 2 indicates that the core-cusp problem in dwarf spheroidal galaxies can be addressed using advanced kinematic modeling, which is consistent with the observed preference for cored halos in some galaxies.
+- Abstract 3 highlights the discovery of an extended dark matter core in a dwarf galaxy, supporting the idea that dark matter can form cores that extend beyond the visible stellar components, aligning with the recurring winner in halo shape models.
+- Abstract 4 implies that SIDM halos can become extremely dense through core collapse, which could explain some gravitational lensing phenomena, consistent with the idea that dark matter can exhibit varying density profiles.
+
+**Next test it wants:** Conduct a detailed analysis of the kinematics of dwarf galaxies using the latest velocity data to further investigate the core-cusp problem and test the consistency of dark matter models against observed galaxy profiles.
+
+**Datasets it went looking for:** Gaia DR3 stellar stream kinematics; FIRE-2 simulations of low-mass galaxies; SDSS LSB galaxy rotation curves
+
 ## 2026-12-28 22:37 UTC
 
 **Thinking:** The data suggests dark matter may have a core-cusp transition, with some evidence for non-cuspy halos. However, MOND performs poorly in median fits, and dark matter models show mixed results. The recurring winner in halo shapes is a near-flat core with a sharp turn to rho ~ r^-2, but this is not yet conclusive. The core-cusp problem remains unresolved, and the nature of dark matter is still ambiguous between modified gravity and dark matter.
@@ -1120,23 +1141,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **What it needs:** Detailed analysis of dark matter halo profiles in different galaxy types; More precise measurements of dark matter distribution in dwarf galaxies; High-resolution data on dark matter interactions in galaxy clusters
 
 **Datasets it went looking for:** Gaia DR3 halo star distribution data; Dark matter halo profiles in spiral galaxies; Gamma ray data from dwarf galaxies
-
-## 2026-12-27 18:31 UTC
-
-**Thinking:** The data suggests dark matter may have a cored profile with a sharp transition to a power-law distribution, but the results are not conclusive. MOND performs poorly in median fits but has the best total likelihood, implying a possible tension between modified gravity and dark matter. The results are ambiguous regarding the nature of dark matter, with some evidence for self-interacting dark matter and others against ultra-light dark matter.
-
-**Hypothesis:** Dark matter may consist of self-interacting particles with a cross-section of approximately 0.12 cm²/g at velocities around 198 km/s.
-
-**What it needs:** High-resolution data on dark matter distribution in galaxy clusters; More precise measurements of gamma-ray emissions from dwarf galaxies; Detailed observations of stellar streams to detect dark matter subhalos
-
-**Papers it read:** [Galaxy Cluster Masses Without Non-Baryonic Dark Matter](https://arxiv.org/abs/0507222v1); [The dark matter halos of spheroidal galaxies and clusters of galaxies](https://arxiv.org/abs/0311052v1)
-
-**Its takeaways:**
-
-- The study suggests that galaxy cluster masses can be explained without non-baryonic dark matter by modifying the acceleration law, which could challenge current dark matter models.
-- The research indicates that dark matter halos in spheroidal galaxies and clusters can be measured through lensing and dynamics, providing insights into their distribution and evolution.
-
-**Next test it wants:** Conduct a detailed analysis of the gamma-ray emissions from dwarf galaxies to further test the dark matter annihilation hypothesis.
-
-**Datasets it went looking for:** Gaia DR3 galaxy cluster data; Fermi LAT gamma-ray observations; SDSS galaxy cluster catalog
 

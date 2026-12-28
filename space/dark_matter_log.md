@@ -475,3 +475,5 @@
 - 2026-12-28 22:38 dark-matter data feeds: 2593 datasets read so far, 0 confirmed relations this slice
 - 2026-12-28 23:04 segment end: 13938 halo shapes tried, 123 beat the standard models on half A (1792 s)
 - 2026-12-28 23:04 segment start (budget 30 min; 13938 halo shapes tried so far)
+- 2026-12-28 23:08 THINKING: Dark matter may consist of a self-interacting component that produces cored halos while maintaining a subdominant non-interacting component. — needs: Precise measurements of dark matter velocity dispersion in galaxy clusters; High-resolution simulations of dark matter halo formation with self-interaction; Detailed kinematic data from dwarf galaxy streams to detect subhalo encounters — read 8 new arXiv papers (244 s)
+- 2026-12-28 23:08 dark-matter data feeds: 2593 datasets read so far, 0 confirmed relations this slice
