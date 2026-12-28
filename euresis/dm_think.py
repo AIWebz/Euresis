@@ -27,7 +27,9 @@ def _get(url, timeout=40) -> bytes:
 
 
 def arxiv(query: str, n=5, sort="relevance") -> list[dict]:
-    q = urllib.parse.quote(f"all:{query}")
+    stop = {"of", "the", "in", "and", "a", "an", "for", "on", "with", "to", "from", "by", "at", "as", "or"}
+    words = [w for w in re.findall(r"[A-Za-z0-9]+", query) if w.lower() not in stop][:6]
+    q = urllib.parse.quote(" AND ".join(f"all:{w}" for w in words) or f"all:{query}")   # every key word must match
     url = f"https://export.arxiv.org/api/query?search_query={q}&max_results={n}&sortBy={sort}"
     for attempt in range(3):                          # arXiv answers 429/503 when busy; back off and retry
         try:
