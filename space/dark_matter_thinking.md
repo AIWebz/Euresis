@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-28 19:48 UTC
+
+**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and data sets. MOND performs poorly in median fits but shows promise in total likelihood comparisons. The evidence for self-interacting dark matter is weak, and ultra-light dark matter fails to explain galaxy cores. More data is needed to resolve these ambiguities.
+
+**Hypothesis:** Dark matter halos are cored with a sharp transition to a power-law density profile, and self-interacting dark matter with a cross-section of ~0.12 cm²/g may explain the observed structure.
+
+**What it needs:** Detailed velocity anisotropy measurements in galaxy clusters; High-resolution dark matter halo profiles from weak lensing observations; More data on dark matter annihilation signals from dwarf galaxies
+
+**Papers it read:** [Recovering cores and cusps in dark matter haloes using mock velocity field observations](https://arxiv.org/abs/1012.3471v2); [Stellar Cores Live Long and Prosper in Cuspy Dark Matter Halos](https://arxiv.org/abs/2512.05719v2); [Tidal evolution of cored and cuspy dark matter halos](https://arxiv.org/abs/2403.09597v2); [Halo velocity profiles in screened modified gravity theories](https://arxiv.org/abs/1412.0066v1)
+
+**Its takeaways:**
+
+- This study shows that the velocity field and halo fits can distinguish between cored and cuspy dark matter haloes, supporting the ability to recover halo parameters accurately.
+- The stability of cored stellar systems within cuspy dark matter halos challenges claims that such systems cannot exist, suggesting that dark matter models may not be falsified by stellar core observations.
+- Tidal evolution of subhalos depends on their density profiles, indicating that the internal structure of dark matter halos is crucial for understanding their interactions and subhalo abundance.
+- Screened modified gravity models can produce distinct velocity field signatures, offering a testable alternative to ΛCDM by probing the fifth force's effects on halo dynamics.
+
+**Next test it wants:** Analyze the tidal disruption of subhalos in different dark matter models using the velocity profiles and density profiles of observed stellar streams, such as GD-1, to test the predictions of cored vs. cuspy halo structures.
+
+**Datasets it went looking for:** Gaia DR3 galaxy cluster data; Weak lensing surveys for dark matter halo structures; Dark matter annihilation signals in dwarf galaxies
+
 ## 2026-12-28 19:18 UTC
 
 **Thinking:** The data suggests that dark matter halos may have near-flat cores with a sharp transition to a power-law density profile, which challenges the standard NFW cuspy halo model. However, the results are not conclusive, as some models like MOND perform poorly on individual galaxy fits but better overall. The presence of a sharp core and the inconsistency of self-interacting dark matter and fuzzy dark matter models indicate the need for further investigation into the nature of dark matter.
@@ -1130,25 +1151,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Next test it wants:** Analyze the gamma-ray excess from dwarf galaxies using updated models and public data to test dark matter annihilation predictions.
 
 **Datasets it went looking for:** SPARC galaxy rotation curve data; Gaia DR3 stellar kinematics; LZ dark matter detection limits
-
-## 2026-12-27 15:15 UTC
-
-**Thinking:** The data suggests that dark matter may have a cored structure with a sharp transition to a power-law density profile, but the evidence is not conclusive. While MOND performs better in some cases, it fails in others, indicating that a complete theory is still needed. The results do not definitively support or refute dark matter, but they hint at a more complex distribution of dark matter than the standard NFW profile.
-
-**Hypothesis:** Dark matter may have a core-like structure with a sharp transition to a power-law density distribution, which could explain the observed discrepancies in galaxy rotation curves and halo shapes.
-
-**What it needs:** Detailed analysis of the density profiles of dark matter halos in different galaxy types; High-resolution data on the kinematics of dwarf galaxies; More precise measurements of dark matter annihilation signals from dwarf galaxies
-
-**Papers it read:** [Integrating Dark Matter, Modified Gravity, and the Humanities](https://arxiv.org/abs/2202.11469v1); [Stellar Cores Live Long and Prosper in Cuspy Dark Matter Halos](https://arxiv.org/abs/2512.05719v2); [Major Mergers of Galaxy Haloes: Cuspy or Cored Inner Density Profile?](https://arxiv.org/abs/0309243v2); [Halo expansion in cosmological hydro simulations: towards a baryonic solution of the cusp/core problem in massive spirals](https://arxiv.org/abs/1111.5620v1)
-
-**Its takeaways:**
-
-- This editorial highlights the interdisciplinary nature of dark matter research, suggesting that integrating dark matter and modified gravity theories with humanities can offer new perspectives on the scientific process and its philosophical implications.
-- The study shows that cored stellar systems can remain stable within cuspy dark matter halos, challenging the claim that observed stellar cores in dwarf galaxies falsify the cold dark matter paradigm.
-- Simulations indicate that major mergers of cored dark matter haloes result in cored haloes, contradicting the cuspy profiles typically seen in cosmological simulations, suggesting a possible resolution to the cusp/core problem.
-- The work demonstrates that baryonic processes such as stellar feedback can lead to the expansion of dark matter halos, providing a baryonic solution to the discrepancy between CDM predictions and observed galaxy rotation curves.
-
-**Next test it wants:** Conduct a detailed analysis of the gamma-ray emissions from dwarf galaxies using the latest data to further investigate the possibility of dark matter annihilation.
-
-**Datasets it went looking for:** Gaia DR3 stellar kinematics data; Dark matter halo profiles from N-body simulations; Gamma-ray observations of dwarf galaxies
 
