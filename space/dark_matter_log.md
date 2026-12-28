@@ -427,3 +427,4 @@
 - 2026-12-28 18:14 segment start (budget 30 min; 12488 halo shapes tried so far)
 - 2026-12-28 18:17 THINKING: Dark matter halos exhibit a core-cusp transition with a near-flat core and a sharp density drop-off, which could be explained by self-interacting dark matter with a specific cross-section. — needs: Detailed velocity anisotropy measurements in galaxy clusters; High-resolution observations of dwarf galaxy rotation curves; More data on the distribution and kinematics of dark matter subhalos in Milky Wa — read 4 new arXiv papers (143 s)
 - 2026-12-28 18:17 dark-matter data feeds: 2515 datasets read so far, 0 confirmed relations this slice
+- 2026-12-28 18:45 segment end: 12644 halo shapes tried, 113 beat the standard models on half A (1811 s)
