@@ -82328,26 +82328,6 @@
  "feeds_query": 149,
  "papers": [
   {
-   "id": "2610.40766v1",
-   "title": "Hints of self-interacting dark matter from strong gravitational lensing",
-   "query": "self-interacting dark matter galaxy clusters"
-  },
-  {
-   "id": "2011.07718v2",
-   "title": "Super Interacting Dark Sector: An Improvement on Self-Interacting Dark Matter via Scaling Relations of Galaxy Clusters",
-   "query": "self-interacting dark matter galaxy clusters"
-  },
-  {
-   "id": "2304.10128v1",
-   "title": "Examining the Self-Interaction of Dark Matter through Central Cluster Galaxy Offsets",
-   "query": "self-interacting dark matter galaxy clusters"
-  },
-  {
-   "id": "1108.2346v2",
-   "title": "Halo models in modified gravity theories with self-accelerated expansion",
-   "query": "modified gravity halo profiles"
-  },
-  {
    "id": "0911.1829v1",
    "title": "Density profiles and voids in modified gravity models",
    "query": "modified gravity halo profiles"
@@ -83326,41 +83306,30 @@
    "id": "1412.0066v1",
    "title": "Halo velocity profiles in screened modified gravity theories",
    "query": "modified gravity halo profiles"
+  },
+  {
+   "id": "0310579v1",
+   "title": "X-Ray Constraints on Dark Matter in Galaxy Clusters and Elliptical Galaxies: A View from Chandra and XMM",
+   "query": "Self-interacting dark matter galaxy clusters"
+  },
+  {
+   "id": "2602.14747v2",
+   "title": "Exploring Non-minimal coupling using ultra-diffuse galaxies",
+   "query": "Modified gravity halo profiles"
+  },
+  {
+   "id": "2601.00522v1",
+   "title": "A New Empirical Fit to Galaxy Rotation Curves",
+   "query": "Modified gravity halo profiles"
+  },
+  {
+   "id": "2611.26785v1",
+   "title": "SciPIC-lite: A flexible Halo Occupation Distribution pipeline aimed at clustering observables",
+   "query": "Cored dark matter halos observations"
   }
  ],
  "pending_queries": [],
  "thoughts": [
-  {
-   "time": "2026-12-27 15:37",
-   "thinking": "The data suggests dark matter may have a cored structure rather than a cuspy one, with some support for modified gravity models like MOND. However, the results are inconsistent, and the true nature of dark matter remains ambiguous. The recurring pattern of a near-flat core with a sharp turn to a power-law density profile is intriguing but not conclusively proven.",
-   "hypothesis": "Dark matter halos may have a core-like structure with a sharp transition to a power-law density profile, which could be explained by self-interacting dark matter or modified gravity.",
-   "needs": [
-    "Detailed analysis of the density profiles of dark matter halos in different galaxy types",
-    "High-resolution simulations of dark matter halo formation with varying interaction strengths",
-    "Observational data on the kinematics of dwarf galaxies to test core vs. cusp predictions"
-   ],
-   "arxiv": [
-    [
-     "1001.4086v1",
-     "Multi-wavelength Searches for Particle Dark Matter"
-    ],
-    [
-     "0006344v2",
-     "Self-Interacting Dark Matter"
-    ]
-   ],
-   "wikipedia": "Dark matter",
-   "takeaways": [
-    "Dark matter annihilation could produce a multi-wavelength spectrum through secondary radiation, which could be used to test dark matter models against observational data.",
-    "Self-interacting dark matter may resolve discrepancies in dark matter halo structures, but experimental constraints need to be re-evaluated for consistency."
-   ],
-   "next_test": "Analyze the gamma-ray excess from dwarf galaxies using updated models and public data to test dark matter annihilation predictions.",
-   "dataset_queries": [
-    "SPARC galaxy rotation curve data",
-    "Gaia DR3 stellar kinematics",
-    "LZ dark matter detection limits"
-   ]
-  },
   {
    "time": "2026-12-27 16:07",
    "thinking": "The data suggests dark matter may have a core-like structure with a sharp transition to a power-law density profile, but the results are not conclusive. The preference for cores in some cases and cusps in others remains unresolved. MOND performs poorly in median fits but has the best total likelihood, indicating a possible need for a hybrid approach. The data does not confirm dark matter annihilation or self-interaction, but it does support the existence of a massive dark matter halo in dwarf galaxies.",
@@ -86035,6 +86004,47 @@
     "Weak lensing surveys for dark matter halo structures",
     "Dark matter annihilation signals in dwarf galaxies"
    ]
+  },
+  {
+   "time": "2026-12-28 20:11",
+   "thinking": "The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and observations, making it ambiguous whether dark matter is truly cored or if modified gravity theories like MOND could explain the phenomena. The evidence for dark matter is still strong in certain contexts, like galaxy clusters and dwarf galaxies, but not in all.",
+   "hypothesis": "Dark matter halos have cored structures with a sharp transition to a power-law density profile, which may be explained by self-interacting dark matter or modified gravity theories.",
+   "needs": [
+    "Detailed velocity anisotropy measurements in galaxy clusters",
+    "Observations of dark matter halo structure in isolated dwarf galaxies",
+    "High-resolution simulations of cored vs cuspy dark matter halos under different galaxy formation scenarios"
+   ],
+   "arxiv": [
+    [
+     "0310579v1",
+     "X-Ray Constraints on Dark Matter in Galaxy Clusters and Elliptical Galaxies: A View from Chandra and XMM"
+    ],
+    [
+     "2602.14747v2",
+     "Exploring Non-minimal coupling using ultra-diffuse galaxies"
+    ],
+    [
+     "2601.00522v1",
+     "A New Empirical Fit to Galaxy Rotation Curves"
+    ],
+    [
+     "2611.26785v1",
+     "SciPIC-lite: A flexible Halo Occupation Distribution pipeline aimed at clustering observables"
+    ]
+   ],
+   "wikipedia": "Dark matter halo",
+   "takeaways": [
+    "X-ray observations of galaxy clusters and elliptical galaxies provide constraints on dark matter density profiles and ellipticities, which can help refine models of self-interacting dark matter.",
+    "Non-minimal coupling between dark matter and gravity may influence the dynamics of ultra-diffuse galaxies, suggesting alternative theories to explain their observed properties without invoking dark matter.",
+    "A new empirical model for galaxy rotation curves shows high fidelity fits without altering Newtonian dynamics or invoking dark matter, challenging existing dark matter halo models.",
+    "SciPIC-lite offers a flexible tool for modeling the galaxy-halo connection, providing insights into the statistical relationship between galaxies and dark matter halos in cosmological simulations."
+   ],
+   "next_test": "Conduct a detailed analysis of the kinematic data from ultra-diffuse galaxies using the non-minimal coupling framework to determine if it can consistently explain their observed dynamics without dark matter.",
+   "dataset_queries": [
+    "SDSS galaxy velocity dispersion data",
+    "Hubble Space Telescope weak lensing surveys",
+    "Gaia DR3 stellar stream data"
+   ]
   }
  ],
  "feeds_done_queries": [
@@ -86134,6 +86144,8 @@
   "HST dwarf galaxy mass profiles",
   "Rotation curves of low surface brightness galaxies",
   "Weak lensing surveys for dark matter halo structures",
-  "Dark matter annihilation signals in dwarf galaxies"
+  "Dark matter annihilation signals in dwarf galaxies",
+  "SDSS galaxy velocity dispersion data",
+  "Hubble Space Telescope weak lensing surveys"
  ]
 }
