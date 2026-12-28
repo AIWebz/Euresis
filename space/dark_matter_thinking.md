@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-28 12:12 UTC
+
+**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law profile. However, the results are inconclusive, as some models prefer dark matter while others suggest modified gravity. The evidence for MOND is mixed, with some support but worse fits overall.
+
+**Hypothesis:** Dark matter halos have a core with a sharp transition to a power-law profile, which could be explained by self-interacting dark matter or a novel scalar field.
+
+**What it needs:** Observations of dark matter halo profiles in galaxy clusters; More precise measurements of galaxy rotation curves in the outer regions; Data on dark matter distribution in dwarf galaxies
+
+**Papers it read:** [3-3-1 Self Interacting Dark Matter and the Galaxy Core-Cusp problem](https://arxiv.org/abs/2012.02093v1); [Dark Matter Cores and Cusps in Spiral Galaxies and their Explanations](https://arxiv.org/abs/1911.00544v1); [Constraints on Self-Interacting dark matter from relaxed galaxy groups](https://arxiv.org/abs/2307.05880v1); [Degeneracies Between Self-interacting Dark Matter and Supernova Feedback as cusp-core transformation mechanisms](https://arxiv.org/abs/2108.07358v2); [Scalar field dark matter in clusters of galaxies](https://arxiv.org/abs/1609.08644v3); [Challenges for Kinetic Unified Dark Matter](https://arxiv.org/abs/0501423v2); [BEC dark matter can explain collisions of galaxy clusters](https://arxiv.org/abs/0805.3827v1); [Dark Fluid: a complex scalar field to unify dark energy and dark matter](https://arxiv.org/abs/0601274v2); [Cosmological dynamics and structure formation in Tsallis-Cirto entropy-inspired modified gravity](https://arxiv.org/abs/2609.15325v1); [Cosmological dynamics and structure formation in a generalized mass-to-horizon entropy-inspired modified gravity](https://arxiv.org/abs/2604.15399v1); [The Galactic Halo Rotation by Weyl Incorporated Gravity](https://arxiv.org/abs/2604.01643v1); [Cluster gravitational redshifts: uncertainties and survey requirements](https://arxiv.org/abs/2603.25339v2)
+
+**Its takeaways:**
+
+- SIDM can address the core-cusp problem by smoothing out dark matter density profiles in galactic centers.
+- SIDM models show strong correlations between core size and stellar surface density, providing better fits to spiral galaxy data.
+- Constraints on SIDM cross-sections from galaxy groups suggest non-zero values, supporting the possibility of self-interactions.
+- SIDM and supernova feedback can both contribute to the cusp-core transformation, indicating complex interplay between dark matter and baryonic processes.
+
+**Next test it wants:** Analyze the impact of SIDM cross-section variations on the rotation curves of a diverse sample of galaxies using updated observational data.
+
+**Datasets it went looking for:** SDSS galaxy rotation curves; HST dark matter halo profiles; Gaia galaxy cluster data
+
 ## 2026-12-28 11:42 UTC
 
 **Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law profile. However, the results are mixed, with some models preferring dark matter and others favoring MOND. The evidence for self-interacting dark matter is weak, and fuzzy dark matter fails to explain galaxy cores. The role of modified gravity remains ambiguous, as it does not align with all observations.
