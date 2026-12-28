@@ -2,6 +2,16 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-28 04:07 UTC
+
+**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law profile. However, the results are inconclusive, as some models like MOND perform better in aggregate but poorly on individual galaxies. There is no clear evidence for dark matter annihilation or self-interaction, but some observations align with self-interacting dark matter at specific parameters.
+
+**Hypothesis:** Dark matter halos exhibit a core-cusp transition, with a sharp transition to a power-law profile, which could be explained by self-interacting dark matter with a velocity-dependent cross-section.
+
+**What it needs:** Detailed velocity dispersion measurements of dwarf galaxies; High-resolution dark matter halo profiles from galaxy clusters; Observations of dark matter substructures in stellar streams
+
+**Datasets it went looking for:** SDSS galaxy rotation curves; Gaia stellar stream data; LZ dark matter detection limits
+
 ## 2026-12-28 03:32 UTC
 
 **Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and data sets. MOND performs better in some cases, but fails in others, indicating that the true nature of dark matter remains ambiguous.
