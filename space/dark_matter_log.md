@@ -226,3 +226,4 @@
 - 2026-12-28 01:10 THINKING: Dark matter halos may exhibit a near-flat core with a sharp transition to a power-law density profile, which could be explained by self-interacting dark matter or a modified gravitational framework. — needs: Observations of dark matter halo profiles in galaxy clusters with high-resolutio; More precise measurements of galaxy rotation curves in the outer regions; Evidence of dark matter substructure in dwarf galaxy streams — read 1 new arXiv papers (231 s)
 - 2026-12-28 01:10 dark-matter data feeds: 2307 datasets read so far, 0 confirmed relations this slice
 - 2026-12-28 01:36 segment end: 6211 halo shapes tried, 55 beat the standard models on half A (1779 s)
+- 2026-12-28 01:36 segment start (budget 30 min; 6211 halo shapes tried so far)
