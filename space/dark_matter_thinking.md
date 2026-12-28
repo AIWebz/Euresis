@@ -2,6 +2,18 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-28 02:12 UTC
+
+**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law profile. However, the results are inconclusive, and MOND performs poorly in median fits but still has the best total likelihood. Further exploration is needed to distinguish between dark matter models and modified gravity.
+
+**Hypothesis:** Dark matter halos exhibit a near-flat core with a sharp transition to a power-law profile, which could be explained by self-interacting dark matter or a unique dark matter particle interaction mechanism.
+
+**What it needs:** Observations of dark matter halo profiles in galaxy clusters to test the core-cusp transition; More data on dark matter annihilation signals in dwarf galaxies; High-resolution simulations of self-interacting dark matter in galaxy formation
+
+**Papers it read:** [Galaxy Formation and Baryonic Dark Matter](https://arxiv.org/abs/0309755v1); [ETHOS - An Effective Theory of Structure Formation: From dark particle physics to the matter distribution of the Universe](https://arxiv.org/abs/1512.05344v4); [A Privacy-Preserving Framework using Non-Interactive Proofs of Knowledge for End-to-End Secure Authentication in Open Banking](https://arxiv.org/abs/2612.41413v1); [Finite Groups have no Nontrivial Periodic Automorphism Towers](https://arxiv.org/abs/2612.41408v1); [CoreCalc: A Core Sequent Calculus Tool](https://arxiv.org/abs/2612.41391v1); [MiniHOL: A Minimal Object Logic for Teaching Practical Formalisation Work in Isabelle/HOL](https://arxiv.org/abs/2612.41388v1)
+
+**Datasets it went looking for:** Gaia DR3 halo star distribution data; SDSS galaxy rotation curve measurements; Dark matter halo mass distribution in clusters
+
 ## 2026-12-28 01:39 UTC
 
 **Thinking:** The data suggests that dark matter halos may have cored structures rather than cuspy ones, with some evidence supporting modified gravity models like MOND. However, the results are inconsistent, and no single theory has conclusively explained all observations. The recurring profile of a near-flat core with a sharp turn to a power-law distribution hints at a potential new dark matter model, but more data is needed to confirm this.
