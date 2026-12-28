@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-28 18:47 UTC
+
+**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and data sets. MOND performs better in some cases, but fails in others, indicating that the true nature of dark matter remains unresolved.
+
+**Hypothesis:** Dark matter halos exhibit a core-cusp transition with a sharp density profile, but the exact parameters depend on galaxy mass and environment.
+
+**What it needs:** Detailed velocity dispersion measurements in galaxy clusters; High-resolution simulations of dark matter halo formation with varying initial conditions; Observations of dwarf galaxy rotation curves at low accelerations
+
+**Papers it read:** [Testing Galaxy Formation and Dark Matter with Low Surface Brightness Galaxies](https://arxiv.org/abs/2103.05003v1); [Dark Coincidences: Small-Scale Solutions with Refracted Gravity and MOND](https://arxiv.org/abs/2301.07115v1); [Measures of luminous and dark matter in galaxies across time](https://arxiv.org/abs/2411.07605v1); [Dark matters on the scale of galaxies](https://arxiv.org/abs/2007.15539v1); [The Distribution of Dark Matter in Galaxies: Constant-Density Dark Halos Envelop the Stellar Disks](https://arxiv.org/abs/0011079v1); [Detecting the Figure Rotation of Dark Matter Halos with Tidal Streams](https://arxiv.org/abs/2009.09004v2); [The dark matter is mostly an axion BEC](https://arxiv.org/abs/1012.1553v1); [Constraints on the Structure of Dark Matter Halos from the Rotation Curves of Low Surface Brightness Galaxies](https://arxiv.org/abs/9911372v1)
+
+**Its takeaways:**
+
+- The failure of dark matter models to predict galaxy properties suggests the need for alternative theories like MOND.
+- ΛCDM faces challenges on galaxy scales, indicating possible issues with dark matter or the need for additional physics.
+- The standard model of dark matter has successes but also inconsistencies, highlighting the need for robust mass measurements.
+- Dark matter halos are essential in modern cosmological models, but their properties remain elusive and under debate.
+
+**Next test it wants:** Conduct a detailed analysis of gamma-ray emissions from dwarf galaxies to further test dark matter annihilation hypotheses.
+
+**Datasets it went looking for:** Gaia DR3 galaxy cluster kinematics; SDSS galaxy rotation curves; HST dwarf galaxy mass profiles
+
 ## 2026-12-28 18:17 UTC
 
 **Thinking:** The data suggests that dark matter halos may have near-flat cores with a sharp transition to a power-law density profile, which challenges the standard NFW cuspy halo predictions. While MOND and RAR provide better overall fits, they struggle with individual galaxy fits. The results are ambiguous regarding the nature of dark matter, with some evidence for self-interacting dark matter and others pointing to modified gravity. More data is needed to clarify these findings.
@@ -1129,25 +1150,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Next test it wants:** Conduct a detailed analysis of the gamma-ray emissions from dwarf galaxies to further test the hypothesis of dark matter annihilation, as no excess has been observed thus far.
 
 **Datasets it went looking for:** Gaia DR3 halo star velocity data; SDSS galaxy rotation curve measurements; LZ dark matter detection limits
-
-## 2026-12-27 14:15 UTC
-
-**Thinking:** The results suggest that dark matter may have a cored structure with a sharp transition to a power-law density profile, which challenges the standard NFW cusps. However, the ambiguity remains in reconciling these findings with MOND and the role of stellar mass-to-light ratios. The recurring winner in halo shapes and the success of SIDM and FDM in specific tests indicate a need for more nuanced models.
-
-**Hypothesis:** Dark matter may exhibit a cored density profile with a sharp transition to a power-law distribution, influenced by self-interactions or quantum coherence effects.
-
-**What it needs:** Detailed analysis of dark matter halo shapes in different galaxy types; More precise measurements of stellar mass-to-light ratios in diverse environments; High-resolution data on dwarf galaxy dynamics and their dark matter content
-
-**Papers it read:** [Testing the parametric model for self-interacting dark matter using matched halos in cosmological simulations](https://arxiv.org/abs/2406.10753v2); [Dwarf Galaxies without Dark Matter: constraints on Modified Gravity](https://arxiv.org/abs/1912.08592v2); [Neutral Hydrogen in Nearby Dwarf Galaxies](https://arxiv.org/abs/2002.07310v1); [Wave Dark Matter and Dwarf Spheroidal Galaxies](https://arxiv.org/abs/1311.6087v1); [Galaxies lacking dark matter in the Illustris simulation](https://arxiv.org/abs/1905.03258v2); [Direct dark matter detection: the next decade](https://arxiv.org/abs/1211.7222v1); [Large Synoptic Survey Telescope: Dark Energy Science Collaboration](https://arxiv.org/abs/1211.0310v1)
-
-**Its takeaways:**
-
-- The SIDM model shows reasonable agreement with simulations for most halos, suggesting it could be a viable alternative to CDM in describing dark matter dynamics.
-- The discovery of dwarf galaxies without dark matter supports the standard ΛCDM model, highlighting the need for modified gravity theories to explain such observations.
-- The study of neutral hydrogen in dwarf galaxies provides insights into their gas content and star formation, which is crucial for understanding their dark matter halo properties.
-- Wave dark matter models, when compared to dwarf spheroidal galaxies, offer a promising framework for dark matter that could explain observed phenomena.
-
-**Next test it wants:** Test MOND predictions against new data from the Local Volume HI Survey to validate or refute modified gravity theories.
-
-**Datasets it went looking for:** Gaia DR3 halo star distribution data; SPARC galaxy rotation curve data; Dark matter halo shape simulations
 
