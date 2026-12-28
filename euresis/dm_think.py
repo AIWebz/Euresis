@@ -37,6 +37,10 @@ def arxiv(query: str, n=5, sort="relevance") -> list[dict]:
             if e.code not in (429, 500, 502, 503) or attempt == 2:
                 raise
             time.sleep(10 * (attempt + 1))
+        except (TimeoutError, urllib.error.URLError):          # slow or dropped connection: retry too
+            if attempt == 2:
+                raise
+            time.sleep(10 * (attempt + 1))
     ns = {"a": "http://www.w3.org/2005/Atom"}
     out = []
     for e in x.findall("a:entry", ns):
