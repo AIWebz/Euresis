@@ -2,6 +2,28 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-28 08:46 UTC
+
+**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law profile. While MOND performs better in some cases, it fails in others, and dark matter models remain competitive. The ambiguity lies in whether the observed core-cusp transition is due to dark matter properties or other factors.
+
+**Hypothesis:** Dark matter halos exhibit a core-cusp transition due to self-interactions or non-Newtonian gravity at galactic scales.
+
+**What it needs:** Observations of dark matter halo profiles in galaxy clusters with high-resolution data; Detailed analysis of dark matter distribution in dwarf galaxies with Gaia data; Measurements of dark matter self-interaction cross-sections in different environments
+
+**Papers it read:** [Cosmological evolution of finite temperature Bose-Einstein Condensate dark matter](https://arxiv.org/abs/1203.2984v1); [Do intervening clusters significantly enhance the millilensing probability for distant compact radio sources?](https://arxiv.org/abs/2612.25326v1); [Evolution of galactic halos with collisionless and self-interacting dark matter](https://arxiv.org/abs/2612.23149v1); [How heavy can thermal self-interacting dark matter be?](https://arxiv.org/abs/2612.19291v1); [Dark Photon Searches and Dark Matter Constraints across Laboratory and Astrophysical Scales](https://arxiv.org/abs/2612.16554v1); [Peculiar dark matter halos inferred from gravitational lensing as a manifestation of modified gravity](https://arxiv.org/abs/2408.02725v3)
+
+**Its takeaways:**
+
+- This abstract suggests that Bose-Einstein Condensate dark matter could address the galactic core/cusp problem and significantly influence the cosmic history, which aligns with findings indicating dark matter's role in shaping galactic structures.
+- The abstract highlights how different dark matter models affect low-mass halo abundance and structure, which is relevant to the observed millilensing probabilities and the sensitivity of dark matter models to subhalo density profiles.
+- The study on self-interacting dark matter shows that even a small fraction can dominate central densities, supporting the idea that dark matter interactions might explain observed halo structures, though the results remain inconclusive.
+- The abstract discusses constraints on thermal self-interacting dark matter mass based on velocity-dependent cross-sections, which is consistent with the findings of the upper limit on dark matter mass derived from halo structure observations.
+- The Wikipedia entry provides a foundational understanding of dark matter's role in gravitational effects, which is essential for interpreting the results of the various dark matter-related measurements.
+
+**Next test it wants:** Conduct a detailed analysis of the gravitational lensing effects in galaxy clusters to further constrain the properties of dark matter models and their impact on halo structures.
+
+**Datasets it went looking for:** Gaia DR3 dark matter halo profiles; FIRE-2 simulations dark matter halos; HI Nearby Galaxy Survey rotation curves
+
 ## 2026-12-28 08:21 UTC
 
 **Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law profile. However, the results are mixed, with some preferring dark matter models and others favoring MOND. The lack of a consistent dark matter signal in gamma rays and the Newtonian behavior of gravity at low accelerations complicates the picture.
