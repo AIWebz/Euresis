@@ -2,6 +2,16 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-28 03:32 UTC
+
+**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and data sets. MOND performs better in some cases, but fails in others, indicating that the true nature of dark matter remains ambiguous.
+
+**Hypothesis:** Dark matter halos exhibit a core-cusp transition, with a sharp density profile transition, and self-interacting dark matter could explain the observed core structures.
+
+**What it needs:** Detailed analysis of dark matter halo profiles in galaxy clusters; Observations of dark matter distribution in dwarf galaxies; More precise measurements of gravitational effects at low accelerations
+
+**Datasets it went looking for:** Gaia DR3 halo star distribution data; SPARC galaxy rotation curve data; Dark matter halo density profiles in galaxy clusters
+
 ## 2026-12-28 03:05 UTC
 
 **Thinking:** The data suggests that dark matter halos may have cored structures rather than cusps, with some evidence supporting modified gravity models like MOND. However, the results are inconsistent, and the best overall fit remains uncertain. The recurring winner in halo shape models is a near-flat core with a sharp transition to a power-law density profile, but this is not definitive. The evidence for dark matter is strong in some contexts, like dwarf galaxy mass-to-light ratios, but weak in others, like gamma-ray signals.
