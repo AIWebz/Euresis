@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-28 17:53 UTC
+
+**Thinking:** The data suggests that dark matter halos may have a near-flat core with a sharp transition to a power-law density profile, which challenges the standard cold dark matter (CDM) model's prediction of cuspy halos. However, the results are mixed, with some preferring dark matter and others favoring MOND. The lack of a consistent signal across all data sets indicates that the true nature of dark matter remains ambiguous.
+
+**Hypothesis:** Dark matter halos have a core with a sharp density transition, which could be explained by self-interacting dark matter or a modified gravity framework.
+
+**What it needs:** Precise measurements of dark matter halo profiles in a wide range of galaxy types; Detailed velocity dispersion data for dwarf galaxies; Observations of dark matter substructure in galaxy clusters
+
+**Papers it read:** [The impact of baryonic discs on the shapes and profiles of self-interacting dark matter halos](https://arxiv.org/abs/1801.09682v3); [The structure and assembly history of cluster-size haloes in Self-Interacting Dark Matter](https://arxiv.org/abs/1705.00623v2); [The interplay of Self-Interacting Dark Matter and baryons in shaping the halo evolution](https://arxiv.org/abs/1811.02569v2); [Tully-Fisher Relation and its Implications for Halo Density Profile and Self-interacting Dark Matter](https://arxiv.org/abs/0002451v2); [Sensitivity and Insensitivity of Galaxy Cluster Surveys to New Physics](https://arxiv.org/abs/0709.3442v2)
+
+**Its takeaways:**
+
+- SIDM halos show a tight correlation with baryonic distributions, suggesting dark matter self-interactions could influence galaxy formation processes.
+- SIDM models produce distinct structural differences in massive haloes compared to CDM, which may be tested against observational data.
+- The interplay between SIDM and baryonic physics leads to complex halo evolution, which depends on halo mass and morphology.
+- Core-like dark matter halos can explain the Tully-Fisher relation, supporting the idea of modified density profiles in dark matter models.
+
+**Next test it wants:** Analyze the kinematics of stellar streams in dwarf galaxies to test for dark matter subhalo interactions, which could provide insights into the distribution and properties of dark matter.
+
+**Datasets it went looking for:** Dark matter halo profiles in spiral galaxies; Velocity dispersion data for dwarf galaxies; Galaxy cluster dark matter substructure
+
 ## 2026-12-28 17:23 UTC
 
 **Thinking:** The data suggests dark matter may have a cored halo structure with a sharp transition to a power-law density profile, which is inconsistent with the standard NFW profile. While MOND performs better on some metrics, it fails in others like wide binary stars and gamma rays. The results are ambiguous about the nature of dark matter, with some supporting self-interacting dark matter and others favoring modified gravity.
