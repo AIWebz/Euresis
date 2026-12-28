@@ -84041,6 +84041,36 @@
    "median": 3.209,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Fuzzy Wave Halo #14024": {
+   "expr": "1/(x*(1 + x**0.3)**1.5*(1 + x**1.7)**0.6*(1 + x**2.4)**0.7)",
+   "median": 2.501,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Baryonic Feedback Halo #14025": {
+   "expr": "1/(x*(1 + x**0.5)**1.4*(1 + x**1.8)**0.6*(1 + x**2.4)**0.5)",
+   "median": 2.311,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Einasto \u03b1=0.827": {
+   "expr": "exp(-(2/0.827)*(x**0.827-1))",
+   "median": 4.334,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(0.77,2.41,0.5)": {
+   "expr": "x**(-0.5)*(1+x**0.77)**((0.5-2.41)/0.77)",
+   "median": 3.168,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2.0,2.78,0.73) with cut-off at 24.8 r_s": {
+   "expr": "x**(-0.73)*(1+x**2.0)**((0.73-2.78)/2.0)*exp(-x/24.8)",
+   "median": 3.496,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
