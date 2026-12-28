@@ -272,3 +272,5 @@
 - 2026-12-28 05:28 dark-matter data feeds: 2411 datasets read so far, 0 confirmed relations this slice
 - 2026-12-28 05:54 segment end: 7665 halo shapes tried, 64 beat the standard models on half A (1771 s)
 - 2026-12-28 05:55 segment start (budget 30 min; 7665 halo shapes tried so far)
+- 2026-12-28 05:57 THINKING: Dark matter halos exhibit a core-cusp transition with a sharp density profile change, which may be explained by self-interactions or non-standard particle physics. — needs: Precise measurements of dark matter halo density profiles in galaxy clusters; Observations of dark matter distribution in dwarf galaxies; Detailed analysis of stellar stream density gaps for dark subhalo interactions — read 4 new arXiv papers (126 s)
+- 2026-12-28 05:57 dark-matter data feeds: 2411 datasets read so far, 0 confirmed relations this slice

@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-28 05:57 UTC
+
+**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law profile. However, the results are not conclusive, and MOND performs poorly in median fits despite being favored in total likelihood. The need for more precise observations of halo structures and dynamics remains critical.
+
+**Hypothesis:** Dark matter halos exhibit a core-cusp transition with a sharp density profile change, which may be explained by self-interactions or non-standard particle physics.
+
+**What it needs:** Precise measurements of dark matter halo density profiles in galaxy clusters; Observations of dark matter distribution in dwarf galaxies; Detailed analysis of stellar stream density gaps for dark subhalo interactions
+
+**Papers it read:** [The core-cusp problem in cold dark matter halos and supernova feedback: Effects of Mass Loss](https://arxiv.org/abs/1106.2864v1); [Higher rank polar MSW indices on compact Calabi--Yau threefolds through worldsheet construction](https://arxiv.org/abs/2612.41451v1); [Rotation numbers of Siegel disks and the growth of entire functions](https://arxiv.org/abs/2612.41412v1); [The section conjecture over function fields of powers of curves](https://arxiv.org/abs/2612.41407v1)
+
+**Its takeaways:**
+
+- This study highlights the core-cusp problem in cold dark matter halos and suggests that gas removal from galaxy centers could affect the density profiles of dark matter halos, which may help resolve discrepancies between simulations and observations.
+- This abstract discusses advanced mathematical concepts in string theory and Calabi-Yau manifolds, which are unrelated to dark matter observations and do not directly impact the findings on dark matter.
+- This abstract focuses on complex mathematical structures in dynamical systems and transcendental functions, which are not directly relevant to dark matter research or the results presented.
+- This abstract delves into algebraic geometry and fundamental group classifications, which are not directly related to dark matter observations or the results presented.
+
+**Next test it wants:** Conduct a detailed analysis of the kinematics of dwarf galaxy satellites to test the predictions of different dark matter halo models and modified gravity theories.
+
+**Datasets it went looking for:** Gaia DR3 stellar stream data; SDSS dark matter halo profiles; LZ dark matter detection limits
+
 ## 2026-12-28 05:28 UTC
 
 **Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and data sets. MOND performs better in some cases, but fails in others, indicating that the true nature of dark matter remains ambiguous.
