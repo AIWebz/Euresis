@@ -336,3 +336,4 @@
 - 2026-12-28 11:07 segment end: 9643 halo shapes tried, 83 beat the standard models on half A (1783 s)
 - 2026-12-28 11:07 segment start (budget 30 min; 9643 halo shapes tried so far)
 - 2026-12-28 11:10 THINKING: Dark matter halos may have a near-flat core with a sharp transition to a power-law profile, and this structure could explain the observed galaxy dynamics without requiring modified gravity. — needs: Observations of dark matter halo profiles in galaxy clusters; More data on the mass-to-light ratios of dwarf galaxies; Detailed analysis of the gravitational effects of dark subhalos in stellar strea — read 8 new arXiv papers (155 s)
+- 2026-12-28 11:11 dark-matter data feeds: 2500 datasets read so far, 0 confirmed relations this slice
