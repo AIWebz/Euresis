@@ -302,3 +302,5 @@
 - 2026-12-28 08:19 segment end: 8622 halo shapes tried, 73 beat the standard models on half A (1770 s)
 - 2026-12-28 08:19 segment start (budget 24 min; 8622 halo shapes tried so far)
 - 2026-12-28 08:21 THINKING: Dark matter halos exhibit a core-cusp transition with a near-flat core and a sharp transition to a power-law profile, which could be explained by self-interacting dark matter or modified gravity. — needs: Detailed analysis of the core-cusp transition in galaxy clusters; More precise measurements of dark matter halo profiles in dwarf galaxies; Observations of dark matter interactions in high-resolution simulations — read 9 new arXiv papers (123 s)
+- 2026-12-28 08:25 dark-matter data feeds: 2500 datasets read so far, 15 confirmed relations this slice
+- 2026-12-28 08:29 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.18)*(1+x**3.16)**((0.18-1.98)/3.16) [Zhao (α,β,γ)=(3.16,1.98,0.18)] — half A: 1.593 vs pseudo-isothermal (cored) 1.874; replication half B: 1.47 vs pseudo-isothermal (cored) 1.881 (wins 0.623) [dar-4bccf46d42f1] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
