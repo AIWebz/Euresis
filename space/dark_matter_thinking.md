@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-28 10:40 UTC
+
+**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and data sets. MOND performs poorly in median fits but is favored in some cases, indicating a possible need for a hybrid approach. The lack of a definitive signal in gamma-ray or direct detection experiments suggests dark matter may not be easily detectable through conventional methods.
+
+**Hypothesis:** Dark matter may consist of a self-interacting particle that forms cored halos with a sharp transition to a power-law density profile, which could explain the observed rotation curves and halo structures without requiring a cuspy NFW profile.
+
+**What it needs:** More detailed observations of dark matter halo profiles in galaxy clusters; High-resolution data on dark matter subhalo interactions in dwarf galaxy streams; Improved constraints on self-interacting dark matter cross-sections from direct detection experiments
+
+**Papers it read:** [Weakly Self-Interacting Dark Matter and the Structure of Dark Halos](https://arxiv.org/abs/0006134v4); [The structure and evolution of weakly self-interacting cold dark matter halos](https://arxiv.org/abs/0002409v4); [Dark Matter Polytonality: Signatures of Fractional Self-Interacting Dark Matter on Halo Structure](https://arxiv.org/abs/2612.17819v1); [The overconcentrated dark halo in the strong lens SDSS J0946+1006 is a subhalo: evidence for self interacting dark matter?](https://arxiv.org/abs/2411.08565v1); [Neutrinos in IceCube/KM3NeT as probes of Dark Matter Substructures in Galaxy Clusters](https://arxiv.org/abs/1206.1322v2); [A test of linearity of the ratio of dark matter to baryonic matter in galaxy clusters](https://arxiv.org/abs/2212.02326v2); [The Structure of Dark Matter Halos in an Annihilating Dark Matter Model](https://arxiv.org/abs/0106542v2); [Halo Radius (Splashback Radius) of Groups and Clusters of Galaxies on small scales](https://arxiv.org/abs/2406.09806v1); [A Cusp-Core like challenge for Modified Newtonian Dynamics](https://arxiv.org/abs/1906.07823v1); [Newtonian Fractional-Dimension Gravity and MOND](https://arxiv.org/abs/2003.05784v4); [Extensions to $Λ$CDM at Intermediate Redshifts to Solve the Tensions ?](https://arxiv.org/abs/2305.02913v1)
+
+**Its takeaways:**
+
+- Self-interacting dark matter can lead to core formation in dark halos, which aligns with observations of dwarf galaxy rotation curves.
+- Weak self-interactions can create isothermal cores in dark matter halos, matching observed dark matter profiles in dwarf galaxies.
+- Fractional self-interacting dark matter (fSIDM) suggests a mix of self-interacting and collisionless dark matter, offering a more general framework for halo structure.
+- The overconcentrated dark halo in SDSS J0946+1006 could indicate self-interacting dark matter if the subhalo is at a different redshift.
+
+**Next test it wants:** Analyze the distribution of dark matter subhalos in the GD-1 stellar stream to test for potential dark matter interactions.
+
+**Datasets it went looking for:** Gaia DR3 halo star distribution data; SDSS galaxy rotation curve measurements; Dark matter subhalo simulation datasets
+
 ## 2026-12-28 10:17 UTC
 
 **Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law profile. However, the results are mixed, with some models preferring dark matter and others favoring MOND. The lack of a consistent dark matter signal in gamma rays and the failure of ultra-light dark matter to match observations remain ambiguous.
