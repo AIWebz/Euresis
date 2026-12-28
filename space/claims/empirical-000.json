@@ -430332,10 +430332,15 @@
   "verifier": "held-out-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "doi": "10.5281/zenodo.23875628",
+   "held_out_r2": 0.9622,
+   "held_out_rows": 931,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
   "id": "emp-3a585c304f62",
   "kind": "empirical",
-  "novelty": "not checked",
+  "novelty": "KNOWN: telescope photometry pipeline quantities (flux, background, centroids \u2014 instrument systematics) \u2014 not a discovery",
   "payload": {
    "dataset": "3d8503cab0c37d34.csv",
    "doi": "10.5281/zenodo.23875628",
@@ -430350,7 +430355,88 @@
   },
   "source": "datafeeds.py",
   "statement": "In 'The Sydney Radio Star Catalogue version 2.0' (Zenodo, doi 10.5281/zenodo.23875628): 'Int_flux_mean' follows a power law in 'Peak_flux_mean' (R\u00b2 = 0.964 on the discovery half)",
-  "status": "candidate",
-  "verifier": null
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23875628",
+   "held_out_r2": 0.9374,
+   "held_out_rows": 931,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-10d1ac6f9917",
+  "kind": "empirical",
+  "novelty": "KNOWN: telescope photometry pipeline quantities (flux, background, centroids \u2014 instrument systematics) \u2014 not a discovery",
+  "payload": {
+   "dataset": "3d8503cab0c37d34.csv",
+   "doi": "10.5281/zenodo.23875628",
+   "form": "power law",
+   "params": [
+    0.016327987190592638,
+    1.0013023488867436
+   ],
+   "seed": 3482905068,
+   "x": "Peak_flux_mean",
+   "y": "Int_flux_median"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The Sydney Radio Star Catalogue version 2.0' (Zenodo, doi 10.5281/zenodo.23875628): 'Int_flux_median' follows a power law in 'Peak_flux_mean' (R\u00b2 = 0.935 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23875628",
+   "held_out_r2": 0.8996,
+   "held_out_rows": 931,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-b582670e7d82",
+  "kind": "empirical",
+  "novelty": "KNOWN: telescope photometry pipeline quantities (flux, background, centroids \u2014 instrument systematics) \u2014 not a discovery",
+  "payload": {
+   "dataset": "3d8503cab0c37d34.csv",
+   "doi": "10.5281/zenodo.23875628",
+   "form": "power law",
+   "params": [
+    0.3571349361365353,
+    1.173111548392377
+   ],
+   "seed": 3482905068,
+   "x": "Peak_flux_mean",
+   "y": "Int_flux_max"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The Sydney Radio Star Catalogue version 2.0' (Zenodo, doi 10.5281/zenodo.23875628): 'Int_flux_max' follows a power law in 'Peak_flux_mean' (R\u00b2 = 0.903 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23875628",
+   "held_out_r2": 0.9373,
+   "held_out_rows": 931,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-f2139ccffc3b",
+  "kind": "empirical",
+  "novelty": "KNOWN: telescope photometry pipeline quantities (flux, background, centroids \u2014 instrument systematics) \u2014 not a discovery",
+  "payload": {
+   "dataset": "3d8503cab0c37d34.csv",
+   "doi": "10.5281/zenodo.23875628",
+   "form": "power law",
+   "params": [
+    0.13850897708660853,
+    1.0317228262795235
+   ],
+   "seed": 3482905068,
+   "x": "Peak_flux_median",
+   "y": "Int_flux_mean"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The Sydney Radio Star Catalogue version 2.0' (Zenodo, doi 10.5281/zenodo.23875628): 'Int_flux_mean' follows a power law in 'Peak_flux_median' (R\u00b2 = 0.930 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
