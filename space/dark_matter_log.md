@@ -271,3 +271,4 @@
 - 2026-12-28 05:28 THINKING: Dark matter halos exhibit a core-cusp transition, with a sharp density profile that could be explained by self-interacting dark matter or a modified gravity approach. — needs: Observations of dark matter halo profiles in galaxy clusters; More detailed data on dwarf galaxy rotation curves; Data on the velocity dispersion of stars in the outer regions of galaxy clusters — read 0 new arXiv papers (164 s)
 - 2026-12-28 05:28 dark-matter data feeds: 2411 datasets read so far, 0 confirmed relations this slice
 - 2026-12-28 05:54 segment end: 7665 halo shapes tried, 64 beat the standard models on half A (1771 s)
+- 2026-12-28 05:55 segment start (budget 30 min; 7665 halo shapes tried so far)
