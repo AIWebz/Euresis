@@ -51,6 +51,31 @@ def arxiv(query: str, n=5, sort="relevance") -> list[dict]:
     return out
 
 
+def openalex(query: str, n=10, sort="relevance") -> list[dict]:
+    """Paper search through OpenAlex (free, no key) — used when arXiv is rate-limiting or down."""
+    order = "&sort=publication_date:desc" if sort == "submittedDate" else ""
+    q = urllib.parse.quote(f"{query} dark matter" if "dark matter" not in query.lower() else query)
+    url = (f"https://api.openalex.org/works?filter=title_and_abstract.search:{q},has_abstract:true,type:article|preprint"
+           f"&per_page={n}{order}&select=id,doi,title,publication_date,abstract_inverted_index")
+    out = []
+    for w in json.loads(_get(url)).get("results", []):
+        inv = w.get("abstract_inverted_index") or {}
+        words = sorted((i, t) for t, idx in inv.items() for i in idx)
+        out.append({"id": (w.get("doi") or w.get("id") or "").rsplit("/", 1)[-1] if not w.get("doi")
+                    else w["doi"].replace("https://doi.org/", "doi:"),
+                    "title": " ".join((w.get("title") or "").split()),
+                    "summary": " ".join(t for _, t in words),
+                    "published": (w.get("publication_date") or "")[:10]})
+    return [p for p in out if p["title"] and len(p["summary"]) > 200 and "10.5281/" not in p["id"]]  # drop Zenodo uploads
+
+
+def search_papers(query: str, n=10, sort="relevance") -> list[dict]:
+    try:
+        return arxiv(query, n, sort)
+    except Exception:                                 # arXiv busy or unreachable: fall back to OpenAlex
+        return openalex(query, n, sort)
+
+
 def wikipedia(topic: str) -> str:
     t = urllib.parse.quote(topic.strip().replace(" ", "_"))
     try:
@@ -159,13 +184,13 @@ def think(st: dict, minutes: float = 4, echo=print) -> dict | None:
             break
         try:
             seen = {x["id"] for x in papers} | {x["id"] for x in found}
-            new = [p for p in arxiv(q, 10) if p["id"] not in seen][:4]   # skip papers it already read
+            new = [p for p in search_papers(q, 10) if p["id"] not in seen][:4]   # skip papers it already read
             if not new:                                   # all read: take the newest papers on the topic instead
                 time.sleep(3)
-                new = [p for p in arxiv(q, 10, "submittedDate") if p["id"] not in seen][:4]
+                new = [p for p in search_papers(q, 10, "submittedDate") if p["id"] not in seen][:4]
             found += [{**p, "query": q} for p in new]
         except Exception as e:
-            echo(f"  arXiv search '{q}' failed: {type(e).__name__}")
+            echo(f"  paper search '{q}' failed (arXiv and OpenAlex): {type(e).__name__}")
         time.sleep(3)                                     # arXiv asks for ≥3 s between requests
     wiki = wikipedia(str(j.get("wikipedia") or "")) if j.get("wikipedia") else ""
     take = None
