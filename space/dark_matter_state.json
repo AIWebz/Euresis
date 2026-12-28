@@ -48521,6 +48521,30 @@
    "median": 3.26,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Self-Interacting Halo #8104": {
+   "expr": "1/(x*(1 + x**0.5)**1.5*(1 + x**0.3)**1.2*(1 + x**0.05)**1.8)",
+   "median": 2.782,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Einasto \u03b1=1.247": {
+   "expr": "exp(-(2/1.247)*(x**1.247-1))",
+   "median": 5.876,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(4.28,4.05,0.22)": {
+   "expr": "x**(-0.22)*(1+x**4.28)**((0.22-4.05)/4.28)",
+   "median": 6.743,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Einasto \u03b1=1.304": {
+   "expr": "exp(-(2/1.304)*(x**1.304-1))",
+   "median": 6.621,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
