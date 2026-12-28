@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-28 10:17 UTC
+
+**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law profile. However, the results are mixed, with some models preferring dark matter and others favoring MOND. The lack of a consistent dark matter signal in gamma rays and the failure of ultra-light dark matter to match observations remain ambiguous.
+
+**Hypothesis:** Dark matter halos exhibit a cored structure with a sharp transition to a power-law profile, which could explain the observed galaxy rotation curves without requiring exotic dark matter particles.
+
+**What it needs:** Observations of dark matter halo profiles in galaxy clusters; More precise measurements of dark matter halo mass-to-light ratios in dwarf galaxies; Data on dark matter self-interaction cross-sections in different environments
+
+**Papers it read:** [Galaxy-Cluster Cool Cores as Calorimeters of Evaporating Primordial Black Holes](https://arxiv.org/abs/2612.41266v1); [Extreme Cusp Lensing Anomalies as Probes of Dense Dark Matter Subhalos](https://arxiv.org/abs/2612.36317v1); [Multi-phase criticality with inert doublet dark matter](https://arxiv.org/abs/2612.30963v1); [Astrophysical rates of gravitational wave lensing by dark matter subhalos](https://arxiv.org/abs/2612.07753v1); [Do old globular clusters in low mass galaxies disprove modified gravity?](https://arxiv.org/abs/2307.03202v1); [Dark Matter and Dark Energy as Effects of Quantum Gravity](https://arxiv.org/abs/1009.1369v1); [Dark Matter in Fractional Gravity I: Astrophysical Tests on Galactic Scales](https://arxiv.org/abs/2303.15767v1); [Empirical Evidence of Non-Minimally Coupled Dark Matter in the Dynamics of Local Spiral Galaxies?](https://arxiv.org/abs/2203.00572v2)
+
+**Its takeaways:**
+
+- The study suggests that primordial black holes could contribute to dark matter by heating galaxy clusters through lepton interactions, which could be tested against observed X-ray cooling luminosity.
+- Extreme cusp lensing anomalies may indicate dense dark matter subhalos, offering a way to probe dark matter substructure through gravitational lensing of quasars.
+- Inert doublet dark matter models provide a framework for understanding dark matter with multi-TeV masses and annihilation processes, potentially explaining cosmic structure formation.
+- Gravitational wave lensing by dark matter subhalos can be used to probe dark matter properties, including self-interacting dark matter scenarios that enhance lensing cross-sections.
+
+**Next test it wants:** Investigate the correlation between dark matter subhalo encounters and stellar stream density gaps using Gaia data to test for dark matter's gravitational influence.
+
+**Datasets it went looking for:** Gaia DR3 stellar stream data; HI rotation curves for 568 galaxies; Dark matter halo profiles in galaxy clusters
+
 ## 2026-12-28 09:47 UTC
 
 **Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law profile. However, the results are inconclusive, as some models prefer cores and others prefer cusps. MOND performs poorly in median fits but is favored in total likelihood. The evidence for self-interacting dark matter is tentative, and fuzzy dark matter fails to explain galaxy cores. More data is needed to clarify these ambiguities.
