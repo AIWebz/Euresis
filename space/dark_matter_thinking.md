@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-28 09:16 UTC
+
+**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and datasets, making it ambiguous whether this is a universal feature or an artifact of specific models. The preference for MOND in some cases challenges the necessity of dark matter, but the lack of confirmation in other tests leaves room for both interpretations.
+
+**Hypothesis:** Dark matter halos exhibit a core-like structure with a sharp transition to a power-law density profile, which could be explained by self-interacting dark matter or modified gravity.
+
+**What it needs:** Observational data on galaxy clusters showing core-cusp transitions; Detailed measurements of dark matter halo profiles in different environments; High-resolution simulations of dark matter halo formation under various theories
+
+**Papers it read:** [Improved Bounds on the Dark Matter-Neutrino Cross Section using LSBGs](https://arxiv.org/abs/2611.17922v1); [Universal Dark-matter Density Profiles of Cosmic Filaments](https://arxiv.org/abs/2604.05033v2); [Constraints on self-interacting Bose-Einstein condensate dark matter using large-scale observables](https://arxiv.org/abs/2108.07496v4); [Galactic halos of self-interacting dark matter](https://arxiv.org/abs/9912558v1); [DarkSUSY 6 : An Advanced Tool to Compute Dark Matter Properties Numerically](https://arxiv.org/abs/1802.03399v2); [The impact of inelastic self-interacting dark matter on the dark matter structure of a Milky Way halo](https://arxiv.org/abs/2010.08562v1); [ETHOS - An Effective Theory of Structure Formation: Dark matter physics as a possible explanation of the small-scale CDM problems](https://arxiv.org/abs/1512.05349v2); [The Frontier-E Simulation: Exascale Hydrodynamics for Cosmological Surveys](https://arxiv.org/abs/2612.34287v1); [Infrared Renormalization-Group Flow and Galactic Rotation Curves in Effective Field Theory of Gravity](https://arxiv.org/abs/2612.14152v1); [The Redshift-Space Cluster-Galaxy Cross-Correlation as a Probe of Gravity on Cosmic Scales](https://arxiv.org/abs/2610.37782v1); [Analytic and numerical study of dark matter halos in the Horndeski theory](https://arxiv.org/abs/2610.22819v1)
+
+**Its takeaways:**
+
+- The study on LSBGs suggests that dark matter-neutrino interactions may be constrained more effectively by considering energy transfer from supernovae, which could refine our understanding of dark matter properties and its interaction mechanisms.
+- The analysis of cosmic filaments shows that the density profiles of dark matter in filaments are influenced by the re-centering algorithm, indicating a need for more accurate methods to model dark matter distribution in large-scale structures.
+- The constraints on self-interacting Bose-Einstein condensate dark matter suggest that self-interactions could potentially address the cusp-core problem, but the results are dependent on specific assumptions about the initial state of dark matter.
+- The study on galactic halos indicates that self-interacting dark matter can lead to less centrally concentrated structures, supporting the idea that dark matter self-interactions might resolve discrepancies in galaxy formation simulations.
+
+**Next test it wants:** Conduct a detailed analysis of the gamma-ray emissions from dwarf galaxies using the latest data to further test the hypothesis of dark matter annihilation and its implications for dark matter properties.
+
+**Datasets it went looking for:** SDSS galaxy cluster dark matter halo profiles; Gaia DR3 halo star density distribution; HI Nearby Galaxy Survey rotation curves
+
 ## 2026-12-28 08:46 UTC
 
 **Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law profile. While MOND performs better in some cases, it fails in others, and dark matter models remain competitive. The ambiguity lies in whether the observed core-cusp transition is due to dark matter properties or other factors.
