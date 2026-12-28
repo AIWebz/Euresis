@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-28 08:21 UTC
+
+**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law profile. However, the results are mixed, with some preferring dark matter models and others favoring MOND. The lack of a consistent dark matter signal in gamma rays and the Newtonian behavior of gravity at low accelerations complicates the picture.
+
+**Hypothesis:** Dark matter halos exhibit a core-cusp transition with a near-flat core and a sharp transition to a power-law profile, which could be explained by self-interacting dark matter or modified gravity.
+
+**What it needs:** Detailed analysis of the core-cusp transition in galaxy clusters; More precise measurements of dark matter halo profiles in dwarf galaxies; Observations of dark matter interactions in high-resolution simulations
+
+**Papers it read:** [Fuzzy Dark Matter and Dark Matter Halo Cores](https://arxiv.org/abs/2006.11111v4); [Central densities of dark matter halos in FIRE-2 simulations of low-mass galaxies with cold dark matter and self-interacting dark matter](https://arxiv.org/abs/2501.16602v2); [Core-Cusp revisited and Dark Matter Phase Transition Constrained at O(0.1) eV with LSB Rotation Curve](https://arxiv.org/abs/1107.5560v2); [Halo formation and evolution in scalar field dark matter and cold dark matter: New insights from the fluid approach](https://arxiv.org/abs/2305.12982v3); [The large cores of dark matter and globular clusters in AS1063. Possible evidence of self-interacting dark matter. Or not](https://arxiv.org/abs/2602.15940v1); [A deep learning measurement of self-interacting dark matter in the massive galaxy cluster A2744](https://arxiv.org/abs/2612.00145v1); [Distinguishing Dark Matter, Modified Gravity, and Modified Inertia with the Inner and Outer Parts of Galactic Rotation Curves](https://arxiv.org/abs/2207.11069v4); [Testing modified gravity at large distances with the HI Nearby Galaxy Survey's rotation curves](https://arxiv.org/abs/1212.5167v2); [Imprints of Chameleon f(R) Gravity on Galaxy Rotation Curves](https://arxiv.org/abs/1805.12221v2)
+
+**Its takeaways:**
+
+- FDM may resolve the core-cusp problem for low-mass galaxies by producing core-like structures, aligning with observed halo density profiles.
+- Baryonic feedback and self-interactions in SIDM models can convert dark matter cusps into cores, providing an alternative explanation for observed core structures.
+- The BDM model proposes a phase transition between hot and cold dark matter, offering a framework to explain cored dark matter halos with relativistic and nonrelativistic components.
+- SFDM-TF simulations suggest that scalar field dark matter can resolve the cusp-core problem, but discrepancies highlight the need for more refined models.
+
+**Next test it wants:** Conduct a detailed analysis of the gamma-ray emissions from dwarf galaxies to further constrain dark matter annihilation cross-sections and test predictions from various dark matter models.
+
+**Datasets it went looking for:** SDSS dark matter halo profiles; Gaia DR3 stellar stream data; LZ dark matter detection limits
+
 ## 2026-12-28 07:52 UTC
 
 **Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law profile. However, the results are mixed, with some models preferring dark matter and others favoring modified gravity. The evidence for self-interacting dark matter is weak, and fuzzy dark matter fails to explain observed galaxy cores. Overall, the nature of dark matter remains ambiguous.
