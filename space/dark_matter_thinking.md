@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-28 12:34 UTC
+
+**Thinking:** The data suggests that dark matter may have a cored profile rather than a cuspy one, with some evidence supporting modified gravity theories like MOND. However, the results are inconsistent, and no single theory is fully confirmed. The recurring pattern of a near-flat core with a sharp turn to a power-law density profile is intriguing but not yet definitive.
+
+**Hypothesis:** Dark matter halos may have a core-cusp transition that depends on the local gravitational environment and the mass of the host galaxy.
+
+**What it needs:** Detailed observations of dark matter halo profiles in galaxy clusters; High-resolution data on dwarf galaxy rotation curves; Precise measurements of dark matter distribution in galaxy mergers
+
+**Papers it read:** [The structure of dark matter halos. Observation versus theory](https://arxiv.org/abs/9703057v1); [Does Fornax have a cored halo? Implications for the nature of dark matter](https://arxiv.org/abs/1806.09591v3); [A universal scaling relation incorporating the cusp-to-core transition of dark matter haloes](https://arxiv.org/abs/2407.03614v2); [Geodetic precession and strong gravitational lensing in the dynamical Chern-Simons modified gravity](https://arxiv.org/abs/1005.1325v2); [Modifying Gravity: You Can't Always Get What You Want](https://arxiv.org/abs/1201.1697v1); [Dwarf Galaxies without Dark Matter: constraints on Modified Gravity](https://arxiv.org/abs/1912.08592v2); [Fingerprints of modified gravity on galaxies in voids](https://arxiv.org/abs/2207.12917v1)
+
+**Its takeaways:**
+
+- The observed dark matter halo structure in dwarf galaxies aligns with theoretical models, but simulations predict a cusp while observations suggest a core, indicating possible issues with current dark matter theories.
+- The Fornax dwarf galaxy's globular clusters suggest a cored dark matter halo, conflicting with simulations predicting a cusp, implying a need to re-examine dark matter properties.
+- A universal scaling relation for dark matter haloes incorporates the cusp-to-core transition, offering a theoretical framework to better understand dark matter dynamics.
+- Modified gravity theories like dynamical Chern-Simons gravity alter geodetic precession and lensing, but these effects are not observed in current data.
+
+**Next test it wants:** Measurements of the velocity dispersion in dwarf galaxy cores to determine whether they support cored or cuspy dark matter profiles.
+
+**Datasets it went looking for:** Gaia DR3 halo star distribution data; SPARC galaxy rotation curve data; SDSS dark matter halo profiles
+
 ## 2026-12-28 12:12 UTC
 
 **Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law profile. However, the results are inconclusive, as some models prefer dark matter while others suggest modified gravity. The evidence for MOND is mixed, with some support but worse fits overall.
