@@ -2,6 +2,26 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-28 03:05 UTC
+
+**Thinking:** The data suggests that dark matter halos may have cored structures rather than cusps, with some evidence supporting modified gravity models like MOND. However, the results are inconsistent, and the best overall fit remains uncertain. The recurring winner in halo shape models is a near-flat core with a sharp transition to a power-law density profile, but this is not definitive. The evidence for dark matter is strong in some contexts, like dwarf galaxy mass-to-light ratios, but weak in others, like gamma-ray signals.
+
+**Hypothesis:** Dark matter halos may exhibit a core-cusp transition influenced by baryonic feedback, with a near-flat core and a sharp density drop-off at larger radii.
+
+**What it needs:** High-resolution simulations of dark matter halo formation with baryonic feedback; Independent verification of the cored halo profile in galaxy clusters; Measurement of dark matter distribution in dwarf galaxies using gravitational lensing
+
+**Papers it read:** [The Core-Cusp Problem in Cold Dark Matter Halos and Supernova Feedback: Effects of Oscillation](https://arxiv.org/abs/1206.5412v3); [Rotational Velocity Curves in the Milky Way as a Test of Modified Gravity](https://arxiv.org/abs/1411.6701v2); [Periodic relativity: deflection of light, acceleration, rotation curves](https://arxiv.org/abs/0805.2233v5)
+
+**Its takeaways:**
+
+- This study suggests that oscillating potentials from supernova feedback can influence dark matter halos, potentially resolving the core-cusp problem by modifying the gravitational potential through resonance effects.
+- The results indicate that modified gravity models like MOG can explain the Milky Way's rotation curve without dark matter, whereas MOND does not align with the observed data.
+- This theory proposes a new approach to galaxy rotation curves using a second solution to Einstein's field equations, showing potential in explaining observed phenomena without dark matter.
+
+**Next test it wants:** Measure the gravitational lensing effects of dark matter halos in distant galaxy clusters to distinguish between dark matter and modified gravity models.
+
+**Datasets it went looking for:** SDSS galaxy rotation curve data; Gaia DR3 halo star kinematics; Dark matter halo mass profiles in galaxy clusters
+
 ## 2026-12-28 02:38 UTC
 
 **Thinking:** The data suggests that dark matter halos may have cored structures rather than cuspy ones, with a sharp transition to a power-law profile. While MOND performs better in some aspects, the results are inconsistent and do not conclusively favor one theory over another. The ambiguity lies in the lack of a clear, consistent model that explains all observations.
