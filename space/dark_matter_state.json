@@ -79877,6 +79877,42 @@
    "median": 2.406,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Self-Interacting Halo #13330": {
+   "expr": "1/(x*(1 + x**0.5)**1.5*(1 + x**2.0)**0.6*(1 + x**1.3)**0.8)",
+   "median": 2.288,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Fuzzy Wave Halo #13331": {
+   "expr": "1/(x*(1 + x**0.4)**1.2*(1 + x**2.5)**0.7*(1 + x**1.1)**0.9)",
+   "median": 2.337,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm Dark Matter Halo #13332": {
+   "expr": "1/(x*(1 + x**0.6)**1.4*(1 + x**2.0)**0.5*(1 + x**1.5)**0.8)",
+   "median": 2.253,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Baryonic Feedback Halo #13333": {
+   "expr": "1/(x*(1 + x**0.5)**1.3*(1 + x**2.2)**0.6*(1 + x**1.2)**0.9)",
+   "median": 2.267,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(4.07,2.2,1.02)": {
+   "expr": "x**(-1.02)*(1+x**4.07)**((1.02-2.2)/4.07)",
+   "median": 2.559,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2.25,1.9,1.12)": {
+   "expr": "x**(-1.12)*(1+x**2.25)**((1.12-1.9)/2.25)",
+   "median": 2.004,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
@@ -83253,45 +83289,22 @@
   "10.5281/zenodo.23934750FigI2_Illustris_radial_cascade_mh_star_2.csv",
   "10.5281/zenodo.23934750Fig12_Production_reheating_inflation_6.csv",
   "10.5281/zenodo.23934750Table1_smallest_structure_recomputed.csv",
-  "10.5281/zenodo.23934750FigH3_ke_vs_t_for_illustris_10.csv"
+  "10.5281/zenodo.23934750FigH3_ke_vs_t_for_illustris_10.csv",
+  "10.5281/zenodo.23189034Fig5_Profiles_M850_Lw10_vw0.2.csv",
+  "10.5281/zenodo.23189034Fig4_Convergence_v2.csv",
+  "10.5281/zenodo.23189034Fig1b_LightHiggs_tt_gg_v2.csv",
+  "10.5281/zenodo.23189034Fig1a_SMEFT_tt_gg_v2.csv",
+  "10.5281/zenodo.23189034Fig2a_SMEFT_tt_tq_v2.csv",
+  "10.5281/zenodo.23189034Fig2b_LightHiggs_tt_tq_v2.csv",
+  "10.5281/zenodo.23189034Fig3a_SMEFT_AllProcesses_v2.csv",
+  "10.5281/zenodo.23189034Fig6_Velocities_Second_order.csv",
+  "10.5281/zenodo.23189034Fig5_Profiles_M600_Lw7_vw0.2.csv",
+  "10.5281/zenodo.23189034Fig6_Pressure_Ratios.csv",
+  "10.5281/zenodo.23189034Fig3b_LightHiggs_AllProcesses_v2.csv",
+  "10.5281/zenodo.23189034fig7_ratio_maps_data.csv"
  ],
  "feeds_query": 149,
  "papers": [
-  {
-   "id": "0911.1829v1",
-   "title": "Density profiles and voids in modified gravity models",
-   "query": "modified gravity halo profiles"
-  },
-  {
-   "id": "2301.02970v1",
-   "title": "An emulator-based halo model in modified gravity -- I. The halo concentration-mass relation and density profile",
-   "query": "modified gravity halo profiles"
-  },
-  {
-   "id": "1110.2177v1",
-   "title": "Halo Scale Predictions of Symmetron Modified Gravity",
-   "query": "modified gravity halo profiles"
-  },
-  {
-   "id": "2404.01383v1",
-   "title": "Dianoga SIDM: galaxy cluster self-interacting dark matter simulations",
-   "query": "self-interacting dark matter galaxy clusters"
-  },
-  {
-   "id": "1608.08630v1",
-   "title": "In the Wake of Dark Giants: New Signatures of Dark Matter Self Interactions in Equal Mass Mergers of Galaxy Clusters",
-   "query": "self-interacting dark matter galaxy clusters"
-  },
-  {
-   "id": "2008.08464v2",
-   "title": "Galactic Center constraints on self-interacting sterile neutrinos from fermionic dark matter (\"ino\") models",
-   "query": "self-interacting dark matter galaxy clusters"
-  },
-  {
-   "id": "1305.4465v1",
-   "title": "Scaling relations of the slightly self-interacting cold dark matter in galaxies and clusters",
-   "query": "self-interacting dark matter galaxy clusters"
-  },
   {
    "id": "2501.03761v1",
    "title": "Implications of the intriguing constant inner mass surface density observed in dark matter halos",
@@ -84256,41 +84269,45 @@
    "id": "2611.26785v1",
    "title": "SciPIC-lite: A flexible Halo Occupation Distribution pipeline aimed at clustering observables",
    "query": "Cored dark matter halos observations"
+  },
+  {
+   "id": "2012.00977v2",
+   "title": "Shock and Splash: Gas and Dark Matter Halo Boundaries around LambdaCDM Galaxy Clusters",
+   "query": "Dark matter halo structure in galaxy clusters"
+  },
+  {
+   "id": "2610.09987v2",
+   "title": "Is MOND an effect of cosmic frame-dragging \u00e0 la Mach?",
+   "query": "Modified gravity and galaxy dynamics"
+  },
+  {
+   "id": "2609.26517v2",
+   "title": "Gravitational-Susceptibility Dip Behind DESI's results: Addressing the Phantom Crossing by Local limit of Nonlocal Gravity",
+   "query": "Modified gravity and galaxy dynamics"
+  },
+  {
+   "id": "0006344v2",
+   "title": "Self-Interacting Dark Matter",
+   "query": "Self-interacting dark matter observations"
+  },
+  {
+   "id": "1311.6386v2",
+   "title": "Direct detection of dark matter in universal bound states",
+   "query": "Self-interacting dark matter observations"
+  },
+  {
+   "id": "0909.5499v3",
+   "title": "Leptonic Indirect Detection Signals from Strongly Interacting Asymmetric Dark Matter",
+   "query": "Self-interacting dark matter observations"
+  },
+  {
+   "id": "1204.0514v1",
+   "title": "Multiple Dark Matter as a self-regulating mechanism for dark sector interactions",
+   "query": "Self-interacting dark matter observations"
   }
  ],
  "pending_queries": [],
  "thoughts": [
-  {
-   "time": "2026-12-27 16:07",
-   "thinking": "The data suggests dark matter may have a core-like structure with a sharp transition to a power-law density profile, but the results are not conclusive. The preference for cores in some cases and cusps in others remains unresolved. MOND performs poorly in median fits but has the best total likelihood, indicating a possible need for a hybrid approach. The data does not confirm dark matter annihilation or self-interaction, but it does support the existence of a massive dark matter halo in dwarf galaxies.",
-   "hypothesis": "Dark matter halos may have a core-like structure with a sharp transition to a power-law density profile, which could explain the cusp/core problem without requiring self-interaction or ultra-light particles.",
-   "needs": [
-    "High-resolution simulations of dark matter halo formation with varying core-cusp profiles",
-    "More detailed observations of dwarf galaxy rotation curves to distinguish between core and cusp profiles",
-    "Data on dark matter subhalo encounters in stellar streams"
-   ],
-   "arxiv": [
-    [
-     "2407.03614v2",
-     "A universal scaling relation incorporating the cusp-to-core transition of dark matter haloes"
-    ],
-    [
-     "1806.09591v3",
-     "Does Fornax have a cored halo? Implications for the nature of dark matter"
-    ]
-   ],
-   "wikipedia": "Dark matter",
-   "takeaways": [
-    "This study suggests that the scaling relations of dark matter haloes may be explained by a universal cusp-to-core transition, which could provide insights into the nature of dark matter and its interactions.",
-    "The Fornax cusp-core problem highlights the tension between simulation predictions and observational data, which may indicate that dark matter's density profile is not as predicted by the cold dark matter paradigm."
-   ],
-   "next_test": "Conduct a detailed analysis of the gamma-ray emissions from dwarf galaxies to further investigate the possibility of dark matter annihilation, leveraging the latest observational data.",
-   "dataset_queries": [
-    "Gaia DR3 halo star distribution",
-    "SPARC galaxy rotation curve data",
-    "LZ dark matter detection limits"
-   ]
-  },
   {
    "time": "2026-12-27 16:37",
    "thinking": "The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and observational methods, leaving the nature of dark matter ambiguous. The failure of fuzzy dark matter and the lack of gamma-ray signals challenge existing models.",
@@ -86975,6 +86992,59 @@
     "Hubble Space Telescope weak lensing surveys",
     "Gaia DR3 stellar stream data"
    ]
+  },
+  {
+   "time": "2026-12-28 20:41",
+   "thinking": "The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and observations, making it ambiguous whether dark matter is truly present or if modified gravity theories like MOND could explain the phenomena. The lack of clear evidence for dark matter annihilation or self-interaction also complicates the picture.",
+   "hypothesis": "Dark matter halos exhibit a cored structure with a sharp transition to a power-law density profile, which may be explained by non-standard dark matter interactions or modified gravity.",
+   "needs": [
+    "Observations of dark matter halo structure in high-redshift galaxy clusters",
+    "Detailed velocity anisotropy measurements in dark matter halos",
+    "Evidence for dark matter self-interaction in dwarf galaxies"
+   ],
+   "arxiv": [
+    [
+     "2012.00977v2",
+     "Shock and Splash: Gas and Dark Matter Halo Boundaries around LambdaCDM Galaxy Clusters"
+    ],
+    [
+     "2610.09987v2",
+     "Is MOND an effect of cosmic frame-dragging \u00e0 la Mach?"
+    ],
+    [
+     "2609.26517v2",
+     "Gravitational-Susceptibility Dip Behind DESI's results: Addressing the Phantom Crossing by Local limit of Nonlocal Gravity"
+    ],
+    [
+     "0006344v2",
+     "Self-Interacting Dark Matter"
+    ],
+    [
+     "1311.6386v2",
+     "Direct detection of dark matter in universal bound states"
+    ],
+    [
+     "0909.5499v3",
+     "Leptonic Indirect Detection Signals from Strongly Interacting Asymmetric Dark Matter"
+    ],
+    [
+     "1204.0514v1",
+     "Multiple Dark Matter as a self-regulating mechanism for dark sector interactions"
+    ]
+   ],
+   "wikipedia": "Dark matter halo",
+   "takeaways": [
+    "This study shows that the outer boundaries of dark matter and gas in galaxy clusters differ, challenging self-similar models and suggesting complex dynamics in dark matter halos.",
+    "The paper proposes a modified-inertia origin for MOND, linking it to Mach's principle and gravitational induction, offering an alternative to dark matter.",
+    "The results suggest that dark energy's equation of state crosses the phantom divide, and nonlocal gravity provides a viable explanation for this behavior.",
+    "Self-interacting dark matter is consistent with certain constraints, but further tests are needed to confirm its viability."
+   ],
+   "next_test": "Analyze the impact of dark matter halo shape variations on galaxy rotation curves using the latest observational data.",
+   "dataset_queries": [
+    "Gaia DR3 halo velocity profiles",
+    "Chandra X-ray observations of galaxy clusters",
+    "SDSS dark matter halo mass distribution"
+   ]
   }
  ],
  "feeds_done_queries": [
@@ -87076,6 +87146,9 @@
   "Weak lensing surveys for dark matter halo structures",
   "Dark matter annihilation signals in dwarf galaxies",
   "SDSS galaxy velocity dispersion data",
-  "Hubble Space Telescope weak lensing surveys"
+  "Hubble Space Telescope weak lensing surveys",
+  "Gaia DR3 halo velocity profiles",
+  "Chandra X-ray observations of galaxy clusters",
+  "SDSS dark matter halo mass distribution"
  ]
 }
