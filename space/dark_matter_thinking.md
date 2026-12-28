@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-28 16:23 UTC
+
+**Thinking:** The data suggests that dark matter halos may have near-flat cores with a sharp transition to a power-law density profile, which challenges the standard NFW model. While MOND performs better in some aspects, it still struggles with individual galaxy fits. The ambiguity lies in whether dark matter is a fundamental particle or if gravity needs modification. The results imply that dark matter could be self-interacting or have a unique structure.
+
+**Hypothesis:** Dark matter halos possess a core-cusp transition with a sharp density profile, which may be explained by self-interacting dark matter or a modified gravity framework.
+
+**What it needs:** Precise measurements of dark matter halo density profiles in different galaxy types; High-resolution simulations of self-interacting dark matter in galaxy formation; Observations of dark matter distribution in galaxy clusters with complementary data
+
+**Papers it read:** [Self-Interacting Dark Matter in the First Billion Years](https://arxiv.org/abs/2612.33782v1); [Hidden $E_6$ Portals for Collisionless and Self-Interacting Dark Matter (Vacuum Structure and the Symmetry-Protected Axi-Higgs)](https://arxiv.org/abs/2611.40865v1); [Rotation curves of dwarf galaxies and dark matter as a condensate of $q$-deformed bosons: reconstruction and fits of the deformation profile](https://arxiv.org/abs/2611.33999v1); [Dark Matter Model Implications of a Candidate Sub-halo Near the Sun, and the Data Needed to Discriminate Among Them](https://arxiv.org/abs/2611.25359v1); [Distinct radial acceleration relations of galaxies and galaxy clusters supports hyperconical modified gravity](https://arxiv.org/abs/2405.10019v2); [Dynamics of galaxies and clusters in \textit{refracted gravity}](https://arxiv.org/abs/1603.04943v1); [Profiles of Dark Matter Velocity Anisotropy in Simulated Clusters](https://arxiv.org/abs/1106.6048v2); [Dynamics of the NGC 4636 Globular Cluster System - An extremely dark matter dominated galaxy?](https://arxiv.org/abs/0604309v1); [Dark matter distribution in the Coma cluster from galaxy kinematics: breaking the mass-anisotropy degeneracy](https://arxiv.org/abs/0302461v2); [Velocity-dependent Self-interacting Dark Matter from Groups and Clusters of Galaxies](https://arxiv.org/abs/2006.12515v1)
+
+**Its takeaways:**
+
+- The study suggests that self-interacting dark matter (SIDM) can affect halo internal structure and substructure early in the universe's history, which aligns with findings indicating that SIDM halos are rounder and have different structural properties.
+- The hidden $E_6$ portal model provides a framework for collisionless and self-interacting dark matter, offering theoretical support for various dark matter candidates and their interactions.
+- The $q$-deformed boson model for dark matter explains the rotation curves of dwarf galaxies, supporting the idea that dark matter can be a self-interacting Bose-Einstein condensate with modified density profiles.
+- The presence of a dark matter sub-halo near the Sun implies various observational effects, including structure formation and scattering, which are relevant for testing dark matter models.
+
+**Next test it wants:** Observing the distribution and dynamics of dark matter sub-halos in dwarf galaxy stellar streams using high-resolution data to test the predictions of self-interacting dark matter models.
+
+**Datasets it went looking for:** Gaia DR3 galaxy rotation curves; SDSS dark matter halo profiles; Fermi-LAT gamma ray data from dwarf galaxies
+
 ## 2026-12-28 15:59 UTC
 
 **Thinking:** The data suggests dark matter may have a cored halo structure with a sharp transition to a power-law density profile, but the preference for cores is not consistent across all datasets. MOND performs better in overall model fits but has poor median fits. The lack of gamma-ray excess and the Newtonian gravity in wide binaries support dark matter over modified gravity. However, the exact nature of dark matter remains ambiguous, especially regarding its interactions and structure.
