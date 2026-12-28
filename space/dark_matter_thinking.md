@@ -2,6 +2,25 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-28 22:37 UTC
+
+**Thinking:** The data suggests dark matter may have a core-cusp transition, with some evidence for non-cuspy halos. However, MOND performs poorly in median fits, and dark matter models show mixed results. The recurring winner in halo shapes is a near-flat core with a sharp turn to rho ~ r^-2, but this is not yet conclusive. The core-cusp problem remains unresolved, and the nature of dark matter is still ambiguous between modified gravity and dark matter.
+
+**Hypothesis:** Dark matter may exhibit a self-interacting nature with a cross-section of ~0.12 cm²/g at ~198 km/s, leading to cored halos.
+
+**What it needs:** Detailed velocity dispersion measurements in galaxy clusters; High-resolution dark matter halo profiles from simulations; Observations of dark matter substructure in dwarf galaxy streams
+
+**Papers it read:** [Galactic halos of self-interacting dark matter](https://arxiv.org/abs/9912558v1); [Improved Bounds on the Dark Matter-Neutrino Cross Section using LSBGs](https://arxiv.org/abs/2611.17922v1)
+
+**Its takeaways:**
+
+- This abstract suggests that self-interacting dark matter could help resolve the issue of overly concentrated galactic halos, aligning with findings that dark matter halos may have near-flat cores with a sharp transition to a cuspy profile.
+- This abstract indicates that improved constraints on the dark matter-neutrino cross-section could provide better insights into dark matter interactions, which may help refine models of dark matter halos in LSBGs.
+
+**Next test it wants:** Conduct a detailed analysis of the dark matter halo profiles in LSBGs using the latest simulations and observational data to test the consistency of self-interacting dark matter models with the observed flat-core structures.
+
+**Datasets it went looking for:** Gaia DR3 velocity dispersion data for galaxy clusters; Dark matter halo profiles from N-body simulations; Stellar stream density maps for dwarf galaxies
+
 ## 2026-12-28 22:06 UTC
 
 **Thinking:** The data suggests that dark matter may have a core-cusp transition, with some evidence favoring cored halos. However, the results are inconclusive, and MOND performs poorly in fit metrics despite being the best in total likelihood. The lack of dark matter annihilation signals and Newtonian gravity at low accelerations challenge dark matter models.
@@ -1120,33 +1139,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Next test it wants:** Conduct a detailed analysis of the gamma-ray emissions from dwarf galaxies to further test the dark matter annihilation hypothesis.
 
 **Datasets it went looking for:** Gaia DR3 galaxy cluster data; Fermi LAT gamma-ray observations; SDSS galaxy cluster catalog
-
-## 2026-12-27 18:02 UTC
-
-**Thinking:** The data suggests dark matter may have a cored profile with a sharp transition to a cuspy halo, but the results are ambiguous. MOND performs poorly in median fits but is favored in model comparison. The need for more data on dark matter interactions and structure is clear.
-
-**Hypothesis:** Dark matter may have a cored profile with a sharp transition to a cuspy halo, influenced by baryonic interactions.
-
-**What it needs:** Measurements of dark matter interactions in different environments; High-resolution data on dark matter halo structures; Observations of dark matter in low-acceleration regions
-
-**Papers it read:** [Baryonic dark matter](https://arxiv.org/abs/9610031v1)
-
-**Its takeaways:**
-
-- The evidence for baryonic dark matter in galactic halos is not conclusive, suggesting the need for further investigation into non-baryonic candidates.
-- The rotation curves suggest that MOND performs worse than dark matter halo models, indicating a possible preference for dark matter in galaxy dynamics.
-- The recurring winner in halo shape analysis is a near-flat core with a sharp turn, challenging the standard cuspy NFW halo models.
-- The preference for cored halos is not settled, with some galaxies favoring cores and others not showing a preference.
-- MOND/ RAR has the best total held-out likelihood, but individual galaxies prefer dark-matter halos, suggesting a mixed picture.
-- Self-interacting dark matter is consistent with certain cross-section values, but this is not definitive proof.
-- Fuzzy dark matter fails to match observations, as galaxy cores grow with halo mass, contrary to its soliton prediction.
-- Newtonian gravity at low accelerations is supported by wide binary stars, which favors dark matter over modified gravity.
-- No gamma-ray excess is detected from dwarf galaxies, which is not supportive of dark-matter annihilation.
-- Milky Way dwarf galaxies are dominated by dark matter, indicating a significant dark matter component.
-- The LZ detector limit is not significantly affected by Gaia-Enceladus debris, suggesting no strong dark matter signal.
-- The GD-1 stellar stream shows a density gap, possibly due to a dark subhalo encounter, supporting the existence of dark matter structures.
-
-**Next test it wants:** Conduct a detailed analysis of the kinematics of dwarf galaxy satellites to test for deviations from Newtonian gravity and assess the implications for dark matter or modified gravity models.
-
-**Datasets it went looking for:** Gaia DR3 dark matter halo data; SDSS galaxy rotation curve measurements; Dark matter annihilation gamma-ray observations
 

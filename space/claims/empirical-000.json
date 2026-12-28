@@ -430627,5 +430627,81 @@
   "statement": "In 'PHANTOM Candidate TIC 98754811: A 3.55894-Day Transiting Neptune-Size Candidate Around an ' (Zenodo, doi 10.5281/zenodo.24517184): 'clrcoeff' grows logarithmically in 'magerr' (R\u00b2 = 0.908 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24431850",
+   "held_out_r2": 0.9376,
+   "held_out_rows": 10000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-acc377d50c43",
+  "kind": "empirical",
+  "novelty": "KNOWN: astrometric uncertainties (Gaia-type errors all scale with source brightness) \u2014 not a discovery",
+  "payload": {
+   "dataset": "2ef9ae566d2eab31.csv",
+   "doi": "10.5281/zenodo.24431850",
+   "form": "power law",
+   "params": [
+    -0.05809139468765861,
+    0.9798702411784266
+   ],
+   "seed": 3242857729,
+   "x": "parallax_error",
+   "y": "pmra_error"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '486 Open Clusters and Candidates in the Dusty Galactic Disk' (Zenodo, doi 10.5281/zenodo.24431850): 'pmra_error' follows a power law in 'parallax_error' (R\u00b2 = 0.940 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24431850",
+   "held_out_r2": 0.9574,
+   "held_out_rows": 10000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-7b77a5dfdca0",
+  "kind": "empirical",
+  "novelty": "KNOWN: astrometric uncertainties (Gaia-type errors all scale with source brightness) \u2014 not a discovery",
+  "payload": {
+   "dataset": "2ef9ae566d2eab31.csv",
+   "doi": "10.5281/zenodo.24431850",
+   "form": "power law",
+   "params": [
+    -0.0397574060054538,
+    0.9798334591328098
+   ],
+   "seed": 3242857729,
+   "x": "parallax_error",
+   "y": "pmdec_error"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '486 Open Clusters and Candidates in the Dusty Galactic Disk' (Zenodo, doi 10.5281/zenodo.24431850): 'pmdec_error' follows a power law in 'parallax_error' (R\u00b2 = 0.958 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": null,
+  "id": "emp-6941ad318ec3",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "2ef9ae566d2eab31.csv",
+   "doi": "10.5281/zenodo.24431850",
+   "form": "power law",
+   "params": [
+    -0.08111963293093769,
+    0.9453383708150248
+   ],
+   "seed": 3242857729,
+   "x": "pmra_error",
+   "y": "pmdec_error"
+  },
+  "source": "datafeeds.py",
+  "statement": "In '486 Open Clusters and Candidates in the Dusty Galactic Disk' (Zenodo, doi 10.5281/zenodo.24431850): 'pmdec_error' follows a power law in 'pmra_error' (R\u00b2 = 0.911 on the discovery half)",
+  "status": "candidate",
+  "verifier": null
  }
 ]

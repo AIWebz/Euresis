@@ -471,3 +471,4 @@
 - 2026-12-28 22:27 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.14)*(1+x**4.35)**((0.14-2.15)/4.35) [Zhao (α,β,γ)=(4.35,2.15,0.14)] — half A: 1.514 vs pseudo-isothermal (cored) 1.874; replication half B: 1.717 vs pseudo-isothermal (cored) 1.881 (wins 0.493) [dar-8cefdbce3232] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
 - 2026-12-28 22:34 segment end: 13825 halo shapes tried, 123 beat the standard models on half A (1844 s)
 - 2026-12-28 22:34 segment start (budget 30 min; 13825 halo shapes tried so far)
+- 2026-12-28 22:37 THINKING: Dark matter may exhibit a self-interacting nature with a cross-section of ~0.12 cm²/g at ~198 km/s, leading to cored halos. — needs: Detailed velocity dispersion measurements in galaxy clusters; High-resolution dark matter halo profiles from simulations; Observations of dark matter substructure in dwarf galaxy streams — read 2 new arXiv papers (184 s)
