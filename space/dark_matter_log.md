@@ -473,3 +473,4 @@
 - 2026-12-28 22:34 segment start (budget 30 min; 13825 halo shapes tried so far)
 - 2026-12-28 22:37 THINKING: Dark matter may exhibit a self-interacting nature with a cross-section of ~0.12 cm²/g at ~198 km/s, leading to cored halos. — needs: Detailed velocity dispersion measurements in galaxy clusters; High-resolution dark matter halo profiles from simulations; Observations of dark matter substructure in dwarf galaxy streams — read 2 new arXiv papers (184 s)
 - 2026-12-28 22:38 dark-matter data feeds: 2593 datasets read so far, 0 confirmed relations this slice
+- 2026-12-28 23:04 segment end: 13938 halo shapes tried, 123 beat the standard models on half A (1792 s)
