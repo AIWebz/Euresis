@@ -2,6 +2,18 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-28 09:47 UTC
+
+**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law profile. However, the results are inconclusive, as some models prefer cores and others prefer cusps. MOND performs poorly in median fits but is favored in total likelihood. The evidence for self-interacting dark matter is tentative, and fuzzy dark matter fails to explain galaxy cores. More data is needed to clarify these ambiguities.
+
+**Hypothesis:** Dark matter halos have cored profiles with a sharp transition to a power-law distribution, which could be explained by a combination of self-interaction and non-Newtonian gravity.
+
+**What it needs:** Observations of dark matter halo profiles in galaxy clusters; Detailed analysis of gamma-ray emissions from dwarf galaxies; High-resolution simulations of dark matter halo formation with varying interaction strengths
+
+**Papers it read:** [Baryon-Enhanced Strong Lensing Signatures of Self-Interacting Dark Matter Subhalos](https://arxiv.org/abs/2611.27249v1); [Bayesian Inference of Fermionic Dark Matter Admixed Neutron Stars Informed by Galaxy Cluster Constraints](https://arxiv.org/abs/2611.16785v1); [Self-interacting Dark Matter signatures from stars extremely magnified by galaxy clusters](https://arxiv.org/abs/2611.14800v1); [Self-interacting dark matter and neutrino masses from MeV-scale lepton-number breaking](https://arxiv.org/abs/2611.13617v1); [Universal structure of dark matter haloes over a mass range of 20 orders of magnitude](https://arxiv.org/abs/1911.09720v2); [Redshifted 21-cm emission signal from the halos in Dark Ages](https://arxiv.org/abs/1911.09407v1); [Relativistic structure of a supermassive black hole embedded in the dark matter halo of NGC 4649 (M60)](https://arxiv.org/abs/2505.04222v2); [Concentrations and Assembly Histories of Dark Matter Halos](https://arxiv.org/abs/0111069v1); [A Dynamical Origin of Radial Acceleration Relations](https://arxiv.org/abs/2612.03078v1); [Scale-Dependent Weak-Field Dynamics in Horndeski Theory: Galaxy Rotation Curves and Turnaround Scales](https://arxiv.org/abs/2611.05089v1); [Single-Parameter Exponential Model Outperforms Standard Dark Matter and Modified Newtonian Frameworks in Predicting Galactic Rotation Curves](https://arxiv.org/abs/2610.27876v1); [HI rotation curves and mass-size relation for 568 galaxies from the Apertif Wide-area Extragalactic Survey](https://arxiv.org/abs/2610.20718v1)
+
+**Datasets it went looking for:** Gaia DR3 halo star distribution data; Rotation curve data for spiral galaxies; Dark matter halo mass distribution in galaxy clusters
+
 ## 2026-12-28 09:16 UTC
 
 **Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and datasets, making it ambiguous whether this is a universal feature or an artifact of specific models. The preference for MOND in some cases challenges the necessity of dark matter, but the lack of confirmation in other tests leaves room for both interpretations.
