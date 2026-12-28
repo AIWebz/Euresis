@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-28 20:41 UTC
+
+**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and observations, making it ambiguous whether dark matter is truly present or if modified gravity theories like MOND could explain the phenomena. The lack of clear evidence for dark matter annihilation or self-interaction also complicates the picture.
+
+**Hypothesis:** Dark matter halos exhibit a cored structure with a sharp transition to a power-law density profile, which may be explained by non-standard dark matter interactions or modified gravity.
+
+**What it needs:** Observations of dark matter halo structure in high-redshift galaxy clusters; Detailed velocity anisotropy measurements in dark matter halos; Evidence for dark matter self-interaction in dwarf galaxies
+
+**Papers it read:** [Shock and Splash: Gas and Dark Matter Halo Boundaries around LambdaCDM Galaxy Clusters](https://arxiv.org/abs/2012.00977v2); [Is MOND an effect of cosmic frame-dragging à la Mach?](https://arxiv.org/abs/2610.09987v2); [Gravitational-Susceptibility Dip Behind DESI's results: Addressing the Phantom Crossing by Local limit of Nonlocal Gravity](https://arxiv.org/abs/2609.26517v2); [Self-Interacting Dark Matter](https://arxiv.org/abs/0006344v2); [Direct detection of dark matter in universal bound states](https://arxiv.org/abs/1311.6386v2); [Leptonic Indirect Detection Signals from Strongly Interacting Asymmetric Dark Matter](https://arxiv.org/abs/0909.5499v3); [Multiple Dark Matter as a self-regulating mechanism for dark sector interactions](https://arxiv.org/abs/1204.0514v1)
+
+**Its takeaways:**
+
+- This study shows that the outer boundaries of dark matter and gas in galaxy clusters differ, challenging self-similar models and suggesting complex dynamics in dark matter halos.
+- The paper proposes a modified-inertia origin for MOND, linking it to Mach's principle and gravitational induction, offering an alternative to dark matter.
+- The results suggest that dark energy's equation of state crosses the phantom divide, and nonlocal gravity provides a viable explanation for this behavior.
+- Self-interacting dark matter is consistent with certain constraints, but further tests are needed to confirm its viability.
+
+**Next test it wants:** Analyze the impact of dark matter halo shape variations on galaxy rotation curves using the latest observational data.
+
+**Datasets it went looking for:** Gaia DR3 halo velocity profiles; Chandra X-ray observations of galaxy clusters; SDSS dark matter halo mass distribution
+
 ## 2026-12-28 20:11 UTC
 
 **Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and observations, making it ambiguous whether dark matter is truly cored or if modified gravity theories like MOND could explain the phenomena. The evidence for dark matter is still strong in certain contexts, like galaxy clusters and dwarf galaxies, but not in all.
@@ -1134,23 +1155,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Next test it wants:** Analyze the kinematics of dwarf galaxy stellar streams to detect potential dark matter subhalos using Gaia data.
 
 **Datasets it went looking for:** Gaia DR3 stellar kinematics dataset; SPARC galaxy rotation curve data; Dark matter halo simulation catalogs
-
-## 2026-12-27 16:07 UTC
-
-**Thinking:** The data suggests dark matter may have a core-like structure with a sharp transition to a power-law density profile, but the results are not conclusive. The preference for cores in some cases and cusps in others remains unresolved. MOND performs poorly in median fits but has the best total likelihood, indicating a possible need for a hybrid approach. The data does not confirm dark matter annihilation or self-interaction, but it does support the existence of a massive dark matter halo in dwarf galaxies.
-
-**Hypothesis:** Dark matter halos may have a core-like structure with a sharp transition to a power-law density profile, which could explain the cusp/core problem without requiring self-interaction or ultra-light particles.
-
-**What it needs:** High-resolution simulations of dark matter halo formation with varying core-cusp profiles; More detailed observations of dwarf galaxy rotation curves to distinguish between core and cusp profiles; Data on dark matter subhalo encounters in stellar streams
-
-**Papers it read:** [A universal scaling relation incorporating the cusp-to-core transition of dark matter haloes](https://arxiv.org/abs/2407.03614v2); [Does Fornax have a cored halo? Implications for the nature of dark matter](https://arxiv.org/abs/1806.09591v3)
-
-**Its takeaways:**
-
-- This study suggests that the scaling relations of dark matter haloes may be explained by a universal cusp-to-core transition, which could provide insights into the nature of dark matter and its interactions.
-- The Fornax cusp-core problem highlights the tension between simulation predictions and observational data, which may indicate that dark matter's density profile is not as predicted by the cold dark matter paradigm.
-
-**Next test it wants:** Conduct a detailed analysis of the gamma-ray emissions from dwarf galaxies to further investigate the possibility of dark matter annihilation, leveraging the latest observational data.
-
-**Datasets it went looking for:** Gaia DR3 halo star distribution; SPARC galaxy rotation curve data; LZ dark matter detection limits
 
