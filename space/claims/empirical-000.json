@@ -430683,10 +430683,15 @@
   "verifier": "held-out-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "doi": "10.5281/zenodo.24431850",
+   "held_out_r2": 0.9076,
+   "held_out_rows": 10000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
   "id": "emp-6941ad318ec3",
   "kind": "empirical",
-  "novelty": "not checked",
+  "novelty": "KNOWN: astrometric uncertainties (Gaia-type errors all scale with source brightness) \u2014 not a discovery",
   "payload": {
    "dataset": "2ef9ae566d2eab31.csv",
    "doi": "10.5281/zenodo.24431850",
@@ -430701,7 +430706,7 @@
   },
   "source": "datafeeds.py",
   "statement": "In '486 Open Clusters and Candidates in the Dusty Galactic Disk' (Zenodo, doi 10.5281/zenodo.24431850): 'pmdec_error' follows a power law in 'pmra_error' (R\u00b2 = 0.911 on the discovery half)",
-  "status": "candidate",
-  "verifier": null
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
