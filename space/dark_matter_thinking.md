@@ -2,6 +2,25 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-28 02:38 UTC
+
+**Thinking:** The data suggests that dark matter halos may have cored structures rather than cuspy ones, with a sharp transition to a power-law profile. While MOND performs better in some aspects, the results are inconsistent and do not conclusively favor one theory over another. The ambiguity lies in the lack of a clear, consistent model that explains all observations.
+
+**Hypothesis:** Dark matter halos exhibit a cored structure with a sharp transition to a power-law density profile, which could be explained by self-interacting dark matter with a specific cross-section.
+
+**What it needs:** Observational data on dark matter halo profiles in galaxy clusters; Measurements of dark matter self-interaction cross-section in different environments; Data on the distribution of dark matter in dwarf galaxies
+
+**Papers it read:** [Degree fluctuations in the dense regime of dynamic scale-free percolation](https://arxiv.org/abs/2612.41422v1); [Collective Dynamics and Transitions of Market States in Eigen-Entropy Space](https://arxiv.org/abs/2612.41379v1)
+
+**Its takeaways:**
+
+- Dynamic scale-free percolation models suggest complex temporal behavior in network structures, which may have implications for understanding dark matter halo formation and evolution.
+- Market state transitions and synchronisation patterns provide insights into collective dynamics, though their relevance to dark matter remains unclear and requires further exploration.
+
+**Next test it wants:** Conduct a detailed analysis of the gamma-ray emission from dwarf galaxies using the latest data to further constrain dark matter annihilation cross-sections.
+
+**Datasets it went looking for:** Gaia DR3 halo star distribution; Dark matter halo profiles in galaxy clusters; Dark matter self-interaction cross-section measurements
+
 ## 2026-12-28 02:12 UTC
 
 **Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law profile. However, the results are inconclusive, and MOND performs poorly in median fits but still has the best total likelihood. Further exploration is needed to distinguish between dark matter models and modified gravity.
