@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-28 15:29 UTC
+
+**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, and MOND performs better in some cases but fails in others. However, the nature of dark matter remains ambiguous due to conflicting results from different observations and models.
+
+**Hypothesis:** Dark matter halos may have a core-cusp transition that depends on the galaxy's stellar mass and environment.
+
+**What it needs:** Observations of dark matter halo structures in different galaxy types; Data on dark matter halo profiles in clusters of galaxies; More precise measurements of gamma rays from dwarf galaxies
+
+**Papers it read:** [Astrophysical Tests of Screened Modified Gravity](https://arxiv.org/abs/2002.04194v1); [Probing modified gravity via the mass-temperature relation of galaxy clusters](https://arxiv.org/abs/1603.08662v2); [Galaxy Cluster Statistics in Modified Gravity Cosmologies](https://arxiv.org/abs/2205.13015v1); [Modified gravity in galaxy clusters: Joint analysis of Hydrostatics and Caustics](https://arxiv.org/abs/2412.09134v1); [Measurement of the dark matter velocity anisotropy profile in galaxy clusters](https://arxiv.org/abs/0810.3676v1); [A Quantum Approach to Dark Matter](https://arxiv.org/abs/0406139v1); [Production of dark-matter bound states in the early universe by three-body recombination](https://arxiv.org/abs/1806.00609v2)
+
+**Its takeaways:**
+
+- Screened modified gravity theories may be tested through astrophysical objects like stars and galaxies, which are in a partially-screened regime, offering new probes for gravity beyond general relativity.
+- The mass-temperature relation of galaxy clusters can reveal deviations from general relativity, with modified gravity models showing significant differences from the standard prediction.
+- Galaxy cluster statistics, such as mass function and power spectrum, can serve as probes for modified gravity cosmologies, showing systematic differences in gravity models like DGP and f(R) gravity.
+- Joint analysis of hydrostatic and caustic methods in galaxy clusters can reduce mass bias and validate modified gravity models, showing consistency with Chameleon and Vainshtein screening mechanisms.
+
+**Next test it wants:** Testing the mass-temperature relation of galaxy clusters in modified gravity models using public data to compare against standard gravity predictions.
+
+**Datasets it went looking for:** SDSS dark matter halo profiles; Gaia dark matter subhalo encounters; FIRE-2 simulations for dark matter core-cusp
+
 ## 2026-12-28 14:59 UTC
 
 **Thinking:** The data suggests that dark matter may have a cored structure rather than a cuspy one, with some evidence supporting modified gravity theories like MOND. However, the results are inconsistent across different galaxy types and scales. The lack of clear evidence for dark matter annihilation or self-interaction complicates the picture.

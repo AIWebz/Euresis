@@ -387,3 +387,5 @@
 - 2026-12-28 15:24 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.17)*(1+x**2.52)**((0.17-2.27)/2.52) [Zhao (α,β,γ)=(2.52,2.27,0.17)] — half A: 1.739 vs pseudo-isothermal (cored) 1.874; replication half B: 1.641 vs pseudo-isothermal (cored) 1.881 (wins 0.464) [dar-2b883d23bf62] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
 - 2026-12-28 15:26 segment end: 11390 halo shapes tried, 99 beat the standard models on half A (1776 s)
 - 2026-12-28 15:26 segment start (budget 30 min; 11390 halo shapes tried so far)
+- 2026-12-28 15:29 THINKING: Dark matter halos may have a core-cusp transition that depends on the galaxy's stellar mass and environment. — needs: Observations of dark matter halo structures in different galaxy types; Data on dark matter halo profiles in clusters of galaxies; More precise measurements of gamma rays from dwarf galaxies — read 7 new arXiv papers (142 s)
+- 2026-12-28 15:29 dark-matter data feeds: 2513 datasets read so far, 0 confirmed relations this slice
