@@ -2,6 +2,28 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-28 19:18 UTC
+
+**Thinking:** The data suggests that dark matter halos may have near-flat cores with a sharp transition to a power-law density profile, which challenges the standard NFW cuspy halo model. However, the results are not conclusive, as some models like MOND perform poorly on individual galaxy fits but better overall. The presence of a sharp core and the inconsistency of self-interacting dark matter and fuzzy dark matter models indicate the need for further investigation into the nature of dark matter.
+
+**Hypothesis:** Dark matter halos may exhibit a near-flat core with a sharp transition to a power-law density profile, which could be explained by a combination of dark matter properties and gravitational interactions.
+
+**What it needs:** Detailed velocity dispersion measurements of dwarf galaxy halos; High-resolution simulations of dark matter halo structures with varying core properties; Observational data on dark matter halo anisotropy in galaxy clusters
+
+**Papers it read:** [Galaxy Galaxy Lensing as a Probe of Galaxy Dark Matter Halos](https://arxiv.org/abs/0606447v1); [The role of galaxy formation in the structure and dynamics of dark matter halos](https://arxiv.org/abs/0902.3433v1); [Dwarf Galaxies in Voids: Dark Matter Halos and Gas Cooling](https://arxiv.org/abs/1001.4721v1); [Probing the dark-matter halos of cluster galaxies with weak lensing](https://arxiv.org/abs/1103.1635v1); [Self-Interacting Dark Matter, Core Collapse and the Galaxy-Galaxy Strong Lensing Discrepancy](https://arxiv.org/abs/2406.17024v2)
+
+**Its takeaways:**
+
+- Galaxy-galaxy lensing provides a method to map dark matter halos, which aligns with the findings that dark matter halos have a near-flat core with a sharp turn to rho ~ r^-2.
+- Galaxy formation processes significantly influence the structure and dynamics of dark matter halos, suggesting that baryonic effects may modify dark matter halo properties, which is relevant to the observed discrepancies between simulations and observations.
+- Dark matter halos in voids may host dwarf galaxies, but observations suggest otherwise, indicating that gas cooling or other environmental factors might suppress dwarf galaxy formation in voids.
+- Weak lensing can be used to probe dark matter halos in clusters, which supports the need for more precise methods to distinguish between cluster and satellite halo signals.
+- Dark matter is a fundamental component of the universe, affecting galaxy formation and structure, which aligns with the need for dark matter halos to explain observed phenomena.
+
+**Next test it wants:** Conduct a detailed analysis of the gravitational lensing effects on dwarf galaxies in voids to determine if dark matter halos can host them despite observational challenges.
+
+**Datasets it went looking for:** Gaia DR3 stellar stream data; Rotation curves of low surface brightness galaxies; Dark matter halo mass distribution in galaxy clusters
+
 ## 2026-12-28 18:47 UTC
 
 **Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and data sets. MOND performs better in some cases, but fails in others, indicating that the true nature of dark matter remains unresolved.
@@ -1129,25 +1151,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Next test it wants:** Conduct a detailed analysis of the gamma-ray emissions from dwarf galaxies using the latest data to further investigate the possibility of dark matter annihilation.
 
 **Datasets it went looking for:** Gaia DR3 stellar kinematics data; Dark matter halo profiles from N-body simulations; Gamma-ray observations of dwarf galaxies
-
-## 2026-12-27 14:45 UTC
-
-**Thinking:** The data suggests dark matter may have a core with a sharp transition to a power-law density profile, but the results are ambiguous between dark matter models and modified gravity. The best overall fit is MOND/RAR, but individual galaxies prefer dark matter halos. The evidence for self-interacting dark matter is weak, and fuzzy dark matter fails to explain galaxy cores. More data on galaxy dynamics and dark matter interactions is needed.
-
-**Hypothesis:** Dark matter has a near-flat core with a sharp transition to a power-law density profile, and its interactions are weak and velocity-dependent.
-
-**What it needs:** Detailed velocity distribution of dark matter in galaxy halos; High-resolution simulations of dark matter core formation; Dark matter annihilation signals from dwarf galaxies
-
-**Papers it read:** [Galaxy Formation and Dark Matter](https://arxiv.org/abs/0603209v1); [Galaxy Structure, Dark Matter, and Galaxy Formation](https://arxiv.org/abs/9610003v1); [Vacuum Modified Gravity as an explanation for flat galaxy rotation curves](https://arxiv.org/abs/0712.1110v9); [Modified gravity as a common cause for cosmic acceleration and flat galaxy rotation curves](https://arxiv.org/abs/1205.3088v2); [Understanding Galaxy Rotation Curves with Verlinde's Emergent Gravity](https://arxiv.org/abs/2206.11685v3); [Galaxy rotation curves in modified gravity models](https://arxiv.org/abs/1805.11067v3)
-
-**Its takeaways:**
-
-- The review highlights the importance of dark matter in galaxy formation and the need for both observational and theoretical approaches to detect it, which aligns with the ongoing search for dark matter signatures in galaxy dynamics.
-- The conference summary emphasizes the interconnection between dark matter, galaxy structure, and formation, which is consistent with the current findings on dark matter's role in galaxy dynamics and halo shapes.
-- This theory proposes an alternative to dark matter by modifying gravity to explain flat galaxy rotation curves, which challenges the need for dark matter and suggests a reevaluation of gravitational theories.
-- The essay suggests a unified approach to explain both galactic and cosmic acceleration through modified gravity, which could challenge the conventional dark matter and dark energy paradigms.
-
-**Next test it wants:** Conduct a detailed analysis of the gamma-ray emissions from dwarf galaxies to further test the hypothesis of dark matter annihilation, as no excess has been observed thus far.
-
-**Datasets it went looking for:** Gaia DR3 halo star velocity data; SDSS galaxy rotation curve measurements; LZ dark matter detection limits
 
