@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-28 15:59 UTC
+
+**Thinking:** The data suggests dark matter may have a cored halo structure with a sharp transition to a power-law density profile, but the preference for cores is not consistent across all datasets. MOND performs better in overall model fits but has poor median fits. The lack of gamma-ray excess and the Newtonian gravity in wide binaries support dark matter over modified gravity. However, the exact nature of dark matter remains ambiguous, especially regarding its interactions and structure.
+
+**Hypothesis:** Dark matter consists of self-interacting particles with a cross-section of ~0.12 cm²/g at ~198 km/s, forming cored halos with a sharp transition to a power-law density profile.
+
+**What it needs:** Detailed velocity anisotropy profiles of galaxy clusters; High-resolution dark matter halo structure observations in dwarf galaxies; Precise measurements of gamma-ray emissions from dwarf galaxies
+
+**Papers it read:** [Testing the parametric model for self-interacting dark matter using matched halos in cosmological simulations](https://arxiv.org/abs/2406.10753v2); [Status of Cold Dark Matter Cosmology](https://arxiv.org/abs/0205391v1); [Measurement of the dark matter velocity anisotropy in galaxy clusters](https://arxiv.org/abs/0808.2049v1); [Estimating the dark matter velocity anisotropy to the cluster edge](https://arxiv.org/abs/1904.04260v3); [Measuring the dark matter velocity anisotropy in galaxy clusters](https://arxiv.org/abs/0705.4680v2); [Dark matter inner slope and concentration in galaxies: from the Fornax dwarf to M87](https://arxiv.org/abs/1410.7175v1)
+
+**Its takeaways:**
+
+- The SIDM model captures the gravothermal evolution of halos with reasonable accuracy, suggesting that self-interacting dark matter could explain some observed halo properties.
+- CDM remains the standard theory for large-scale structure formation but faces challenges on small scales, such as the core-cusp problem and overprediction of satellite galaxies.
+- Dark matter velocity anisotropy can be inferred from X-ray observables, indicating that dark matter structures are not perfectly isotropic and may have complex dynamics.
+- Estimating dark matter velocity anisotropy to the cluster edge provides insights into the dynamical properties of dark matter, supporting the idea of non-trivial anisotropies in collisionless systems.
+
+**Next test it wants:** Measure the velocity anisotropy in more galaxy clusters using X-ray data to validate the non-parametric method and compare with simulations.
+
+**Datasets it went looking for:** Gaia DR3 stellar stream density profiles; Dark matter halo mass distribution in dwarf galaxies; Gamma-ray emissions from Milky Way dwarf galaxies
+
 ## 2026-12-28 15:29 UTC
 
 **Thinking:** The data suggests that dark matter halos may have cores rather than cusps, and MOND performs better in some cases but fails in others. However, the nature of dark matter remains ambiguous due to conflicting results from different observations and models.
