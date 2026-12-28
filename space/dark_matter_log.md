@@ -245,3 +245,4 @@
 - 2026-12-28 03:00 segment end: 6697 halo shapes tried, 60 beat the standard models on half A (1450 s)
 - 2026-12-28 03:01 segment start (budget 30 min; 6697 halo shapes tried so far)
 - 2026-12-28 03:05 THINKING: Dark matter halos may exhibit a core-cusp transition influenced by baryonic feedback, with a near-flat core and a sharp density drop-off at larger radii. — needs: High-resolution simulations of dark matter halo formation with baryonic feedback; Independent verification of the cored halo profile in galaxy clusters; Measurement of dark matter distribution in dwarf galaxies using gravitational le — read 3 new arXiv papers (262 s)
+- 2026-12-28 03:06 dark-matter data feeds: 2401 datasets read so far, 0 confirmed relations this slice
