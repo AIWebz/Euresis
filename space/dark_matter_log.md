@@ -331,3 +331,4 @@
 - 2026-12-28 10:37 segment end: 9434 halo shapes tried, 82 beat the standard models on half A (1365 s)
 - 2026-12-28 10:37 segment start (budget 30 min; 9434 halo shapes tried so far)
 - 2026-12-28 10:40 THINKING: Dark matter may consist of a self-interacting particle that forms cored halos with a sharp transition to a power-law density profile, which could explain the observed rotation curves and halo structur — needs: More detailed observations of dark matter halo profiles in galaxy clusters; High-resolution data on dark matter subhalo interactions in dwarf galaxy streams; Improved constraints on self-interacting dark matter cross-sections from direct  — read 11 new arXiv papers (143 s)
+- 2026-12-28 10:40 dark-matter data feeds: 2500 datasets read so far, 0 confirmed relations this slice
