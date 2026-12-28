@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-28 21:12 UTC
+
+**Thinking:** The data suggests that dark matter halos may have cored structures rather than cuspy ones, with a sharp transition to a power-law density profile. However, the results are not conclusive, as some models like MOND perform better in certain aspects but fail in others. The ambiguity lies in whether dark matter is a fundamental particle or if gravity needs modification.
+
+**Hypothesis:** Dark matter halos exhibit a near-flat core with a sharp transition to a power-law density profile, which may be explained by self-interacting dark matter or modified gravity.
+
+**What it needs:** Observations of dark matter halo structure in galaxy clusters with high-resolution data; More data on dark matter velocity anisotropy in different environments; Results from direct detection experiments targeting low-mass dark matter particles
+
+**Papers it read:** [Jeans Model for the Shapes of Self-interacting Dark Matter Halos](https://arxiv.org/abs/2511.10765v1); [Mirror Matter as Self Interacting Dark Matter](https://arxiv.org/abs/0111381v2); [Resolving Galactic and Cluster Dynamics Without Dark Matter: Tsallis Entropy as the Unique Foundation of Emergent Gravity](https://arxiv.org/abs/2607.19435v2); [Terrestrial Sagnac delay in scalar-tensor-vector-gravity](https://arxiv.org/abs/2606.27033v1); [CLASH-VLT: The Fifth Force in Chameleon Gravity from Joint Lensing and Kinematics Cluster Mass Profiles](https://arxiv.org/abs/2604.23631v1); [Limits on Collisional Dark Matter from Elliptical Galaxies in Clusters](https://arxiv.org/abs/0010436v2); [Measuring the mass and concentration of dark matter halos from the velocity dispersion profile of their stars](https://arxiv.org/abs/2010.15123v2); [Stellar mass versus stellar velocity dispersion: which is better for linking galaxies to their dark matter halos?](https://arxiv.org/abs/1210.5700v2); [Impact of a Warm Dark Matter late-time velocity dispersion on large-scale structures](https://arxiv.org/abs/1206.0554v2)
+
+**Its takeaways:**
+
+- The Jeans model's generalization to nonspherical SIDM halos suggests that testing SIDM with halo shapes could be key for massive galaxies, aligning with findings that some halo shapes beat standard models.
+- Mirror matter offers a self-interacting dark matter candidate that could address the cuspy halo problem, supporting the need for alternative dark matter models beyond cold dark matter.
+- Tsallis entropy uniquely explains galactic and cluster dynamics without dark matter, indicating that modified gravity frameworks might provide an alternative to dark matter.
+- STVG gravity can explain cosmological phenomena without dark matter, but the parameter range needs further constraints from physical scenarios.
+
+**Next test it wants:** Analyze the kinematics of GD-1 stellar stream in light of dark subhalo encounters to test the presence of substructure in dark matter halos.
+
+**Datasets it went looking for:** SDSS galaxy cluster dark matter halo profiles; Gaia DR3 dark matter halo velocity data; Fermi-LAT dwarf galaxy gamma-ray data
+
 ## 2026-12-28 20:41 UTC
 
 **Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and observations, making it ambiguous whether dark matter is truly present or if modified gravity theories like MOND could explain the phenomena. The lack of clear evidence for dark matter annihilation or self-interaction also complicates the picture.
@@ -1134,25 +1155,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Next test it wants:** Conduct a detailed analysis of the gamma-ray emission from dwarf galaxies to further test the dark matter annihilation hypothesis against the null results observed.
 
 **Datasets it went looking for:** Gaia DR3 stellar stream data; SPARC galaxy rotation curve data; LZ dark matter detection limits
-
-## 2026-12-27 16:37 UTC
-
-**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and observational methods, leaving the nature of dark matter ambiguous. The failure of fuzzy dark matter and the lack of gamma-ray signals challenge existing models.
-
-**Hypothesis:** Dark matter halos exhibit a universal cusp-to-core transition influenced by baryonic processes and galaxy formation history.
-
-**What it needs:** Detailed kinematic data on dwarf galaxy cores; High-resolution simulations of dark matter halo evolution with baryonic feedback; Cross-correlation of Gaia data with dark matter subhalo distributions
-
-**Papers it read:** [On the structure and nature of dark matter halos](https://arxiv.org/abs/9904159v1); [The Gaia mission](https://arxiv.org/abs/1609.04153v1); [Gaia Data Release 1. Summary of the astrometric, photometric, and survey properties](https://arxiv.org/abs/1609.04172v1); [Gaia Data Release 3: The Galaxy in your preferred colours. Synthetic photometry from Gaia low-resolution spectra](https://arxiv.org/abs/2206.06215v2); [Gaia Data Release 2. Summary of the contents and survey properties](https://arxiv.org/abs/1804.09365v2)
-
-**Its takeaways:**
-
-- Dark matter halos have a universal density profile, but observed rotation curves do not align with predicted dark matter distributions.
-- Gaia is a critical mission for astrometric and photometric data, enabling detailed studies of stellar motions and galaxy structures.
-- Gaia DR1 provides extensive astrometric and photometric data, though it has limitations due to its preliminary nature.
-- Gaia DR3 offers synthetic photometry from low-resolution spectra, enhancing the ability to study galaxy properties across various wavelengths.
-
-**Next test it wants:** Analyze the kinematics of dwarf galaxy stellar streams to detect potential dark matter subhalos using Gaia data.
-
-**Datasets it went looking for:** Gaia DR3 stellar kinematics dataset; SPARC galaxy rotation curve data; Dark matter halo simulation catalogs
 
