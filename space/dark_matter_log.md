@@ -283,3 +283,5 @@
 - 2026-12-28 06:49 segment end: 8039 halo shapes tried, 66 beat the standard models on half A (1437 s)
 - 2026-12-28 06:49 segment start (budget 30 min; 8039 halo shapes tried so far)
 - 2026-12-28 06:51 THINKING: Dark matter halos exhibit a cored structure with a sharp transition to a power-law density profile, which can explain galaxy rotation curves without the need for dark matter. — needs: High-resolution dark matter halo profiles from galaxy clusters; Observations of dark matter subhalos in dwarf galaxy streams; Cross-correlation between dark matter density profiles and galaxy formation simu — read 6 new arXiv papers (139 s)
+- 2026-12-28 06:55 dark-matter data feeds: 2455 datasets read so far, 0 confirmed relations this slice
+- 2026-12-28 06:56 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.11)*(1+x**5.51)**((0.11-2.0)/5.51) [Zhao (α,β,γ)=(5.51,2.0,0.11)] — half A: 1.499 vs pseudo-isothermal (cored) 1.874; replication half B: 1.264 vs pseudo-isothermal (cored) 1.881 (wins 0.551) [dar-0d6656015c97] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be

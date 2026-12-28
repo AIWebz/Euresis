@@ -429331,5 +429331,32 @@
   "statement": "In 'Archetype-Based Redshift Estimation for the Dark Energy Spectroscopic Instrument Survey' (Zenodo, doi 10.5281/zenodo.12007781): 'visual_z' is linear in 'archetype_z' (R\u00b2 = 0.965 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.3759206",
+   "held_out_r2": 0.9636,
+   "held_out_rows": 5000,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-2bdc3807d95e",
+  "kind": "empirical",
+  "novelty": "MODEL OUTPUT: the dataset is simulated/model output, so its relations reflect the model's own equations, not new observations of nature",
+  "payload": {
+   "dataset": "8cc2c14cc002ba53.csv",
+   "doi": "10.5281/zenodo.3759206",
+   "form": "logarithmic",
+   "params": [
+    32.01081478165865,
+    -1.246047390049607
+   ],
+   "seed": 634781791,
+   "x": "SNR",
+   "y": "mag"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'COSMOS isolated galaxy images (parametric models generated with GalSim)' (Zenodo, doi 10.5281/zenodo.3759206): 'mag' grows logarithmically in 'SNR' (R\u00b2 = 0.966 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
