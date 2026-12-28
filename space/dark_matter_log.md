@@ -257,3 +257,4 @@
 - 2026-12-28 04:07 THINKING: Dark matter halos exhibit a core-cusp transition, with a sharp transition to a power-law profile, which could be explained by self-interacting dark matter with a velocity-dependent cross-section. — needs: Detailed velocity dispersion measurements of dwarf galaxies; High-resolution dark matter halo profiles from galaxy clusters; Observations of dark matter substructures in stellar streams — read 0 new arXiv papers (317 s)
 - 2026-12-28 04:07 dark-matter data feeds: 2405 datasets read so far, 0 confirmed relations this slice
 - 2026-12-28 04:32 segment end: 7159 halo shapes tried, 62 beat the standard models on half A (1821 s)
+- 2026-12-28 04:32 segment start (budget 23 min; 7159 halo shapes tried so far)
