@@ -430008,10 +430008,15 @@
   "verifier": "held-out-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "doi": "10.5281/zenodo.23875628",
+   "held_out_r2": 0.9795,
+   "held_out_rows": 103,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
   "id": "emp-77552f57fa1e",
   "kind": "empirical",
-  "novelty": "not checked",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
   "payload": {
    "dataset": "54e03b6177e5fb71.csv",
    "doi": "10.5281/zenodo.23875628",
@@ -430026,6 +430031,82 @@
   },
   "source": "datafeeds.py",
   "statement": "In 'The Sydney Radio Star Catalogue version 2.0' (Zenodo, doi 10.5281/zenodo.23875628): 'rhigeo' follows a power law in 'rlogeo' (R\u00b2 = 0.975 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23875628",
+   "held_out_r2": 0.9396,
+   "held_out_rows": 979,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-1d468896385e",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "a2b832e5c35402ae.csv",
+   "doi": "10.5281/zenodo.23875628",
+   "form": "linear",
+   "params": [
+    -0.07126980168641613,
+    1.011921517698385
+   ],
+   "seed": 4216315083,
+   "x": "BP-RP",
+   "y": "Dust_corrected_BPRP"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The Sydney Radio Star Catalogue version 2.0' (Zenodo, doi 10.5281/zenodo.23875628): 'Dust_corrected_BPRP' is linear in 'BP-RP' (R\u00b2 = 0.958 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.23875628",
+   "held_out_r2": 0.9854,
+   "held_out_rows": 931,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-9110a2aa9401",
+  "kind": "empirical",
+  "novelty": "KNOWN: telescope photometry pipeline quantities (flux, background, centroids \u2014 instrument systematics) \u2014 not a discovery",
+  "payload": {
+   "dataset": "3d8503cab0c37d34.csv",
+   "doi": "10.5281/zenodo.23875628",
+   "form": "power law",
+   "params": [
+    -0.006006721162043756,
+    0.9960172065238975
+   ],
+   "seed": 3482905068,
+   "x": "Combined_flux_mean",
+   "y": "Peak_flux_mean"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The Sydney Radio Star Catalogue version 2.0' (Zenodo, doi 10.5281/zenodo.23875628): 'Peak_flux_mean' follows a power law in 'Combined_flux_mean' (R\u00b2 = 0.988 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": null,
+  "id": "emp-0293cd499c12",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "3d8503cab0c37d34.csv",
+   "doi": "10.5281/zenodo.23875628",
+   "form": "power law",
+   "params": [
+    -0.06992558656256671,
+    0.9601123291867234
+   ],
+   "seed": 3482905068,
+   "x": "Combined_flux_mean",
+   "y": "Peak_flux_median"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The Sydney Radio Star Catalogue version 2.0' (Zenodo, doi 10.5281/zenodo.23875628): 'Peak_flux_median' follows a power law in 'Combined_flux_mean' (R\u00b2 = 0.950 on the discovery half)",
   "status": "candidate",
   "verifier": null
  }
