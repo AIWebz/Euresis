@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-28 14:28 UTC
+
+**Thinking:** The data suggests that dark matter halos may have a cored structure rather than a cuspy one, with a sharp transition to a power-law profile. However, the results are not conclusive, and there are conflicting signals between different galaxy types and models. MOND performs better in some aspects, but it fails in others, such as the binary star dynamics and gamma-ray observations.
+
+**Hypothesis:** Dark matter halos exhibit a cored structure with a sharp transition to a power-law density profile, which can be explained by self-interacting dark matter or non-standard dark matter models.
+
+**What it needs:** Detailed measurements of dark matter halo profiles in galaxy clusters; Observations of dark matter distribution in dwarf galaxies; High-resolution data on the velocity dispersion of ultra-diffuse galaxies
+
+**Papers it read:** [Self-Interacting Cold Dark Matter Halos](https://arxiv.org/abs/0012178v1); [Partial Relief of the Hubble Tension and a Natural Self-Interacting Dark Matter Candidate From Staged Symmetry Breaking](https://arxiv.org/abs/2602.01543v2); [Self-interacting Vectorial Dark Matter in a SM-like Dark Sector](https://arxiv.org/abs/2312.10785v1); [The Effective Theory of Self-Interacting Dark Matter](https://arxiv.org/abs/1307.1129v1); [Galaxy Cluster Masses Without Non-Baryonic Dark Matter](https://arxiv.org/abs/0507222v1); [Tests of Gravity with Galaxy Clusters](https://arxiv.org/abs/1902.10124v1); [Probing Modified Gravity by Combining Supernovae and Galaxy Cluster Surveys](https://arxiv.org/abs/0609028v1); [From dark-matter-deficient galaxies toward baryon-consistent clusters: a unified virial analysis of modified gravity](https://arxiv.org/abs/2612.30738v1); [Local Line Dance: Tracing the Local Group motion with the Hubble Flow](https://arxiv.org/abs/2612.37785v1); [Low recoil energy direct detection of dark disk and solar system trapped dark matter](https://arxiv.org/abs/2612.35644v1); [Evidence for a Hierarchy of Gravitational Deficits in Milky Way Dwarf Spheroidals](https://arxiv.org/abs/2612.35316v1); [Nonlinear Structure Formation with Enhanced Small-Scale Primordial Power Spectra](https://arxiv.org/abs/2612.34099v1)
+
+**Its takeaways:**
+
+- This study supports the idea that self-interacting dark matter can explain the observed rotation curves of dwarf galaxies, aligning with the findings that dark matter halos may have cores rather than cusps.
+- The proposed model suggests that dark matter interactions could alleviate the Hubble tension, offering a potential pathway for resolving discrepancies in the measurement of the Hubble constant.
+- The introduction of a dark sector with vectorial dark matter provides a framework to address the core versus cusp and missing satellites problems, which are challenges for traditional dark matter models.
+- The effective theory of self-interacting dark matter helps in understanding the interactions and their implications for astrophysical observations, including the core vs. cusp problem.
+
+**Next test it wants:** Analyze the distribution of dark matter subhalos in the Milky Way's dwarf galaxy systems to test for potential gravitational effects that could be attributed to self-interacting dark matter.
+
+**Datasets it went looking for:** Gaia DR3 galaxy cluster data; SDSS dark matter halo profiles; HST dwarf galaxy velocity dispersion
+
 ## 2026-12-28 14:04 UTC
 
 **Thinking:** The data suggests that dark matter halos may have cored structures rather than cuspy ones, with a sharp transition to a power-law density profile. However, the results are not conclusive, as some models like MOND perform better on held-out data. The presence of a near-flat core with a sharp turn in density is recurring, but confirmation is needed. The role of self-interacting dark matter and modified gravity remains ambiguous.
