@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-28 18:17 UTC
+
+**Thinking:** The data suggests that dark matter halos may have near-flat cores with a sharp transition to a power-law density profile, which challenges the standard NFW cuspy halo predictions. While MOND and RAR provide better overall fits, they struggle with individual galaxy fits. The results are ambiguous regarding the nature of dark matter, with some evidence for self-interacting dark matter and others pointing to modified gravity. More data is needed to clarify these findings.
+
+**Hypothesis:** Dark matter halos exhibit a core-cusp transition with a near-flat core and a sharp density drop-off, which could be explained by self-interacting dark matter with a specific cross-section.
+
+**What it needs:** Detailed velocity anisotropy measurements in galaxy clusters; High-resolution observations of dwarf galaxy rotation curves; More data on the distribution and kinematics of dark matter subhalos in Milky Way stellar streams
+
+**Papers it read:** [The MOND research program: A white paper on status and prospects](https://arxiv.org/abs/2612.15663v1); [Testing Refracted Gravity with the kinematics of stacked galaxy clusters](https://arxiv.org/abs/2610.06841v2); [Probing the dynamics of extreme galaxies I. Dark matter content in ultra-diffuse galaxies](https://arxiv.org/abs/2609.10700v2); [On the physical origin of the radial acceleration relation](https://arxiv.org/abs/2608.19245v3)
+
+**Its takeaways:**
+
+- MOND's success in predicting galaxy dynamics suggests new physics at low accelerations, which could challenge dark matter models.
+- Refracted Gravity attempts to mimic dark matter behavior through modified gravity, but further testing is needed for validation.
+- Ultra-diffuse galaxies show signs of dark matter, but alternative models like fuzzy dark matter may not fully explain their dynamics.
+- The radial acceleration relation challenges both ΛCDM and MOND, suggesting a need for a unified theory of gravity and dark matter.
+
+**Next test it wants:** Analyze the kinematics of more ultra-diffuse galaxies to further constrain dark matter properties and test alternative models.
+
+**Datasets it went looking for:** Gaia DR3 stellar stream kinematics; SDSS galaxy rotation curves; Dark matter halo mass profiles in clusters
+
 ## 2026-12-28 17:53 UTC
 
 **Thinking:** The data suggests that dark matter halos may have a near-flat core with a sharp transition to a power-law density profile, which challenges the standard cold dark matter (CDM) model's prediction of cuspy halos. However, the results are mixed, with some preferring dark matter and others favoring MOND. The lack of a consistent signal across all data sets indicates that the true nature of dark matter remains ambiguous.
@@ -1129,25 +1150,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Next test it wants:** Test MOND predictions against new data from the Local Volume HI Survey to validate or refute modified gravity theories.
 
 **Datasets it went looking for:** Gaia DR3 halo star distribution data; SPARC galaxy rotation curve data; Dark matter halo shape simulations
-
-## 2026-12-27 13:45 UTC
-
-**Thinking:** The results suggest that dark matter may have a cored structure with a sharp transition to a power-law density profile, which challenges the standard NFW cusps. However, the discrepancies between halves and the ambiguous results in some tests indicate the need for more detailed analysis. The recurring winner in halo shapes and the success of cored halos with free stellar mass-to-light ratios point toward a non-standard dark matter distribution.
-
-**Hypothesis:** Dark matter may exhibit a cored density profile with a sharp transition to a power-law, which could be explained by self-interacting dark matter or modified gravity.
-
-**What it needs:** More detailed analysis of the cored halo profiles across different galaxy types; Independent verification of the self-interacting dark matter results across multiple datasets; Further investigation into the discrepancies between the halves of the datasets
-
-**Papers it read:** [EDGE -- Dark matter or astrophysics? Breaking dark matter heating degeneracies with HI rotation in faint dwarf galaxies](https://arxiv.org/abs/2309.00041v2); [Rotation curves in Bose-Einstein Condensate Dark Matter Halos](https://arxiv.org/abs/1312.3715v1); [How the Self-Interacting Dark Matter Model Explains the Diverse Galactic Rotation Curves](https://arxiv.org/abs/1611.02716v1); [The Dark Energy Survey](https://arxiv.org/abs/0510346v1); [Dark matter haloes and subhaloes](https://arxiv.org/abs/1907.11775v1); [Halo Substructure Boosts to the Signatures of Dark Matter Annihilation](https://arxiv.org/abs/1903.11427v2); [Possible Couplings of Dark Matter](https://arxiv.org/abs/1809.09971v1); [Twelve Years of Galaxy Zoo](https://arxiv.org/abs/1910.08177v1); [Structure, dynamics and evolution of disk galaxies in a hierarchical formation scenario](https://arxiv.org/abs/9910026v1); [First-order perturbations of Gödel-type metrics in non-dynamical Chern-Simons modified gravity](https://arxiv.org/abs/2103.14095v2); [The SAMI Galaxy Survey: first 1000 galaxies](https://arxiv.org/abs/1409.4147v1)
-
-**Its takeaways:**
-
-- The study suggests that dark matter halos in low-mass dwarf galaxies maintain cuspy profiles, which could challenge models that predict cored profiles, indicating that dark matter heating may not significantly affect these systems.
-- The Bose-Einstein Condensate (BEC) model provides a good fit to rotation curves of various galaxies, similar to the NFW model, suggesting that BEC could be a viable alternative to standard dark matter models.
-- The self-interacting dark matter (SIDM) model explains the diverse rotation curves of spiral galaxies by reducing dark matter densities in the cores, aligning with observed data and addressing the cusp-core problem.
-- The Dark Energy Survey aims to measure dark energy and dark matter densities using multiple methods, highlighting the importance of multi-pronged approaches in cosmological studies.
-
-**Next test it wants:** Test sidm
-
-**Datasets it went looking for:** SPARC galaxy rotation curves dataset; Gaia DR3 halo star data; Fuzzy dark matter simulation results
 
