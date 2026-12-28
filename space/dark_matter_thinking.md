@@ -2,6 +2,18 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-28 01:39 UTC
+
+**Thinking:** The data suggests that dark matter halos may have cored structures rather than cuspy ones, with some evidence supporting modified gravity models like MOND. However, the results are inconsistent, and no single theory has conclusively explained all observations. The recurring profile of a near-flat core with a sharp turn to a power-law distribution hints at a potential new dark matter model, but more data is needed to confirm this.
+
+**Hypothesis:** Dark matter halos have a core-cusp transition with a near-flat core and a power-law tail, which could be explained by self-interacting dark matter or a new type of dark matter particle.
+
+**What it needs:** Precise measurements of dark matter halo profiles in galaxy clusters; Observations of dark matter distribution in dwarf galaxies; High-resolution simulations of self-interacting dark matter in galaxy formation
+
+**Papers it read:** [New irrational 2d CFTs from boundary bootstrap](https://arxiv.org/abs/2612.41365v1); [Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots](https://arxiv.org/abs/2612.41439v1); [ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies](https://arxiv.org/abs/2612.41434v1); [Eikonals, Saddles and Observables](https://arxiv.org/abs/2612.41427v1)
+
+**Datasets it went looking for:** Gaia DR3 halo star distribution; SPARC galaxy rotation curves; Milky Way dwarf galaxy mass-to-light ratios
+
 ## 2026-12-28 01:10 UTC
 
 **Thinking:** The data suggests that dark matter halos may have cored structures rather than cuspy ones, with some evidence supporting modified gravity models like MOND. However, the results are inconsistent, and no single theory is fully confirmed. The recurring pattern of cored halos with sharp transitions hints at a possible new dark matter profile, but more data is needed to confirm.
