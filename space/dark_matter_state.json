@@ -81557,6 +81557,30 @@
    "median": 1.796,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Fuzzy Wave Halo #13610": {
+   "expr": "1/(x*(1 + x**0.4)**1.3*(1 + x**1.2)**0.7*(1 + x**2.0)**0.6)",
+   "median": 2.313,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm Dark Matter Halo #13611": {
+   "expr": "1/(x*(1 + x**0.5)**1.1*(1 + x**1.4)**0.7*(1 + x**2.3)**0.5)",
+   "median": 2.425,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1.69,1.62,0.28)": {
+   "expr": "x**(-0.28)*(1+x**1.69)**((0.28-1.62)/1.69)",
+   "median": 4.59,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.31,3.62,0.34) with cut-off at 8.6 r_s": {
+   "expr": "x**(-0.34)*(1+x**5.31)**((0.34-3.62)/5.31)*exp(-x/8.6)",
+   "median": 5.873,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
