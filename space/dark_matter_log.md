@@ -459,3 +459,4 @@
 - 2026-12-28 21:39 segment end: 13614 halo shapes tried, 118 beat the standard models on half A (1808 s)
 - 2026-12-28 21:39 segment start (budget 23 min; 13614 halo shapes tried so far)
 - 2026-12-28 21:42 THINKING: Dark matter may exhibit a self-interacting nature with a cross-section of ~0.12 cm²/g at ~198 km/s, leading to core-like structures in galaxy halos. — needs: Detailed velocity dispersion profiles of galaxy clusters; Observations of dark matter subhalo encounters in stellar streams; High-resolution simulations of self-interacting dark matter in different galacti — read 12 new arXiv papers (163 s)
+- 2026-12-28 21:44 dark-matter data feeds: 2591 datasets read so far, 4 confirmed relations this slice
