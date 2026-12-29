@@ -114085,6 +114085,28 @@
    "median": 3.085,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Self-Interacting Halo V2 #19345": {
+   "expr": "1/(x*(1+x)**2 + 0.015*exp(-x**1.6) - 0.01*x**-2.7 + 0.005*log(x+1))",
+   "why": "not a valid halo density"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(4.11,3.54,0.07)": {
+   "expr": "x**(-0.07)*(1+x**4.11)**((0.07-3.54)/4.11)",
+   "median": 5.805,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(4.83,3.9,0.71)": {
+   "expr": "x**(-0.71)*(1+x**4.83)**((0.71-3.9)/4.83)",
+   "median": 4.342,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(4.55,2.04,0.14) with cut-off at 28.7 r_s": {
+   "expr": "x**(-0.14)*(1+x**4.55)**((0.14-2.04)/4.55)*exp(-x/28.7)",
+   "median": 1.502,
+   "ok_A": true,
+   "why": "beats standard models on half A"
   }
  },
  "done": {
