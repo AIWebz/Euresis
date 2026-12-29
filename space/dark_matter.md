@@ -1,6 +1,6 @@
 # Dark matter — what Euresis has found so far
 
-_Updated 2026-12-29 06:39 UTC. Full log: `space/dark_matter_log.md`._
+_Updated 2026-12-29 07:09 UTC. Full log: `space/dark_matter_log.md`._
 
 ## Halo models, tested by predicting the outer 30% of each rotation curve
 
@@ -42,10 +42,11 @@ Global MOND/RAR constant a0 = 1.16e-10 m/s² (literature: 1.2e-10).
 
 What Euresis is thinking and asking for: `space/dark_matter_thinking.md`.
 
-## Open search: 15967 halo shapes tried
+## Open search: 16168 halo shapes tried
 
 | shape | ρ(x) | median outer χ²/N (A) | passes A |
 |---|---|---|---|
+| model: Self-Interacting Halo #16036 | `1/(x**2 + exp(-x**2) + 0.3)` | 1.23 | yes |
 | Zhao (α,β,γ)=(4.6,1.95,0.01) | `x**(-0.01)*(1+x**4.6)**((0.01-1.95)/4.6)` | 1.27 | yes |
 | Zhao (α,β,γ)=(5.66,1.69,0.03) with cut-off at 12.9 r_s | `x**(-0.03)*(1+x**5.66)**((0.03-1.69)/5.66)*exp(-x/12.9)` | 1.27 | yes |
 | Zhao (α,β,γ)=(3.76,1.93,0.03) | `x**(-0.03)*(1+x**3.76)**((0.03-1.93)/3.76)` | 1.28 | yes |
@@ -60,5 +61,4 @@ What Euresis is thinking and asking for: `space/dark_matter_thinking.md`.
 | Zhao (α,β,γ)=(4.81,1.8,0.03) with cut-off at 11.0 r_s | `x**(-0.03)*(1+x**4.81)**((0.03-1.8)/4.81)*exp(-x/11.0)` | 1.36 | yes |
 | model: Fuzzy Wave Halo #361 | `1/(x**2 + sqrt(1 + x**4))` | 1.36 | yes |
 | Zhao (α,β,γ)=(4.64,1.96,0.02) | `x**(-0.02)*(1+x**4.64)**((0.02-1.96)/4.64)` | 1.36 | yes |
-| Zhao (α,β,γ)=(3.84,2.0,0.18) | `x**(-0.18)*(1+x**3.84)**((0.18-2.0)/3.84)` | 1.36 | yes |
 
