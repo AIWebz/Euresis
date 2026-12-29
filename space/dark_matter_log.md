@@ -752,3 +752,5 @@
 - 2026-12-29 23:13 dark-matter data feeds: 2623 datasets read so far, 0 confirmed relations this slice
 - 2026-12-29 23:21 segment end: 20643 halo shapes tried, 198 beat the standard models on half A (1813 s)
 - 2026-12-29 23:22 segment start (budget 30 min; 20643 halo shapes tried so far)
+- 2026-12-29 23:29 THINKING: The core-cusp transition in galaxy clusters occurs at a critical mass of 1e12 solar masses, with SIDM cross-sections exceeding 0.12 cm²/g at 198 km/s, detectable via velocity dispersion measurements i — needs: Velocity dispersion profiles of cluster subhalos; Mass-dependent core-cusp transition thresholds; Baryonic feedback's role in SIDM core formation — read 4 new arXiv papers (425 s)
+- 2026-12-29 23:29 dark-matter data feeds: 2623 datasets read so far, 0 confirmed relations this slice
