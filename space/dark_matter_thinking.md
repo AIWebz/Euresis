@@ -2,6 +2,26 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-29 21:28 UTC
+
+**Thinking:** The data suggests dark matter may have a core-cusp transition and a near-flat density profile, but the results are inconsistent between galaxy types. MOND performs better in some tests, but fails others. The true nature of dark matter remains ambiguous, with both modified gravity and dark matter candidates still viable.
+
+**Hypothesis:** Dark matter has a core-cusp transition and a near-flat density profile, with self-interactions that could explain some observed phenomena.
+
+**What it needs:** Dark matter density profiles in galaxy clusters with non-thermal support; More data on dark matter substructure detection methods; Gamma ray data from dwarf galaxies for dark matter annihilation
+
+**Papers it read:** [The impact of inelastic self-interacting dark matter on the dark matter structure of a Milky Way halo](https://arxiv.org/abs/2010.08562v1); [ETHOS - An Effective Theory of Structure Formation: Dark matter physics as a possible explanation of the small-scale CDM problems](https://arxiv.org/abs/1512.05349v2); [Dark Matter Polytonality: Signatures of Fractional Self-Interacting Dark Matter on Halo Structure](https://arxiv.org/abs/2612.17819v1)
+
+**Its takeaways:**
+
+- The study suggests that inelastic self-interacting dark matter can influence the internal structure of dark matter halos, providing a potential solution to sub-galactic scale problems faced by cold dark matter models.
+- The ETHOS simulations indicate that alternative dark matter models have minimal impact on large-scale structure formation but significantly affect galactic-scale structures, highlighting the need for more detailed studies on smaller scales.
+- Fractional self-interacting dark matter (fSIDM) offers a more generalized framework for dark matter interactions, which could explain the observed halo structures and address the challenges of traditional SIDM models.
+
+**Next test it wants:** Conduct a detailed analysis of the gamma-ray emissions from dwarf galaxies using the latest data to further test dark matter annihilation hypotheses.
+
+**Datasets it went looking for:** Gaia DR3 halo star distribution data; Dark matter substructure detection datasets; Gamma ray emission from dwarf galaxies
+
 ## 2026-12-29 20:58 UTC
 
 **Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and data sets, leaving the nature of dark matter ambiguous. The MOND framework performs poorly in fit metrics, but it still has some predictive power in certain cases.
@@ -1169,25 +1189,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Next test it wants:** Conduct a detailed analysis of the velocity-dependent self-interaction effects on galaxy cluster dynamics using public data to determine if such models can better explain observed structures and dynamics.
 
 **Datasets it went looking for:** Gaia DR3 stellar stream density maps; SDSS galaxy rotation curve data; Dark matter halo mass profiles from cosmological simulations
-
-## 2026-12-28 16:53 UTC
-
-**Thinking:** The data suggests dark matter may have a cored halo structure with a sharp transition to a power-law density profile, but the preference for cores is not consistent across all datasets. MOND performs better in model comparison, but its median fit is worse. More data is needed to distinguish between dark matter and modified gravity models.
-
-**Hypothesis:** Dark matter halos have a near-flat core with a sharp transition to a power-law density profile, and this structure can be distinguished from MOND through high-resolution kinematic data of galaxy clusters.
-
-**What it needs:** High-resolution kinematic data of galaxy clusters to test velocity anisotropy and density profiles; Precise measurements of dark matter distribution in dwarf galaxies to test core-cusp relations; Observations of dark matter subhalo interactions in stellar streams to confirm dark matter's gravitational influence
-
-**Papers it read:** [Seeking Observable Imprints of Small-Scale Structure on the Properties of Dark Matter Haloes](https://arxiv.org/abs/1309.1591v1); [Properties of subhalos in the interacting dark matter scenario](https://arxiv.org/abs/1907.12531v2); [Velocity Dependence from Resonant Self-Interacting Dark Matter](https://arxiv.org/abs/1810.04709v2); [The Onset of Gravothermal Core Collapse in Velocity Dependent Self-Interacting Dark Matter Subhaloes](https://arxiv.org/abs/2010.02924v2); [Axionic extension of the Einstein-aether theory: How does dynamic aether regulate the state of axionic dark matter?](https://arxiv.org/abs/1804.10054v2); [Probing Velocity Dependent Self-Interacting Dark Matter with Neutrino Telescopes](https://arxiv.org/abs/1711.02052v2)
-
-**Its takeaways:**
-
-- This study suggests that the presence of low-mass dark matter haloes could be detected through their effects on galaxy formation, offering a way to test the CDM model.
-- Interacting dark matter models may suppress small-scale structures, providing a potential solution to tensions between CDM predictions and observations.
-- Resonant self-interacting dark matter can explain velocity-dependent cross-sections in dark matter interactions without requiring a light mediator.
-- Velocity-dependent self-interacting dark matter may explain the observed diversity of Milky Way satellites' central masses, challenging the standard CDM model.
-
-**Next test it wants:** Measure the distribution of dark matter subhaloes in the Milky Way using Gaia data to test the predictions of interacting dark matter models.
-
-**Datasets it went looking for:** Gaia DR3 stellar stream data; SDSS galaxy rotation curves; Coma cluster kinematic data
 

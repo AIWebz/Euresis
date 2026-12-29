@@ -723,3 +723,5 @@
 - 2026-12-29 21:00 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.14)*(1+x**4.55)**((0.14-2.04)/4.55)*exp(-x/28.7) [Zhao (α,β,γ)=(4.55,2.04,0.14) with cut-off at 28.7 r_s] — half A: 1.502 vs pseudo-isothermal (cored) 1.874; replication half B: 1.693 vs pseudo-isothermal (cored) 1.881 (wins 0.464) [dar-756d3d546ee6] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
 - 2026-12-29 21:24 segment end: 19412 halo shapes tried, 183 beat the standard models on half A (1778 s)
 - 2026-12-29 21:24 segment start (budget 30 min; 19412 halo shapes tried so far)
+- 2026-12-29 21:28 THINKING: Dark matter has a core-cusp transition and a near-flat density profile, with self-interactions that could explain some observed phenomena. — needs: Dark matter density profiles in galaxy clusters with non-thermal support; More data on dark matter substructure detection methods; Gamma ray data from dwarf galaxies for dark matter annihilation — read 3 new arXiv papers (199 s)
+- 2026-12-29 21:28 dark-matter data feeds: 2623 datasets read so far, 0 confirmed relations this slice
