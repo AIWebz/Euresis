@@ -490,3 +490,4 @@
 - 2026-12-29 00:01 dark-matter data feeds: 2593 datasets read so far, 0 confirmed relations this slice
 - 2026-12-29 00:08 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.26)*(1+x**4.1)**((0.26-1.98)/4.1) [Zhao (α,β,γ)=(4.1,1.98,0.26)] — half A: 1.38 vs pseudo-isothermal (cored) 1.874; replication half B: 1.306 vs pseudo-isothermal (cored) 1.881 (wins 0.609) [dar-33c2c897267b] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
 - 2026-12-29 00:28 segment end: 14212 halo shapes tried, 127 beat the standard models on half A (1837 s)
+- 2026-12-29 00:28 segment start (budget 30 min; 14212 halo shapes tried so far)
