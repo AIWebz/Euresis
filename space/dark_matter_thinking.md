@@ -2,6 +2,25 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-29 18:10 UTC
+
+**Thinking:** The data suggests dark matter may have a core-cusp transition and non-thermal support, but the nature of dark matter remains ambiguous. While MOND performs poorly in median fits, it still shows promise in certain scenarios. The results are inconclusive about the existence of dark matter versus modified gravity.
+
+**Hypothesis:** Dark matter exhibits a core-cusp transition and non-thermal support, which could explain the observed density profiles in galaxies.
+
+**What it needs:** Detailed observations of dark matter substructure in galaxy clusters; Precise measurements of dark matter density profiles in different galactic environments; High-resolution simulations of dark matter with non-thermal support
+
+**Papers it read:** [Do intervening clusters significantly enhance the millilensing probability for distant compact radio sources?](https://arxiv.org/abs/2612.25326v1); [How heavy can thermal self-interacting dark matter be?](https://arxiv.org/abs/2612.19291v1)
+
+**Its takeaways:**
+
+- This abstract suggests that dark matter models with different predictions for low-mass halos can be tested through millilensing of compact radio sources, which could help determine the correct dark matter model and subhalo density profile.
+- This abstract indicates that the mass of self-interacting dark matter is constrained by the shape of the velocity dependence, which could refine our understanding of dark matter interactions and its implications for halo structures.
+
+**Next test it wants:** Conduct a detailed analysis of the gravitational lensing effects on compact radio sources to determine the subhalo density profile and test the predictions of different dark matter models.
+
+**Datasets it went looking for:** Gaia DR3 halo star distribution; Dark Energy Survey galaxy cluster data; SDSS dark matter halo profiles
+
 ## 2026-12-29 17:38 UTC
 
 **Thinking:** The data suggests dark matter may have a core-cusp transition and non-thermal support, but the results are inconsistent across different galaxy types. MOND performs better in some cases, but the evidence for dark matter is still strong in certain contexts. The role of self-interacting dark matter and fuzzy dark matter remains uncertain.
@@ -1186,24 +1205,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Next test it wants:** Conduct a detailed comparison of the predicted dark matter halo profiles from simulations with the observed kinematic data of distant early-type galaxies and clusters, focusing on the density slope and mass-radius scaling relations.
 
 **Datasets it went looking for:** Gaia DR3 galaxy rotation curves; SDSS galaxy cluster density profiles; HST dwarf galaxy velocity data
-
-## 2026-12-28 13:34 UTC
-
-**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and models. The best overall fit is still MOND, but it fails in some key tests like wide binary stars and gamma rays. More data is needed to resolve these contradictions.
-
-**Hypothesis:** Dark matter halos exhibit a core-cusp transition, with a near-flat core and a sharp density drop-off to a power-law profile, which could be explained by self-interacting dark matter or modified gravity.
-
-**What it needs:** Observations of dark matter halo structures in galaxy clusters; Detailed analysis of dark matter halo profiles in dwarf galaxies; Further verification of MOND predictions in high-precision gravitational lensing data
-
-**Papers it read:** [Dynamical Masses in Modified Gravity](https://arxiv.org/abs/1003.0409v2); [Distinguishing Dark Matter from Modified Gravity](https://arxiv.org/abs/0109555v1); [Enigmatic Velocity Dispersions of Ultra-Diffuse Galaxies in Light of Modified Gravity Theories and Radial Acceleration Relation](https://arxiv.org/abs/1910.09726v2)
-
-**Its takeaways:**
-
-- Modified gravity theories predict distinct signatures in dense environments, which could help differentiate them from dark matter models, but they must restore GR in dense regions to pass Solar System constraints.
-- Distinguishing dark matter from modified gravity requires observational tests that can differentiate between the geometric predictions of modified gravity and the properties of dark matter halos.
-- Ultra-diffuse galaxies provide stringent tests for modified gravity theories, with some galaxies showing no dark matter and others requiring significant dark matter, challenging existing models.
-
-**Next test it wants:** Measure the velocity dispersion of additional ultra-diffuse galaxies to further test modified gravity theories and determine the prevalence of dark matter in such systems.
-
-**Datasets it went looking for:** Dark matter halo profiles in galaxy clusters; Galaxy rotation curves with high-resolution data; Dark matter distribution in dwarf galaxies
 
