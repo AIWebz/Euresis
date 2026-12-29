@@ -109675,6 +109675,32 @@
    "median": 2.332,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Self-Interacting Halo Profile #18496": {
+   "expr": "1/(x*(1+x)**2 + 0.02*exp(-x**1.5) - 0.01*x**-2.5 + 0.005*sin(x**1.2))",
+   "why": "not a valid halo density"
+  },
+  "model: Baryonic Feedback Modified Halo #18497": {
+   "expr": "1/(1+x**2 + 0.01*exp(-x**1.2) - 0.005*x**-2.7 + 0.002*sin(x**1.4))",
+   "why": "not a valid halo density"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.35,1.97,0.11)": {
+   "expr": "x**(-0.11)*(1+x**5.35)**((0.11-1.97)/5.35)",
+   "median": 1.401,
+   "ok_A": true,
+   "why": "beats standard models on half A"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2.35,2.07,0.32)": {
+   "expr": "x**(-0.32)*(1+x**2.35)**((0.32-2.07)/2.35)",
+   "median": 2.307,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3.94,2.67,0.86)": {
+   "expr": "x**(-0.86)*(1+x**3.94)**((0.86-2.67)/3.94)",
+   "median": 2.604,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
