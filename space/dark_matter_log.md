@@ -751,3 +751,4 @@
 - 2026-12-29 23:13 THINKING: Dark matter halos have a core with a sharp transition to r^-2, with self-interactions producing cores, but SIDM's cross-section of 0.12 cm²/g at 198 km/s is inconsistent with galaxy cluster cores (ref — needs: Cluster core density profiles at 10-100 kpc scales; SIDM substructure detection in galaxy clusters; Dark matter mass distribution in dwarf galaxies — read 0 new arXiv papers (1310 s)
 - 2026-12-29 23:13 dark-matter data feeds: 2623 datasets read so far, 0 confirmed relations this slice
 - 2026-12-29 23:21 segment end: 20643 halo shapes tried, 198 beat the standard models on half A (1813 s)
+- 2026-12-29 23:22 segment start (budget 30 min; 20643 halo shapes tried so far)
