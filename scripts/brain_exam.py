@@ -44,6 +44,9 @@ Q = [  # (question, expected number or word, relative tolerance)
 def number(text: str):
     t = text.replace("−", "-").replace(",", "").replace("\\times", "x").replace("×", "x").replace("$", "").replace("\\", "")
     t = re.sub(r"\s*x\s*10\^?\{?(-?\d+)\}?", r"e\1", t)
+    f = re.match(r"\s*(-?\d+(?:\.\d+)?)\s*/\s*(\d+(?:\.\d+)?)", t)        # a fraction such as 1/2
+    if f and float(f.group(2)):
+        return float(f.group(1)) / float(f.group(2))
     m = re.search(r"-?\d*\.?\d+(?:e[-+]?\d+)?", t)
     return float(m.group(0)) if m else None
 
