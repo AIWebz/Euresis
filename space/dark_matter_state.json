@@ -106269,33 +106269,8 @@
   "10.5281/zenodo.18296589fig6_scan_covered_range.csv",
   "10.5281/zenodo.18296589fig5_scan_rate_vs_fockm_Ncav.csv"
  ],
- "feeds_query": 154,
+ "feeds_query": 155,
  "papers": [
-  {
-   "id": "2406.17024v2",
-   "title": "Self-Interacting Dark Matter, Core Collapse and the Galaxy-Galaxy Strong Lensing Discrepancy",
-   "query": "Self-interacting dark matter core-cusp transition"
-  },
-  {
-   "id": "1012.3471v2",
-   "title": "Recovering cores and cusps in dark matter haloes using mock velocity field observations",
-   "query": "cored dark matter halos observations"
-  },
-  {
-   "id": "2512.05719v2",
-   "title": "Stellar Cores Live Long and Prosper in Cuspy Dark Matter Halos",
-   "query": "cored dark matter halos observations"
-  },
-  {
-   "id": "2403.09597v2",
-   "title": "Tidal evolution of cored and cuspy dark matter halos",
-   "query": "cored dark matter halos observations"
-  },
-  {
-   "id": "1412.0066v1",
-   "title": "Halo velocity profiles in screened modified gravity theories",
-   "query": "modified gravity halo profiles"
-  },
   {
    "id": "0310579v1",
    "title": "X-Ray Constraints on Dark Matter in Galaxy Clusters and Elliptical Galaxies: A View from Chandra and XMM",
@@ -107270,29 +107245,35 @@
    "id": "2611.25359v1",
    "title": "Dark Matter Model Implications of a Candidate Sub-halo Near the Sun, and the Data Needed to Discriminate Among Them",
    "query": "self-interacting dark matter halo structure"
+  },
+  {
+   "id": "2305.12982v3",
+   "title": "Halo formation and evolution in scalar field dark matter and cold dark matter: New insights from the fluid approach",
+   "query": "core-cusp transition in dark matter halos"
+  },
+  {
+   "id": "2612.15663v1",
+   "title": "The MOND research program: A white paper on status and prospects",
+   "query": "modified gravity galaxy cluster dynamics"
+  },
+  {
+   "id": "2610.06841v2",
+   "title": "Testing Refracted Gravity with the kinematics of stacked galaxy clusters",
+   "query": "modified gravity galaxy cluster dynamics"
+  },
+  {
+   "id": "2609.10700v2",
+   "title": "Probing the dynamics of extreme galaxies I. Dark matter content in ultra-diffuse galaxies",
+   "query": "modified gravity galaxy cluster dynamics"
+  },
+  {
+   "id": "2608.19245v3",
+   "title": "On the physical origin of the radial acceleration relation",
+   "query": "modified gravity galaxy cluster dynamics"
   }
  ],
  "pending_queries": [],
  "thoughts": [
-  {
-   "time": "2026-12-28 06:26",
-   "thinking": "The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and observational methods, and MOND still shows some promise in fitting rotation curves. The lack of a clear consensus indicates that more data is needed to determine the nature of dark matter.",
-   "hypothesis": "Dark matter halos exhibit a core-cusp transition, with a near-flat core and a sharp density drop-off to a power-law profile, which could be explained by self-interacting dark matter or modified gravity.",
-   "needs": [
-    "Detailed profiles of dark matter halos in galaxy clusters",
-    "Observations of dark matter distribution in dwarf galaxies",
-    "High-resolution simulations of dark matter halo formation with varying interaction cross-sections"
-   ],
-   "arxiv": [],
-   "wikipedia": "Dark matter",
-   "takeaways": null,
-   "next_test": null,
-   "dataset_queries": [
-    "SDSS galaxy rotation curves",
-    "Gaia DR3 stellar streams",
-    "LZ dark matter detection limits"
-   ]
-  },
   {
    "time": "2026-12-28 06:51",
    "thinking": "The data suggests that dark matter halos may have cored structures rather than cusps, with a sharp transition to a power-law density profile. While MOND performs better in some aspects, the results remain inconclusive. The ambiguity lies in the lack of definitive evidence for or against dark matter models.",
@@ -110359,6 +110340,51 @@
     "Gaia DR3 halo star velocity dispersion",
     "FIRE-2 simulations with self-interacting dark matter",
     "SDSS dark matter halo profiles"
+   ]
+  },
+  {
+   "time": "2026-12-29 11:01",
+   "thinking": "The data suggests dark matter may have a core-cusp transition, with some evidence for cored halos, but the results are mixed. MOND performs poorly in median fits but has the best total likelihood. There is no clear evidence for dark matter annihilation or self-interaction, but some hints for non-thermal support. The results remain inconclusive.",
+   "hypothesis": "Dark matter may have a core-cusp transition driven by non-thermal support, with a density profile that transitions from nearly flat to a power law.",
+   "needs": [
+    "Detailed velocity dispersion measurements in galaxy clusters",
+    "High-resolution dark matter substructure detection in dwarf galaxies",
+    "Observations of dark matter halo profiles in clusters with non-thermal support"
+   ],
+   "arxiv": [
+    [
+     "2305.12982v3",
+     "Halo formation and evolution in scalar field dark matter and cold dark matter: New insights from the fluid approach"
+    ],
+    [
+     "2612.15663v1",
+     "The MOND research program: A white paper on status and prospects"
+    ],
+    [
+     "2610.06841v2",
+     "Testing Refracted Gravity with the kinematics of stacked galaxy clusters"
+    ],
+    [
+     "2609.10700v2",
+     "Probing the dynamics of extreme galaxies I. Dark matter content in ultra-diffuse galaxies"
+    ],
+    [
+     "2608.19245v3",
+     "On the physical origin of the radial acceleration relation"
+    ]
+   ],
+   "wikipedia": "Dark matter halos",
+   "takeaways": [
+    "The SFDM-TF model shows potential to resolve the cusp-core problem, but discrepancies in simulations suggest the need for more accurate fluid approaches.",
+    "MOND offers a framework to explain galaxy dynamics without dark matter, but its success is challenged by the need for new physics at low accelerations.",
+    "Refracted Gravity attempts to mimic dark matter through modified gravity, but further testing is needed to validate its behavior in galaxy clusters.",
+    "Ultra-diffuse galaxies suggest dark matter may have complex properties, and alternative models like fuzzy dark matter are not yet supported by observations."
+   ],
+   "next_test": "Test MOND predictions against high-resolution kinematics of ultra-diffuse galaxies to determine if modified gravity can explain their dynamics without dark matter.",
+   "dataset_queries": [
+    "Gaia DR3 halo star velocity data",
+    "SDSS galaxy cluster dark matter profiles",
+    "FIRE-2 simulations with self-interacting dark matter"
    ]
   }
  ],

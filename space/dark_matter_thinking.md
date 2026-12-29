@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-29 11:01 UTC
+
+**Thinking:** The data suggests dark matter may have a core-cusp transition, with some evidence for cored halos, but the results are mixed. MOND performs poorly in median fits but has the best total likelihood. There is no clear evidence for dark matter annihilation or self-interaction, but some hints for non-thermal support. The results remain inconclusive.
+
+**Hypothesis:** Dark matter may have a core-cusp transition driven by non-thermal support, with a density profile that transitions from nearly flat to a power law.
+
+**What it needs:** Detailed velocity dispersion measurements in galaxy clusters; High-resolution dark matter substructure detection in dwarf galaxies; Observations of dark matter halo profiles in clusters with non-thermal support
+
+**Papers it read:** [Halo formation and evolution in scalar field dark matter and cold dark matter: New insights from the fluid approach](https://arxiv.org/abs/2305.12982v3); [The MOND research program: A white paper on status and prospects](https://arxiv.org/abs/2612.15663v1); [Testing Refracted Gravity with the kinematics of stacked galaxy clusters](https://arxiv.org/abs/2610.06841v2); [Probing the dynamics of extreme galaxies I. Dark matter content in ultra-diffuse galaxies](https://arxiv.org/abs/2609.10700v2); [On the physical origin of the radial acceleration relation](https://arxiv.org/abs/2608.19245v3)
+
+**Its takeaways:**
+
+- The SFDM-TF model shows potential to resolve the cusp-core problem, but discrepancies in simulations suggest the need for more accurate fluid approaches.
+- MOND offers a framework to explain galaxy dynamics without dark matter, but its success is challenged by the need for new physics at low accelerations.
+- Refracted Gravity attempts to mimic dark matter through modified gravity, but further testing is needed to validate its behavior in galaxy clusters.
+- Ultra-diffuse galaxies suggest dark matter may have complex properties, and alternative models like fuzzy dark matter are not yet supported by observations.
+
+**Next test it wants:** Test MOND predictions against high-resolution kinematics of ultra-diffuse galaxies to determine if modified gravity can explain their dynamics without dark matter.
+
+**Datasets it went looking for:** Gaia DR3 halo star velocity data; SDSS galaxy cluster dark matter profiles; FIRE-2 simulations with self-interacting dark matter
+
 ## 2026-12-29 10:31 UTC
 
 **Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and scales. MOND and RAR provide better overall fits but fail in individual cases. The evidence for self-interacting dark matter is weak, and fuzzy dark matter is inconsistent with observed galaxy cores.
@@ -1183,14 +1204,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Next test it wants:** Analyze the gravitational lensing effects of dark matter halos in nearby galaxy clusters using upcoming data from the James Webb Space Telescope to test the predictions of different dark matter models.
 
 **Datasets it went looking for:** Gaia DR3 dark matter halo profiles; SDSS galaxy rotation curves with dark matter models; X-ray observations of galaxy clusters for dark matter density
-
-## 2026-12-28 06:26 UTC
-
-**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and observational methods, and MOND still shows some promise in fitting rotation curves. The lack of a clear consensus indicates that more data is needed to determine the nature of dark matter.
-
-**Hypothesis:** Dark matter halos exhibit a core-cusp transition, with a near-flat core and a sharp density drop-off to a power-law profile, which could be explained by self-interacting dark matter or modified gravity.
-
-**What it needs:** Detailed profiles of dark matter halos in galaxy clusters; Observations of dark matter distribution in dwarf galaxies; High-resolution simulations of dark matter halo formation with varying interaction cross-sections
-
-**Datasets it went looking for:** SDSS galaxy rotation curves; Gaia DR3 stellar streams; LZ dark matter detection limits
 
