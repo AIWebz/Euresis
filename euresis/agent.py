@@ -434,7 +434,7 @@ class ReasoningCore:
     # -------------------------------------------------------------- loop
     def research(self, question: str, max_turns: int = 30, client=None, backend: str = "auto",
                  think: bool = False) -> str | None:
-        """backend: 'claude' (API), 'local' (Qwen3 8B/14B on this machine), 'auto' (Claude if credentials, else local)."""
+        """backend: 'claude' (API), 'local' (the open model on this machine), 'auto' (Claude if credentials, else local)."""
         from . import local_llm
         if backend == "auto":
             backend = ("claude" if client is not None or self._has_credentials()
@@ -512,7 +512,7 @@ class ReasoningCore:
                    "propose", "submit_claim", "simulate", "run_experiment", "run_python", "record_idea")
 
     def _research_local(self, question: str, max_turns: int = 16, think: bool = False) -> str | None:
-        """Same tools, same gate, same report — driven by the local Qwen3 model (8B or 14B) on this machine."""
+        """Same tools, same gate, same report — driven by the language model on this machine."""
         from . import local_llm
         if not local_llm.available():
             self.log("Local model not installed: `pip install llama-cpp-python` and `python -m euresis local download`.")

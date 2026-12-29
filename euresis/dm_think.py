@@ -1,6 +1,7 @@
 """Euresis thinking out loud about dark matter, and fetching from the internet what it says it needs.
 
-Each slice the local model reads a summary of every result so far, writes down what it thinks is going on and what
+Each slice Euresis' brain (the local model plus the reasoning layer in ``brain.py``) reads a summary of every
+result so far, writes down what it thinks is going on and what
 information would help most, and names searches. Euresis then runs those searches (arXiv papers, Wikipedia,
 dataset archives), lets the model read the top abstracts, and records everything in space/dark_matter_thinking.md
 so people can see its reasoning and supply what it asks for.
@@ -16,6 +17,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
+from . import brain
 from . import dark_matter as dm
 
 THINK = dm.ROOT / "space" / "dark_matter_thinking.md"
@@ -157,7 +159,7 @@ def _json(text: str):
         return None
 
 
-def think(st: dict, minutes: float = 4, echo=print) -> dict | None:
+def think(st: dict, minutes: float = 10, echo=print) -> dict | None:
     from . import local_llm
     if not local_llm.available() or local_llm.chat_active():
         return None
@@ -169,14 +171,15 @@ def think(st: dict, minutes: float = 4, echo=print) -> dict | None:
     msg = ("You are Euresis, an AI scientist whose one task is the mystery of dark matter (what it is). "
            "Everything you have measured so far, on real data, each verified on a held-out half:\n"
            f"{summary(st)}\n\nPapers you have already read:\n{read}\n\n"
-           "Think like a physicist. Reply with JSON only, keys: "
-           '"thinking" (3-5 sentences: what the results together suggest about what dark matter is, and what is still '
-           'ambiguous), "hypothesis" (one testable sentence), "needs" (list of 2-4 specific pieces of data or '
-           'information you lack), "arxiv_queries" (2-3 short search phrases for papers), "dataset_queries" (1-3 '
-           'phrases to find public datasets), "wikipedia" (one article title).')
-    r = local_llm.complete("You are a careful dark-matter physicist. Reply with JSON only.",
-                           [{"role": "user", "content": msg}], think=False, max_tokens=500, temperature=0.6, log=echo)
-    j = _json(r.get("text") or r.get("raw"))
+           "Think like a physicist: which single explanation do these results favour, and what would prove it wrong?")
+    keys = ('"thinking" (3-5 sentences: what the results together suggest about what dark matter is, and what is still '
+            'ambiguous), "hypothesis" (one new sentence that predicts a number or range public data could refute), '
+            '"needs" (list of 2-4 specific pieces of data or information you lack), "arxiv_queries" (2-3 short search '
+            'phrases for papers), "dataset_queries" (1-3 phrases to find public datasets), "wikipedia" (one article '
+            'title).')
+    earlier = [str(t.get("hypothesis") or "") for t in st.get("thoughts", [])]
+    j = brain.reason("You are a careful dark-matter physicist. Reply with JSON only.", msg, keys, earlier,
+                     minutes=minutes * 0.7, log=echo)
     if not j:
         echo("  thinking: model reply was not JSON — skipped")
         return None
@@ -216,7 +219,9 @@ def think(st: dict, minutes: float = 4, echo=print) -> dict | None:
     entry = {"time": f"{datetime.now(timezone.utc):%Y-%m-%d %H:%M}", "thinking": j.get("thinking"),
              "hypothesis": j.get("hypothesis"), "needs": j.get("needs"), "arxiv": [(p["id"], p["title"]) for p in found],
              "wikipedia": j.get("wikipedia"), "takeaways": (take or {}).get("takeaways"),
-             "next_test": (take or {}).get("next_test"), "dataset_queries": j.get("dataset_queries")}
+             "next_test": (take or {}).get("next_test"), "dataset_queries": j.get("dataset_queries"),
+             "model": local_llm.info()["name"], "corrected": j.get("draft_problems"),
+             "still_wrong": j.get("remaining_problems")}
     st.setdefault("thoughts", []).append(entry)
     st["thoughts"] = st["thoughts"][-60:]
     _write(st)
@@ -228,12 +233,15 @@ def think(st: dict, minutes: float = 4, echo=print) -> dict | None:
 
 def _write(st: dict):
     L = ["# What Euresis is thinking about dark matter", "",
-         "_Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis "
+         "_Each slice Euresis' brain (an open model on this machine plus Euresis' own draft → check → self-criticism "
+         "layer) reads every verified result, says what it thinks and what it needs, and Euresis "
          "fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its "
          "own reasoning, not verified results — verified results are in `space/dark_matter.md`._", ""]
     for e in reversed(st.get("thoughts", [])):
         L += [f"## {e['time']} UTC", "", f"**Thinking:** {e.get('thinking') or '—'}", "",
               f"**Hypothesis:** {e.get('hypothesis') or '—'}", "",
+              *([f"**Problems it found in its own first draft:** {' '.join(e['corrected'])}", ""] if e.get("corrected") else []),
+              *([f"**Not fixed:** {' '.join(e['still_wrong'])}", ""] if e.get("still_wrong") else []),
               "**What it needs:** " + ("; ".join(str(x) for x in (e.get("needs") or [])) or "—"), ""]
         if e.get("arxiv"):
             L.append("**Papers it read:** " + "; ".join(f"[{t}](https://arxiv.org/abs/{i})" for i, t in e["arxiv"]))

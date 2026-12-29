@@ -1,21 +1,25 @@
-"""Local language model backend — a 14-billion-parameter open model, no API needed.
+"""Local language model backend — Euresis' own brain runs on this machine, no API needed.
 
-Euresis runs Qwen3-14B (Apache-2.0, by the Qwen team) quantised to 4 bits with
-llama.cpp on the CPU: about 9 GB of weights, fits in 15 GB of RAM. It is used
-exactly like Claude: as the reasoning core that calls Euresis' verified tools.
-Nothing it says is trusted — formal claims go through the verification gate.
+The weights are open models run with llama.cpp on the CPU. The default is a
+27-billion-parameter one (Ternary-Bonsai-2.5-27B by Prism ML, a ternary build of
+Qwen3.8-27B, Apache-2.0; 7.7 GB); Qwen3-8B is the lighter fallback when memory is
+short. Euresis did not train these weights; its own part is the reasoning layer in
+``brain.py`` and the gate. The model is used as the reasoning core that calls Euresis'
+verified tools. Nothing it says is trusted — claims go through the verification gate.
 
-    python -m euresis local download      # fetch the weights (9.0 GB) into data/models/
+    python -m euresis local download      # fetch the weights (7.7 GB) into data/models/
     python -m euresis local info
     python -m euresis local chat "question"
     python -m euresis research "question" --backend local
 
-Tool calling uses Qwen3's native format: tool schemas in the system prompt,
-calls as <tool_call>{"name": ..., "arguments": {...}}</tool_call>, results returned
-as <tool_response>…</tool_response>.
+Tool calling uses each model's native format (tool schemas in the system prompt):
+Qwen3 writes <tool_call>{"name": ..., "arguments": {...}}</tool_call>, the 27B writes
+<tool_call><function=name><parameter=key>value</parameter></function></tool_call>;
+results are returned as <tool_response>…</tool_response>.
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 import re
@@ -28,6 +32,12 @@ MODEL_DIR = ROOT / "data" / "models"
 CACHE_DIR = ROOT / "data" / "llm_cache"
 CHAT_MARK = ROOT / "data" / "chat_active"       # touched by the chat server while people are chatting
 MODELS = {
+    "27b": {"file": "Ternary-Bonsai-2.5-27B-Q2_0.gguf", "name": "Ternary-Bonsai-2.5-27B", "parameters": "27.4 B",
+            "size_gb": 7.7, "extra_gb": 1.0, "min_runner": (0, 3, 38), "quant": "ternary, Q2_0 packing", "style": "qwen35",
+            "sha256": "84496171ca79d4d33fb45612a2afd8303ec494baf916281023b7dc9cb3b3b9fa",
+            "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/resolve/main/"
+                   "Ternary-Bonsai-2.5-27B-Q2_0.gguf",
+            "source": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"},
     "8b": {"file": "Qwen3-8B-Q4_K_M.gguf", "name": "Qwen3-8B", "parameters": "8.2 B", "size_gb": 5.0,
            "url": "https://huggingface.co/Qwen/Qwen3-8B-GGUF/resolve/main/Qwen3-8B-Q4_K_M.gguf",
            "source": "https://huggingface.co/Qwen/Qwen3-8B-GGUF"},
@@ -37,23 +47,47 @@ MODELS = {
 }
 
 
+def _runner_ok(size: str) -> bool:
+    """Older llama.cpp builds load the 27B without a warning and then write garbage, so they must not use it."""
+    need = MODELS[size].get("min_runner")
+    if not need:
+        return True
+    try:
+        import llama_cpp
+        return tuple(int(x) for x in re.findall(r"\d+", llama_cpp.__version__)[:3]) >= need
+    except ImportError:
+        return False
+
+
 def _installed(size: str) -> bool:
     f = MODEL_DIR / MODELS[size]["file"]
+    if not _runner_ok(size):
+        return False
     return f.exists() and f.stat().st_size > MODELS[size]["size_gb"] * 0.9e9
 
 
+_FALLBACK = None              # set when the preferred model did not fit in memory in this process
+
+
 def size() -> str:
-    """Which local model to use: EURESIS_LOCAL_SIZE (8b | 14b), else the faster 8B if installed, else 14B."""
+    """Which local model to use: EURESIS_LOCAL_SIZE (27b | 14b | 8b), else the strongest that runs here: 27B if
+    installed (8B if there was no room for it), then 8B, then 14B; nothing installed → the 27B is what to download."""
     want = os.environ.get("EURESIS_LOCAL_SIZE", "").lower()
     if want in MODELS:
         return want
-    return "8b" if _installed("8b") else "14b"
+    if _FALLBACK:
+        return _FALLBACK
+    return next((k for k in ("27b", "8b", "14b") if _installed(k)), "27b")
+
+
+def style() -> str:
+    return MODELS[size()].get("style", "qwen3")
 
 
 def info() -> dict:
     m = MODELS[size()]
-    return {"name": m["name"], "parameters": m["parameters"], "quantisation": "Q4_K_M (4-bit)", "size_gb": m["size_gb"],
-            "license": "Apache-2.0", "source": m["source"]}
+    return {"name": m["name"], "parameters": m["parameters"], "quantisation": m.get("quant", "Q4_K_M (4-bit)"),
+            "size_gb": m["size_gb"], "license": "Apache-2.0", "source": m["source"]}
 
 
 MODEL_INFO = info()            # kept for callers that read it at import time
@@ -81,7 +115,17 @@ def download(which: str | None = None, log=print) -> Path:
     MODEL_DIR.mkdir(parents=True, exist_ok=True)
     out = MODEL_DIR / m["file"]
     log(f"downloading {m['name']} ({m['size_gb']} GB) → {out}")
-    subprocess.run(["curl", "-L", "-C", "-", "--retry", "5", "-o", str(out), m["url"]], check=True)
+    part = out.with_name(out.name + ".part")          # a half-finished file is never mistaken for a model
+    subprocess.run(["curl", "-fL", "-C", "-", "--retry", "5", "-o", str(part), m["url"]], check=True)
+    if m.get("sha256"):
+        h = hashlib.sha256()
+        with open(part, "rb") as f:
+            while chunk := f.read(1 << 22):
+                h.update(chunk)
+        if h.hexdigest() != m["sha256"]:
+            part.unlink()
+            raise RuntimeError(f"{m['name']}: the download does not match its published checksum; deleted it")
+    part.replace(out)
     return out
 
 
@@ -126,7 +170,7 @@ def mem_available_gb() -> float:
 
 def mem_needed_gb() -> float:
     # measured for the 8B model: ~6.8 GB private memory (llama.cpp repacks the weights) + context buffers
-    return MODELS[size()]["size_gb"] + 2.5
+    return MODELS[size()]["size_gb"] + MODELS[size()].get("extra_gb", 2.5)
 
 
 def touch_chat():
@@ -167,9 +211,13 @@ def load(n_ctx: int | None = None, log=print):
     """Load once per process; later calls reuse it.
     Speed-up: a disk cache of evaluated prompts, so the long system prompt with the tool list is not re-read on
     every run."""
-    global _LLM
+    global _LLM, _FALLBACK
     if _LLM is None:
         free, need = mem_available_gb(), mem_needed_gb()
+        if free < need and size() == "27b" and _installed("8b") and "EURESIS_LOCAL_SIZE" not in os.environ:
+            log(f"only {free:.1f} GB free ({need:.1f} GB needed for {info()['name']}) — using Qwen3-8B in this process")
+            _FALLBACK = "8b"
+            need = mem_needed_gb()
         if free < need:
             raise MemoryError(f"not enough free memory to load {info()['name']} ({free:.1f} GB free, {need:.1f} GB "
                               "needed); another Euresis process is probably using the model")
@@ -180,7 +228,7 @@ def load(n_ctx: int | None = None, log=print):
         n_ctx = n_ctx or int(os.environ.get("EURESIS_LOCAL_CTX", "12288"))
         _LLM = Llama(model_path=str(model_path()), n_ctx=n_ctx, n_threads=os.cpu_count() or 4, n_batch=512,
                      verbose=False)
-        if os.environ.get("EURESIS_NO_PROMPT_CACHE") is None:
+        if os.environ.get("EURESIS_NO_PROMPT_CACHE") is None and style() == "qwen3":   # saved states only suit Qwen3
             CACHE_DIR.mkdir(parents=True, exist_ok=True)
             _LLM.set_cache(LlamaDiskCache(cache_dir=str(CACHE_DIR / size()), capacity_bytes=3 << 30))
         log(f"loaded {info()['name']} in {time.time() - t0:.0f} s")
@@ -189,6 +237,14 @@ def load(n_ctx: int | None = None, log=print):
 
 # ------------------------------------------------------------------ prompting
 def _tools_block(tools: list[dict]) -> str:
+    if style() == "qwen35":
+        fns = [json.dumps({"type": "function", "function": {"name": t["name"], "description": t["description"],
+                                                             "parameters": t["input_schema"]}}) for t in tools]
+        return ("\n\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n" + "\n".join(fns)
+                + "\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n"
+                "<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n"
+                "</function>\n</tool_call>\n\nFunction calls must follow this format exactly, and required parameters must "
+                "be given.")
     fns = [json.dumps({"type": "function", "function": {"name": t["name"], "description": t["description"],
                                                          "parameters": t["input_schema"]}}) for t in tools]
     return ("\n\n# Tools\n\nYou may call one or more functions to assist with the user query.\n\n"
@@ -211,19 +267,35 @@ def render(system: str, messages: list[dict], tools: list[dict] | None, think: b
                 i += 1
             out += "<|im_start|>user\n" + "\n".join(parts) + "<|im_end|>\n"
             continue
-        out += f"<|im_start|>{m['role']}\n{m['content']}<|im_end|>\n"
+        empty = "<think>\n\n</think>\n\n" if style() == "qwen35" and m["role"] == "assistant" else ""
+        out += f"<|im_start|>{m['role']}\n{empty}{m['content']}<|im_end|>\n"
         i += 1
     out += "<|im_start|>assistant\n"
     if not think:
-        out += "<think>\n\n</think>\n\n"        # Qwen3's switch for non-thinking mode
+        out += "<think>\n\n</think>\n\n"        # the switch for non-thinking mode
+    elif style() == "qwen35":
+        out += "<think>\n"
     return out
 
 
 _CALL = re.compile(r"<tool_call>\s*(\{.*?\})\s*</tool_call>", re.S)
+_XCALL = re.compile(r"<tool_call>\s*<function=([^>\s]+)>(.*?)</function>\s*</tool_call>", re.S)
+_XPARAM = re.compile(r"<parameter=([^>\s]+)>\n?(.*?)\n?</parameter>", re.S)
+
+
+def _value(v: str):
+    """Parameters arrive as text; objects, lists, numbers and booleans are JSON, everything else is a string."""
+    try:
+        return json.loads(v)
+    except json.JSONDecodeError:
+        return v
 
 
 def parse(text: str) -> tuple[str, list[dict]]:
-    """Split a completion into visible text and tool calls."""
+    """Split a completion into visible text and tool calls (either model's format), hiding the private thinking."""
+    if "</think>" in text and "<think>" not in text.split("</think>", 1)[0]:
+        text = text.split("</think>", 1)[1]              # the prompt itself opened the <think> block
+    text = re.sub(r"<think>.*?</think>", "", text, flags=re.S)
     calls = []
     for m in _CALL.finditer(text):
         try:
@@ -231,31 +303,79 @@ def parse(text: str) -> tuple[str, list[dict]]:
             calls.append({"name": d["name"], "arguments": d.get("arguments") or {}})
         except (json.JSONDecodeError, KeyError):
             calls.append({"name": "_invalid", "arguments": {"raw": m.group(1)[:500]}})
-    visible = re.sub(r"<think>.*?</think>", "", _CALL.sub("", text), flags=re.S).strip()
-    return visible, calls
+    for m in _XCALL.finditer(text):
+        calls.append({"name": m.group(1), "arguments": {k: _value(v) for k, v in _XPARAM.findall(m.group(2))}})
+    return _XCALL.sub("", _CALL.sub("", text)).strip(), calls
+
+
+_END_THINKING = "\n\nTime is up; I will answer now with what I have.\n</think>\n\n"
+
+
+def _feed_prompt(llm, ids: list[int]):
+    """Evaluate the prompt, reusing whatever start of it is still in the model's memory from the previous call."""
+    old = llm._input_ids.tolist()
+    n = next((i for i, (a, b) in enumerate(zip(old, ids)) if a != b), min(len(old), len(ids)))
+    n = min(n, len(ids) - 1)                             # always evaluate at least one token, to get fresh scores
+    if n > 0 and (n == llm.n_tokens or llm._ctx.kv_cache_seq_rm(-1, n, -1)):
+        llm.n_tokens = n
+    else:                                                # nothing shared, or the model cannot rewind (hybrid attention)
+        llm.reset()
+        llm._ctx.kv_cache_clear()
+        n = 0
+    llm.eval(ids[n:])
+
+
+def _generate(llm, prompt: str, max_tokens: int, temperature: float, think: bool, think_tokens: int) -> tuple[str, dict]:
+    """Token loop with a thinking budget: after think_tokens the thinking is closed and the answer (max_tokens) starts,
+    so a long train of thought can never use up the room for the answer."""
+    ids = llm.tokenize(prompt.encode(), add_bos=False, special=True)
+    room = llm.n_ctx() - len(ids) - 8
+    if room < 64:
+        raise ValueError(f"prompt of {len(ids)} tokens exceeds the context window of {llm.n_ctx()}")
+    close = llm.tokenize(b"</think>", add_bos=False, special=True)[-1]
+    stops = {llm.token_eos()} | {llm.tokenize(t, add_bos=False, special=True)[0] for t in (b"<|im_end|>", b"<|endoftext|>")}
+    think_tokens = max(0, min(think_tokens, room - max_tokens - 40))
+    _feed_prompt(llm, ids)
+    out, thinking, n_think, n_answer, finish = [], think, 0, 0, "length"
+    while len(out) < room:
+        tok = llm.sample(temp=temperature, top_p=0.95, top_k=20, min_p=0.0, repeat_penalty=1.0)
+        if tok in stops:
+            finish = "stop"
+            break
+        step = [tok]
+        if thinking:
+            n_think += 1
+            if tok == close:
+                thinking = False
+            elif n_think >= think_tokens:
+                step += llm.tokenize(_END_THINKING.encode(), add_bos=False, special=True)
+                thinking = False
+        else:
+            n_answer += 1
+        out += step
+        if n_answer >= max_tokens:
+            break
+        llm.eval(step)
+    return (llm.detokenize(out, special=True).decode("utf-8", "replace"),
+            {"prompt_tokens": len(ids), "completion_tokens": n_think + n_answer, "thinking_tokens": n_think,
+             "finish": finish})
 
 
 def complete(system: str, messages: list[dict], tools: list[dict] | None = None, think: bool = False,
-             max_tokens: int = 1500, temperature: float = 0.6, log=print) -> dict:
+             max_tokens: int = 1500, temperature: float = 0.6, log=print, think_tokens: int = 1200) -> dict:
+    """think=True lets the model reason privately for up to think_tokens before its answer of up to max_tokens."""
     llm = load(log=log)
-    prompt = render(system, messages, tools, think)
     t0 = time.time()
     try:
-        r = llm.create_completion(prompt, max_tokens=max_tokens, temperature=temperature, top_p=0.95, top_k=20,
-                                  stop=["<|im_end|>", "<|endoftext|>"])
+        text, u = _generate(llm, render(system, messages, tools, think), max_tokens, temperature, think, think_tokens)
     except ValueError as e:                      # prompt longer than a small (fast) context: reload with the full one
-        if "context" not in str(e).lower():
+        if "context" not in str(e).lower() or llm.n_ctx() >= 12288:
             raise
         unload()
         llm = load(n_ctx=12288, log=log)
-        r = llm.create_completion(prompt, max_tokens=max_tokens, temperature=temperature, top_p=0.95, top_k=20,
-                                  stop=["<|im_end|>", "<|endoftext|>"])
-    text = r["choices"][0]["text"]
+        text, u = _generate(llm, render(system, messages, tools, think), max_tokens, temperature, think, think_tokens)
     visible, calls = parse(text)
-    u = r.get("usage", {})
-    return {"raw": text, "text": visible, "calls": calls, "seconds": round(time.time() - t0, 1),
-            "prompt_tokens": u.get("prompt_tokens"), "completion_tokens": u.get("completion_tokens"),
-            "finish": r["choices"][0].get("finish_reason")}
+    return {"raw": text, "text": visible, "calls": calls, "seconds": round(time.time() - t0, 1), **u}
 
 
 def ask(question: str, context: str = "", system: str | None = None, think: bool = False, log=print) -> str | None:

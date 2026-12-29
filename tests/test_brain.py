@@ -1,0 +1,64 @@
+import json
+
+from euresis import brain, local_llm
+
+OLD = ["Dark matter halos have a flat core caused by self-interactions with a sharp transition at a critical radius."]
+
+
+def test_repeats_and_untestable_ideas_are_caught_by_code():
+    rep = {"hypothesis": "Halos have a flat core with a sharp transition at a critical radius, caused by self-interactions."}
+    p = " ".join(brain.problems(rep, OLD))
+    assert "repeats an earlier idea" in p and "contains no number" in p
+    new = {"hypothesis": "Stellar streams inside 20 kpc show more than 3 gaps per stream from subhalos of 1e7 solar masses."}
+    assert brain.problems(new, OLD) == []
+    assert any("Cusp" in x for x in brain.problems({"hypothesis": "A core with a sharp transition to a cuspy profile at 2 kpc."}, []))
+    assert any("competing" in x for x in brain.problems({"hypothesis": "MOND with self-interacting dark matter at 5 kpc."}, []))
+
+
+def test_near_duplicate_ideas_collapse():
+    assert len(brain.distinct(OLD * 5 + ["Warm particles of 3 keV erase dwarf satellites below 1e8 solar masses."])) == 2
+
+
+def _scripted(replies, seen):
+    def complete(role, messages, **kw):
+        seen.append(messages[0]["content"])
+        return {"text": replies.pop(0)}
+    return complete
+
+
+def test_reason_corrects_a_bad_draft_and_keeps_a_good_one():
+    bad, good = {"thinking": "t", "hypothesis": OLD[0]}, {"thinking": "t", "hypothesis": "Warm particles of 3 keV erase satellites below 1e8 suns."}
+    seen = []
+    r = brain.reason("r", "task", "k", OLD, complete=_scripted([json.dumps(bad), json.dumps(good)], seen))
+    assert r["hypothesis"] == good["hypothesis"] and r["draft_problems"] and not r["remaining_problems"]
+    assert OLD[0][:100] in seen[0] and "Automatic checks found" in seen[1]
+    r = brain.reason("r", "task", "k", OLD, complete=_scripted([json.dumps(good), json.dumps(bad)], []))
+    assert r["hypothesis"] == good["hypothesis"]                      # a worse rewrite is rejected
+    r = brain.reason("r", "task", "k", OLD, complete=_scripted([json.dumps(good), "no json"], []))
+    assert r["hypothesis"] == good["hypothesis"]
+    assert brain.reason("r", "task", "k", OLD, complete=_scripted(["no json"], [])) is None
+
+
+def test_27b_format(monkeypatch):
+    monkeypatch.setenv("EURESIS_LOCAL_SIZE", "27b")
+    q = [{"role": "user", "content": "q"}]
+    assert local_llm.render("S", q, None, think=True).endswith("<|im_start|>assistant\n<think>\n")
+    assert local_llm.render("S", q, None, think=False).endswith("<think>\n\n</think>\n\n")
+    text = ("hidden thoughts</think>\n\nProving.\n<tool_call>\n<function=prove>\n<parameter=claim>\nx**2 >= 0\n</parameter>\n"
+            '<parameter=variables>\n{"x": "Real"}\n</parameter>\n</function>\n</tool_call>')
+    visible, calls = local_llm.parse(text)
+    assert visible == "Proving."
+    assert calls == [{"name": "prove", "arguments": {"claim": "x**2 >= 0", "variables": {"x": "Real"}}}]
+
+
+def test_falls_back_to_the_small_model_when_memory_is_short(monkeypatch):
+    import pytest
+    monkeypatch.delenv("EURESIS_LOCAL_SIZE", raising=False)
+    monkeypatch.setattr(local_llm, "_LLM", None)
+    monkeypatch.setattr(local_llm, "_FALLBACK", None)
+    monkeypatch.setattr(local_llm, "_installed", lambda k: k in ("27b", "8b"))
+    monkeypatch.setattr(local_llm, "mem_available_gb", lambda: 1.0)
+    assert local_llm.size() == "27b"
+    with pytest.raises(MemoryError):
+        local_llm.load(log=lambda *a: None)
+    assert local_llm.size() == "8b"

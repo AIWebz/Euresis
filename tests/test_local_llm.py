@@ -3,7 +3,8 @@ import pytest
 from euresis import local_llm
 
 
-def test_prompt_uses_qwen3_chat_and_tool_format():
+def test_prompt_uses_qwen3_chat_and_tool_format(monkeypatch):
+    monkeypatch.setenv("EURESIS_LOCAL_SIZE", "8b")
     tools = [{"name": "prove", "description": "Z3", "input_schema": {"type": "object", "properties": {}}}]
     p = local_llm.render("SYS", [{"role": "user", "content": "q"}, {"role": "assistant", "content": "a"},
                                  {"role": "tool", "content": "r1"}, {"role": "tool", "content": "r2"}], tools, think=False)
@@ -24,7 +25,7 @@ def test_tool_calls_are_parsed_and_thinking_hidden():
 
 
 def test_local_loop_routes_claims_through_gate(tmp_path, monkeypatch):
-    """Scripted stand-in for the 14B model: checks the loop → tools → gate → report wiring."""
+    """Scripted stand-in for the local model: checks the loop → tools → gate → report wiring."""
     from euresis import literature
     from euresis.agent import ReasoningCore
     from euresis.engine import Engine
@@ -67,12 +68,12 @@ def test_local_loop_routes_claims_through_gate(tmp_path, monkeypatch):
     reg = core.registry
     assert reg.get(claim_id("z3", true_p))["status"] == "proved"
     assert reg.get(claim_id("identity", false_p))["status"] == "refuted"
-    assert "local Qwen3-" in reg.get(claim_id("z3", true_p))["source"]
+    assert f"local {local_llm.info()['name']}" in reg.get(claim_id("z3", true_p))["source"]
     assert "unknown or unavailable tool prove" in seen[-1]["content"]     # ungated prover is not offered
     assert "refuted" in report and "proved" in report
 
 
-@pytest.mark.skipif(not local_llm.available(), reason="local 14B model not installed")
+@pytest.mark.skipif(not local_llm.available(), reason="local model not installed")
 def test_local_model_answers_and_calls_tools():
     r = local_llm.complete("You are a precise assistant.", [{"role": "user", "content": "What is 17*23? Reply with the number only."}],
                            max_tokens=20, temperature=0.0)

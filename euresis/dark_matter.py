@@ -872,10 +872,10 @@ def run(minutes: float = 30, echo=print, reg: Registry | None = None) -> dict:
             dm_tests.run_tests(reg, st, t0 + minutes * 60 * 0.6, echo)
         except Exception as e:
             log(f"candidate tests failed: {type(e).__name__}: {str(e)[:200]}", echo)
-        if time.time() < deadline - 300:                         # think out loud; fetch what it needs online
+        if time.time() < deadline - 720:                         # think out loud; fetch what it needs online
             try:
                 from . import dm_think
-                dm_think.think(st, 4, echo)
+                dm_think.think(st, 10, echo)
             except Exception as e:
                 echo(f"  thinking step failed: {type(e).__name__}: {str(e)[:120]}")
         feed_min = min(5.0, max(0.0, (deadline - time.time()) / 60 * 0.2))

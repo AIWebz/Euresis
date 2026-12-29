@@ -440,7 +440,7 @@ def cmd_writeup(a):
 def cmd_local(a):
     from . import local_llm
     if a.action == "download":
-        local_llm.download(a.text[0].lower() if a.text else None)          # `local download 8b` or `14b`
+        local_llm.download(a.text[0].lower() if a.text else None)          # `local download` (27b), `8b` or `14b`
     elif a.action == "info":
         print(json.dumps({**local_llm.info(), "path": str(local_llm.model_path()),
                           "installed": local_llm.available()}, indent=1))
@@ -588,10 +588,10 @@ def main(argv=None):
     c.set_defaults(fn=cmd_connect)
     r = sub.add_parser("research"); r.add_argument("question"); r.add_argument("--max-turns", type=int, default=30)
     r.add_argument("--backend", choices=["auto", "claude", "local"], default="auto",
-                   help="claude = API; local = Qwen3-14B on this machine; auto = Claude if credentials, else local")
+                   help="claude = API; local = the open model on this machine; auto = Claude if credentials, else local")
     r.add_argument("--think", action="store_true", help="local model: enable step-by-step thinking (much slower)")
     r.set_defaults(fn=cmd_research)
-    lo = sub.add_parser("local", help="the local 14B language model")
+    lo = sub.add_parser("local", help="the language model on this machine")
     lo.add_argument("action", choices=["download", "info", "chat"]); lo.add_argument("text", nargs="*")
     lo.add_argument("--think", action="store_true"); lo.set_defaults(fn=cmd_local)
     li = sub.add_parser("literature"); li.add_argument("action", choices=["search", "harvest", "novelty"])
