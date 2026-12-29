@@ -5639,5 +5639,39 @@
   "statement": "New halo density shape \u03c1(x) = x**(-0.76)*(1+x**5.89)**((0.76-2.01)/5.89) (Zhao (\u03b1,\u03b2,\u03b3)=(5.89,2.01,0.76)) predicts held-out outer rotation curves of SPARC galaxies better than pseudo-isothermal (cored) (median \u03c7\u00b2/N 1.635 vs 1.874, wins 68% head-to-head)",
   "status": "refuted",
   "verifier": "held-out-half"
+ },
+ {
+  "evidence": {
+   "best_standard": "pseudo-isothermal (cored)",
+   "best_standard_median": 1.881,
+   "galaxies": 69,
+   "head_to_head_win_rate": 0.507,
+   "median_outer_chi2": 1.389,
+   "p_threshold": 0.00034,
+   "replication_tries": 145,
+   "wilcoxon_p": 0.154
+  },
+  "id": "dar-fb142959b8f1",
+  "kind": "dark-matter",
+  "novelty": "new functional form proposed by the model; check the literature (Zhao, Einasto, DC14, coreNFW, SIDM and soliton profiles) before claiming novelty \u2014 a better fit is evidence about the halo shape, not about what dark matter is",
+  "payload": {
+   "a0": 1.155687086983952e-10,
+   "discovery": {
+    "best_standard": "pseudo-isothermal (cored)",
+    "best_standard_median": 1.874,
+    "galaxies": 62,
+    "head_to_head_win_rate": 0.581,
+    "median_outer_chi2": 1.227,
+    "wilcoxon_p": 0.0048
+   },
+   "expr": "1/(x**2 + exp(-x**2) + 0.3)",
+   "name": "model: Self-Interacting Halo",
+   "replication_tries": 145,
+   "test": "new-shape"
+  },
+  "source": "dark_matter.py",
+  "statement": "New halo density shape \u03c1(x) = 1/(x**2 + exp(-x**2) + 0.3) (model: Self-Interacting Halo) predicts held-out outer rotation curves of SPARC galaxies better than pseudo-isothermal (cored) (median \u03c7\u00b2/N 1.227 vs 1.874, wins 58% head-to-head)",
+  "status": "refuted",
+  "verifier": "held-out-half"
  }
 ]
