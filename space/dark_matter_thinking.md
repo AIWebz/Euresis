@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-29 05:43 UTC
+
+**Thinking:** The data suggests dark matter may have a cored profile with a sharp transition to a power-law distribution, but the results are not conclusive. MOND performs poorly in median fits but has the best total likelihood, which complicates the dark matter vs modified gravity debate. The core-cusp problem remains unresolved, and self-interacting dark matter is not yet confirmed.
+
+**Hypothesis:** Dark matter halos have a near-flat core with a sharp transition to a rho ~ r^-2 distribution, and this structure is influenced by self-interactions and non-thermal support.
+
+**What it needs:** Detailed velocity dispersion measurements in galaxy clusters; High-resolution dark matter density profiles in dwarf galaxies; Observations of dark matter substructure in galaxy clusters
+
+**Papers it read:** [The Effective Theory of Self-Interacting Dark Matter](https://arxiv.org/abs/1307.1129v1); [CHEX-MATE: Multi-probe analysis of Abell 1689](https://arxiv.org/abs/2503.22316v1); [The First RELHIC? Cloud-9 is a Starless Gas Cloud](https://arxiv.org/abs/2508.20157v2); [The Frontier-E Simulation: Exascale Hydrodynamics for Cosmological Surveys](https://arxiv.org/abs/2612.34287v1); [Infrared Renormalization-Group Flow and Galactic Rotation Curves in Effective Field Theory of Gravity](https://arxiv.org/abs/2612.14152v1); [Analytic and numerical study of dark matter halos in the Horndeski theory](https://arxiv.org/abs/2610.22819v1); [Cosmological dynamics and structure formation in Tsallis-Cirto entropy-inspired modified gravity](https://arxiv.org/abs/2609.15325v1)
+
+**Its takeaways:**
+
+- Self-interacting dark matter can generate singular potentials and may explain the Sommerfeld enhancement observed in dark matter interactions, which could help address the core vs. cusp problem.
+- Combining weak lensing and intracluster gas properties in galaxy clusters can reduce systematic uncertainties in dark matter mass reconstructions, offering a more robust test of dark matter theories.
+- Cloud-9's characteristics suggest it may be a dark matter candidate or a unique astrophysical object, warranting further investigation into its nature and potential dark matter connections.
+- Frontier-E simulation provides insights into baryonic effects on cosmic structures, enabling detailed studies of high-mass systems and improving our understanding of dark matter's role in galaxy formation.
+
+**Next test it wants:** Analyze the gravitational lensing and intracluster gas data from Abell 1689 with the latest dark matter models to test for discrepancies and validate the consistency of dark matter predictions.
+
+**Datasets it went looking for:** Gaia DR3 halo star velocity data; SDSS galaxy cluster dark matter profiles; Dark matter substructure in galaxy clusters
+
 ## 2026-12-29 05:18 UTC
 
 **Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and data sets, leaving the nature of dark matter ambiguous. MOND performs poorly in overall fits but shows promise in specific cases, indicating that modified gravity might be a viable alternative to dark matter.
@@ -1114,31 +1135,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Papers it read:** [New irrational 2d CFTs from boundary bootstrap](https://arxiv.org/abs/2612.41365v1); [Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots](https://arxiv.org/abs/2612.41439v1); [ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies](https://arxiv.org/abs/2612.41434v1); [Eikonals, Saddles and Observables](https://arxiv.org/abs/2612.41427v1)
 
 **Datasets it went looking for:** Gaia DR3 halo star distribution; SPARC galaxy rotation curves; Milky Way dwarf galaxy mass-to-light ratios
-
-## 2026-12-28 01:10 UTC
-
-**Thinking:** The data suggests that dark matter halos may have cored structures rather than cuspy ones, with some evidence supporting modified gravity models like MOND. However, the results are inconsistent, and no single theory is fully confirmed. The recurring pattern of cored halos with sharp transitions hints at a possible new dark matter profile, but more data is needed to confirm.
-
-**Hypothesis:** Dark matter halos may exhibit a near-flat core with a sharp transition to a power-law density profile, which could be explained by self-interacting dark matter or a modified gravitational framework.
-
-**What it needs:** Observations of dark matter halo profiles in galaxy clusters with high-resolution data; More precise measurements of galaxy rotation curves in the outer regions; Evidence of dark matter substructure in dwarf galaxy streams
-
-**Papers it read:** [Late-time asymptotics for cold extremal Reissner--Nordström--de Sitter](https://arxiv.org/abs/2612.41343v1)
-
-**Its takeaways:**
-
-- The study of asymptotic tails on Reissner--Nordström--de Sitter spacetime provides insights into the behavior of gravitational waves in extreme conditions, which may inform models of dark matter interactions in strong gravitational fields.
-- Dark matter remains a critical component in explaining gravitational effects in galaxies and galaxy clusters, with ongoing debates between dark matter models and modified gravity theories like MOND.
-- The recurring winner in halo shape models suggests a near-flat core with a sharp transition to a power-law density profile, which may challenge traditional dark matter halo assumptions.
-- The preference for cored halos in some galaxies indicates potential tensions with the standard cold dark matter model, suggesting the need for alternative dark matter candidates or modified theories.
-- MOND and RAR provide better total likelihoods in model comparisons, but individual galaxies often prefer dark matter halos, highlighting the complexity of dark matter detection.
-- Self-interacting dark matter remains a viable hypothesis under specific cross-section constraints, but further testing is required to confirm its viability.
-- Fuzzy dark matter fails to explain observed galaxy core structures, suggesting limitations in its ability to account for dark matter dynamics.
-- Newtonian gravity at low accelerations supports the existence of dark matter over modified gravity theories like MOND.
-- The absence of gamma-ray excess in dwarf galaxies weakens the case for dark matter annihilation as a source of observed phenomena.
-- Dark matter dominates the mass of Milky Way dwarf galaxies, reinforcing its role in galactic structure formation.
-
-**Next test it wants:** Conduct a detailed analysis of the GD-1 stellar stream density gap to determine if it is consistent with dark matter subhalo interactions or alternative explanations.
-
-**Datasets it went looking for:** SDSS galaxy rotation curve data; Gaia DR3 stellar stream data; Dark matter halo mass distribution in galaxy clusters
 
