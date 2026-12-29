@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-29 16:14 UTC
+
+**Thinking:** The data suggests dark matter may have a core-cusp transition and non-thermal support, but the results are inconsistent between galaxy types. MOND performs poorly on median fits but shows promise in model comparison. The core structure and self-interaction parameters remain ambiguous.
+
+**Hypothesis:** Dark matter halos exhibit a core-cusp transition influenced by non-thermal support and self-interactions, with a sharp density profile change at a critical radius.
+
+**What it needs:** Detailed radial velocity measurements for dwarf galaxy cores; High-resolution dark matter substructure detection in galaxy clusters; Cross-section measurements for self-interacting dark matter at different velocities
+
+**Papers it read:** [Evolution of galactic halos with collisionless and self-interacting dark matter](https://arxiv.org/abs/2612.23149v1); [Beyond the Inner Slope $γ$: A Schwarzschild-based Probe of the Core-Cusp Problem in the Milky Way Dwarf Spheroidal Galaxies](https://arxiv.org/abs/2611.17835v1); [A giant dark matter core extending far beyond the stars of a dwarf galaxy](https://arxiv.org/abs/2611.15528v1); [On the Dynamical Heating of Dwarf Galaxies in a Fuzzy Dark Matter Halo](https://arxiv.org/abs/2303.08846v2); [Tidal Heating of Stellar Clusters in Fuzzy Dark Matter Halos](https://arxiv.org/abs/2604.26393v2); [Tidal evolution of cored and cuspy dark matter halos](https://arxiv.org/abs/2403.09597v2); [Dynamical flattening of halo density cusps by Q-ball dark matter](https://arxiv.org/abs/2607.28517v2)
+
+**Its takeaways:**
+
+- Abstract 1 suggests that even a small fraction of self-interacting dark matter can significantly influence the central density of galactic halos, aligning with findings that some galaxies prefer cored halos.
+- Abstract 2 indicates that the core-cusp problem in dwarf spheroidal galaxies can be addressed using a Schwarzschild-based method, supporting the need for more precise density profile modeling.
+- Abstract 3 highlights the discovery of an extended dark matter core in a dwarf galaxy, challenging the standard CDM prediction of smaller cores and suggesting baryonic feedback may not fully explain these observations.
+- Abstract 4 shows that Fuzzy Dark Matter (FDM) can produce a central soliton and dynamical heating, but it fails to match observations of galaxy cores growing with halo mass.
+
+**Next test it wants:** Analyze the kinematics of dwarf galaxy cores using high-resolution velocity data to test the predictions of self-interacting dark matter and Fuzzy Dark Matter models against observed core sizes and density profiles.
+
+**Datasets it went looking for:** Gaia DR3 radial velocity data for dwarf galaxies; Dark matter subhalo simulations for galaxy clusters; Rotation curve data for low-mass galaxies
+
 ## 2026-12-29 15:43 UTC
 
 **Thinking:** The data suggests dark matter may have a core-cusp transition, with some evidence for non-thermal support and self-interaction, but the results are inconsistent. MOND performs poorly in median fits but outperforms dark matter in total likelihood. The recurring halo profile with a sharp turn to rho ~ r^-2 is intriguing but not yet conclusively explained. Further analysis is needed to resolve these ambiguities.
@@ -1198,16 +1219,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Next test it wants:** Analyze the impact of SIDM cross-section variations on the rotation curves of a diverse sample of galaxies using updated observational data.
 
 **Datasets it went looking for:** SDSS galaxy rotation curves; HST dark matter halo profiles; Gaia galaxy cluster data
-
-## 2026-12-28 11:42 UTC
-
-**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law profile. However, the results are mixed, with some models preferring dark matter and others favoring MOND. The evidence for self-interacting dark matter is weak, and fuzzy dark matter fails to explain galaxy cores. The role of modified gravity remains ambiguous, as it does not align with all observations.
-
-**Hypothesis:** Dark matter halos have a core-like structure with a sharp transition to a power-law density profile, which could be explained by a combination of self-interacting dark matter and modified gravity effects.
-
-**What it needs:** Observational data on dark matter halo profiles in galaxy clusters; More precise measurements of gamma-ray emissions from dwarf galaxies; Detailed analysis of the GD-1 stellar stream's density gaps
-
-**Papers it read:** [Joint FAST and VLA observations of J1351+0039: An isolated RELHIC candidate](https://arxiv.org/abs/2612.06403v1); [Cosmological N-Body Simulations of Dissipative Self-Interacting Dark Matter](https://arxiv.org/abs/2612.02780v2); [Impact of a fermionic dark-matter core on the structure, tidal deformability, and moment of inertia of neutron stars](https://arxiv.org/abs/2611.39452v1); [Effect of dark matter and scalar-cut potential on the macroscopic properties of neutron stars: A chiral quark mean field approach](https://arxiv.org/abs/2611.30434v1)
-
-**Datasets it went looking for:** Gaia DR3 stellar stream data; Dark matter halo profiles in galaxy clusters; Gamma-ray emission from dwarf galaxies
 
