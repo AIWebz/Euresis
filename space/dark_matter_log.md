@@ -695,3 +695,4 @@
 - 2026-12-29 18:39 segment start (budget 20 min; 18907 halo shapes tried so far)
 - 2026-12-29 18:41 THINKING: Dark matter halos exhibit a core-cusp transition influenced by baryonic feedback processes, which can be tested by comparing the density profiles of galaxy clusters with and without such feedback. — needs: High-resolution density profiles of galaxy clusters with known baryonic feedback; Dark matter annihilation signals from dwarf galaxies with precise mass measureme; Observations of tidal disruption in dark matter subhalos within stellar streams — read 0 new arXiv papers (134 s)
 - 2026-12-29 18:41 dark-matter data feeds: 2623 datasets read so far, 0 confirmed relations this slice
+- 2026-12-29 18:59 segment end: 18969 halo shapes tried, 177 beat the standard models on half A (1252 s)
