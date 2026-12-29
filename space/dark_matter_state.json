@@ -103257,6 +103257,30 @@
    "median": 2.989,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Baryonic Feedback Tail #17268": {
+   "expr": "1/(x*(1+x)**2 + 0.02*exp(-x**1.4)*sqrt(x**1.5))",
+   "median": 2.345,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1.46,1.66,1.04)": {
+   "expr": "x**(-1.04)*(1+x**1.46)**((1.04-1.66)/1.46)",
+   "median": 4.056,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.5,2.39,0.46) with cut-off at 5.3 r_s": {
+   "expr": "x**(-0.46)*(1+x**5.5)**((0.46-2.39)/5.5)*exp(-x/5.3)",
+   "median": 3.16,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.91,4.07,0.19)": {
+   "expr": "x**(-0.19)*(1+x**5.91)**((0.19-4.07)/5.91)",
+   "median": 11.344,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
