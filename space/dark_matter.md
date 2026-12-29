@@ -1,6 +1,6 @@
 # Dark matter — what Euresis has found so far
 
-_Updated 2026-12-29 14:17 UTC. Full log: `space/dark_matter_log.md`._
+_Updated 2026-12-29 14:47 UTC. Full log: `space/dark_matter_log.md`._
 
 ## Halo models, tested by predicting the outer 30% of each rotation curve
 
@@ -42,7 +42,7 @@ Global MOND/RAR constant a0 = 1.16e-10 m/s² (literature: 1.2e-10).
 
 What Euresis is thinking and asking for: `space/dark_matter_thinking.md`.
 
-## Open search: 18095 halo shapes tried
+## Open search: 18217 halo shapes tried
 
 | shape | ρ(x) | median outer χ²/N (A) | passes A |
 |---|---|---|---|
