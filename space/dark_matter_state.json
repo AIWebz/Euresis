@@ -108207,6 +108207,20 @@
    "median": 5.464,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Self-Interacting Halo with Logarithmic T #18217": {
+   "expr": "1/(x*(1+x)**2 + 0.02*(log(1+x**1.5) - x**-2.5))",
+   "why": "not a valid halo density"
+  },
+  "model: Fuzzy Dark Matter with Sinusoidal Variat": {
+   "expr": "1/(1+x**2 + 0.02*(sin(x**1.3) - x**-2.6))",
+   "why": "not a valid halo density"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(0.57,2.94,0.24) with cut-off at 18.3 r_s": {
+   "expr": "x**(-0.24)*(1+x**0.57)**((0.24-2.94)/0.57)*exp(-x/18.3)",
+   "median": 3.155,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
@@ -111644,7 +111658,9 @@
   "10.5281/zenodo.18296589fig4_SNR_vs_tint_fockm.csv",
   "10.5281/zenodo.18296589fig6_scan_covered_range.csv",
   "10.5281/zenodo.18296589fig5_scan_rate_vs_fockm_Ncav.csv",
-  "10.5281/zenodo.23639473lightcurve.csv"
+  "10.5281/zenodo.23639473lightcurve.csv",
+  "10.5281/zenodo.24658385lightcurve.csv",
+  "10.5281/zenodo.24658385lightcurve_masked.csv"
  ],
  "feeds_query": 157,
  "papers": [
@@ -112649,10 +112665,7 @@
    "query": "Dark matter core-cusp transition in galaxy clusters"
   }
  ],
- "pending_queries": [
-  "Gaia DR5 stellar stream data",
-  "Hubble Ultra Deep Field galaxy catalog"
- ],
+ "pending_queries": [],
  "thoughts": [
   {
    "time": "2026-12-28 10:40",
@@ -115741,6 +115754,8 @@
   "SDSS galaxy cluster kinematics",
   "Gaia DR3 dark matter debris distribution",
   "HST galaxy density profiles",
-  "SDSS DR18 galaxy rotation curves"
+  "SDSS DR18 galaxy rotation curves",
+  "Gaia DR5 stellar stream data",
+  "Hubble Ultra Deep Field galaxy catalog"
  ]
 }

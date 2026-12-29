@@ -655,3 +655,4 @@
 - 2026-12-29 14:47 segment end: 18217 halo shapes tried, 170 beat the standard models on half A (1796 s)
 - 2026-12-29 14:47 segment start (budget 22 min; 18217 halo shapes tried so far)
 - 2026-12-29 14:51 THINKING: Dark matter may exhibit a core-cusp transition with a near-flat core and a sharp turn to a power-law profile due to non-thermal support or interactions. — needs: Detailed analysis of dark matter substructure in galaxy clusters; High-resolution kinematics data for dwarf galaxies; Observations of dark matter density profiles in low-mass systems — read 1 new arXiv papers (243 s)
+- 2026-12-29 14:52 dark-matter data feeds: 2614 datasets read so far, 0 confirmed relations this slice
