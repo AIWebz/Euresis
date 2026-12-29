@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-29 04:49 UTC
+
+**Thinking:** The data suggests dark matter may have a core-like structure with a sharp transition to a power-law density profile, but the results are not conclusive. While MOND performs better in some aspects, the evidence for dark matter remains strong in certain contexts. The most ambiguous aspect is the core-cusp problem and the role of modified gravity.
+
+**Hypothesis:** Dark matter halos have a near-flat core with a sharp transition to a rho ~ r^-2 profile, and this structure is better explained by self-interacting dark matter rather than cold dark matter.
+
+**What it needs:** Detailed velocity dispersion measurements in galaxy clusters; High-resolution gravitational lensing data for halo profiles; More precise measurements of dwarf galaxy mass-to-light ratios
+
+**Papers it read:** [The impact of baryonic discs on the shapes and profiles of self-interacting dark matter haloes](https://arxiv.org/abs/doi:10.1093/mnras/sty1516); [Diversity in density profiles of self-interacting dark matter satellite halos](https://arxiv.org/abs/doi:10.1088/1475-7516/2019/12/010); [The Tully-Fisher relation and its implications for the halo density profile and self-interacting dark matter](https://arxiv.org/abs/doi:10.1046/j.1365-8711.2000.t01-1-03714.x); [Subhaloes in self-interacting galactic dark matter haloes](https://arxiv.org/abs/doi:10.1111/j.1365-2966.2012.21182.x); [Galaxy Cluster Masses Without Non-Baryonic Dark Matter](https://arxiv.org/abs/0507222v1); [Lopsidedness of cluster galaxies in modified gravity](https://arxiv.org/abs/1005.4629v1); [Modified Gravity (MOG) and its test on galaxy clusters](https://arxiv.org/abs/1802.04891v1); [Tests of Gravity with Galaxy Clusters](https://arxiv.org/abs/1902.10124v1); [Measuring Dark Matter Substructure with Galaxy-Galaxy Flexion Statistics](https://arxiv.org/abs/0909.5133v1); [Dark Matter Substructure or Source Model Systematics? A Case Study of Cluster Lens Abell S1063](https://arxiv.org/abs/2502.18571v2)
+
+**Its takeaways:**
+
+- Self-interacting dark matter haloes show a tight correlation with baryonic distributions, suggesting that dark matter dynamics are influenced by baryonic potentials, which aligns with findings on halo density profiles and core formation.
+- High-concentration subhalos in SIDM models experience core collapse, while low-concentration ones develop large cores, indicating that subhalo density profiles are sensitive to self-interaction cross-sections and orbital dynamics, which matches observed diversity in satellite galaxies.
+- The Tully-Fisher relation can be explained without assuming specific halo profiles, supporting the idea that dark haloes have low concentrations and contribute to disc rotation, consistent with findings on halo density profiles.
+- SIDM models with non-power-law velocity dependencies can form Milky-Way-like haloes with small cores, suggesting that self-interactions may not significantly alter the outer halo density profile, which is consistent with current observations.
+
+**Next test it wants:** Measure the effect of self-interacting dark matter on the kinematics of dwarf galaxy stellar streams, such as GD-1, to test the hypothesis of dark subhalo encounters and core contraction.
+
+**Datasets it went looking for:** Gaia DR3 halo star kinematics; Cosmic Microwave Background temperature maps; X-ray observations of galaxy clusters
+
 ## 2026-12-29 04:18 UTC
 
 **Thinking:** The data suggests that dark matter halos may have near-flat cores with a sharp transition to a power-law density profile, which could hint at self-interacting dark matter or modified gravity. However, the results are not conclusive, as MOND performs poorly in median fits but still outperforms dark matter in some cases. The core-cusp problem remains unresolved, with conflicting results depending on the data subset.
@@ -1120,25 +1141,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Next test it wants:** Conduct a detailed analysis of the gamma-ray excess from dwarf galaxies using the latest datasets to further constrain dark-matter annihilation models.
 
 **Datasets it went looking for:** Gaia DR3 stellar stream data; Dark matter halo profiles from SDSS; Gamma-ray emission data from dwarf galaxies
-
-## 2026-12-28 00:16 UTC
-
-**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and data sets. MOND performs poorly in median fits but is favored in some cases. The evidence for self-interacting dark matter is weak, and fuzzy dark matter fails to match observations. The overall picture remains ambiguous.
-
-**Hypothesis:** Dark matter halos exhibit a near-flat core with a sharp transition to a power-law density profile, which could be explained by self-interacting dark matter or modified gravity.
-
-**What it needs:** Observations of dark matter halo profiles in galaxy clusters with high-resolution data; More precise measurements of dark matter distribution in dwarf galaxies; Data on dark matter annihilation signals from dwarf galaxies
-
-**Papers it read:** [Spherical reduction of five-dimensional torsionless Chern-Simons gravity: eternal and evaporating BTZ black holes](https://arxiv.org/abs/2612.41452v1); [Nonlinearity-induced active cooling](https://arxiv.org/abs/2612.41444v1); [Quantum optics with native excitations of a quantum magnet](https://arxiv.org/abs/2612.41438v1); [Resolving Higgs-Goldstone coupling with two-dimensional spectroscopy](https://arxiv.org/abs/2612.41426v1); [Automating Coherent-Error Compensation with a Learned Quantum Compiler](https://arxiv.org/abs/2612.41425v1); [Worldsheet constructions and multiplet splitting in MSW theory](https://arxiv.org/abs/2612.41418v1); [Conformal reconstructions of scalar-tensor gravity](https://arxiv.org/abs/2612.41415v1); [Distance based feature selection for microRNA-cancer classification](https://arxiv.org/abs/2612.41404v1); [Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions](https://arxiv.org/abs/2612.41457v1); [WorldShop: Training-Free Scene Editing for Interactive World Models](https://arxiv.org/abs/2612.41455v1); [WAM Beats VLA on Most Tasks in a Controlled Comparison](https://arxiv.org/abs/2612.41454v1); [RGBX-SR: RGB-Guided Intrinsic Super-Resolution](https://arxiv.org/abs/2612.41449v1)
-
-**Its takeaways:**
-
-- The dimensional reduction of five-dimensional Chern-Simons gravity provides a framework for understanding black hole solutions, which may offer insights into the gravitational effects attributed to dark matter.
-- Nonlinear forces in active baths can lead to autonomous cooling, which may have implications for understanding energy transfer mechanisms in dark matter environments.
-- Quantum optics with native excitations in quantum magnets can provide new ways to probe spin dynamics, potentially offering tools to study dark matter interactions.
-- Two-dimensional spectroscopy can isolate Higgs-Goldstone coupling, which may help in understanding the decay processes of collective excitations relevant to dark matter models.
-
-**Next test it wants:** Measure the gravitational lensing effects of dark matter in galaxy clusters using high-resolution imaging data from the James Webb Space Telescope.
-
-**Datasets it went looking for:** Gaia DR3 halo star distribution; Dark matter halo profiles in galaxy clusters; Gamma ray data from dwarf galaxies
 
