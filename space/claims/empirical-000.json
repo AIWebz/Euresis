@@ -430816,5 +430816,32 @@
   "statement": "In 'Ages and metallicities of stellar clusters using S-PLUS narrow-band integrated photometry:' (Zenodo, doi 10.5281/zenodo.8384511): 'stellar_mass_16' is linear in 'burst:massformed_84' (R\u00b2 = 0.975 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.8384511",
+   "held_out_r2": 0.9787,
+   "held_out_rows": 41,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-c10617e5130b",
+  "kind": "empirical",
+  "novelty": "KNOWN: equation of state of a simulated fluid (pressure, density, temperature, chemical potential, kinetic energy) \u2014 not a discovery",
+  "payload": {
+   "dataset": "0f142e6882ac6c4c.csv",
+   "doi": "10.5281/zenodo.8384511",
+   "form": "power law",
+   "params": [
+    -0.4045063681709611,
+    1.1657571676542209
+   ],
+   "seed": 1084731205,
+   "x": "burst:massformed_84",
+   "y": "stellar_mass_50"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Ages and metallicities of stellar clusters using S-PLUS narrow-band integrated photometry:' (Zenodo, doi 10.5281/zenodo.8384511): 'stellar_mass_50' follows a power law in 'burst:massformed_84' (R\u00b2 = 0.992 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
