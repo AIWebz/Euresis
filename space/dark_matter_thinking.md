@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-29 15:43 UTC
+
+**Thinking:** The data suggests dark matter may have a core-cusp transition, with some evidence for non-thermal support and self-interaction, but the results are inconsistent. MOND performs poorly in median fits but outperforms dark matter in total likelihood. The recurring halo profile with a sharp turn to rho ~ r^-2 is intriguing but not yet conclusively explained. Further analysis is needed to resolve these ambiguities.
+
+**Hypothesis:** Dark matter halos exhibit a core-cusp transition due to non-thermal support and self-interactions, with a density profile characterized by a sharp turn to rho ~ r^-2.
+
+**What it needs:** Detailed measurements of dark matter density profiles in galaxy clusters with non-thermal support; High-resolution data on dark matter substructure in dwarf galaxies; Observations of gravitational lensing effects in galaxy clusters to test self-interacting dark matter models
+
+**Papers it read:** [Cusp-to-core transition in low-mass dwarf galaxies induced by dynamical heating of cold dark matter by primordial black holes](https://arxiv.org/abs/1909.07395v3); [Embedding globular clusters in dark matter minihalos solves the cusp-core and timing problems in the Fornax dwarf galaxy](https://arxiv.org/abs/1909.07404v2); [The Core-Cusp Problem in Cold Dark Matter Halos and Supernova Feedback: Effects of Oscillation](https://arxiv.org/abs/1206.5412v3); [Fuzzy Dark Matter and Dark Matter Halo Cores](https://arxiv.org/abs/2006.11111v4); [Dianoga SIDM: galaxy cluster self-interacting dark matter simulations](https://arxiv.org/abs/2404.01383v1); [A deep learning measurement of self-interacting dark matter in the massive galaxy cluster A2744](https://arxiv.org/abs/2612.00145v1)
+
+**Its takeaways:**
+
+- This suggests that primordial black holes could explain the cusp-core transition in dwarf galaxies, aligning with LIGO detections but requiring a minimum PBH mass fraction.
+- Dark matter minihalos embedded in globular clusters can resolve the cusp-core and timing problems in Fornax, implying recent accretion events and interactions.
+- Supernova feedback in galaxies can lead to oscillations in the gravitational potential, which may help explain the core-cusp problem in dark matter halos.
+- Fuzzy dark matter may explain the observed core structures in dark matter halos, but it fails to align with the scaling relations of galaxy cores.
+
+**Next test it wants:** Analyze the kinematics of stars in the GD-1 stellar stream to detect the gravitational influence of dark subhalos and test dark matter models.
+
+**Datasets it went looking for:** Gaia DR3 galaxy cluster data; Chandra X-ray observations of galaxy clusters; Dark matter substructure detection in dwarf galaxies
+
 ## 2026-12-29 15:14 UTC
 
 **Thinking:** The data suggests dark matter may have a core-cusp transition, with some evidence for cored profiles, but the results are mixed. MOND performs poorly in median fits but has the best total likelihood, yet real dark matter halos are still preferred for individual galaxies. The recurring winner in halo shape analysis is a near-flat core with a sharp turn to rho ~ r^-2, which is not predicted by standard dark matter models. More clarity is needed on the nature of dark matter's density profiles and its interactions.
@@ -1189,25 +1210,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Papers it read:** [Joint FAST and VLA observations of J1351+0039: An isolated RELHIC candidate](https://arxiv.org/abs/2612.06403v1); [Cosmological N-Body Simulations of Dissipative Self-Interacting Dark Matter](https://arxiv.org/abs/2612.02780v2); [Impact of a fermionic dark-matter core on the structure, tidal deformability, and moment of inertia of neutron stars](https://arxiv.org/abs/2611.39452v1); [Effect of dark matter and scalar-cut potential on the macroscopic properties of neutron stars: A chiral quark mean field approach](https://arxiv.org/abs/2611.30434v1)
 
 **Datasets it went looking for:** Gaia DR3 stellar stream data; Dark matter halo profiles in galaxy clusters; Gamma-ray emission from dwarf galaxies
-
-## 2026-12-28 11:10 UTC
-
-**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, and MOND performs better in some cases but has worse median fits. However, the results are mixed, with no clear consensus on dark matter's nature. The recurring winner in halo shapes is a near-flat core with a sharp turn to rho ~ r^-2.
-
-**Hypothesis:** Dark matter halos may have a near-flat core with a sharp transition to a power-law profile, and this structure could explain the observed galaxy dynamics without requiring modified gravity.
-
-**What it needs:** Observations of dark matter halo profiles in galaxy clusters; More data on the mass-to-light ratios of dwarf galaxies; Detailed analysis of the gravitational effects of dark subhalos in stellar streams
-
-**Papers it read:** [Density profiles and clustering of dark halos and clusters of galaxies](https://arxiv.org/abs/0207202v1); [Properties of galaxy dark matter halos from weak lensing](https://arxiv.org/abs/0310756v1); [The Structural and Kinematic Evolution of Central Star Clusters in Dwarf Galaxies and Their Dependence on Dark Matter Halo Profiles](https://arxiv.org/abs/1807.02526v1); [Gravitational properties of Bose-Einstein condensate dark matter halos](https://arxiv.org/abs/2509.17033v1); [Can Light Dark Matter Solve the Core-Cusp Problem?](https://arxiv.org/abs/1804.05921v2); [Late-Time Dark Matter Oscillations and the Core-Cusp Problem](https://arxiv.org/abs/2010.12583v3); [Solving the Cusp-Core Problem with a Novel Scalar Field Dark Matter](https://arxiv.org/abs/1008.3717v2); [Axion dark matter, solitons, and the cusp-core problem](https://arxiv.org/abs/1502.03456v3)
-
-**Its takeaways:**
-
-- Abstract 1 suggests that dark halos have universal density profiles, which aligns with findings from simulations and observations, but the clustering models need further validation with light-cone effects.
-- Abstract 2 indicates that weak lensing can constrain dark matter halo properties, supporting the NFW model and its consistency with observed luminosity-line-width relations.
-- Abstract 3 highlights the influence of dark matter halo profiles on star cluster evolution, showing that cuspier halos lead to more compact and dynamically active clusters, which may affect galaxy formation models.
-- Abstract 4 proposes that BEC dark matter could explain galactic rotation curves and cluster anomalies, offering alternative observational signatures that could be tested against current data.
-
-**Next test it wants:** Analyze the kinematic and structural properties of star clusters in dwarf galaxies using new data to test the effects of different dark matter halo profiles.
-
-**Datasets it went looking for:** SDSS galaxy cluster dark matter halo profiles; Gaia stellar stream data for dark subhalo detection; Dark matter mass-to-light ratios in dwarf galaxies
 

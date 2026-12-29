@@ -663,3 +663,4 @@
 - 2026-12-29 15:14 dark-matter data feeds: 2614 datasets read so far, 0 confirmed relations this slice
 - 2026-12-29 15:39 segment end: 18421 halo shapes tried, 171 beat the standard models on half A (1776 s)
 - 2026-12-29 15:40 segment start (budget 30 min; 18421 halo shapes tried so far)
+- 2026-12-29 15:43 THINKING: Dark matter halos exhibit a core-cusp transition due to non-thermal support and self-interactions, with a density profile characterized by a sharp turn to rho ~ r^-2. — needs: Detailed measurements of dark matter density profiles in galaxy clusters with no; High-resolution data on dark matter substructure in dwarf galaxies; Observations of gravitational lensing effects in galaxy clusters to test self-in — read 6 new arXiv papers (211 s)

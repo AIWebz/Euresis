@@ -430870,5 +430870,32 @@
   "statement": "In 'Dataset for \"Quantum Enhanced Dark-Matter Search with Entangled Fock States in High-Qualit' (Zenodo, doi 10.5281/zenodo.18296589): 'SNR_m0' grows logarithmically in 'tau_int_over_tau_DM' (R\u00b2 = 0.904 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.25757116",
+   "held_out_r2": 0.9174,
+   "held_out_rows": 65,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-1b1083c54591",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "79003011d8f4b672.csv",
+   "doi": "10.5281/zenodo.25757116",
+   "form": "power law",
+   "params": [
+    -0.23434065457673417,
+    0.9607936012041508
+   ],
+   "seed": 2634547023,
+   "x": "transit_plus",
+   "y": "transit_minus"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Statistically validated exoplanets from K2 and TESS light curves, batch 2: 106 planets aro' (Zenodo, doi 10.5281/zenodo.25757116): 'transit_minus' follows a power law in 'transit_plus' (R\u00b2 = 0.913 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
