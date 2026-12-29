@@ -643,3 +643,5 @@
 - 2026-12-29 13:18 dark-matter data feeds: 2612 datasets read so far, 0 confirmed relations this slice
 - 2026-12-29 13:46 segment end: 17964 halo shapes tried, 167 beat the standard models on half A (1803 s)
 - 2026-12-29 13:46 segment start (budget 30 min; 17964 halo shapes tried so far)
+- 2026-12-29 13:49 THINKING: Dark matter may exhibit a cored density profile with a sharp transition to a power-law distribution, and this structure could be influenced by non-thermal support mechanisms. — needs: Detailed measurements of dark matter density profiles in galaxy clusters; Observations of dark matter substructure in dwarf galaxies; High-resolution data on the kinematics of stars in the outskirts of galaxies — read 2 new arXiv papers (176 s)
+- 2026-12-29 13:49 dark-matter data feeds: 2612 datasets read so far, 0 confirmed relations this slice
