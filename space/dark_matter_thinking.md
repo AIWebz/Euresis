@@ -2,6 +2,33 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-29 14:51 UTC
+
+**Thinking:** The data suggests dark matter may have a core-cusp transition with a near-flat core and a sharp turn to a power-law profile. However, the results are inconsistent across different galaxy types and models. The evidence leans towards modified gravity (MOND) but not strongly. The recurring winner in halo shapes is a cored profile, but this does not conclusively prove dark matter properties.
+
+**Hypothesis:** Dark matter may exhibit a core-cusp transition with a near-flat core and a sharp turn to a power-law profile due to non-thermal support or interactions.
+
+**What it needs:** Detailed analysis of dark matter substructure in galaxy clusters; High-resolution kinematics data for dwarf galaxies; Observations of dark matter density profiles in low-mass systems
+
+**Papers it read:** [Cusp-to-Core Transition of Dark Matter Halos across Galaxy Mass Scales](https://arxiv.org/abs/2507.22155v2)
+
+**Its takeaways:**
+
+- The diversity in dark matter density profiles suggests a possible cusp-to-core transition across galaxy mass scales, challenging standard models.
+- The Gaia-Sausage-Enceladus collision debris indicates a significant fraction of fast halo stars, with a beta value of 0.86, hinting at the dynamics of the Milky Way's halo.
+- The recurring winner in halo shape tests is a near-flat core with a sharp turn to rho ~ r^-2, suggesting a departure from standard dark matter halo profiles.
+- The cored vs cuspy halo debate remains inconclusive, with some galaxies preferring cores and others not showing a preference.
+- MOND/RAR outperforms dark matter models in total held-out likelihood, but individual galaxies often prefer dark matter halos, indicating complexity in model comparison.
+- Self-interacting dark matter is consistent with certain cross-section parameters, but this is not definitive proof.
+- Fuzzy dark matter fails to explain galaxy core growth with halo mass, suggesting it may not be the correct model.
+- Newtonian gravity at low accelerations, as observed in wide binary stars, favors real dark matter over modified gravity.
+- No gamma-ray excess from dwarf galaxies is observed, which is consistent with the absence of dark matter annihilation signals.
+- Milky Way dwarf galaxies are dominated by dark matter, with mass-to-light ratios ranging from 200 to 400.
+
+**Next test it wants:** Conduct a detailed analysis of the GD-1 stellar stream to determine if the density gap at phi1 ~ -20 deg is indeed caused by a dark subhalo encounter, providing further evidence for dark matter substructure.
+
+**Datasets it went looking for:** SDSS DR18 galaxy rotation curves; Gaia DR5 stellar stream data; Hubble Ultra Deep Field galaxy catalog
+
 ## 2026-12-29 14:19 UTC
 
 **Thinking:** The data suggests dark matter may have a core-cusp transition and a near-flat density profile, but the results are inconsistent between different galaxy types. While MOND performs better on some metrics, it fails in others. The lack of a clear dark matter signal in gamma rays and the challenges with self-interacting and fuzzy dark matter models indicate the true nature of dark matter remains elusive.
@@ -1183,25 +1210,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Next test it wants:** Analyze the distribution of dark matter subhalos in the GD-1 stellar stream to test for potential dark matter interactions.
 
 **Datasets it went looking for:** Gaia DR3 halo star distribution data; SDSS galaxy rotation curve measurements; Dark matter subhalo simulation datasets
-
-## 2026-12-28 10:17 UTC
-
-**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law profile. However, the results are mixed, with some models preferring dark matter and others favoring MOND. The lack of a consistent dark matter signal in gamma rays and the failure of ultra-light dark matter to match observations remain ambiguous.
-
-**Hypothesis:** Dark matter halos exhibit a cored structure with a sharp transition to a power-law profile, which could explain the observed galaxy rotation curves without requiring exotic dark matter particles.
-
-**What it needs:** Observations of dark matter halo profiles in galaxy clusters; More precise measurements of dark matter halo mass-to-light ratios in dwarf galaxies; Data on dark matter self-interaction cross-sections in different environments
-
-**Papers it read:** [Galaxy-Cluster Cool Cores as Calorimeters of Evaporating Primordial Black Holes](https://arxiv.org/abs/2612.41266v1); [Extreme Cusp Lensing Anomalies as Probes of Dense Dark Matter Subhalos](https://arxiv.org/abs/2612.36317v1); [Multi-phase criticality with inert doublet dark matter](https://arxiv.org/abs/2612.30963v1); [Astrophysical rates of gravitational wave lensing by dark matter subhalos](https://arxiv.org/abs/2612.07753v1); [Do old globular clusters in low mass galaxies disprove modified gravity?](https://arxiv.org/abs/2307.03202v1); [Dark Matter and Dark Energy as Effects of Quantum Gravity](https://arxiv.org/abs/1009.1369v1); [Dark Matter in Fractional Gravity I: Astrophysical Tests on Galactic Scales](https://arxiv.org/abs/2303.15767v1); [Empirical Evidence of Non-Minimally Coupled Dark Matter in the Dynamics of Local Spiral Galaxies?](https://arxiv.org/abs/2203.00572v2)
-
-**Its takeaways:**
-
-- The study suggests that primordial black holes could contribute to dark matter by heating galaxy clusters through lepton interactions, which could be tested against observed X-ray cooling luminosity.
-- Extreme cusp lensing anomalies may indicate dense dark matter subhalos, offering a way to probe dark matter substructure through gravitational lensing of quasars.
-- Inert doublet dark matter models provide a framework for understanding dark matter with multi-TeV masses and annihilation processes, potentially explaining cosmic structure formation.
-- Gravitational wave lensing by dark matter subhalos can be used to probe dark matter properties, including self-interacting dark matter scenarios that enhance lensing cross-sections.
-
-**Next test it wants:** Investigate the correlation between dark matter subhalo encounters and stellar stream density gaps using Gaia data to test for dark matter's gravitational influence.
-
-**Datasets it went looking for:** Gaia DR3 stellar stream data; HI rotation curves for 568 galaxies; Dark matter halo profiles in galaxy clusters
 
