@@ -222,7 +222,7 @@ def load_weights():
 
 
 def train(cfg: BrainConfig | None = None, batch=16, micro=4, lr=1e-3, total_tokens=2_000_000_000, warmup=1000,
-          ckpt_minutes=20, eval_every=500, hours=None, log=print):
+          ckpt_minutes=20, eval_every=100, hours=None, log=print):
     """Train or resume. total_tokens sets the length of the learning-rate schedule (default 2 B tokens). Each step
     sums gradients over batch/micro slices of `micro` sequences, recomputing activations in the backward pass, so the
     whole process stays near 1 GB and never competes with discovery for memory."""
@@ -303,7 +303,7 @@ def train(cfg: BrainConfig | None = None, batch=16, micro=4, lr=1e-3, total_toke
         step += 1
         seen += batch * cfg.ctx
         losses.append(l)
-        if step % 50 == 0:
+        if step % 10 == 0:
             log(f"step {step}  loss {np.mean(losses):.3f}  {seen / 1e6:.1f} M tokens  {seen / max(t_train, 1e-9):.0f} tok/s")
             losses = []
         if step % eval_every == 0:
