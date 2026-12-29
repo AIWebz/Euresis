@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-29 06:12 UTC
+
+**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and observational methods. MOND performs poorly in overall fit but shows promise in specific cases, indicating a possible need for a hybrid approach. The lack of a consistent dark matter signal in gamma rays and the failure of fuzzy dark matter to match observations suggest that the true nature of dark matter remains elusive.
+
+**Hypothesis:** Dark matter halos have a core-cusp transition with a near-flat core and a sharp turn to a power-law density profile, which may be influenced by non-thermal support or self-interactions.
+
+**What it needs:** Observational data on dark matter density profiles in galaxy clusters with non-thermal support; Detailed kinematic measurements of dark matter substructures in dwarf galaxies; Cross-correlation data between dark matter halo structure and galaxy formation in simulations
+
+**Papers it read:** [Scalar-mediated inelastic dark matter as a solution to small-scale structure anomalies](https://arxiv.org/abs/doi:10.1103/lcbj-grg8); [Central densities of dark matter haloes in fire-2 simulations of low-mass galaxies with cold dark matter and self-interacting dark matter](https://arxiv.org/abs/doi:10.1093/mnras/staf1539); [Constraints on self-interacting Bose-Einstein condensate dark matter using large-scale observables](https://arxiv.org/abs/doi:10.1088/1475-7516/2022/02/005); [Constraining the Milky Way Mass with Its Hot Gaseous Halo](https://arxiv.org/abs/2006.01000v2); [The Borg Cube Simulation: Cosmological Hydrodynamics with CRK-SPH](https://arxiv.org/abs/1811.03593v2); [The Astrophysics of the Intracluster Plasma](https://arxiv.org/abs/1308.6673v1); [Cosmological dynamics and structure formation in a generalized mass-to-horizon entropy-inspired modified gravity](https://arxiv.org/abs/2604.15399v1); [The Galactic Halo Rotation by Weyl Incorporated Gravity](https://arxiv.org/abs/2604.01643v1); [Cluster gravitational redshifts: uncertainties and survey requirements](https://arxiv.org/abs/2603.25339v2)
+
+**Its takeaways:**
+
+- The scalar-mediated SIDM model provides a novel approach to address small-scale structure anomalies, which aligns with findings that cored halos are preferred in some galaxies, suggesting self-interacting dark matter could be a viable alternative.
+- Simulations with SIDM show that both baryonic feedback and self-interactions can convert central cusps into cores, supporting the idea that dark matter halos may have cores, which is consistent with some observational results.
+- Constraints on SIBEC dark matter using large-scale observables suggest that self-interactions may help solve the cusp-core problem, which is relevant to the observed preference for cored halos in some galaxies.
+- The method to constrain the Milky Way mass using its hot gaseous halo provides a way to better understand dark matter distribution, which is important for validating models of dark matter structure.
+
+**Next test it wants:** Measure the gravitational lensing effects of dark matter halos in galaxy clusters to test the predictions of self-interacting dark matter models against observational data.
+
+**Datasets it went looking for:** Dark matter halo profiles in galaxy clusters; Kinematic data of dwarf galaxies; Gaia DR3 stellar stream density maps
+
 ## 2026-12-29 05:43 UTC
 
 **Thinking:** The data suggests dark matter may have a cored profile with a sharp transition to a power-law distribution, but the results are not conclusive. MOND performs poorly in median fits but has the best total likelihood, which complicates the dark matter vs modified gravity debate. The core-cusp problem remains unresolved, and self-interacting dark matter is not yet confirmed.
@@ -1123,16 +1144,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Papers it read:** [Galaxy Formation and Baryonic Dark Matter](https://arxiv.org/abs/0309755v1); [ETHOS - An Effective Theory of Structure Formation: From dark particle physics to the matter distribution of the Universe](https://arxiv.org/abs/1512.05344v4); [A Privacy-Preserving Framework using Non-Interactive Proofs of Knowledge for End-to-End Secure Authentication in Open Banking](https://arxiv.org/abs/2612.41413v1); [Finite Groups have no Nontrivial Periodic Automorphism Towers](https://arxiv.org/abs/2612.41408v1); [CoreCalc: A Core Sequent Calculus Tool](https://arxiv.org/abs/2612.41391v1); [MiniHOL: A Minimal Object Logic for Teaching Practical Formalisation Work in Isabelle/HOL](https://arxiv.org/abs/2612.41388v1)
 
 **Datasets it went looking for:** Gaia DR3 halo star distribution data; SDSS galaxy rotation curve measurements; Dark matter halo mass distribution in clusters
-
-## 2026-12-28 01:39 UTC
-
-**Thinking:** The data suggests that dark matter halos may have cored structures rather than cuspy ones, with some evidence supporting modified gravity models like MOND. However, the results are inconsistent, and no single theory has conclusively explained all observations. The recurring profile of a near-flat core with a sharp turn to a power-law distribution hints at a potential new dark matter model, but more data is needed to confirm this.
-
-**Hypothesis:** Dark matter halos have a core-cusp transition with a near-flat core and a power-law tail, which could be explained by self-interacting dark matter or a new type of dark matter particle.
-
-**What it needs:** Precise measurements of dark matter halo profiles in galaxy clusters; Observations of dark matter distribution in dwarf galaxies; High-resolution simulations of self-interacting dark matter in galaxy formation
-
-**Papers it read:** [New irrational 2d CFTs from boundary bootstrap](https://arxiv.org/abs/2612.41365v1); [Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots](https://arxiv.org/abs/2612.41439v1); [ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies](https://arxiv.org/abs/2612.41434v1); [Eikonals, Saddles and Observables](https://arxiv.org/abs/2612.41427v1)
-
-**Datasets it went looking for:** Gaia DR3 halo star distribution; SPARC galaxy rotation curves; Milky Way dwarf galaxy mass-to-light ratios
 
