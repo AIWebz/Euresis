@@ -642,3 +642,4 @@
 - 2026-12-29 13:18 THINKING: Dark matter halos exhibit a core-cusp transition with a near-flat core and a sharp power-law tail, influenced by non-thermal support and galaxy formation processes. — needs: Detailed velocity dispersion measurements in galaxy clusters; High-resolution dark matter halo profiles from weak lensing surveys; Observations of dark matter substructure in dwarf galaxies — read 8 new arXiv papers (154 s)
 - 2026-12-29 13:18 dark-matter data feeds: 2612 datasets read so far, 0 confirmed relations this slice
 - 2026-12-29 13:46 segment end: 17964 halo shapes tried, 167 beat the standard models on half A (1803 s)
+- 2026-12-29 13:46 segment start (budget 30 min; 17964 halo shapes tried so far)
