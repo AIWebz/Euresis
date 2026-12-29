@@ -2,6 +2,18 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-29 01:32 UTC
+
+**Thinking:** The data suggests dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. While MOND performs better in some aspects, it fails in others like galaxy clusters. The results are inconclusive about the nature of dark matter, with both dark matter and modified gravity theories having strengths and weaknesses.
+
+**Hypothesis:** Dark matter halos have a near-flat core with a sharp transition to a power-law density profile due to self-interactions and non-thermal support.
+
+**What it needs:** Detailed velocity dispersion measurements in galaxy clusters; High-resolution simulations of dark matter halos with non-thermal support; Observations of dark matter substructure in dwarf galaxies
+
+**Papers it read:** [Persistence of Warm Dark Matter Signatures in $z=6$ Quasar Proximity Zones in a Photoheated Intergalactic Medium](https://arxiv.org/abs/2612.31493v1); [Spectral Information in the Sterile-Neutrino Decay Line](https://arxiv.org/abs/2612.30608v1); [Millicharged Fermions as Dark Matter: Theoretical Modeling and Experimental Detection](https://arxiv.org/abs/2611.22807v1); [Boson-Fermion Atomic Dark Matter](https://arxiv.org/abs/2610.09592v1); [Dark Matter and Dark Energy as Effects of Quantum Gravity](https://arxiv.org/abs/1009.1369v1); [Dark Matter in Fractional Gravity I: Astrophysical Tests on Galactic Scales](https://arxiv.org/abs/2303.15767v1); [Empirical Evidence of Non-Minimally Coupled Dark Matter in the Dynamics of Local Spiral Galaxies?](https://arxiv.org/abs/2203.00572v2)
+
+**Datasets it went looking for:** Gaia DR3 halo star velocity data; SDSS galaxy rotation curve data; Chandra X-ray observations of galaxy clusters
+
 ## 2026-12-29 01:03 UTC
 
 **Thinking:** The data suggests dark matter may have a cored structure with a sharp transition to a cuspy profile, but the results are inconclusive. MOND performs poorly in median fits but has the best total likelihood, suggesting a possible tension between modified gravity and dark matter. The recurring winner in halo shape models is a near-flat core with a sharp transition, which could indicate a new dark matter property.
@@ -1132,23 +1144,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Next test it wants:** Measurements of the velocity dispersion in dwarf galaxy satellites to further distinguish between dark matter halo models and modified gravity theories.
 
 **Datasets it went looking for:** Gaia DR3 halo star distribution; Dark matter halo mass distribution in galaxy clusters; Gamma ray emission from dwarf galaxies
-
-## 2026-12-27 20:56 UTC
-
-**Thinking:** The data suggests dark matter may have a cored structure with a sharp transition to a power-law density profile, but the preference between cored and cuspy halos is ambiguous. MOND performs poorly in median fits but has the best total likelihood, though it fails in some tests like wide binary stars. The results do not conclusively favor any specific dark matter candidate.
-
-**Hypothesis:** Dark matter halos have a near-flat core with a sharp transition to a power-law density profile, and its interactions are weak and velocity-dependent.
-
-**What it needs:** Detailed velocity dispersion measurements of dwarf galaxies; High-resolution simulations of core-cusp transitions; New dark matter detection experiments targeting low-mass particles
-
-**Papers it read:** [Modified gravity in Arnowitt-Deser-Misner formalism](https://arxiv.org/abs/0905.0310v2); [On Holographic Rényi Entropy in Some Modified Theories of Gravity](https://arxiv.org/abs/1609.02290v3)
-
-**Its takeaways:**
-
-- Modified gravity theories in ADM formalism can address cosmological singularities and explain cosmic acceleration, which may offer alternatives to dark matter models.
-- Holographic Rényi entropy in modified gravity theories provides insights into dual field theories and black hole solutions, potentially linking gravity with quantum information.
-
-**Next test it wants:** Measure the gravitational lensing of galaxy clusters to distinguish between dark matter and modified gravity models.
-
-**Datasets it went looking for:** Gaia DR3 stellar stream data; LZ dark matter detector limits; SPARC galaxy rotation curves
 
