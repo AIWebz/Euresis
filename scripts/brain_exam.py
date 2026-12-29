@@ -60,10 +60,23 @@ if __name__ == "__main__":
     ap.add_argument("--think", type=int, default=600, help="thinking budget in tokens; 0 = answer directly")
     ap.add_argument("--only", type=int, nargs="*")
     ap.add_argument("--out")
+    ap.add_argument("--own", action="store_true", help="examine Euresis-Brain (Euresis' own model) instead")
     a = ap.parse_args()
     right, rows, t0 = 0, [], time.time()
     pick = [q for i, q in enumerate(Q) if not a.only or i in a.only]
+    own = None
+    if a.own:
+        from euresis.lm.brain_net import Brain
+        own = Brain()
     for q, want, tol in pick:
+        if own:
+            t1 = time.time()
+            work, got = own.answer(q)
+            ok = correct(got, want, tol)
+            right += ok
+            rows.append({"q": q[:70], "want": want, "got": got, "ok": ok, "s": round(time.time() - t1, 1), "tokens": 1})
+            print(f"{'OK ' if ok else 'BAD'} want {want} got {got!r}  {q[:60]}", flush=True)
+            continue
         r = local_llm.complete("You are a careful physicist.", [{"role": "user", "content": q + "\nWork briefly, then finish "
                                "with one line: ANSWER: <value only>"}], think=a.think > 0, think_tokens=a.think,
                                max_tokens=500, temperature=0.0)
@@ -74,7 +87,8 @@ if __name__ == "__main__":
         print(f"{'OK ' if ok else 'BAD'} want {want if isinstance(want, str) else f'{want:.4g}'} got {got!r} "
               f"({r['seconds']} s, {r['completion_tokens']} tokens)  {q[:60]}", flush=True)
     tk, s = sum(r["tokens"] for r in rows), sum(r["s"] for r in rows)
-    print(f"SCORE {right}/{len(rows)}  {local_llm.info()['name']}  think={a.think}  {tk / s:.1f} tokens/s overall  "
+    name = "Euresis-Brain" if own else local_llm.info()["name"]
+    print(f"SCORE {right}/{len(rows)}  {name}  think={a.think}  {tk / s:.1f} tokens/s overall  "
           f"{time.time() - t0:.0f} s", flush=True)
     if a.out:
-        Path(a.out).write_text(json.dumps({"model": local_llm.info()["name"], "think": a.think, "score": right, "rows": rows}, indent=1))
+        Path(a.out).write_text(json.dumps({"model": name, "think": a.think, "score": right, "rows": rows}, indent=1))

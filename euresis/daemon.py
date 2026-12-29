@@ -21,6 +21,7 @@ import os
 import subprocess
 import sys
 import time
+from pathlib import Path
 
 from .registry import ROOT
 
@@ -85,6 +86,28 @@ def _stage_in_child(call: str, minutes: float, log=print):
         raise RuntimeError(f"{call} process exited with code {r.returncode}")
 
 
+def _ensure_brain_training(log=print):
+    """Keep Euresis-Brain (its own language model) training in the background at the lowest CPU priority, so it
+    learns whenever discovery leaves the processor idle. Skipped until its corpus is built, or while
+    data/brain/pause exists."""
+    from .lm.brain_net import DATA_DIR, PAUSE
+    pid_file = DATA_DIR / "train.pid"
+    if not (DATA_DIR / "train.bin").exists() or PAUSE.exists():
+        return
+    if pid_file.exists():
+        try:
+            pid = int(pid_file.read_text())
+            if "brain" in Path(f"/proc/{pid}/cmdline").read_text():
+                return                                   # already training
+        except (OSError, ValueError):
+            pass
+    out = open(DATA_DIR / "train.log", "a")
+    p = subprocess.Popen(["nice", "-n", "19", sys.executable, "-u", "-m", "euresis", "brain", "train"], cwd=ROOT,
+                         stdout=out, stderr=subprocess.STDOUT, start_new_session=True)
+    pid_file.write_text(str(p.pid))
+    log(f"  Euresis-Brain training (re)started in the background (pid {p.pid})")
+
+
 def run(hours: float | None = None, slice_minutes: float = 30, git_push: bool = False, focus: str | None = None,
         log=print):
     from . import datafeeds, local_llm, rank
@@ -117,6 +140,10 @@ def run(hours: float | None = None, slice_minutes: float = 30, git_push: bool = 
                 return
             m = min(slice_minutes, left)
             log(f"== cycle {cycle}: {name} ({m:.0f} min, {'online' if datafeeds.online() else 'offline'})")
+            try:
+                _ensure_brain_training(log)
+            except Exception as e:
+                log(f"  Euresis-Brain training could not start: {type(e).__name__}: {e}")
             try:
                 step(m)
             except Exception as e:                       # one engine failing must not stop discovery
