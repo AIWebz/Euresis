@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-29 19:34 UTC
+
+**Thinking:** The data suggests dark matter may have a cored profile with a sharp transition to a power-law density distribution, which challenges the standard NFW cuspy halo. However, the results are inconsistent, with some models favoring dark matter and others MOND. The lack of a clear consensus indicates the need for more precise measurements of dark matter halo profiles and dynamics.
+
+**Hypothesis:** Dark matter halos exhibit a cored structure with a sharp transition to a power-law density profile, possibly due to self-interactions or non-thermal support mechanisms.
+
+**What it needs:** Precise measurements of dark matter halo profiles in different galaxy types; Detailed observations of galaxy cluster dynamics under modified gravity theories; High-resolution data on dark matter substructure detection
+
+**Papers it read:** [Through Ups and Downs: the Transient Lensing Behaviour of SIDM halos undergoing Core Collapse](https://arxiv.org/abs/2611.09546v1); [Scalar-Mediated Inelastic Dark Matter as a Solution to Small-Scale Structure Anomalies](https://arxiv.org/abs/2512.18959v2); [p-Wave Dominant Majorana Dark Matter and Its Self-Interactions in a Gauged $U(1)_{L_μ- L_τ}$ Model](https://arxiv.org/abs/2512.05694v5); [Role of prompt cusps in driving the core collapse of SIDM halos](https://arxiv.org/abs/2512.00145v3)
+
+**Its takeaways:**
+
+- SIDM halos undergoing core collapse can become extremely dense, potentially explaining unusually concentrated gravitational lenses, which aligns with the need for dark matter models that can account for observed lensing effects.
+- A scalar-mediated SIDM model addresses small-scale structure anomalies by enabling resonant self-interactions in dwarf galaxies while suppressing them in ultra-faint satellites, supporting the viability of SIDM in resolving dark matter challenges.
+- A p-wave dominant Majorana dark matter model with a macroscopic mass gap can resolve small-scale structure anomalies through significant elastic self-interactions, reinforcing the potential of SIDM as a dark matter candidate.
+- Prompt cusps in SIDM halos can drive core collapse, suggesting that early dark matter structures may significantly influence the evolution of dark matter halos, offering new insights into SIDM dynamics.
+
+**Next test it wants:** Analyze the kinematics of dwarf galaxy satellite systems to determine if self-interacting dark matter can explain their observed velocity dispersion profiles.
+
+**Datasets it went looking for:** Dark matter halo profiles in galaxy clusters; Galaxy cluster dynamics data; Dark matter substructure detection datasets
+
 ## 2026-12-29 19:02 UTC
 
 **Thinking:** The data suggests dark matter may have a core-cusp transition, with some evidence favoring cored profiles. However, the results are inconsistent across different galaxy types and models. MOND performs better in some aspects, but the evidence for dark matter remains strong in certain contexts. More data is needed to resolve these ambiguities.
@@ -1163,24 +1184,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Next test it wants:** Testing the mass-temperature relation of galaxy clusters in modified gravity models using public data to compare against standard gravity predictions.
 
 **Datasets it went looking for:** SDSS dark matter halo profiles; Gaia dark matter subhalo encounters; FIRE-2 simulations for dark matter core-cusp
-
-## 2026-12-28 14:59 UTC
-
-**Thinking:** The data suggests that dark matter may have a cored structure rather than a cuspy one, with some evidence supporting modified gravity theories like MOND. However, the results are inconsistent across different galaxy types and scales. The lack of clear evidence for dark matter annihilation or self-interaction complicates the picture.
-
-**Hypothesis:** Dark matter may consist of self-interacting particles that form cored halos, with a cross-section that varies with velocity.
-
-**What it needs:** Detailed dark matter halo profiles from high-resolution simulations; Direct detection experiments targeting low-mass dark matter particles; Observations of dark matter substructure in galaxy clusters
-
-**Papers it read:** [A test of invariance of halo surface density for FIRE-2 simulations with cold dark matter and self-interacting dark matter](https://arxiv.org/abs/2510.26545v2); [Dynamics of Dark Matter Cusps](https://arxiv.org/abs/0205140v1); [Comparing the dark matter models, modified Newtonian dynamics and modified gravity in accounting for the galaxy rotation curves](https://arxiv.org/abs/1703.06282v1)
-
-**Its takeaways:**
-
-- The surface density of dark matter halos remains nearly constant across different models and galaxy masses, supporting the consistency of dark matter behavior in both CDM and SIDM scenarios.
-- Dark matter cusps can be disrupted by baryonic processes, leading to core formation, which may explain observed dark matter structures in dwarf galaxies and the Milky Way's dark matter annihilation predictions.
-- Dark matter models and modified gravity theories are compared for galaxy rotation curves, with dark matter models showing better fit in some cases, though MOND and RAR have significant challenges in median fit.
-
-**Next test it wants:** Measure dark matter distribution in dwarf galaxies using gravitational lensing to test the cored vs cuspy halo predictions and assess dark matter self-interaction effects.
-
-**Datasets it went looking for:** Dark matter halo profiles from SDSS; Gaia DR3 dark matter subhalo data; COSMOS galaxy cluster dark matter maps
 
