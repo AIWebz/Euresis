@@ -487,3 +487,4 @@
 - 2026-12-28 23:57 segment end: 14114 halo shapes tried, 126 beat the standard models on half A (1342 s)
 - 2026-12-28 23:57 segment start (budget 30 min; 14114 halo shapes tried so far)
 - 2026-12-29 00:01 THINKING: Dark matter halos exhibit a near-flat core with a sharp transition to a power-law density profile, which may be explained by self-interacting dark matter or a non-standard dark matter particle interac — needs: Detailed velocity dispersion measurements in galaxy clusters to test dark matter; Observations of dark matter distribution in dwarf galaxies with high-resolution ; Further analysis of gamma-ray emissions from dwarf galaxies to search for dark m — read 3 new arXiv papers (218 s)
+- 2026-12-29 00:01 dark-matter data feeds: 2593 datasets read so far, 0 confirmed relations this slice
