@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-29 03:24 UTC
+
+**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and data sets. The MOND framework shows promise but has poor median fits, while self-interacting dark matter remains a viable but unproven hypothesis. Further investigation is needed to resolve these contradictions.
+
+**Hypothesis:** Dark matter halos are characterized by a near-flat core with a sharp transition to a power-law density profile, which can explain the observed galaxy rotation curves without the need for dark matter.
+
+**What it needs:** Data on dark matter halo structure in galaxy clusters; Observations of dark matter velocity anisotropy in galaxy clusters; Evidence of dark matter substructure in lensed quasars
+
+**Papers it read:** [Dark Matter Substructure Detection Using Spatially Resolved Spectroscopy of Lensed Dusty Galaxies](https://arxiv.org/abs/1210.4562v1); [Gamma-Ray Dark Matter Searches in Milky Way Satellites -- A Comparative Review of Data Analysis Methods and Current Results](https://arxiv.org/abs/2003.13482v1); [Detecting dark matter substructure spectroscopically in strong gravitational lenses](https://arxiv.org/abs/0206176v1); [Revealing dark matter substructure with anisotropies in the diffuse gamma-ray background](https://arxiv.org/abs/0807.1328v2); [Mass Modeling of MaNGA-Selected Dwarf Galaxies](https://arxiv.org/abs/2612.34172v1); [The Cooling Curve is All You Need: An Effective Framework for Weakly Dissipative Self-Interacting Dark Matter and Dissipation-Accelerated Core Collapse](https://arxiv.org/abs/2612.15647v1)
+
+**Its takeaways:**
+
+- This abstract suggests that using spatially resolved spectroscopy of lensed dusty galaxies can enhance the detection of dark matter substructures, which aligns with our findings on the need for more sensitive methods to detect subhalos.
+- The study highlights the potential of gamma-ray observations of Milky Way satellites to probe dark matter properties, which complements our results showing no excess gamma rays from dwarf galaxies.
+- This abstract discusses the challenge of detecting dark matter substructure in gravitational lenses, which is relevant to our findings on the need for advanced techniques to distinguish substructures from other effects.
+- The paper indicates that dark matter substructure can induce anisotropies in the diffuse gamma-ray background, which could be used to infer dark matter distribution, supporting our interest in exploring such anisotropies.
+
+**Next test it wants:** Analyze the angular power spectrum of the diffuse gamma-ray background for anisotropies that could indicate dark matter substructure.
+
+**Datasets it went looking for:** Gaia DR3 stellar stream data; Fermi-LAT dark matter subhalo catalog; LZ dark matter detection limits
+
 ## 2026-12-29 02:53 UTC
 
 **Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and observational methods. MOND performs poorly in median fits but is favored in some cases, indicating a possible need for a hybrid approach. More data on dark matter velocity dispersion and substructure in clusters is needed.
@@ -1117,31 +1138,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Next test it wants:** Measure the kinematics of high-redshift dwarf galaxies to test dark matter halo profiles and compare with MOND predictions.
 
 **Datasets it went looking for:** Gaia DR3 stellar velocity data; Dark matter halo profiles from SDSS; Gamma-ray emission data from dwarf galaxies
-
-## 2026-12-27 22:51 UTC
-
-**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law profile. However, the results are mixed, with some models like MOND performing better on certain metrics but failing on others. The ambiguity remains in whether dark matter is a standard particle or if it requires modifications to gravity.
-
-**Hypothesis:** Dark matter halos exhibit a cored structure with a sharp transition to a power-law density profile due to self-interactions or non-standard interactions.
-
-**What it needs:** Detailed velocity dispersion profiles of dwarf galaxies; High-resolution simulations of dark matter halo formation with varying interaction cross-sections; Observations of dark matter halo structures in galaxy clusters with different mass ranges
-
-**Papers it read:** [Weak lensing: Dark Matter, Dark Energy and Dark Gravity](https://arxiv.org/abs/0911.0350v1)
-
-**Its takeaways:**
-
-- Weak lensing can provide insights into the dark sector, including dark matter, dark energy, and dark gravity, by analyzing the distribution of mass and its effects on light paths.
-- The results suggest that MOND performs worse in median fit compared to dark matter models, but it still has the best total held-out likelihood in some cases.
-- The recurring winner in halo shape tests is a near-flat core with a sharp turn to rho ~ r^-2, which challenges the standard dark matter halo profiles.
-- There is no clear consensus on cored vs. cuspy halos, with some data preferring cores and others showing no preference.
-- Self-interacting dark matter is consistent with a specific cross-section, but it is not a proof.
-- Fuzzy dark matter fails to explain galaxy cores growing with halo mass, suggesting a contradiction with its soliton prediction.
-- Newtonian gravity at low accelerations is supported by wide binary stars, which favours real dark matter over modified gravity.
-- No dark matter annihilation signal is detected in dwarf galaxies, which is consistent with the null result.
-- Milky Way dwarf galaxies are dominated by dark matter, with high mass-to-light ratios.
-- The LZ detector's limit is weaker below ~20 GeV, but the results are unchanged above that threshold.
-
-**Next test it wants:** Conduct a detailed analysis of the GD-1 stellar stream to determine if the density gap at phi1 ~ -20 deg is indeed caused by a dark subhalo encounter or another astrophysical phenomenon.
-
-**Datasets it went looking for:** SDSS DR18 galaxy velocity dispersion data; Euclid simulated dark matter halo profiles; Dark Energy Survey galaxy cluster data
 
