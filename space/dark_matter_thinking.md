@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-29 01:53 UTC
+
+**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, and that MOND performs better on aggregate but poorly on individual galaxies. The results are ambiguous about the nature of dark matter, with some evidence for modified gravity and others favoring dark matter. The recurring winner in halo structure is a near-flat core with a sharp transition to a power-law density profile.
+
+**Hypothesis:** Dark matter halos exhibit a core-cusp transition with a near-flat core and a sharp transition to a power-law density profile, which may be explained by self-interacting dark matter or modified gravity.
+
+**What it needs:** Detailed velocity dispersion measurements in galaxy clusters; High-resolution simulations of dark matter halo structures with non-thermal support; Cross-correlation data between dark matter halos and galaxy distributions in different redshift ranges
+
+**Papers it read:** [Weakly Self-Interacting Dark Matter and the Structure of Dark Halos](https://arxiv.org/abs/0006134v4); [The structure and evolution of weakly self-interacting cold dark matter halos](https://arxiv.org/abs/0002409v4); [The overconcentrated dark halo in the strong lens SDSS J0946+1006 is a subhalo: evidence for self interacting dark matter?](https://arxiv.org/abs/2411.08565v1); [Density profiles and clustering of dark halos and clusters of galaxies](https://arxiv.org/abs/0207202v1); [The dark matter halos of massive, relaxed galaxy clusters observed with Chandra](https://arxiv.org/abs/0610038v2); [Gravitational properties of Bose-Einstein condensate dark matter halos](https://arxiv.org/abs/2509.17033v1); [Universal structure of dark matter haloes over a mass range of 20 orders of magnitude](https://arxiv.org/abs/1911.09720v2)
+
+**Its takeaways:**
+
+- Self-interacting dark matter can alter dark halo structures, leading to core radii in clusters, which aligns with observations of dwarf galaxies.
+- Weak self-interactions in dark matter can produce isothermal cores in halos, matching observed rotation curves in dwarf galaxies.
+- The overconcentrated dark halo in SDSS J0946+1006 could indicate self-interacting dark matter, challenging standard $Λ$CDM predictions.
+- Dark halo density profiles are universal, with recent simulations and observations supporting a universal density profile that can be compared to dark matter models.
+
+**Next test it wants:** Analyze the kinematics of stellar streams in the Milky Way to detect the presence of subhalos, which could provide evidence for self-interacting dark matter.
+
+**Datasets it went looking for:** Gaia DR3 halo star velocity data; SDSS dark matter halo mass distribution; Planck cosmic microwave background data
+
 ## 2026-12-29 01:32 UTC
 
 **Thinking:** The data suggests dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. While MOND performs better in some aspects, it fails in others like galaxy clusters. The results are inconclusive about the nature of dark matter, with both dark matter and modified gravity theories having strengths and weaknesses.
@@ -1123,25 +1144,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Next test it wants:** Investigate the effect of dark matter self-interaction on the dynamics of galaxy clusters using high-resolution simulations and observational data.
 
 **Datasets it went looking for:** Dark matter halo profiles in galaxy clusters from SDSS; Velocity anisotropy measurements in dwarf galaxies from Gaia; High-resolution simulations of cored dark matter halos
-
-## 2026-12-27 21:20 UTC
-
-**Thinking:** The data suggests dark matter may have a cored profile rather than a cuspy one, with some support for modified gravity like MOND. However, the results are inconsistent, and the true nature of dark matter remains unresolved. The recurring winner in halo shapes indicates a possible near-flat core with a sharp transition, but this is not definitive.
-
-**Hypothesis:** Dark matter may consist of self-interacting particles that form cored halos, with a cross-section of ~0.12 cm²/g at ~198 km/s.
-
-**What it needs:** Detailed analysis of dark matter halo profiles in galaxy clusters; More data on the distribution of dark matter in dwarf galaxies; Observations of dark matter interactions in high-velocity environments
-
-**Papers it read:** [Measurement of the dark matter velocity anisotropy profile in galaxy clusters](https://arxiv.org/abs/0810.3676v1); [The galaxy rotation curves in the $f(R,T)$ modified gravity formalism](https://arxiv.org/abs/2206.14920v1); [Comparing the dark matter models, modified Newtonian dynamics and modified gravity in accounting for the galaxy rotation curves](https://arxiv.org/abs/1703.06282v1); [Testing Covarying Coupling Constants (CCC) against the full SPARC rotation-curve sample: a like-for-like comparison with MOND and NFW](https://arxiv.org/abs/2608.11575v1); [A first attempt to differentiate between modified gravity and modified inertia with galaxy rotation curves](https://arxiv.org/abs/2001.03348v1); [$γ$-ray and $ν$ searches for dark matter subhalos in the Milky Way with a baryonic potential](https://arxiv.org/abs/1904.10935v2); [Dark Matter in Dwarf Galaxies: High Resolution Observations](https://arxiv.org/abs/0311259v1)
-
-**Its takeaways:**
-
-- Dark matter velocity anisotropy in galaxy clusters suggests a non-uniform dynamic behavior, which could challenge existing models of dark matter halos.
-- Modified gravity theories like $f(R,T)$ can explain flat galaxy rotation curves without dark matter, offering an alternative to dark matter models.
-- Comparing dark matter, MOND, and modified gravity models shows that while dark matter models can fit data, they are not universally preferred, and MOND has limitations.
-- The CCC framework, which modifies galactic dynamics without dark matter, performs comparably to MOND and NFW models but lacks strong evidence for dark matter.
-
-**Next test it wants:** Measurements of the velocity dispersion in dwarf galaxy satellites to further distinguish between dark matter halo models and modified gravity theories.
-
-**Datasets it went looking for:** Gaia DR3 halo star distribution; Dark matter halo mass distribution in galaxy clusters; Gamma ray emission from dwarf galaxies
 

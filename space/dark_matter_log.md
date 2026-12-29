@@ -505,3 +505,5 @@
 - 2026-12-29 01:32 dark-matter data feeds: 2593 datasets read so far, 0 confirmed relations this slice
 - 2026-12-29 01:51 segment end: 14570 halo shapes tried, 129 beat the standard models on half A (1294 s)
 - 2026-12-29 01:51 segment start (budget 30 min; 14570 halo shapes tried so far)
+- 2026-12-29 01:53 THINKING: Dark matter halos exhibit a core-cusp transition with a near-flat core and a sharp transition to a power-law density profile, which may be explained by self-interacting dark matter or modified gravity — needs: Detailed velocity dispersion measurements in galaxy clusters; High-resolution simulations of dark matter halo structures with non-thermal supp; Cross-correlation data between dark matter halos and galaxy distributions in dif — read 7 new arXiv papers (136 s)
+- 2026-12-29 01:53 dark-matter data feeds: 2593 datasets read so far, 0 confirmed relations this slice
