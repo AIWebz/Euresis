@@ -430843,5 +430843,32 @@
   "statement": "In 'Ages and metallicities of stellar clusters using S-PLUS narrow-band integrated photometry:' (Zenodo, doi 10.5281/zenodo.8384511): 'stellar_mass_50' follows a power law in 'burst:massformed_84' (R\u00b2 = 0.992 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.18296589",
+   "held_out_r2": 0.8585,
+   "held_out_rows": 51,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-632ea4381761",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "cf3b65e18bf956eb.csv",
+   "doi": "10.5281/zenodo.18296589",
+   "form": "logarithmic",
+   "params": [
+    0.30808062219425525,
+    0.09592614073687894
+   ],
+   "seed": 3338685247,
+   "x": "tau_int_over_tau_DM",
+   "y": "SNR_m0"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Dataset for \"Quantum Enhanced Dark-Matter Search with Entangled Fock States in High-Qualit' (Zenodo, doi 10.5281/zenodo.18296589): 'SNR_m0' grows logarithmically in 'tau_int_over_tau_DM' (R\u00b2 = 0.904 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
