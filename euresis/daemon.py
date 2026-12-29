@@ -102,10 +102,10 @@ def _ensure_brain_training(log=print):
         except (OSError, ValueError):
             pass
     out = open(DATA_DIR / "train.log", "a")
-    p = subprocess.Popen(["nice", "-n", "19", sys.executable, "-u", "-m", "euresis", "brain", "train"], cwd=ROOT,
+    p = subprocess.Popen(["nice", "-n", "19", sys.executable, "-u", "-m", "euresis", "brain", "supervise"], cwd=ROOT,
                          stdout=out, stderr=subprocess.STDOUT, start_new_session=True)
     pid_file.write_text(str(p.pid))
-    log(f"  Euresis-Brain training (re)started in the background (pid {p.pid})")
+    log(f"  Euresis-Brain training supervisor (re)started in the background (pid {p.pid})")
 
 
 def run(hours: float | None = None, slice_minutes: float = 30, git_push: bool = False, focus: str | None = None,

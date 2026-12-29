@@ -446,6 +446,8 @@ def cmd_brain(a):
         brain_net.build()
     elif a.action == "train":
         brain_net.train(hours=a.hours)
+    elif a.action == "supervise":
+        brain_net.supervise()
     elif a.action == "export":
         from .lm.brain_gguf import export
         print(export(*brain_net.load_weights()))
@@ -634,7 +636,7 @@ def main(argv=None):
     sb = sub.add_parser("sandbox"); sb.add_argument("file"); sb.add_argument("--timeout", type=int, default=60)
     sb.set_defaults(fn=cmd_sandbox)
     br = sub.add_parser("brain", help="Euresis-Brain: Euresis' own language model, trained from zero")
-    br.add_argument("action", choices=["corpus", "build", "train", "status", "export", "ask", "write"]); br.add_argument("text", nargs="*")
+    br.add_argument("action", choices=["corpus", "build", "train", "supervise", "status", "export", "ask", "write"]); br.add_argument("text", nargs="*")
     br.add_argument("--hours", type=float, default=None); br.add_argument("--temperature", type=float, default=0.8)
     br.set_defaults(fn=cmd_brain)
     lmp = sub.add_parser("lm"); lmp.add_argument("action", choices=["train", "train-papers", "eval", "ask", "explain", "generate"])

@@ -8,6 +8,7 @@ from checkpoints, and pauses itself when the machine is short of memory so it ne
 
     python -m euresis brain build        # corpus → tokenizer → token files
     python -m euresis brain train        # train (resumes); runs for days at low priority
+    python -m euresis brain supervise    # keep training going, restarting it whenever memory allows
     python -m euresis brain ask "..."    # answer with the current weights (llama.cpp, ~1 ms per token)
 """
 from __future__ import annotations
@@ -326,6 +327,20 @@ def train(cfg: BrainConfig | None = None, batch=16, micro=4, lr=1e-3, total_toke
             last_ckpt = time.time()
     checkpoint()
     log(f"stopped at step {step} ({seen / 1e6:.1f} M tokens)")
+
+
+def supervise(min_free_gb=4.0, log=print):
+    """Keep training going for as long as Euresis runs: start a training process whenever enough memory is free,
+    and start it again after it steps aside (it exits when discovery needs the memory). Stops when data/brain/pause
+    exists. This process itself uses ~30 MB."""
+    import subprocess
+    import sys
+    while not PAUSE.exists():
+        if _mem_free_gb() < min_free_gb or _llm_busy():
+            time.sleep(30)
+            continue
+        r = subprocess.run([sys.executable, "-u", "-m", "euresis", "brain", "train"], cwd=ROOT)
+        time.sleep(60 if r.returncode == 0 else 300)
 
 
 # ------------------------------------------------------------------------------------------ use
