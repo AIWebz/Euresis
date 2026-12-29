@@ -1,6 +1,16 @@
 # What Euresis is thinking about dark matter
 
-_Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
+_Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
+
+## 2026-12-29 23:13 UTC
+
+**Thinking:** The recurring winner in halo shape searches suggests a near-flat core with a sharp transition to r^-2, aligning with self-interacting dark matter (SIDM) predictions. However, MOND's worse median fit and the failure of fuzzy DM contradict modified gravity. The core-cusp ambiguity in galaxy clusters and substructure detection gaps remain unresolved.
+
+**Hypothesis:** Dark matter halos have a core with a sharp transition to r^-2, with self-interactions producing cores, but SIDM's cross-section of 0.12 cm²/g at 198 km/s is inconsistent with galaxy cluster cores (refutable by cluster density profile measurements).
+
+**What it needs:** Cluster core density profiles at 10-100 kpc scales; SIDM substructure detection in galaxy clusters; Dark matter mass distribution in dwarf galaxies
+
+**Datasets it went looking for:** SDSS-IV galaxy cluster density profiles; HST/James Webb dwarf galaxy mass distributions; Gaia-Enceladus debris velocity dispersion maps
 
 ## 2026-12-29 21:28 UTC
 
@@ -1168,25 +1178,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Next test it wants:** Analyze the kinematics of stellar streams in dwarf galaxies to test for dark matter subhalo interactions, which could provide insights into the distribution and properties of dark matter.
 
 **Datasets it went looking for:** Dark matter halo profiles in spiral galaxies; Velocity dispersion data for dwarf galaxies; Galaxy cluster dark matter substructure
-
-## 2026-12-28 17:23 UTC
-
-**Thinking:** The data suggests dark matter may have a cored halo structure with a sharp transition to a power-law density profile, which is inconsistent with the standard NFW profile. While MOND performs better on some metrics, it fails in others like wide binary stars and gamma rays. The results are ambiguous about the nature of dark matter, with some supporting self-interacting dark matter and others favoring modified gravity.
-
-**Hypothesis:** Dark matter may have a velocity-dependent self-interaction that allows for a cored halo structure while still reproducing observed galaxy dynamics.
-
-**What it needs:** Detailed velocity dispersion measurements of dwarf galaxy clusters; High-resolution dark matter halo profiles from cosmological simulations; Observations of dark matter substructure in galaxy mergers
-
-**Papers it read:** [Cosmological and idealized simulations of dark matter haloes with velocity-dependent, rare and frequent self-interactions](https://arxiv.org/abs/2310.07750v3); [On the Late-Time Evolution of Velocity-Dependent Self-Interacting Dark Matter Halos](https://arxiv.org/abs/2312.09296v1); [On Dark Matter Self-interaction via Single Neutrino Exchange Potential](https://arxiv.org/abs/2310.10743v1); [The Semi-Classical Regime for Dark Matter Self-Interactions](https://arxiv.org/abs/2011.04679v2); [Normalized additional velocity distribution: testing the radial profile of dark matter halos and MOND](https://arxiv.org/abs/2204.03762v2); [Modified Gravity and the Phantom of Dark Matter](https://arxiv.org/abs/0908.0040v1); [Deflection of light by wormholes and its shadow due to dark matter within modified symmetric teleparallel gravity formalism](https://arxiv.org/abs/2405.11576v4); [The Phase Space Structure of Dark Matter Halos](https://arxiv.org/abs/2003.11557v2); [Effective Field Theory for a Baryon-Correlated Dark Matter Profile](https://arxiv.org/abs/2605.20217v2)
-
-**Its takeaways:**
-
-- Velocity-dependent self-interactions in dark matter may help resolve small-scale structure issues and affect halo evolution differently than velocity-independent cases.
-- The late-time evolution of velocity-dependent self-interacting dark matter halos shows universality in core structure, linking short- and long-mean-free-path regimes.
-- Neutrino exchange can mediate dark matter self-interactions, influencing small-scale structure and providing a framework for scattering cross-section calculations.
-- The semi-classical regime for dark matter self-interactions includes quantum corrections, with formulas for momentum transfer and viscosity cross sections applicable to various models.
-
-**Next test it wants:** Conduct a detailed analysis of the velocity-dependent self-interaction effects on galaxy cluster dynamics using public data to determine if such models can better explain observed structures and dynamics.
-
-**Datasets it went looking for:** Gaia DR3 stellar stream density maps; SDSS galaxy rotation curve data; Dark matter halo mass profiles from cosmological simulations
 
