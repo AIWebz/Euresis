@@ -593,3 +593,5 @@
 - 2026-12-29 09:19 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.19)*(1+x**4.96)**((0.19-1.94)/4.96) [Zhao (α,β,γ)=(4.96,1.94,0.19)] — half A: 1.377 vs pseudo-isothermal (cored) 1.874; replication half B: 1.288 vs pseudo-isothermal (cored) 1.881 (wins 0.58) [dar-e7f479b7d3f0] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
 - 2026-12-29 09:27 segment end: 16758 halo shapes tried, 153 beat the standard models on half A (1409 s)
 - 2026-12-29 09:27 segment start (budget 30 min; 16758 halo shapes tried so far)
+- 2026-12-29 09:30 THINKING: Dark matter may exhibit a universal core-cusp transition influenced by baryonic processes and non-Newtonian dynamics. — needs: Detailed velocity dispersion measurements in galaxy clusters; High-resolution dark matter density profiles of dwarf galaxies; Cross-correlation of dark matter substructure with stellar streams — read 4 new arXiv papers (163 s)
+- 2026-12-29 09:30 dark-matter data feeds: 2608 datasets read so far, 0 confirmed relations this slice

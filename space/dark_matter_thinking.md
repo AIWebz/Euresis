@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-29 09:30 UTC
+
+**Thinking:** The data suggests dark matter may have a cored profile rather than a cuspy one, with some support for non-Newtonian gravity. However, the results are inconsistent across different galaxy types and models. The best fit for some data is MOND, but it fails in other contexts. The nature of dark matter remains ambiguous, with no conclusive evidence for or against specific candidates.
+
+**Hypothesis:** Dark matter may exhibit a universal core-cusp transition influenced by baryonic processes and non-Newtonian dynamics.
+
+**What it needs:** Detailed velocity dispersion measurements in galaxy clusters; High-resolution dark matter density profiles of dwarf galaxies; Cross-correlation of dark matter substructure with stellar streams
+
+**Papers it read:** [A test of invariance of halo surface density for FIRE-2 simulations with cold dark matter and self-interacting dark matter](https://arxiv.org/abs/2510.26545v2); [The impact of baryonic discs on the shapes and profiles of self-interacting dark matter halos](https://arxiv.org/abs/1801.09682v3); [The structure and assembly history of cluster-size haloes in Self-Interacting Dark Matter](https://arxiv.org/abs/1705.00623v2); [The interplay of Self-Interacting Dark Matter and baryons in shaping the halo evolution](https://arxiv.org/abs/1811.02569v2)
+
+**Its takeaways:**
+
+- The surface density of dark matter halos remains nearly constant across different models, suggesting consistency in halo structure regardless of dark matter type.
+- Baryonic discs significantly influence the shape and density profiles of SIDM halos, indicating a strong interaction between baryonic and dark matter components.
+- SIDM models show distinct structural differences from CDM models at large radii, potentially disfavoring SIDM based on observational data.
+- The interplay between SIDM and baryonic physics leads to complex halo evolution, dependent on mass and morphology, with high-mass halos showing cored profiles.
+
+**Next test it wants:** Conduct a detailed analysis of the gamma-ray emissions from dwarf galaxies to further investigate dark matter annihilation signals.
+
+**Datasets it went looking for:** Gaia DR3 stellar stream data; SDSS galaxy rotation curves; LZ dark matter detection limits
+
 ## 2026-12-29 09:07 UTC
 
 **Thinking:** The data suggests dark matter may have a cored structure rather than a cuspy one, with some support for self-interacting dark matter. However, MOND and RAR perform better overall, and the lack of gamma-ray excess and Newtonian gravity at low accelerations complicates the picture. The results are inconclusive, with no clear resolution between dark matter models and modified gravity.
@@ -1166,14 +1187,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **What it needs:** Observations of dark matter halo profiles in galaxy clusters; More detailed data on dwarf galaxy rotation curves; Data on the velocity dispersion of stars in the outer regions of galaxy clusters
 
 **Datasets it went looking for:** Gaia DR3 stellar kinematics data; SDSS galaxy rotation curves; Hubble Space Telescope dark matter halo profiles
-
-## 2026-12-28 05:00 UTC
-
-**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and data sets. MOND performs better in some cases, but its poor median fit indicates limitations. The evidence for self-interacting dark matter is weak, while fuzzy dark matter fails to explain observed galaxy cores.
-
-**Hypothesis:** Dark matter halos have a core-cuspy transition with a density profile that can be modeled by a near-flat core followed by a power-law decline, and this structure is consistent with self-interacting dark matter with a velocity-dependent cross-section.
-
-**What it needs:** Observations of dark matter halo profiles in galaxy clusters; High-resolution data on the core-cusp transition in dwarf galaxies; Further analysis of gamma-ray emissions from dwarf galaxies
-
-**Datasets it went looking for:** Gaia DR3 halo star data; SPARC galaxy rotation curve data; Dark matter halo profiles in galaxy clusters
 
