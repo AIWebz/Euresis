@@ -54,3 +54,39 @@ def test_worked_problems_are_well_formed():
             assert q and w and a and "nan" not in a.lower()
     d = generate(5, seed=2)
     assert all(x.startswith("Question: ") and "\nWork: " in x and "\nAnswer: " in x for x in d)
+
+
+def test_cached_writing_matches_full_forward():
+    cfg = B.BrainConfig(vocab=300, ctx=32, d=64, layers=3, heads=4, ffn=128)
+    p = B.init_params(cfg, seed=1)
+    x = np.random.default_rng(0).integers(0, 300, 20).astype(np.int32)
+    full = np.asarray(B.forward(p, x[None], cfg))[0]
+    ip, c = B.for_inference(p, cfg), B.init_cache(cfg)
+    f = jax.jit(lambda ip, c, t, i: B.step(ip, c, t, i, cfg))
+    for i in range(20):
+        lg, c = f(ip, c, x[i], i)
+        assert np.abs(np.asarray(lg) - full[i]).max() < 1e-4
+
+
+def test_fast_runner_matches(tmp_path, monkeypatch):
+    llama_cpp = pytest.importorskip("llama_cpp")
+    pytest.importorskip("gguf")
+    from euresis.lm import brain_gguf
+    from tokenizers import Tokenizer, decoders, models, pre_tokenizers, trainers
+    tok = Tokenizer(models.BPE())
+    tok.pre_tokenizer = pre_tokenizers.ByteLevel(add_prefix_space=False)
+    tok.decoder = decoders.ByteLevel()
+    tok.train_from_iterator(["dark matter halo core cusp rotation curve"] * 50,
+                            trainers.BpeTrainer(vocab_size=300, special_tokens=["<|eos|>"],
+                                                initial_alphabet=pre_tokenizers.ByteLevel.alphabet()))
+    n = tok.get_vocab_size()
+    monkeypatch.setattr(brain_gguf, "MODEL_DIR", tmp_path)
+    tok.save(str(tmp_path / "tokenizer.json"))
+    cfg = B.BrainConfig(vocab=n, ctx=64, d=64, layers=2, heads=2, ffn=128)
+    p = B.init_params(cfg, seed=5)
+    path = brain_gguf.export(p, cfg, tmp_path / "t.gguf", "F32")
+    llm = llama_cpp.Llama(model_path=str(path), n_ctx=64, logits_all=True, verbose=False)
+    ids = tok.encode("dark matter halo core").ids
+    llm.eval(ids)
+    ref = np.asarray(B.forward(p, np.asarray(ids, np.int32)[None], cfg))[0]
+    assert np.abs(np.asarray(llm.scores[:len(ids)]) - ref).max() < 1e-2

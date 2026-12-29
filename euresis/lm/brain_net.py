@@ -8,7 +8,7 @@ from checkpoints, and pauses itself when the machine is short of memory so it ne
 
     python -m euresis brain build        # corpus → tokenizer → token files
     python -m euresis brain train        # train (resumes); runs for days at low priority
-    python -m euresis brain ask "..."    # write with the current weights
+    python -m euresis brain ask "..."    # answer with the current weights (llama.cpp, ~1 ms per token)
 """
 from __future__ import annotations
 
@@ -74,7 +74,7 @@ def _apply_rope(x, cos, sin):
     return jnp.stack([a * cos - b * sin, a * sin + b * cos], -1).reshape(x.shape)
 
 
-def forward(params, idx, cfg: BrainConfig):
+def forward(params, idx, cfg: BrainConfig, remat: bool = False):
     """idx (B, T) int32 → logits (B, T, vocab)."""
     import jax
     import jax.numpy as jnp
@@ -93,8 +93,57 @@ def forward(params, idx, cfg: BrainConfig):
         h = _rms(x, p["mn"])
         return x + (jax.nn.silu(h @ p["w1"]) * (h @ p["w3"])) @ p["w2"], None
 
-    x, _ = jax.lax.scan(block, x, params["blocks"])
+    x, _ = jax.lax.scan(jax.checkpoint(block) if remat else block, x, params["blocks"])   # remat: recompute, save memory
     return _rms(x, params["norm"]) @ params["emb"].T
+
+
+def for_inference(params, cfg: BrainConfig, dtype="float32") -> dict:
+    """Weights laid out for writing one token at a time: one entry per layer (no stacked arrays to copy) and the
+    output matrix stored pre-transposed (measured: 0.6 ms instead of 8 ms per token for that one product)."""
+    import jax.numpy as jnp
+    dt = jnp.dtype(dtype)
+    blocks = [{k: jnp.asarray(v[i], dt) for k, v in params["blocks"].items()} for i in range(cfg.layers)]
+    return {"emb": jnp.asarray(params["emb"], dt), "head": jnp.asarray(np.ascontiguousarray(np.asarray(params["emb"]).T), dt),
+            "norm": jnp.asarray(params["norm"], dt), "blocks": blocks}
+
+
+def init_cache(cfg: BrainConfig, dtype="float32") -> dict:
+    """Keys and values of every position read so far: per layer (heads, ctx, head_dim), so attention reads them
+    without transposing."""
+    import jax.numpy as jnp
+    shape = (cfg.heads, cfg.ctx, cfg.d // cfg.heads)
+    return {"k": [jnp.zeros(shape, dtype) for _ in range(cfg.layers)],
+            "v": [jnp.zeros(shape, dtype) for _ in range(cfg.layers)]}
+
+
+def step(ip: dict, cache: dict, tok, pos, cfg: BrainConfig):
+    """Read one new token (tok: int32 scalar) at position pos, reusing the cached keys and values of earlier positions,
+    so each token costs ~2 × parameters multiply-adds instead of re-reading the text. ip = for_inference(params).
+    Returns (logits (vocab,), updated cache)."""
+    import jax
+    import jax.numpy as jnp
+    H, hd = cfg.heads, cfg.d // cfg.heads
+    dt = ip["emb"].dtype
+    inv = 1.0 / (cfg.rope_base ** (jnp.arange(0, hd, 2) / hd))
+    cos, sin = jnp.cos(pos * inv).astype(dt), jnp.sin(pos * inv).astype(dt)
+    live = jnp.arange(cfg.ctx) <= pos
+    x = ip["emb"][tok]
+    ks, vs = [], []
+    for p, ck, cv in zip(ip["blocks"], cache["k"], cache["v"]):
+        h = _rms(x, p["an"])
+        q = _apply_rope((h @ p["wq"]).reshape(H, hd), cos, sin)
+        k = _apply_rope((h @ p["wk"]).reshape(H, hd), cos, sin)
+        v = (h @ p["wv"]).reshape(H, hd)
+        ck = jax.lax.dynamic_update_slice(ck, k[:, None, :].astype(ck.dtype), (0, pos, 0))
+        cv = jax.lax.dynamic_update_slice(cv, v[:, None, :].astype(cv.dtype), (0, pos, 0))
+        att = jnp.einsum("hd,hkd->hk", q, ck).astype(jnp.float32) / math.sqrt(hd)
+        att = jax.nn.softmax(jnp.where(live, att, -1e30), axis=-1).astype(dt)
+        x = x + jnp.einsum("hk,hkd->hd", att, cv).reshape(cfg.d) @ p["wo"]
+        h = _rms(x, p["mn"])
+        x = x + (jax.nn.silu(h @ p["w1"]) * (h @ p["w3"])) @ p["w2"]
+        ks.append(ck)
+        vs.append(cv)
+    return _rms(x, ip["norm"]) @ ip["head"], {"k": ks, "v": vs}
 
 
 def n_params(params) -> int:
@@ -172,9 +221,11 @@ def load_weights():
     return params, cfg
 
 
-def train(cfg: BrainConfig | None = None, batch=16, lr=1e-3, total_tokens=2_000_000_000, warmup=1000,
+def train(cfg: BrainConfig | None = None, batch=16, micro=4, lr=1e-3, total_tokens=2_000_000_000, warmup=1000,
           ckpt_minutes=20, eval_every=500, hours=None, log=print):
-    """Train or resume. total_tokens sets the length of the learning-rate schedule (default 2 B tokens)."""
+    """Train or resume. total_tokens sets the length of the learning-rate schedule (default 2 B tokens). Each step
+    sums gradients over batch/micro slices of `micro` sequences, recomputing activations in the backward pass, so the
+    whole process stays near 1 GB and never competes with discovery for memory."""
     import jax
     import jax.numpy as jnp
     import optax
@@ -199,11 +250,17 @@ def train(cfg: BrainConfig | None = None, batch=16, lr=1e-3, total_tokens=2_000_
             log(f"resumed at step {step} ({seen / 1e6:.1f} M tokens)")
 
     def loss_fn(p, x, y):
-        return optax.softmax_cross_entropy_with_integer_labels(forward(p, x, cfg), y).mean()
+        return optax.softmax_cross_entropy_with_integer_labels(forward(p, x, cfg, remat=True), y).mean()
+
+    k = batch // micro
 
     @jax.jit
-    def update(p, s, x, y):
-        l, g = jax.value_and_grad(loss_fn)(p, x, y)
+    def update(p, s, x, y):                                  # x, y: (k, micro, ctx)
+        def acc(carry, xy):
+            l, g = jax.value_and_grad(loss_fn)(p, *xy)
+            return (carry[0] + l / k, jax.tree_util.tree_map(lambda a, b: a + b / k, carry[1], g)), None
+        zero = (jnp.zeros(()), jax.tree_util.tree_map(jnp.zeros_like, p))
+        (l, g), _ = jax.lax.scan(acc, zero, (x, y))
         u, s = opt.update(g, s, p)
         return optax.apply_updates(p, u), s, l
 
@@ -221,21 +278,26 @@ def train(cfg: BrainConfig | None = None, batch=16, lr=1e-3, total_tokens=2_000_
         save_weights(params, cfg, {"parameters": n_params(params), "tokens_seen": seen, "step": step,
                                    "train_seconds": round(t_train), "history": hist[-200:],
                                    "corpus_tokens": int(len(data))})
+        try:                                                  # the fast (llama.cpp, ~1 ms per token) copy
+            from .brain_gguf import export
+            export(params, cfg)
+        except Exception as e:
+            log(f"  fast-format export failed: {type(e).__name__}: {e}")
 
     log(f"Euresis-Brain: {n_params(params) / 1e6:.1f} M parameters, {len(data) / 1e6:.0f} M training tokens, "
         f"batch {batch}x{cfg.ctx}")
     t_end = time.time() + hours * 3600 if hours else float("inf")
     last_ckpt, losses = time.time(), []
     while step < steps and time.time() < t_end:
-        if PAUSE.exists() or _mem_free_gb() < 1.5:            # discovery needs the memory, or someone asked to pause
+        if PAUSE.exists() or _mem_free_gb() < 1.0:            # discovery needs the memory, or someone asked to pause
             checkpoint()
-            while (PAUSE.exists() or _mem_free_gb() < 2.5) and time.time() < t_end:
-                time.sleep(30)
-            continue
+            log("memory short or pause requested — saved; exiting so the memory is free (the daemon restarts me)")
+            return
         ix = rng.integers(0, len(data) - cfg.ctx - 1, batch)
         xy = np.stack([data[i:i + cfg.ctx + 1] for i in ix]).astype(np.int32)
         t0 = time.time()
-        params, state, l = update(params, state, xy[:, :-1], xy[:, 1:])
+        xy = xy.reshape(k, micro, cfg.ctx + 1)
+        params, state, l = update(params, state, xy[..., :-1], xy[..., 1:])
         l = float(l)
         t_train += time.time() - t0
         step += 1
@@ -256,36 +318,58 @@ def train(cfg: BrainConfig | None = None, batch=16, lr=1e-3, total_tokens=2_000_
 
 
 # ------------------------------------------------------------------------------------------ use
+def load(fast: bool = True):
+    """The fastest available runner: llama.cpp on the exported 8-bit file (~1 ms per token), else JAX (~10 ms)."""
+    if fast and (MODEL_DIR / "euresis-brain-q8_0.gguf").exists():
+        try:
+            from .brain_gguf import FastBrain
+            return FastBrain()
+        except ImportError:
+            pass
+    return Brain()
+
+
 class Brain:
     def __init__(self):
         import jax
+        import jax.numpy as jnp
         from tokenizers import Tokenizer
         self.params, self.cfg = load_weights()
         self.tok = Tokenizer.from_file(str(MODEL_DIR / "tokenizer.json"))
         self.eos = self.tok.token_to_id("<|eos|>")
-        self._f = jax.jit(lambda p, x: forward(p, x, self.cfg))
+        self.ip = for_inference(self.params, self.cfg)
+        self._step = jax.jit(lambda p, c, t, i: step(p, c, t, i, self.cfg), donate_argnums=(1,))
+
+        def _next(p, c, t, i, temp, key):
+            logits, c = step(p, c, t, i, self.cfg)
+            pick = jax.lax.cond(temp > 0, lambda: jax.random.categorical(key, logits / jnp.maximum(temp, 1e-6)),
+                                lambda: jnp.argmax(logits))
+            return pick, c
+        self._next = jax.jit(_next, donate_argnums=(1,))
 
     def generate(self, prompt: str, max_tokens=200, temperature=0.0, seed=0, stop=("\n\n",)) -> str:
+        """Writes with a key/value cache: the prompt is read once, then each new token costs a few milliseconds."""
         import jax
-        ids = self.tok.encode(prompt).ids[-(self.cfg.ctx - max_tokens):]
-        out, rng = [], np.random.default_rng(seed)
-        buf = np.zeros((1, self.cfg.ctx), np.int32)
-        for _ in range(max_tokens):
-            seq = (ids + out)[-self.cfg.ctx:]
-            buf[0, :len(seq)] = seq
-            logits = np.asarray(self._f(self.params, buf)[0, len(seq) - 1])
-            if temperature <= 0:
-                t = int(logits.argmax())
-            else:
-                p = np.exp((logits - logits.max()) / temperature)
-                t = int(rng.choice(len(p), p=p / p.sum()))
-            if t == self.eos:
+        ids = self.tok.encode(prompt).ids[-(self.cfg.ctx - max_tokens):] or [self.eos]
+        cache = init_cache(self.cfg)
+        for i, t in enumerate(ids[:-1]):
+            _, cache = self._step(self.ip, cache, t, i)
+        tok, pos, out, key = ids[-1], len(ids) - 1, [], jax.random.PRNGKey(seed)
+        t0 = time.time()
+        while len(out) < max_tokens and pos < self.cfg.ctx:
+            key, sub = jax.random.split(key)
+            tok, cache = self._next(self.ip, cache, tok, pos, temperature, sub)
+            tok, pos = int(tok), pos + 1
+            if tok == self.eos:
                 break
-            out.append(t)
-            text = self.tok.decode(out)
-            if any(s in text for s in stop):
+            out.append(tok)
+            if stop and any(x in self.tok.decode(out[-8:]) for x in stop):
                 break
-        return self.tok.decode(out)
+        self.last_ms_per_token = (time.time() - t0) * 1e3 / max(1, len(out))
+        text = self.tok.decode(out)
+        for x in stop or ():
+            text = text.split(x)[0]
+        return text
 
     def answer(self, question: str, max_tokens=160) -> tuple[str, str]:
         """Ask in the worked-problem format; returns (work, answer)."""

@@ -446,6 +446,9 @@ def cmd_brain(a):
         brain_net.build()
     elif a.action == "train":
         brain_net.train(hours=a.hours)
+    elif a.action == "export":
+        from .lm.brain_gguf import export
+        print(export(*brain_net.load_weights()))
     elif a.action == "status":
         f = brain_net.MODEL_DIR / "training.json"
         if not f.exists():
@@ -456,10 +459,11 @@ def cmd_brain(a):
         print(json.dumps({"parameters": t["parameters"], "tokens_seen": t["tokens_seen"], "step": t["step"],
                           "hours_trained": round(t["train_seconds"] / 3600, 1), "test_loss": last.get("test_loss")}, indent=1))
     else:
-        b = brain_net.Brain()
+        b = brain_net.load()
         q = " ".join(a.text)
         print(b.generate(q, max_tokens=200, temperature=a.temperature) if a.action == "write" else
               "Work: {}\nAnswer: {}".format(*b.answer(q)))
+        print(f"({b.last_ms_per_token:.2f} ms per token)")
 
 
 def cmd_local(a):
@@ -630,7 +634,7 @@ def main(argv=None):
     sb = sub.add_parser("sandbox"); sb.add_argument("file"); sb.add_argument("--timeout", type=int, default=60)
     sb.set_defaults(fn=cmd_sandbox)
     br = sub.add_parser("brain", help="Euresis-Brain: Euresis' own language model, trained from zero")
-    br.add_argument("action", choices=["corpus", "build", "train", "status", "ask", "write"]); br.add_argument("text", nargs="*")
+    br.add_argument("action", choices=["corpus", "build", "train", "status", "export", "ask", "write"]); br.add_argument("text", nargs="*")
     br.add_argument("--hours", type=float, default=None); br.add_argument("--temperature", type=float, default=0.8)
     br.set_defaults(fn=cmd_brain)
     lmp = sub.add_parser("lm"); lmp.add_argument("action", choices=["train", "train-papers", "eval", "ask", "explain", "generate"])

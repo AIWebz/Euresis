@@ -69,8 +69,8 @@ if __name__ == "__main__":
     pick = [q for i, q in enumerate(Q) if not a.only or i in a.only]
     own = None
     if a.own:
-        from euresis.lm.brain_net import Brain
-        own = Brain()
+        from euresis.lm.brain_net import load
+        own = load()
     for q, want, tol in pick:
         if own:
             t1 = time.time()
