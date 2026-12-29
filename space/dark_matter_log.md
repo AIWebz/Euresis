@@ -619,3 +619,5 @@
 - 2026-12-29 11:15 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.17)*(1+x**3.22)**((0.17-2.16)/3.22) [Zhao (α,β,γ)=(3.22,2.16,0.17)] — half A: 1.651 vs pseudo-isothermal (cored) 1.874; replication half B: 1.529 vs pseudo-isothermal (cored) 1.881 (wins 0.507) [dar-fd37641365c4] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
 - 2026-12-29 11:21 segment end: 17313 halo shapes tried, 163 beat the standard models on half A (1384 s)
 - 2026-12-29 11:22 segment start (budget 30 min; 17313 halo shapes tried so far)
+- 2026-12-29 11:24 THINKING: A self-interacting dark matter model with a specific cross-section could explain the observed core-cusp transition and halo structure in galaxies. — needs: Precise measurements of dark matter halo profiles in a diverse range of galaxy t; High-resolution simulations of self-interacting dark matter in different cosmolo; Independent confirmation of the radial acceleration relation across multiple dat — read 8 new arXiv papers (160 s)
+- 2026-12-29 11:25 dark-matter data feeds: 2612 datasets read so far, 0 confirmed relations this slice

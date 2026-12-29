@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-29 11:24 UTC
+
+**Thinking:** The data suggests that dark matter halos may have a near-flat core with a sharp transition to a power-law density profile, but the evidence is mixed between dark matter and modified gravity models. The results do not definitively confirm or refute dark matter, indicating a need for more precise measurements and alternative explanations.
+
+**Hypothesis:** A self-interacting dark matter model with a specific cross-section could explain the observed core-cusp transition and halo structure in galaxies.
+
+**What it needs:** Precise measurements of dark matter halo profiles in a diverse range of galaxy types; High-resolution simulations of self-interacting dark matter in different cosmological environments; Independent confirmation of the radial acceleration relation across multiple datasets
+
+**Papers it read:** [Galaxies lacking dark matter in the Illustris simulation](https://arxiv.org/abs/1905.03258v2); [Consequences of dark matter self-annihilation for galaxy formation](https://arxiv.org/abs/0711.2302v2); [Self-interacting dark matter and core formation in field low-surface-brightness galaxies](https://arxiv.org/abs/2605.05588v1); [Self-interacting dark matter promotes bar formation in disk galaxies](https://arxiv.org/abs/2606.27480v1); [Effect of dark matter halo substructures on galaxy rotation curves](https://arxiv.org/abs/1009.2099v1); [Co-existence of Gravity and Antigravity: The Unification of Dark Matter and Dark Energy](https://arxiv.org/abs/0506070v2); ['Dark Matter' as a Quantum Foam In-Flow Effect](https://arxiv.org/abs/0405147v2); [Self-interacting dark matter in the center of a Local Group dwarf galaxy and its satellites](https://arxiv.org/abs/2510.05258v1)
+
+**Its takeaways:**
+
+- The existence of dark matter-free tidal dwarf galaxies in ΛCDM simulations supports the idea that dark matter is not always required for galaxy formation, but does not contradict the standard model.
+- Dark matter self-annihilation could provide an alternative heating mechanism for galaxy formation, addressing the need for additional energy sources beyond supernovae and AGN feedback.
+- Field low-surface-brightness galaxies may help distinguish between dark matter self-interactions and baryonic effects in shaping galaxy cores, offering a clean environment for studying dark matter properties.
+- Self-interacting dark matter may enhance bar formation in disk galaxies, providing a new way to probe the nature of dark matter through galactic structures.
+
+**Next test it wants:** Analyze the kinematics of GD-1 stellar stream to determine if the density gap is caused by a dark subhalo encounter or other phenomena, providing insight into dark matter distribution and interactions.
+
+**Datasets it went looking for:** SDSS galaxy rotation curves with stellar mass estimates; HST observations of dwarf galaxy kinematics; Gaia DR3 stellar stream data with dark matter subhalo models
+
 ## 2026-12-29 11:01 UTC
 
 **Thinking:** The data suggests dark matter may have a core-cusp transition, with some evidence for cored halos, but the results are mixed. MOND performs poorly in median fits but has the best total likelihood. There is no clear evidence for dark matter annihilation or self-interaction, but some hints for non-thermal support. The results remain inconclusive.
@@ -1183,25 +1204,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Next test it wants:** Investigate the correlation between dark matter halo profiles and galaxy formation scenarios using high-resolution simulations incorporating baryonic feedback and dark matter interactions.
 
 **Datasets it went looking for:** Gaia DR3 stellar stream data; SDSS galaxy rotation curves; Dark Energy Survey dark matter distribution
-
-## 2026-12-28 06:51 UTC
-
-**Thinking:** The data suggests that dark matter halos may have cored structures rather than cusps, with a sharp transition to a power-law density profile. While MOND performs better in some aspects, the results remain inconclusive. The ambiguity lies in the lack of definitive evidence for or against dark matter models.
-
-**Hypothesis:** Dark matter halos exhibit a cored structure with a sharp transition to a power-law density profile, which can explain galaxy rotation curves without the need for dark matter.
-
-**What it needs:** High-resolution dark matter halo profiles from galaxy clusters; Observations of dark matter subhalos in dwarf galaxy streams; Cross-correlation between dark matter density profiles and galaxy formation simulations
-
-**Papers it read:** [Calabi's Conjectures for Hypersurfaces](https://arxiv.org/abs/2612.41446v1); [Theory and applications of Hardy-space resultants](https://arxiv.org/abs/2612.41445v1); [Sharp nodal length for bounded real potentials on surfaces](https://arxiv.org/abs/2612.41436v1); [Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure](https://arxiv.org/abs/2612.41435v1); [The dark side of gravity: Modified theories of gravity](https://arxiv.org/abs/0807.1640v1); [Apparent dark matter as a non-local manifestation of emergent gravity](https://arxiv.org/abs/2303.14127v2)
-
-**Its takeaways:**
-
-- These counterexamples challenge the Calabi conjectures for hypersurfaces, suggesting that minimal hypersurfaces may not always be unbounded, which could have implications for geometric models in dark matter research.
-- The Hardy-space resultant theory provides new tools for analyzing functions and their zeros, which might be useful in developing mathematical frameworks for dark matter detection or modeling.
-- The sharp nodal length bounds for solutions of the Schrödinger equation on surfaces provide insights into the behavior of quantum systems in curved spaces, which may inform dark matter-related phenomena.
-- Ramulus represents a promising approach for sustained research, which could help in the long-term exploration of dark matter theories and their experimental validation.
-
-**Next test it wants:** Analyze the gravitational lensing effects of dark matter halos in nearby galaxy clusters using upcoming data from the James Webb Space Telescope to test the predictions of different dark matter models.
-
-**Datasets it went looking for:** Gaia DR3 dark matter halo profiles; SDSS galaxy rotation curves with dark matter models; X-ray observations of galaxy clusters for dark matter density
 
