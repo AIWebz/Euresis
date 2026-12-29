@@ -2,6 +2,26 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-29 00:01 UTC
+
+**Thinking:** The data suggests that dark matter halos may have near-flat cores with a sharp transition to a power-law density profile, which is inconsistent with the cuspy predictions of cold dark matter simulations. While MOND and RAR perform better in some cases, the results are mixed, and the evidence for dark matter remains strong in certain contexts. The presence of self-interacting dark matter and the failure of ultra-light dark matter models indicate that the nature of dark matter is still ambiguous and requires further investigation.
+
+**Hypothesis:** Dark matter halos exhibit a near-flat core with a sharp transition to a power-law density profile, which may be explained by self-interacting dark matter or a non-standard dark matter particle interaction.
+
+**What it needs:** Detailed velocity dispersion measurements in galaxy clusters to test dark matter halo structure; Observations of dark matter distribution in dwarf galaxies with high-resolution imaging; Further analysis of gamma-ray emissions from dwarf galaxies to search for dark matter annihilation signals
+
+**Papers it read:** [The impact of inelastic self-interacting dark matter on the dark matter structure of a Milky Way halo](https://arxiv.org/abs/2010.08562v1); [ETHOS - An Effective Theory of Structure Formation: Dark matter physics as a possible explanation of the small-scale CDM problems](https://arxiv.org/abs/1512.05349v2); [Breaking the mass / anisotropy degeneracy in the Coma cluster](https://arxiv.org/abs/0404415v1)
+
+**Its takeaways:**
+
+- The study suggests that inelastic self-interacting dark matter may alter the internal structure of dark matter halos, offering a potential solution to sub-galactic scale problems faced by cold dark matter models.
+- The ETHOS simulations indicate that dark matter self-interactions and interactions with dark radiation can significantly affect galactic-scale structures, but have minimal impact on large-scale structure formation.
+- The analysis of the Coma cluster provides insights into the mass and anisotropy of dark matter distributions, showing that the orbits are quasi-isotropic with a higher concentration parameter than expected in standard simulations.
+
+**Next test it wants:** Conduct a detailed analysis of the gamma-ray emissions from dwarf galaxies using the latest data to further investigate dark matter annihilation signals.
+
+**Datasets it went looking for:** Gaia DR3 stellar kinematics data for halo stars; HI observations of low-mass galaxies for ultra-light dark matter testing; Chandra X-ray observations of elliptical galaxies for dark matter halo analysis
+
 ## 2026-12-28 23:38 UTC
 
 **Thinking:** The data suggests dark matter may have a core-cusp problem, with some evidence for cored halos. However, the results are inconsistent, and MOND performs poorly in median fits. The recurring winner in halo shapes is a near-flat core with a sharp turn to rho ~ r^-2, which could hint at a new dark matter model. The ambiguity remains in whether dark matter is a particle or a modified gravity phenomenon.
@@ -1131,25 +1151,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Next test it wants:** Measure the gravitational lensing of galaxy clusters to determine the distribution of dark matter and test MOND predictions.
 
 **Datasets it went looking for:** Gaia DR3 stellar kinematics data; SDSS galaxy rotation curve measurements; Dark matter halo profiles in galaxy clusters
-
-## 2026-12-27 19:26 UTC
-
-**Thinking:** The data suggests that dark matter halos may have near-flat cores with a sharp transition to a power-law density profile, which challenges the standard NFW cuspy halo model. While MOND performs better on aggregate data, individual galaxies often prefer dark matter. The results are ambiguous regarding the nature of dark matter, with self-interacting dark matter being consistent under certain conditions, but fuzzy dark matter failing to match observations. The lack of a clear, universally accepted model highlights the need for further investigation.
-
-**Hypothesis:** Dark matter halos may exhibit a core-cusp transition with a near-flat core and a sharp density drop-off, which could be explained by self-interacting dark matter with a specific cross-section.
-
-**What it needs:** Detailed velocity dispersion profiles of dwarf galaxies to test core-cusp transitions; High-resolution lensing data for galaxy clusters to probe dark matter halo structures; Observations of dark matter subhalo interactions in stellar streams like GD-1
-
-**Papers it read:** [A test of invariance of halo surface density for FIRE-2 simulations with cold dark matter and self-interacting dark matter](https://arxiv.org/abs/2510.26545v2); [Self-Interacting Cold Dark Matter Halos](https://arxiv.org/abs/0012178v1); [Gamma-ray sensitivity to dark matter subhalo modelling at high latitudes](https://arxiv.org/abs/1910.13722v1); [Empirical Relationship Between Dark Matter and Baryon Profiles for Solving the Core-Cusp and Diversity Problems of Galaxies](https://arxiv.org/abs/2512.23008v4); [Dynamics of Dark Matter Cusps](https://arxiv.org/abs/0205140v1); [Dark Matter in the Coming Decade: Complementary Paths to Discovery and Beyond](https://arxiv.org/abs/1305.1605v2); [A Parametric and Feasibility Study for Data Sampling of the Dynamic Mode Decomposition--Range, Resolution, and Universal Convergence States](https://arxiv.org/abs/2110.06573v2); [Parametrized post-Newtonian limit of the Nieh-Yan modified teleparallel gravity](https://arxiv.org/abs/2107.08597v3); [Astrophysical Tests of Screened Modified Gravity](https://arxiv.org/abs/2002.04194v1); [Galaxy Zoo: an unusual new class of galaxy cluster](https://arxiv.org/abs/0903.5377v1)
-
-**Its takeaways:**
-
-- The surface density of dark matter halos remains nearly constant across different models, supporting the idea of a universal dark matter halo structure, which aligns with some of our findings on halo shapes and core properties.
-- Self-interacting dark matter can produce cored halos that match observed rotation curves, but core collapse may challenge this, suggesting the need for precise cross-section values to validate the model.
-- Uncertainties in subhalo distribution models affect gamma-ray detection sensitivity, highlighting the need for better understanding of dark matter substructure for indirect detection methods.
-- An empirical relationship between dark matter and baryon profiles addresses small-scale challenges, suggesting a need to refine dark matter models to align with observed galaxy properties.
-
-**Next test it wants:** Measure the velocity dispersion of stars in the GD-1 stellar stream to test for dark matter subhalo interactions, which could provide direct evidence of dark matter's gravitational influence.
-
-**Datasets it went looking for:** Gaia DR3 stellar stream data; SDSS galaxy cluster lensing data; LZ dark matter detection limits
 
