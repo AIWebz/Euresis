@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-29 08:36 UTC
+
+**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and data sets, indicating ambiguity in the nature of dark matter. MOND performs poorly in fitting data, but it still has some support in specific cases.
+
+**Hypothesis:** Dark matter halos may exhibit a core-cusp transition influenced by both gravitational interactions and non-thermal support mechanisms.
+
+**What it needs:** Detailed velocity dispersion measurements for galaxy clusters; High-resolution dark matter substructure detection in dwarf galaxies; More precise constraints on self-interacting dark matter cross-sections
+
+**Papers it read:** [A universal scaling relation incorporating the cusp-to-core transition of dark matter haloes](https://arxiv.org/abs/2407.03614v2); [Self-Interacting Dark Matter in the First Billion Years](https://arxiv.org/abs/2612.33782v1); [Hidden $E_6$ Portals for Collisionless and Self-Interacting Dark Matter (Vacuum Structure and the Symmetry-Protected Axi-Higgs)](https://arxiv.org/abs/2611.40865v1); [Rotation curves of dwarf galaxies and dark matter as a condensate of $q$-deformed bosons: reconstruction and fits of the deformation profile](https://arxiv.org/abs/2611.33999v1); [Effect of dark matter and scalar-cut potential on the macroscopic properties of neutron stars: A chiral quark mean field approach](https://arxiv.org/abs/2611.30434v1)
+
+**Its takeaways:**
+
+- This abstract suggests that the scaling relations of dark matter haloes are influenced by the cusp-to-core transition, which may help refine our understanding of dark matter halo structures and their implications for galaxy formation.
+- Self-interacting dark matter (SIDM) impacts halo internal structure and substructure, indicating that SIDM could provide alternative explanations for observed dark matter halo properties, especially at high redshifts.
+- The study of hidden $E_6$ portals suggests potential theoretical frameworks for collisionless and self-interacting dark matter, offering new avenues for exploring dark matter interactions and particle physics models.
+- The $q$-deformed boson model for dark matter provides a new approach to explaining the rotation curves of dwarf galaxies, which could challenge existing dark matter halo models.
+
+**Next test it wants:** Conduct a detailed analysis of the kinematics of dwarf galaxies to test the predictions of the $q$-deformed boson model against observed rotation curves.
+
+**Datasets it went looking for:** Gaia DR3 halo star velocity data; SDSS galaxy cluster velocity dispersion measurements; Planck dark matter density profile data
+
 ## 2026-12-29 08:06 UTC
 
 **Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and data sets, indicating the need for more detailed analysis. The absence of gamma-ray excess and the Newtonian gravity at low accelerations challenge some dark matter models, but MOND's poor fit suggests that modified gravity may not fully explain the data.
@@ -1145,14 +1166,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **What it needs:** Detailed measurements of dark matter halo profiles in galaxy clusters; More precise observations of dwarf galaxy rotation curves; High-resolution simulations of dark matter halo formation with varying interaction cross-sections
 
 **Datasets it went looking for:** Gaia DR3 halo star distribution data; SPARC galaxy rotation curve data; LZ dark matter detection limits
-
-## 2026-12-28 04:07 UTC
-
-**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law profile. However, the results are inconclusive, as some models like MOND perform better in aggregate but poorly on individual galaxies. There is no clear evidence for dark matter annihilation or self-interaction, but some observations align with self-interacting dark matter at specific parameters.
-
-**Hypothesis:** Dark matter halos exhibit a core-cusp transition, with a sharp transition to a power-law profile, which could be explained by self-interacting dark matter with a velocity-dependent cross-section.
-
-**What it needs:** Detailed velocity dispersion measurements of dwarf galaxies; High-resolution dark matter halo profiles from galaxy clusters; Observations of dark matter substructures in stellar streams
-
-**Datasets it went looking for:** SDSS galaxy rotation curves; Gaia stellar stream data; LZ dark matter detection limits
 
