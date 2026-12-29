@@ -120,4 +120,5 @@ def reason(role: str, task: str, keys: str, earlier: list[str] | None = None, mi
     left = problems(final, earlier)
     if len(left) > len(found):                             # the rewrite made it worse: keep the draft
         return draft
-    return {**final, "draft_problems": found, "remaining_problems": left}
+    keep = {k: v for k, v in draft.items() if not k.endswith("_problems")}
+    return {**keep, **final, "draft_problems": found, "remaining_problems": left}   # the rewrite keeps unreplaced keys

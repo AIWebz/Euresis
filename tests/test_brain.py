@@ -57,3 +57,24 @@ def test_default_is_the_fast_model(monkeypatch):
     assert local_llm.size() == "8b"
     monkeypatch.setattr(local_llm, "_installed", lambda k: k == "27b")
     assert local_llm.size() == "27b"
+
+
+def test_rewrite_keeps_keys_it_does_not_replace():
+    bad = {"thinking": "t", "hypothesis": OLD[0], "arxiv_queries": ["sidm clusters"]}
+    good = {"thinking": "t", "hypothesis": "Warm particles of 3 keV erase satellites below 1e8 suns."}
+    r = brain.reason("r", "task", "k", OLD, complete=_scripted([json.dumps(bad), json.dumps(good)], []))
+    assert r["hypothesis"] == good["hypothesis"] and r["arxiv_queries"] == ["sidm clusters"]
+
+
+def test_busy_mark_is_set_while_writing_and_cleared_after(tmp_path, monkeypatch):
+    import os
+    monkeypatch.setattr(local_llm, "BUSY", tmp_path / "busy")
+    seen = []
+    monkeypatch.setattr(local_llm, "load", lambda **kw: object())
+    monkeypatch.setattr(local_llm, "_complete", lambda *a: seen.append(local_llm.busy()) or {"text": ""})
+    local_llm.complete("s", [{"role": "user", "content": "q"}])
+    assert seen == [True] and not (tmp_path / "busy").exists() and not local_llm.busy()
+    (tmp_path / "busy").write_text("999999999")                  # a dead process's mark is ignored
+    assert not local_llm.busy()
+    (tmp_path / "busy").write_text(str(os.getpid()))
+    assert local_llm.busy()

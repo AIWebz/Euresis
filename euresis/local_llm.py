@@ -353,11 +353,35 @@ def _generate(llm, prompt: str, max_tokens: int, temperature: float, think: bool
              "finish": finish})
 
 
+BUSY = MODEL_DIR.parent / "llm_busy"         # exists while a model is writing; Euresis-Brain training waits
+
+
+def busy() -> bool:
+    """True while some process is generating with the local model (stale marks from dead processes are ignored)."""
+    try:
+        return Path(f"/proc/{int(BUSY.read_text())}").exists()
+    except (OSError, ValueError):
+        return False
+
+
 def complete(system: str, messages: list[dict], tools: list[dict] | None = None, think: bool = False,
              max_tokens: int = 1500, temperature: float = 0.6, log=print, think_tokens: int = 1200) -> dict:
-    """think=True lets the model reason privately for up to think_tokens before its answer of up to max_tokens."""
+    """think=True lets the model reason privately for up to think_tokens before its answer of up to max_tokens.
+    While it writes, background training pauses: llama.cpp uses every core and slows down several-fold when any
+    other process competes (measured: 50 s → 160-240 s per proposal call with training running)."""
     llm = load(log=log)
     t0 = time.time()
+    try:
+        BUSY.write_text(str(os.getpid()))
+    except OSError:
+        pass
+    try:
+        return _complete(llm, system, messages, tools, think, max_tokens, temperature, log, think_tokens, t0)
+    finally:
+        BUSY.unlink(missing_ok=True)
+
+
+def _complete(llm, system, messages, tools, think, max_tokens, temperature, log, think_tokens, t0) -> dict:
     try:
         text, u = _generate(llm, render(system, messages, tools, think), max_tokens, temperature, think, think_tokens)
     except ValueError as e:                      # prompt longer than a small (fast) context: reload with the full one

@@ -196,6 +196,14 @@ def _mem_free_gb() -> float:
     return mem_available_gb()
 
 
+def _llm_busy() -> bool:
+    try:
+        from ..local_llm import busy
+        return busy()
+    except Exception:
+        return False
+
+
 def save_weights(params, cfg: BrainConfig, extra: dict):
     """Weights in float16, one file per group of layers (each well under GitHub's file-size limit)."""
     MODEL_DIR.mkdir(parents=True, exist_ok=True)
@@ -293,6 +301,9 @@ def train(cfg: BrainConfig | None = None, batch=16, micro=4, lr=1e-3, total_toke
             checkpoint()
             log("memory short or pause requested — saved; exiting so the memory is free (the daemon restarts me)")
             return
+        if _llm_busy():                                       # discovery's language model is writing: give it the CPU
+            time.sleep(2)
+            continue
         ix = rng.integers(0, len(data) - cfg.ctx - 1, batch)
         xy = np.stack([data[i:i + cfg.ctx + 1] for i in ix]).astype(np.int32)
         t0 = time.time()
