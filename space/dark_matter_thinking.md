@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-29 02:23 UTC
+
+**Thinking:** The data suggests dark matter halos may have cores rather than cusps, with some evidence for non-Newtonian gravity at low accelerations. However, MOND's poor median fit and the failure of ultra-light dark matter to explain galaxy cores indicate unresolved issues. The results are inconclusive about the nature of dark matter.
+
+**Hypothesis:** Dark matter halos have a near-flat core with a sharp transition to a power-law density profile, and self-interacting dark matter may explain some observed properties.
+
+**What it needs:** Detailed velocity dispersion profiles of galaxy clusters; High-resolution simulations of dark matter halo structures with self-interaction; Observations of dwarf galaxy rotation curves with precise stellar mass estimates
+
+**Papers it read:** [Cosmological N-Body Simulations of Dissipative Self-Interacting Dark Matter](https://arxiv.org/abs/2612.02780v2); [Impact of a fermionic dark-matter core on the structure, tidal deformability, and moment of inertia of neutron stars](https://arxiv.org/abs/2611.39452v1); [Lack of nuclear clusters in dwarf spheroidal galaxies: implications for massive black holes formation and the cusp/core problem](https://arxiv.org/abs/1611.01088v2); [The Cusp/Core problem and the Secondary Infall Model](https://arxiv.org/abs/0906.4447v1); [Shallowed cusp slope of dark matter in disc galaxy formation through clump clusters](https://arxiv.org/abs/1108.0906v2); [The patch like model of galaxies formation: the virial paradox, core-cusp and missing satellite problems](https://arxiv.org/abs/2009.04256v2); [Typical density profile for warm dark matter haloes](https://arxiv.org/abs/1202.2860v2); [In-depth analysis of the clustering of dark matter particles around primordial black holes I: density profiles](https://arxiv.org/abs/2106.07480v2); [Steepening mass profiles, dark matter and environment of X-ray bright elliptical galaxies](https://arxiv.org/abs/1007.5322v1); [Finite temperature effects in Bose-Einstein Condensed dark matter halos](https://arxiv.org/abs/1110.2829v2)
+
+**Its takeaways:**
+
+- This study suggests that dissipative self-interacting dark matter could alter structure formation and halo evolution, which may help explain some discrepancies in dark matter halo profiles observed in galaxy simulations.
+- The presence of fermionic dark matter in neutron stars affects their compactness and observable properties, which could provide new constraints on dark matter models and their interactions.
+- The lack of nuclear clusters in dwarf spheroidal galaxies may challenge theories about massive black hole formation and the cusp/core problem, potentially offering insights into dark matter's role in galaxy evolution.
+- The secondary infall model suggests that angular momentum and dynamical friction can eliminate the cusp in dark matter halos, supporting the idea of cored profiles in galaxy centers.
+
+**Next test it wants:** Conduct a detailed analysis of the gamma-ray excess in dwarf galaxies to further test dark matter annihilation hypotheses against the observed lack of signal.
+
+**Datasets it went looking for:** Gaia DR3 halo star velocity data; SDSS galaxy rotation curve measurements; Chandra X-ray observations of galaxy clusters
+
 ## 2026-12-29 01:53 UTC
 
 **Thinking:** The data suggests that dark matter halos may have cores rather than cusps, and that MOND performs better on aggregate but poorly on individual galaxies. The results are ambiguous about the nature of dark matter, with some evidence for modified gravity and others favoring dark matter. The recurring winner in halo structure is a near-flat core with a sharp transition to a power-law density profile.
@@ -1123,25 +1144,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Next test it wants:** Analyze the velocity dispersion of dwarf galaxy satellites to distinguish between dark matter halos and modified gravity models.
 
 **Datasets it went looking for:** Gaia DR3 stellar stream data; Chandra galaxy cluster dark matter observations; Pantheon+ dark energy constraints
-
-## 2026-12-27 21:51 UTC
-
-**Thinking:** The data suggests that dark matter may have a cored structure rather than a cuspy one, with some evidence supporting modified gravity models like MOND. However, the results are inconsistent, and no single theory fully explains all observations. The recurring pattern of a near-flat core with a sharp turn to a power-law density profile hints at a new class of dark matter halo structures.
-
-**Hypothesis:** Dark matter halos may have a core-cusp transition with a near-flat core and a sharp transition to a power-law density profile, which could be explained by a combination of self-interacting dark matter and modified gravity effects.
-
-**What it needs:** Observations of dark matter halo profiles in high-mass galaxy clusters; Precise measurements of dark matter velocity anisotropy in dwarf galaxies; Detailed simulations of cored dark matter halos with self-interactions
-
-**Papers it read:** [The dark matter halos of massive, relaxed galaxy clusters observed with Chandra](https://arxiv.org/abs/0610038v2); [Dark matter -- Modified dynamics: Reaction vs. Prediction](https://arxiv.org/abs/1912.00716v1); [Pantheon+ constraints on dark energy and modified gravity: An evidence of dynamical dark energy](https://arxiv.org/abs/2207.07164v3); [Evolution of dark-matter haloes in a variety of dark-energy cosmologies](https://arxiv.org/abs/0404489v1); [Properties of subhalos in the interacting dark matter scenario](https://arxiv.org/abs/1907.12531v2)
-
-**Its takeaways:**
-
-- The NFW model fits dark matter halos in galaxy clusters better than the singular isothermal sphere, supporting the CDM paradigm but not ruling out alternative models.
-- The ΛCDM paradigm is widely accepted but may fail to explain the discrepancy between observed and predicted mass distributions in astronomical systems.
-- Pantheon+ data suggests possible evidence for dark energy evolution when combined with other cosmological datasets, indicating potential dynamical dark energy.
-- Dark-matter halo properties like concentrations are consistent across different cosmologies, suggesting a universal scaling relation for haloes.
-
-**Next test it wants:** Investigate the effect of dark matter self-interaction on the dynamics of galaxy clusters using high-resolution simulations and observational data.
-
-**Datasets it went looking for:** Dark matter halo profiles in galaxy clusters from SDSS; Velocity anisotropy measurements in dwarf galaxies from Gaia; High-resolution simulations of cored dark matter halos
 
