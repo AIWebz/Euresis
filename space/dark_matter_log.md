@@ -673,3 +673,5 @@
 - 2026-12-29 16:15 dark-matter data feeds: 2618 datasets read so far, 0 confirmed relations this slice
 - 2026-12-29 16:41 segment end: 18588 halo shapes tried, 173 beat the standard models on half A (1822 s)
 - 2026-12-29 16:41 segment start (budget 23 min; 18588 halo shapes tried so far)
+- 2026-12-29 16:45 THINKING: Dark matter may have a near-flat core with a sharp transition to a power-law density profile, and the core-cusp transition is influenced by non-thermal support mechanisms. — needs: Measurements of dark matter density profiles in galaxy clusters with non-thermal; Data on tidal heating effects in dwarf galaxies with fuzzy dark matter; Observations of dark matter substructure in galaxy clusters — read 2 new arXiv papers (243 s)
+- 2026-12-29 16:45 dark-matter data feeds: 2618 datasets read so far, 0 confirmed relations this slice

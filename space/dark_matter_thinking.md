@@ -2,6 +2,18 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-29 16:45 UTC
+
+**Thinking:** The data suggests that dark matter may have a core-cusp transition, with a near-flat core and a sharp turn to a power-law density profile. However, the results are ambiguous, as different models perform differently across datasets. MOND and RAR perform well overall, but individual galaxies prefer dark matter halos. The results do not confirm any specific dark matter candidate, and more data is needed to resolve the core-cusp problem.
+
+**Hypothesis:** Dark matter may have a near-flat core with a sharp transition to a power-law density profile, and the core-cusp transition is influenced by non-thermal support mechanisms.
+
+**What it needs:** Measurements of dark matter density profiles in galaxy clusters with non-thermal support; Data on tidal heating effects in dwarf galaxies with fuzzy dark matter; Observations of dark matter substructure in galaxy clusters
+
+**Papers it read:** [Cusp-to-core transition of dark matter halos across galaxy mass scales](https://arxiv.org/abs/doi:10.1093/pasj/psag016); [The characteristic mass and energy conversion efficiency in the cusp–core transition of dark matter haloes: implications for scaling relations and supernova feedbacks](https://arxiv.org/abs/doi:10.1093/mnras/stag301)
+
+**Datasets it went looking for:** Dark matter density profiles in galaxy clusters; Tidal heating data for dwarf galaxies; Substructure detection in galaxy clusters
+
 ## 2026-12-29 16:14 UTC
 
 **Thinking:** The data suggests dark matter may have a core-cusp transition and non-thermal support, but the results are inconsistent between galaxy types. MOND performs poorly on median fits but shows promise in model comparison. The core structure and self-interaction parameters remain ambiguous.
@@ -1198,25 +1210,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Next test it wants:** Measurements of the velocity dispersion in dwarf galaxy cores to determine whether they support cored or cuspy dark matter profiles.
 
 **Datasets it went looking for:** Gaia DR3 halo star distribution data; SPARC galaxy rotation curve data; SDSS dark matter halo profiles
-
-## 2026-12-28 12:12 UTC
-
-**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law profile. However, the results are inconclusive, as some models prefer dark matter while others suggest modified gravity. The evidence for MOND is mixed, with some support but worse fits overall.
-
-**Hypothesis:** Dark matter halos have a core with a sharp transition to a power-law profile, which could be explained by self-interacting dark matter or a novel scalar field.
-
-**What it needs:** Observations of dark matter halo profiles in galaxy clusters; More precise measurements of galaxy rotation curves in the outer regions; Data on dark matter distribution in dwarf galaxies
-
-**Papers it read:** [3-3-1 Self Interacting Dark Matter and the Galaxy Core-Cusp problem](https://arxiv.org/abs/2012.02093v1); [Dark Matter Cores and Cusps in Spiral Galaxies and their Explanations](https://arxiv.org/abs/1911.00544v1); [Constraints on Self-Interacting dark matter from relaxed galaxy groups](https://arxiv.org/abs/2307.05880v1); [Degeneracies Between Self-interacting Dark Matter and Supernova Feedback as cusp-core transformation mechanisms](https://arxiv.org/abs/2108.07358v2); [Scalar field dark matter in clusters of galaxies](https://arxiv.org/abs/1609.08644v3); [Challenges for Kinetic Unified Dark Matter](https://arxiv.org/abs/0501423v2); [BEC dark matter can explain collisions of galaxy clusters](https://arxiv.org/abs/0805.3827v1); [Dark Fluid: a complex scalar field to unify dark energy and dark matter](https://arxiv.org/abs/0601274v2); [Cosmological dynamics and structure formation in Tsallis-Cirto entropy-inspired modified gravity](https://arxiv.org/abs/2609.15325v1); [Cosmological dynamics and structure formation in a generalized mass-to-horizon entropy-inspired modified gravity](https://arxiv.org/abs/2604.15399v1); [The Galactic Halo Rotation by Weyl Incorporated Gravity](https://arxiv.org/abs/2604.01643v1); [Cluster gravitational redshifts: uncertainties and survey requirements](https://arxiv.org/abs/2603.25339v2)
-
-**Its takeaways:**
-
-- SIDM can address the core-cusp problem by smoothing out dark matter density profiles in galactic centers.
-- SIDM models show strong correlations between core size and stellar surface density, providing better fits to spiral galaxy data.
-- Constraints on SIDM cross-sections from galaxy groups suggest non-zero values, supporting the possibility of self-interactions.
-- SIDM and supernova feedback can both contribute to the cusp-core transformation, indicating complex interplay between dark matter and baryonic processes.
-
-**Next test it wants:** Analyze the impact of SIDM cross-section variations on the rotation curves of a diverse sample of galaxies using updated observational data.
-
-**Datasets it went looking for:** SDSS galaxy rotation curves; HST dark matter halo profiles; Gaia galaxy cluster data
 
