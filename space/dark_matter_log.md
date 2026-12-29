@@ -551,3 +551,4 @@
 - 2026-12-29 05:43 THINKING: Dark matter halos have a near-flat core with a sharp transition to a rho ~ r^-2 distribution, and this structure is influenced by self-interactions and non-thermal support. — needs: Detailed velocity dispersion measurements in galaxy clusters; High-resolution dark matter density profiles in dwarf galaxies; Observations of dark matter substructure in galaxy clusters — read 7 new arXiv papers (235 s)
 - 2026-12-29 05:43 dark-matter data feeds: 2594 datasets read so far, 0 confirmed relations this slice
 - 2026-12-29 06:09 segment end: 15745 halo shapes tried, 140 beat the standard models on half A (1782 s)
+- 2026-12-29 06:09 segment start (budget 30 min; 15745 halo shapes tried so far)
