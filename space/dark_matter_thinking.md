@@ -2,6 +2,26 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-29 07:36 UTC
+
+**Thinking:** The data suggests dark matter may have a cored structure rather than a cuspy one, with some support for modified gravity models like MOND. However, the results are inconsistent, and the lack of clear dark matter signals in some experiments complicates conclusions. The recurring pattern of a near-flat core with a sharp turn in density profiles hints at a possible new dark matter model.
+
+**Hypothesis:** Dark matter may form cored halos with a sharp transition to a power-law density profile, which could be explained by self-interacting dark matter or a modified gravity theory.
+
+**What it needs:** Dark matter velocity dispersion measurements in galaxy clusters; Observations of dark matter substructures in dwarf galaxies; More precise gamma-ray detection limits for dark matter annihilation
+
+**Papers it read:** [Testing the parametric model for self-interacting dark matter using matched halos in cosmological simulations](https://arxiv.org/abs/2406.10753v2); [Status of Cold Dark Matter Cosmology](https://arxiv.org/abs/0205391v1); [Sensitivity and Insensitivity of Galaxy Cluster Surveys to New Physics](https://arxiv.org/abs/0709.3442v2)
+
+**Its takeaways:**
+
+- This study shows that the SIDM model can predict halo density profiles and velocity evolution with reasonable accuracy, which supports the idea that dark matter may have self-interactions, aligning with some of the observed halo properties.
+- The CDM model, while successful on large scales, faces challenges on small scales, such as the cusp-core problem and the overabundance of subhalos, which may indicate the need for alternative models or modifications to dark matter theories.
+- Galaxy cluster surveys are more effective at probing structure formation history than direct modifications to cluster appearance, suggesting that they are limited in testing new physics like dark matter or modified gravity.
+
+**Next test it wants:** Conduct a detailed analysis of the gravitational lensing effects on galaxy clusters to test the predictions of different dark matter models, including SIDM and CDM, against observed data.
+
+**Datasets it went looking for:** Gaia DR3 stellar stream data; LZ dark matter detection limits; Buffalo survey subhalo mass function
+
 ## 2026-12-29 07:13 UTC
 
 **Thinking:** The data suggests that dark matter may have a cored structure rather than a cuspy one, with a sharp transition to a power-law density profile. However, the results are mixed, with some models like MOND performing better on certain metrics but failing in others. The lack of a clear consensus indicates that more data is needed to determine the true nature of dark matter.
@@ -1135,24 +1155,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **What it needs:** Detailed analysis of dark matter halo profiles in galaxy clusters; Observations of dark matter distribution in dwarf galaxies; More precise measurements of gravitational effects at low accelerations
 
 **Datasets it went looking for:** Gaia DR3 halo star distribution data; SPARC galaxy rotation curve data; Dark matter halo density profiles in galaxy clusters
-
-## 2026-12-28 03:05 UTC
-
-**Thinking:** The data suggests that dark matter halos may have cored structures rather than cusps, with some evidence supporting modified gravity models like MOND. However, the results are inconsistent, and the best overall fit remains uncertain. The recurring winner in halo shape models is a near-flat core with a sharp transition to a power-law density profile, but this is not definitive. The evidence for dark matter is strong in some contexts, like dwarf galaxy mass-to-light ratios, but weak in others, like gamma-ray signals.
-
-**Hypothesis:** Dark matter halos may exhibit a core-cusp transition influenced by baryonic feedback, with a near-flat core and a sharp density drop-off at larger radii.
-
-**What it needs:** High-resolution simulations of dark matter halo formation with baryonic feedback; Independent verification of the cored halo profile in galaxy clusters; Measurement of dark matter distribution in dwarf galaxies using gravitational lensing
-
-**Papers it read:** [The Core-Cusp Problem in Cold Dark Matter Halos and Supernova Feedback: Effects of Oscillation](https://arxiv.org/abs/1206.5412v3); [Rotational Velocity Curves in the Milky Way as a Test of Modified Gravity](https://arxiv.org/abs/1411.6701v2); [Periodic relativity: deflection of light, acceleration, rotation curves](https://arxiv.org/abs/0805.2233v5)
-
-**Its takeaways:**
-
-- This study suggests that oscillating potentials from supernova feedback can influence dark matter halos, potentially resolving the core-cusp problem by modifying the gravitational potential through resonance effects.
-- The results indicate that modified gravity models like MOG can explain the Milky Way's rotation curve without dark matter, whereas MOND does not align with the observed data.
-- This theory proposes a new approach to galaxy rotation curves using a second solution to Einstein's field equations, showing potential in explaining observed phenomena without dark matter.
-
-**Next test it wants:** Measure the gravitational lensing effects of dark matter halos in distant galaxy clusters to distinguish between dark matter and modified gravity models.
-
-**Datasets it went looking for:** SDSS galaxy rotation curve data; Gaia DR3 halo star kinematics; Dark matter halo mass profiles in galaxy clusters
 

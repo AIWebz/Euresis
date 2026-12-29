@@ -573,3 +573,5 @@
 - 2026-12-29 07:31 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.02)*(1+x**5.6)**((0.02-1.62)/5.6)*exp(-x/12.8) [Zhao (α,β,γ)=(5.6,1.62,0.02) with cut-off at 12.8 r_s] — half A: 1.188 vs pseudo-isothermal (cored) 1.874; replication half B: 1.8 vs pseudo-isothermal (cored) 1.881 (wins 0.507) [dar-734613594437] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
 - 2026-12-29 07:33 segment end: 16290 halo shapes tried, 149 beat the standard models on half A (1419 s)
 - 2026-12-29 07:33 segment start (budget 30 min; 16290 halo shapes tried so far)
+- 2026-12-29 07:36 THINKING: Dark matter may form cored halos with a sharp transition to a power-law density profile, which could be explained by self-interacting dark matter or a modified gravity theory. — needs: Dark matter velocity dispersion measurements in galaxy clusters; Observations of dark matter substructures in dwarf galaxies; More precise gamma-ray detection limits for dark matter annihilation — read 3 new arXiv papers (178 s)
+- 2026-12-29 07:36 dark-matter data feeds: 2595 datasets read so far, 0 confirmed relations this slice
