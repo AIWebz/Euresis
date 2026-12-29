@@ -1,13 +1,14 @@
 """Local language model backend — Euresis' own brain runs on this machine, no API needed.
 
-The weights are open models run with llama.cpp on the CPU. The default is a
-27-billion-parameter one (Ternary-Bonsai-2.5-27B by Prism ML, a ternary build of
-Qwen3.8-27B, Apache-2.0; 7.7 GB); Qwen3-8B is the lighter fallback when memory is
-short. Euresis did not train these weights; its own part is the reasoning layer in
-``brain.py`` and the gate. The model is used as the reasoning core that calls Euresis'
+The weights are open models run with llama.cpp on the CPU: Qwen3-8B by default
+(Apache-2.0, 5 GB). A 27-billion-parameter option (Ternary-Bonsai-2.5-27B by Prism ML,
+a ternary build of Qwen3.8-27B; EURESIS_LOCAL_SIZE=27b) answers better but measured
+only ~0.6 tokens/s on this 4-core CPU, too slow for the discovery loop. Euresis did not
+train these weights; its own model is Euresis-Brain (``euresis/lm/brain_net.py``), and
+its own reasoning layer is ``brain.py``. The model is used as the reasoning core that calls Euresis'
 verified tools. Nothing it says is trusted — claims go through the verification gate.
 
-    python -m euresis local download      # fetch the weights (7.7 GB) into data/models/
+    python -m euresis local download      # fetch the weights (5 GB) into data/models/
     python -m euresis local info
     python -m euresis local chat "question"
     python -m euresis research "question" --backend local
@@ -66,18 +67,13 @@ def _installed(size: str) -> bool:
     return f.exists() and f.stat().st_size > MODELS[size]["size_gb"] * 0.9e9
 
 
-_FALLBACK = None              # set when the preferred model did not fit in memory in this process
-
-
 def size() -> str:
-    """Which local model to use: EURESIS_LOCAL_SIZE (27b | 14b | 8b), else the strongest that runs here: 27B if
-    installed (8B if there was no room for it), then 8B, then 14B; nothing installed → the 27B is what to download."""
+    """Which local model to use: EURESIS_LOCAL_SIZE (27b | 14b | 8b), else the installed one that runs at a usable
+    speed here: 8B, then 27B, then 14B (nothing installed → the 8B is what to download)."""
     want = os.environ.get("EURESIS_LOCAL_SIZE", "").lower()
     if want in MODELS:
         return want
-    if _FALLBACK:
-        return _FALLBACK
-    return next((k for k in ("27b", "8b", "14b") if _installed(k)), "27b")
+    return next((k for k in ("8b", "27b", "14b") if _installed(k)), "8b")
 
 
 def style() -> str:
@@ -211,13 +207,9 @@ def load(n_ctx: int | None = None, log=print):
     """Load once per process; later calls reuse it.
     Speed-up: a disk cache of evaluated prompts, so the long system prompt with the tool list is not re-read on
     every run."""
-    global _LLM, _FALLBACK
+    global _LLM
     if _LLM is None:
         free, need = mem_available_gb(), mem_needed_gb()
-        if free < need and size() == "27b" and _installed("8b") and "EURESIS_LOCAL_SIZE" not in os.environ:
-            log(f"only {free:.1f} GB free ({need:.1f} GB needed for {info()['name']}) — using Qwen3-8B in this process")
-            _FALLBACK = "8b"
-            need = mem_needed_gb()
         if free < need:
             raise MemoryError(f"not enough free memory to load {info()['name']} ({free:.1f} GB free, {need:.1f} GB "
                               "needed); another Euresis process is probably using the model")

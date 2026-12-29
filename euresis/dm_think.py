@@ -233,8 +233,8 @@ def think(st: dict, minutes: float = 10, echo=print) -> dict | None:
 
 def _write(st: dict):
     L = ["# What Euresis is thinking about dark matter", "",
-         "_Each slice Euresis' brain (an open model on this machine plus Euresis' own draft → check → self-criticism "
-         "layer) reads every verified result, says what it thinks and what it needs, and Euresis "
+         "_Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism "
+         "layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis "
          "fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its "
          "own reasoning, not verified results — verified results are in `space/dark_matter.md`._", ""]
     for e in reversed(st.get("thoughts", [])):

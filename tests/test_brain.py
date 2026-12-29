@@ -51,14 +51,9 @@ def test_27b_format(monkeypatch):
     assert calls == [{"name": "prove", "arguments": {"claim": "x**2 >= 0", "variables": {"x": "Real"}}}]
 
 
-def test_falls_back_to_the_small_model_when_memory_is_short(monkeypatch):
-    import pytest
+def test_default_is_the_fast_model(monkeypatch):
     monkeypatch.delenv("EURESIS_LOCAL_SIZE", raising=False)
-    monkeypatch.setattr(local_llm, "_LLM", None)
-    monkeypatch.setattr(local_llm, "_FALLBACK", None)
     monkeypatch.setattr(local_llm, "_installed", lambda k: k in ("27b", "8b"))
-    monkeypatch.setattr(local_llm, "mem_available_gb", lambda: 1.0)
-    assert local_llm.size() == "27b"
-    with pytest.raises(MemoryError):
-        local_llm.load(log=lambda *a: None)
     assert local_llm.size() == "8b"
+    monkeypatch.setattr(local_llm, "_installed", lambda k: k == "27b")
+    assert local_llm.size() == "27b"
