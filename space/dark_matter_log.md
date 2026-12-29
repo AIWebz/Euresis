@@ -671,3 +671,4 @@
 - 2026-12-29 16:10 segment start (budget 30 min; 18501 halo shapes tried so far)
 - 2026-12-29 16:14 THINKING: Dark matter halos exhibit a core-cusp transition influenced by non-thermal support and self-interactions, with a sharp density profile change at a critical radius. — needs: Detailed radial velocity measurements for dwarf galaxy cores; High-resolution dark matter substructure detection in galaxy clusters; Cross-section measurements for self-interacting dark matter at different velocit — read 7 new arXiv papers (245 s)
 - 2026-12-29 16:15 dark-matter data feeds: 2618 datasets read so far, 0 confirmed relations this slice
+- 2026-12-29 16:41 segment end: 18588 halo shapes tried, 173 beat the standard models on half A (1822 s)
