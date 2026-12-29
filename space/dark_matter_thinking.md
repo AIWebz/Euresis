@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-29 05:18 UTC
+
+**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and data sets, leaving the nature of dark matter ambiguous. MOND performs poorly in overall fits but shows promise in specific cases, indicating that modified gravity might be a viable alternative to dark matter.
+
+**Hypothesis:** Dark matter halos exhibit a near-flat core with a sharp transition to a power-law density profile due to non-thermal support mechanisms.
+
+**What it needs:** Detailed velocity dispersion measurements in galaxy clusters; High-resolution density profiles of dwarf galaxies; Cross-section measurements for self-interacting dark matter
+
+**Papers it read:** [The Mass-Concentration-Redshift Relation of Cold and Warm Dark Matter Halos](https://arxiv.org/abs/1601.02624v2); [Dark Matter in Elliptical Galaxies](https://arxiv.org/abs/1104.0012v1); [The Supermassive Black Hole and Dark Matter Halo of NGC 4649 (M60)](https://arxiv.org/abs/0910.4168v2); [What sets the central structure of dark matter haloes?](https://arxiv.org/abs/1707.07693v2); [Self-Interacting Cold Dark Matter Halos](https://arxiv.org/abs/0012178v1); [Late-Time Dark Matter Oscillations and the Core-Cusp Problem](https://arxiv.org/abs/2010.12583v3); [Partial Relief of the Hubble Tension and a Natural Self-Interacting Dark Matter Candidate From Staged Symmetry Breaking](https://arxiv.org/abs/2602.01543v2); [Self-interacting Vectorial Dark Matter in a SM-like Dark Sector](https://arxiv.org/abs/2312.10785v1); [Probing Modified Gravity by Combining Supernovae and Galaxy Cluster Surveys](https://arxiv.org/abs/0609028v1); [From dark-matter-deficient galaxies toward baryon-consistent clusters: a unified virial analysis of modified gravity](https://arxiv.org/abs/2612.30738v1)
+
+**Its takeaways:**
+
+- This study shows that dark matter halos in both CDM and WDM models have self-similar mass profiles, but their concentration depends on mass and redshift, which aligns with the observed trends in galaxy dynamics.
+- X-ray observations confirm the presence of dark matter in elliptical galaxies with isothermal-like mass profiles, supporting the need for dark matter to explain the observed total mass distribution.
+- The presence of a dark matter halo in NGC 4649 is confirmed, but the stellar mass dominates within the effective radius, highlighting the importance of accurate modeling of both dark and visible matter.
+- The central structure of dark matter haloes is influenced by the thermal cut-off scale, suggesting that the density profile may deviate from the standard NFW profile in certain scenarios, which could impact the interpretation of galaxy rotation curves.
+
+**Next test it wants:** Conduct a detailed analysis of the kinematics of dwarf galaxies to test the predictions of different dark matter models, particularly focusing on the core-cusp problem and the implications for self-interacting dark matter.
+
+**Datasets it went looking for:** Gaia DR3 stellar kinematics data; SDSS galaxy rotation curve data; HST cluster lensing data
+
 ## 2026-12-29 04:49 UTC
 
 **Thinking:** The data suggests dark matter may have a core-like structure with a sharp transition to a power-law density profile, but the results are not conclusive. While MOND performs better in some aspects, the evidence for dark matter remains strong in certain contexts. The most ambiguous aspect is the core-cusp problem and the role of modified gravity.
@@ -1120,25 +1141,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Next test it wants:** Conduct a detailed analysis of the GD-1 stellar stream density gap to determine if it is consistent with dark matter subhalo interactions or alternative explanations.
 
 **Datasets it went looking for:** SDSS galaxy rotation curve data; Gaia DR3 stellar stream data; Dark matter halo mass distribution in galaxy clusters
-
-## 2026-12-28 00:45 UTC
-
-**Thinking:** The data suggests that dark matter halos may have cored structures rather than cusps, with some evidence supporting modified gravity models like MOND. However, the results are inconsistent, and the lack of clear evidence for dark matter annihilation or self-interaction complicates the picture. The recurring pattern of cored halos with sharp transitions hints at a possible alternative to standard dark matter models.
-
-**Hypothesis:** Dark matter halos exhibit a cored structure with a sharp transition to a power-law profile, which could be explained by self-interacting dark matter or a modified gravity framework.
-
-**What it needs:** Observational data on dark matter halo profiles in galaxy clusters; More precise measurements of gamma-ray emissions from dwarf galaxies; Detailed kinematic data of stellar streams affected by dark matter subhalos
-
-**Papers it read:** [Continuous Symmetry Breaking and Multi-partite Entanglement Witness](https://arxiv.org/abs/2612.41417v1); [Classifying transversal non-Clifford gates on quantum LDPC codes via cohomology operation and topology: generating the full diagonal Clifford hierarchies](https://arxiv.org/abs/2612.41411v1); [A spectator-oscillator proof of a spectral gap for the bosonic Moore-Read parent Hamiltonian](https://arxiv.org/abs/2612.41373v1); [RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents](https://arxiv.org/abs/2612.41368v1); [Multivariable Post-Training Robustness Inheritance Certification for Neural Network Controllers](https://arxiv.org/abs/2612.41403v1); [Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses](https://arxiv.org/abs/2612.41397v1); [Naturalness and the hierarchy problems](https://arxiv.org/abs/2612.41363v1); [A bound tertiary to a dormant black hole. Relative astrometry from epoch images of Gaia BH42](https://arxiv.org/abs/2612.41350v1); [Motion World Models for Robot Control](https://arxiv.org/abs/2612.41448v1); [PixRenderer: VAE-Free Streaming Generative Reference Rendering](https://arxiv.org/abs/2612.41443v1); [Anti-symplectic involutions, traceless $SU(2)$ character varieties of punctured surfaces, and instanton homology of webs](https://arxiv.org/abs/2612.41442v1); [Near-Minimum Cuts and Minimum Cuts in Weighted Graphs: Structure and Deterministic Linear-Time Algorithms](https://arxiv.org/abs/2612.41440v1)
-
-**Its takeaways:**
-
-- The study of quantum Fisher information in systems with broken symmetries provides a nonperturbative bound related to Goldstone modes, which could inform numerical calculations on finite-size clusters.
-- The classification of transversal non-Clifford gates on quantum LDPC codes using cohomology operations and topology offers a framework for understanding logical gates in quantum computing.
-- The use of a spectator-oscillator formalism to analyze the spectral gap of the bosonic Moore-Read parent Hamiltonian provides a method for establishing gaps without explicit zero-mode knowledge.
-- RSI-Galaxy introduces a framework for improving the execution of long-horizon LLM agents in complex environments through recursive self-improvement and modular optimization.
-
-**Next test it wants:** Conduct a detailed analysis of the gamma-ray excess from dwarf galaxies using the latest datasets to further constrain dark-matter annihilation models.
-
-**Datasets it went looking for:** Gaia DR3 stellar stream data; Dark matter halo profiles from SDSS; Gamma-ray emission data from dwarf galaxies
 

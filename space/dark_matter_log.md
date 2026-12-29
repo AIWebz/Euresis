@@ -543,3 +543,5 @@
 - 2026-12-29 05:13 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.03)*(1+x**3.76)**((0.03-1.93)/3.76) [Zhao (α,β,γ)=(3.76,1.93,0.03)] — half A: 1.278 vs pseudo-isothermal (cored) 1.874; replication half B: 1.604 vs pseudo-isothermal (cored) 1.881 (wins 0.623) [dar-6cefae4680b9] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
 - 2026-12-29 05:16 segment end: 15492 halo shapes tried, 139 beat the standard models on half A (1819 s)
 - 2026-12-29 05:16 segment start (budget 23 min; 15492 halo shapes tried so far)
+- 2026-12-29 05:18 THINKING: Dark matter halos exhibit a near-flat core with a sharp transition to a power-law density profile due to non-thermal support mechanisms. — needs: Detailed velocity dispersion measurements in galaxy clusters; High-resolution density profiles of dwarf galaxies; Cross-section measurements for self-interacting dark matter — read 10 new arXiv papers (132 s)
+- 2026-12-29 05:18 dark-matter data feeds: 2594 datasets read so far, 0 confirmed relations this slice
