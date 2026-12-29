@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-29 07:13 UTC
+
+**Thinking:** The data suggests that dark matter may have a cored structure rather than a cuspy one, with a sharp transition to a power-law density profile. However, the results are mixed, with some models like MOND performing better on certain metrics but failing in others. The lack of a clear consensus indicates that more data is needed to determine the true nature of dark matter.
+
+**Hypothesis:** Dark matter halos have a near-flat core with a sharp transition to a power-law density profile, which may be explained by self-interacting dark matter or modified gravity theories.
+
+**What it needs:** Detailed velocity dispersion measurements in galaxy clusters; High-resolution density profiles of dark matter halos in different environments; Cross-correlation data between dark matter substructures and observed gravitational lensing effects
+
+**Papers it read:** [VelPCA: a new method for stellar-stream detection using spatial PCA and local velocity coherence](https://arxiv.org/abs/2612.28555v2); [Toward Automated Strong-Lens Modeling with Agentic Workflows: An Application to Euclid Q1 Lenses](https://arxiv.org/abs/2611.33363v2); [The Korean Space Telescope (KST): A Dedicated Space Observatory for the Dark Universe](https://arxiv.org/abs/2610.39094v2); [The BUFFALO Survey : The Subhalo Mass Function for Abell 2744 with Strong+Weak Gravitational Lensing](https://arxiv.org/abs/2610.08919v1)
+
+**Its takeaways:**
+
+- Stellar streams can reveal dark matter substructure through gaps, supporting the need for better detection methods like VelPCA.
+- Automated strong-lens modeling with agents could improve the analysis of large datasets, aiding in dark matter studies.
+- The KST's capabilities offer new insights into the dark sector, addressing key questions about dark matter and energy.
+- Combined strong and weak lensing can reconstruct mass distributions in galaxy clusters, helping to identify substructures and test dark matter models.
+
+**Next test it wants:** Analyze the kinematics of GD-1 stellar stream gaps to confirm if they are caused by dark matter subhalo encounters.
+
+**Datasets it went looking for:** Gaia DR3 halo star velocity data; SDSS galaxy rotation curve measurements; Fermi-LAT dwarf galaxy gamma-ray data
+
 ## 2026-12-29 06:43 UTC
 
 **Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and datasets. The best fits for some data suggest MOND-like behavior, but others favor dark matter models. The ambiguity lies in whether dark matter is a non-baryonic particle or if gravity needs modification.
@@ -1134,23 +1155,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Next test it wants:** Measure the gravitational lensing effects of dark matter halos in distant galaxy clusters to distinguish between dark matter and modified gravity models.
 
 **Datasets it went looking for:** SDSS galaxy rotation curve data; Gaia DR3 halo star kinematics; Dark matter halo mass profiles in galaxy clusters
-
-## 2026-12-28 02:38 UTC
-
-**Thinking:** The data suggests that dark matter halos may have cored structures rather than cuspy ones, with a sharp transition to a power-law profile. While MOND performs better in some aspects, the results are inconsistent and do not conclusively favor one theory over another. The ambiguity lies in the lack of a clear, consistent model that explains all observations.
-
-**Hypothesis:** Dark matter halos exhibit a cored structure with a sharp transition to a power-law density profile, which could be explained by self-interacting dark matter with a specific cross-section.
-
-**What it needs:** Observational data on dark matter halo profiles in galaxy clusters; Measurements of dark matter self-interaction cross-section in different environments; Data on the distribution of dark matter in dwarf galaxies
-
-**Papers it read:** [Degree fluctuations in the dense regime of dynamic scale-free percolation](https://arxiv.org/abs/2612.41422v1); [Collective Dynamics and Transitions of Market States in Eigen-Entropy Space](https://arxiv.org/abs/2612.41379v1)
-
-**Its takeaways:**
-
-- Dynamic scale-free percolation models suggest complex temporal behavior in network structures, which may have implications for understanding dark matter halo formation and evolution.
-- Market state transitions and synchronisation patterns provide insights into collective dynamics, though their relevance to dark matter remains unclear and requires further exploration.
-
-**Next test it wants:** Conduct a detailed analysis of the gamma-ray emission from dwarf galaxies using the latest data to further constrain dark matter annihilation cross-sections.
-
-**Datasets it went looking for:** Gaia DR3 halo star distribution; Dark matter halo profiles in galaxy clusters; Dark matter self-interaction cross-section measurements
 
