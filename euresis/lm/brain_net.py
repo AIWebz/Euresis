@@ -197,11 +197,28 @@ def _mem_free_gb() -> float:
     return mem_available_gb()
 
 
-def _llm_busy() -> bool:
+def training_core() -> int | None:
+    """The one CPU core training runs on (the last one), leaving the others to discovery; None on 1-2 core machines."""
+    n = os.cpu_count() or 1
+    return n - 1 if n >= 3 else None
+
+
+def pin_to_training_core():
+    """llama.cpp slows several-fold when another process competes for its cores (measured 50 s → 160-240 s per call),
+    so training keeps to one core of its own and discovery keeps the rest (see local_llm.load)."""
+    c = training_core()
+    if c is not None:
+        try:
+            os.sched_setaffinity(0, {c})
+        except (AttributeError, OSError):
+            pass
+
+
+def training_active() -> bool:
     try:
-        from ..local_llm import busy
-        return busy()
-    except Exception:
+        pid = int((DATA_DIR / "train.pid").read_text())
+        return "brain" in Path(f"/proc/{pid}/cmdline").read_text()
+    except (OSError, ValueError):
         return False
 
 
@@ -240,6 +257,7 @@ def train(cfg: BrainConfig | None = None, batch=16, micro=4, lr=1e-3, total_toke
     import optax
 
     cfg = cfg or BrainConfig()
+    pin_to_training_core()
     data = np.memmap(DATA_DIR / "train.bin", dtype=np.uint16, mode="r")
     test = np.memmap(DATA_DIR / "test.bin", dtype=np.uint16, mode="r")
     steps = total_tokens // (batch * cfg.ctx)
@@ -302,9 +320,6 @@ def train(cfg: BrainConfig | None = None, batch=16, micro=4, lr=1e-3, total_toke
             checkpoint()
             log("memory short or pause requested — saved; exiting so the memory is free (the daemon restarts me)")
             return
-        if _llm_busy():                                       # discovery's language model is writing: give it the CPU
-            time.sleep(2)
-            continue
         ix = rng.integers(0, len(data) - cfg.ctx - 1, batch)
         xy = np.stack([data[i:i + cfg.ctx + 1] for i in ix]).astype(np.int32)
         t0 = time.time()
@@ -336,7 +351,7 @@ def supervise(min_free_gb=4.0, log=print):
     import subprocess
     import sys
     while not PAUSE.exists():
-        if _mem_free_gb() < min_free_gb or _llm_busy():
+        if _mem_free_gb() < min_free_gb:
             time.sleep(30)
             continue
         r = subprocess.run([sys.executable, "-u", "-m", "euresis", "brain", "train"], cwd=ROOT)
