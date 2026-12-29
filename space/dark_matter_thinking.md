@@ -2,6 +2,16 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-29 10:00 UTC
+
+**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and scales. MOND and RAR provide better fits in some cases, but they fail to explain certain phenomena like gamma rays from dwarf galaxies. The evidence remains inconclusive about whether dark matter is a particle or a modified gravity effect.
+
+**Hypothesis:** Dark matter halos exhibit a core-cusp transition that is influenced by both the nature of dark matter particles and the gravitational interactions within galaxy clusters.
+
+**What it needs:** Observational data on dark matter halo profiles in galaxy clusters with non-thermal support; Detailed velocity dispersion measurements of dark matter in galaxy clusters; High-resolution simulations of dark matter halo formation with non-thermal effects
+
+**Datasets it went looking for:** Gaia DR3 dark matter velocity dispersion data; SDSS galaxy cluster dark matter halo profiles; FIRE-2 simulations with self-interacting dark matter
+
 ## 2026-12-29 09:30 UTC
 
 **Thinking:** The data suggests dark matter may have a cored profile rather than a cuspy one, with some support for non-Newtonian gravity. However, the results are inconsistent across different galaxy types and models. The best fit for some data is MOND, but it fails in other contexts. The nature of dark matter remains ambiguous, with no conclusive evidence for or against specific candidates.
@@ -1177,14 +1187,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Next test it wants:** Conduct a detailed analysis of the kinematics of dwarf galaxy satellites to test the predictions of different dark matter halo models and modified gravity theories.
 
 **Datasets it went looking for:** Gaia DR3 stellar stream data; SDSS dark matter halo profiles; LZ dark matter detection limits
-
-## 2026-12-28 05:28 UTC
-
-**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and data sets. MOND performs better in some cases, but fails in others, indicating that the true nature of dark matter remains ambiguous.
-
-**Hypothesis:** Dark matter halos exhibit a core-cusp transition, with a sharp density profile that could be explained by self-interacting dark matter or a modified gravity approach.
-
-**What it needs:** Observations of dark matter halo profiles in galaxy clusters; More detailed data on dwarf galaxy rotation curves; Data on the velocity dispersion of stars in the outer regions of galaxy clusters
-
-**Datasets it went looking for:** Gaia DR3 stellar kinematics data; SDSS galaxy rotation curves; Hubble Space Telescope dark matter halo profiles
 
