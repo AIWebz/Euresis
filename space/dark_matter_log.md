@@ -677,3 +677,5 @@
 - 2026-12-29 16:45 dark-matter data feeds: 2618 datasets read so far, 0 confirmed relations this slice
 - 2026-12-29 17:04 segment end: 18650 halo shapes tried, 173 beat the standard models on half A (1403 s)
 - 2026-12-29 17:05 segment start (budget 30 min; 18650 halo shapes tried so far)
+- 2026-12-29 17:08 THINKING: Dark matter halos exhibit a core-cusp transition influenced by baryonic processes such as supernova feedback and tidal heating, which could explain the observed variations in density profiles. — needs: Data on dark matter density profiles in galaxy clusters; Observations of tidal heating effects on dark matter halos; Measurements of dark matter substructure in galaxy clusters — read 2 new arXiv papers (172 s)
+- 2026-12-29 17:08 dark-matter data feeds: 2618 datasets read so far, 0 confirmed relations this slice

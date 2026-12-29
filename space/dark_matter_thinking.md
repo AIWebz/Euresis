@@ -2,6 +2,25 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-29 17:08 UTC
+
+**Thinking:** The data suggests dark matter may have a core-cusp transition, with some evidence for cored halos, but the results are mixed. MOND performs poorly in median fits but is favored in some cases. Further investigation is needed to determine the nature of dark matter's density profile and its interaction with baryonic matter.
+
+**Hypothesis:** Dark matter halos exhibit a core-cusp transition influenced by baryonic processes such as supernova feedback and tidal heating, which could explain the observed variations in density profiles.
+
+**What it needs:** Data on dark matter density profiles in galaxy clusters; Observations of tidal heating effects on dark matter halos; Measurements of dark matter substructure in galaxy clusters
+
+**Papers it read:** [Galactic halos of self-interacting dark matter](https://arxiv.org/abs/9912558v1); [DarkSUSY 6 : An Advanced Tool to Compute Dark Matter Properties Numerically](https://arxiv.org/abs/1802.03399v2)
+
+**Its takeaways:**
+
+- Dark matter self-interactions can reduce central concentration in galactic halos, which helps address discrepancies in the standard cold dark matter model.
+- DarkSUSY 6 provides advanced computational tools to predict dark matter properties, aiding in the analysis of astrophysical signals from dark matter candidates.
+
+**Next test it wants:** Conduct a detailed analysis of the gamma-ray emissions from dwarf galaxies using the latest data to further constrain dark matter annihilation models.
+
+**Datasets it went looking for:** Dark matter halo profiles in galaxy clusters; Tidal heating effects on dark matter halos; Substructure detection in galaxy clusters
+
 ## 2026-12-29 16:45 UTC
 
 **Thinking:** The data suggests that dark matter may have a core-cusp transition, with a near-flat core and a sharp turn to a power-law density profile. However, the results are ambiguous, as different models perform differently across datasets. MOND and RAR perform well overall, but individual galaxies prefer dark matter halos. The results do not confirm any specific dark matter candidate, and more data is needed to resolve the core-cusp problem.
@@ -1189,25 +1208,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Papers it read:** [Improved Bounds on the Dark Matter-Neutrino Cross Section using LSBGs](https://arxiv.org/abs/doi:10.48550/arxiv.2611.17922); [SIRIUS: Dark matter cusp evolution in dense dwarf galaxies](https://arxiv.org/abs/doi:10.1093/pasj/psag125); [Universal Dark-matter Density Profiles of Cosmic Filaments](https://arxiv.org/abs/doi:10.3847/2041-8213/aea298); [Comparing dark matter models, modified Newtonian dynamics and modified gravity in accounting for galaxy rotation curves](https://arxiv.org/abs/doi:10.1088/1674-1137/41/5/055101); [Modifying gravity with the aether: An alternative to dark matter](https://arxiv.org/abs/doi:10.1103/physrevd.75.044017); [Dark Matters on the Scale of Galaxies](https://arxiv.org/abs/doi:10.3390/universe6080107); [Symmetron scalar fields: Modified gravity, dark matter, or both?](https://arxiv.org/abs/doi:10.1103/physrevd.99.043539)
 
 **Datasets it went looking for:** SDSS galaxy rotation curves; Gaia DR3 stellar kinematics; HST dark matter halo profiles
-
-## 2026-12-28 12:34 UTC
-
-**Thinking:** The data suggests that dark matter may have a cored profile rather than a cuspy one, with some evidence supporting modified gravity theories like MOND. However, the results are inconsistent, and no single theory is fully confirmed. The recurring pattern of a near-flat core with a sharp turn to a power-law density profile is intriguing but not yet definitive.
-
-**Hypothesis:** Dark matter halos may have a core-cusp transition that depends on the local gravitational environment and the mass of the host galaxy.
-
-**What it needs:** Detailed observations of dark matter halo profiles in galaxy clusters; High-resolution data on dwarf galaxy rotation curves; Precise measurements of dark matter distribution in galaxy mergers
-
-**Papers it read:** [The structure of dark matter halos. Observation versus theory](https://arxiv.org/abs/9703057v1); [Does Fornax have a cored halo? Implications for the nature of dark matter](https://arxiv.org/abs/1806.09591v3); [A universal scaling relation incorporating the cusp-to-core transition of dark matter haloes](https://arxiv.org/abs/2407.03614v2); [Geodetic precession and strong gravitational lensing in the dynamical Chern-Simons modified gravity](https://arxiv.org/abs/1005.1325v2); [Modifying Gravity: You Can't Always Get What You Want](https://arxiv.org/abs/1201.1697v1); [Dwarf Galaxies without Dark Matter: constraints on Modified Gravity](https://arxiv.org/abs/1912.08592v2); [Fingerprints of modified gravity on galaxies in voids](https://arxiv.org/abs/2207.12917v1)
-
-**Its takeaways:**
-
-- The observed dark matter halo structure in dwarf galaxies aligns with theoretical models, but simulations predict a cusp while observations suggest a core, indicating possible issues with current dark matter theories.
-- The Fornax dwarf galaxy's globular clusters suggest a cored dark matter halo, conflicting with simulations predicting a cusp, implying a need to re-examine dark matter properties.
-- A universal scaling relation for dark matter haloes incorporates the cusp-to-core transition, offering a theoretical framework to better understand dark matter dynamics.
-- Modified gravity theories like dynamical Chern-Simons gravity alter geodetic precession and lensing, but these effects are not observed in current data.
-
-**Next test it wants:** Measurements of the velocity dispersion in dwarf galaxy cores to determine whether they support cored or cuspy dark matter profiles.
-
-**Datasets it went looking for:** Gaia DR3 halo star distribution data; SPARC galaxy rotation curve data; SDSS dark matter halo profiles
 
