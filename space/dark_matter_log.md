@@ -493,3 +493,4 @@
 - 2026-12-29 00:28 segment start (budget 30 min; 14212 halo shapes tried so far)
 - 2026-12-29 00:31 THINKING: Dark matter may form cored halos with a sharp transition to a power-law density profile due to non-thermal support mechanisms, rather than purely gravitational interactions. — needs: High-resolution velocity dispersion measurements in galaxy clusters to test anis; Detailed X-ray observations of dark matter-dominated elliptical galaxies to prob; Observations of dwarf galaxy rotation curves in different environments to test M — read 7 new arXiv papers (209 s)
 - 2026-12-29 00:32 dark-matter data feeds: 2593 datasets read so far, 0 confirmed relations this slice
+- 2026-12-29 00:59 segment end: 14345 halo shapes tried, 127 beat the standard models on half A (1837 s)
