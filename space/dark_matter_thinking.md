@@ -2,6 +2,16 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-29 18:41 UTC
+
+**Thinking:** The data suggests dark matter may have a core-cusp transition, with some evidence favoring cored profiles. However, the results are inconsistent, and MOND performs poorly in median fits. The lack of dark matter annihilation signals and Newtonian gravity at low accelerations challenge dark matter models. The recurring winner in halo shape analysis hints at a near-flat core with a sharp density drop, but this remains unconfirmed.
+
+**Hypothesis:** Dark matter halos exhibit a core-cusp transition influenced by baryonic feedback processes, which can be tested by comparing the density profiles of galaxy clusters with and without such feedback.
+
+**What it needs:** High-resolution density profiles of galaxy clusters with known baryonic feedback; Dark matter annihilation signals from dwarf galaxies with precise mass measurements; Observations of tidal disruption in dark matter subhalos within stellar streams
+
+**Datasets it went looking for:** SDSS galaxy cluster density profiles; Fermi-LAT dwarf galaxy gamma-ray data; Gaia stellar stream tidal disruption events
+
 ## 2026-12-29 18:10 UTC
 
 **Thinking:** The data suggests dark matter may have a core-cusp transition and non-thermal support, but the nature of dark matter remains ambiguous. While MOND performs poorly in median fits, it still shows promise in certain scenarios. The results are inconclusive about the existence of dark matter versus modified gravity.
@@ -1184,25 +1194,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Next test it wants:** Analyze the distribution of dark matter subhalos in the Milky Way's dwarf galaxy systems to test for potential gravitational effects that could be attributed to self-interacting dark matter.
 
 **Datasets it went looking for:** Gaia DR3 galaxy cluster data; SDSS dark matter halo profiles; HST dwarf galaxy velocity dispersion
-
-## 2026-12-28 14:04 UTC
-
-**Thinking:** The data suggests that dark matter halos may have cored structures rather than cuspy ones, with a sharp transition to a power-law density profile. However, the results are not conclusive, as some models like MOND perform better on held-out data. The presence of a near-flat core with a sharp turn in density is recurring, but confirmation is needed. The role of self-interacting dark matter and modified gravity remains ambiguous.
-
-**Hypothesis:** Dark matter halos exhibit a near-flat core with a sharp transition to a power-law density profile, which can explain galaxy rotation curves without requiring dark matter.
-
-**What it needs:** Observations of galaxy cluster cores to determine their density profiles; More data on dwarf galaxy velocity dispersions to test cored vs cuspy models; High-resolution simulations of dark matter halos with varying core structures
-
-**Papers it read:** [Lopsidedness of cluster galaxies in modified gravity](https://arxiv.org/abs/1005.4629v1); [On the structure and nature of dark matter halos](https://arxiv.org/abs/9904159v1); [The dark matter halos of spheroidal galaxies and clusters of galaxies](https://arxiv.org/abs/0311052v1); [The Structure and Dynamics of Cold Dark Matter Halos](https://arxiv.org/abs/9711259v1)
-
-**Its takeaways:**
-
-- Abstract 1 suggests that MOND predicts lopsidedness in cluster galaxies, which could be tested against observations, potentially challenging the need for dark matter.
-- Abstract 2 indicates that dark matter halos have a universal density profile, aligning with observations of dwarf galaxies, supporting the dark matter hypothesis.
-- Abstract 3 highlights the use of gravitational lensing and dynamics to measure dark matter in early-type galaxies and clusters, providing insights into its distribution and evolution.
-- Abstract 4 discusses the internal structure of cold dark matter halos, showing that high-resolution simulations reveal steep density profiles, suggesting complex dynamics and merging processes.
-
-**Next test it wants:** Conduct a detailed comparison of the predicted dark matter halo profiles from simulations with the observed kinematic data of distant early-type galaxies and clusters, focusing on the density slope and mass-radius scaling relations.
-
-**Datasets it went looking for:** Gaia DR3 galaxy rotation curves; SDSS galaxy cluster density profiles; HST dwarf galaxy velocity data
 
