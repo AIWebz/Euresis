@@ -111729,6 +111729,26 @@
    "median": 2.525,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Self-Interacting Halo with Core-Cutoff": {
+   "expr": "1/(x*(1+x)**2 + 0.02*x**-2.5 - 0.01*sqrt(x**2 + 1))",
+   "why": "not a valid halo density"
+  },
+  "model: Fuzzy Dark Matter Wave Function": {
+   "expr": "1/(x*(1+x)**2 + 0.03*sqrt(x**2 + 1) - 0.01*x**-2.6)",
+   "why": "not a valid halo density"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.8,2.15,0.85)": {
+   "expr": "x**(-0.85)*(1+x**5.8)**((0.85-2.15)/5.8)",
+   "median": 2.586,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.09,1.93,0.93)": {
+   "expr": "x**(-0.93)*(1+x**5.09)**((0.93-1.93)/5.09)",
+   "median": 1.828,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
