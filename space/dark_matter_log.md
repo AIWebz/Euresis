@@ -602,3 +602,4 @@
 - 2026-12-29 09:58 segment end: 16908 halo shapes tried, 157 beat the standard models on half A (1818 s)
 - 2026-12-29 09:58 segment start (budget 30 min; 16908 halo shapes tried so far)
 - 2026-12-29 10:00 THINKING: Dark matter halos exhibit a core-cusp transition that is influenced by both the nature of dark matter particles and the gravitational interactions within galaxy clusters. — needs: Observational data on dark matter halo profiles in galaxy clusters with non-ther; Detailed velocity dispersion measurements of dark matter in galaxy clusters; High-resolution simulations of dark matter halo formation with non-thermal effec — read 0 new arXiv papers (109 s)
+- 2026-12-29 10:01 dark-matter data feeds: 2611 datasets read so far, 1 confirmed relations this slice
