@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-29 04:18 UTC
+
+**Thinking:** The data suggests that dark matter halos may have near-flat cores with a sharp transition to a power-law density profile, which could hint at self-interacting dark matter or modified gravity. However, the results are not conclusive, as MOND performs poorly in median fits but still outperforms dark matter in some cases. The core-cusp problem remains unresolved, with conflicting results depending on the data subset.
+
+**Hypothesis:** Dark matter halos may exhibit a near-flat core with a sharp transition to a power-law density profile due to self-interactions or modified gravity effects.
+
+**What it needs:** Observations of dark matter halo structure in galaxy clusters; High-resolution data on dark matter velocity anisotropy in clusters; More detailed simulations of self-interacting dark matter with non-thermal support
+
+**Papers it read:** [In the Wake of Dark Giants: New Signatures of Dark Matter Self Interactions in Equal Mass Mergers of Galaxy Clusters](https://arxiv.org/abs/1608.08630v1); [Galactic Center constraints on self-interacting sterile neutrinos from fermionic dark matter ("ino") models](https://arxiv.org/abs/2008.08464v2); [Scaling relations of the slightly self-interacting cold dark matter in galaxies and clusters](https://arxiv.org/abs/1305.4465v1); [The large cores of dark matter and globular clusters in AS1063. Possible evidence of self-interacting dark matter. Or not](https://arxiv.org/abs/2602.15940v1); [Testing gravity with halo density profiles observed through gravitational lensing](https://arxiv.org/abs/1201.4037v2); [Modified gravity models and the central cusp of dark matter halos in galaxies](https://arxiv.org/abs/1409.7524v1); [Does modified gravity predict fast stellar bars in spiral galaxies?](https://arxiv.org/abs/2004.10104v1); [Peculiar dark matter halos inferred from gravitational lensing as a manifestation of modified gravity](https://arxiv.org/abs/2408.02725v3); [Triaxiality, principal axis orientation and non-thermal pressure in Abell 383](https://arxiv.org/abs/1108.0769v2); [The Absence of Adiabatic Contraction of the Radial Dark Matter Profile in the Galaxy Cluster A2589](https://arxiv.org/abs/0602613v2); [Non-Equilibrium Ionisation in Photoionised Haloes: Implications for Shock Stability and Absorption-Line Signatures](https://arxiv.org/abs/2605.01505v1); [Precision cosmology with baryons: non-radiative hydrodynamics of galaxy groups](https://arxiv.org/abs/1701.05337v2)
+
+**Its takeaways:**
+
+- Simulations of equal mass mergers suggest that self-interacting dark matter can produce maximal galaxy-dark matter offsets of ~20 kpc for a cross section of ~1 cm²/g, aligning with some self-interacting dark matter models.
+- Constraints on self-interacting sterile neutrino dark matter from the galactic center suggest that interactions via massive vector fields can modify existing bounds, influencing X-ray flux predictions.
+- Slightly self-interacting cold dark matter models produce scaling relations that agree with observational data, suggesting that dark matter may have weak self-interactions to explain core-like structures in galaxies and clusters.
+- The large cores of dark matter and globular clusters in AS1063 suggest that self-interacting dark matter models may better explain the observed structures, though further analysis is needed.
+
+**Next test it wants:** Investigate the kinematics of globular clusters in AS1063 to determine if their core sizes are consistent with self-interacting dark matter models or alternative explanations.
+
+**Datasets it went looking for:** Gaia DR3 halo star velocity data; SDSS galaxy cluster dark matter density profiles; Chandra X-ray observations of galaxy clusters
+
 ## 2026-12-29 03:47 UTC
 
 **Thinking:** The data suggests dark matter halos may have cores rather than cusps, with some evidence for a near-flat core and a sharp transition to a power-law profile. However, the results are not conclusive, and there is still ambiguity about whether dark matter is the correct explanation or if modified gravity theories like MOND could explain the observations. The combination of data from various sources indicates that dark matter may have complex structure, but more precise measurements are needed to confirm this.
@@ -1120,14 +1141,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Next test it wants:** Measure the gravitational lensing effects of dark matter in galaxy clusters using high-resolution imaging data from the James Webb Space Telescope.
 
 **Datasets it went looking for:** Gaia DR3 halo star distribution; Dark matter halo profiles in galaxy clusters; Gamma ray data from dwarf galaxies
-
-## 2026-12-27 23:44 UTC
-
-**Thinking:** The data suggests dark matter may have a cored structure rather than a cuspy one, with some support for modified gravity models like MOND. However, the results are inconsistent across different galaxy types and observations, and the evidence is not conclusive. The lack of a clear dark matter signal in gamma rays and the failure of ultra-light dark matter models add complexity.
-
-**Hypothesis:** Dark matter may have a cored structure with a sharp transition to a power-law density profile, and some form of self-interaction could explain certain observations.
-
-**What it needs:** Detailed velocity dispersion profiles of dwarf galaxies; High-resolution simulations of cored dark matter halos; Observations of dark matter substructure in galaxy clusters
-
-**Datasets it went looking for:** SPARC galaxy rotation curves; Gaia DR3 stellar kinematics; LZ dark matter detection limits
 
