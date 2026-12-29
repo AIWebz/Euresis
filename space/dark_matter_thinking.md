@@ -2,6 +2,25 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-29 14:19 UTC
+
+**Thinking:** The data suggests dark matter may have a core-cusp transition and a near-flat density profile, but the results are inconsistent between different galaxy types. While MOND performs better on some metrics, it fails in others. The lack of a clear dark matter signal in gamma rays and the challenges with self-interacting and fuzzy dark matter models indicate the true nature of dark matter remains elusive.
+
+**Hypothesis:** Dark matter may exhibit a core-cusp transition with a sharp density profile, influenced by non-thermal support mechanisms.
+
+**What it needs:** Detailed kinematic data of dwarf galaxy clusters; High-resolution density profiles of galaxy clusters; Cross-correlation data between dark matter and baryonic structures
+
+**Papers it read:** [Wave-optics imprints of dark matter subhalos on strongly lensed gravitational waves. II. Saddle images and detectability](https://arxiv.org/abs/2606.21519v1); [The Sensitivity of Substructure Lensing to SIDM Core-collapse Model Variation](https://arxiv.org/abs/2605.24174v1)
+
+**Its takeaways:**
+
+- The paper suggests that wave-optics interference in strongly lensed gravitational waves can be used to detect dark matter subhalos, which could provide new insights into the distribution and properties of dark matter structures.
+- The study highlights the sensitivity of substructure lensing to variations in core-collapse models of self-interacting dark matter (SIDM), indicating that accurate modeling of these processes is essential for reliable predictions in dark matter research.
+
+**Next test it wants:** Conduct a detailed analysis of the GD-1 stellar stream density gap to determine if it is indeed caused by a dark subhalo encounter, using public data and advanced gravitational lensing techniques.
+
+**Datasets it went looking for:** SDSS galaxy cluster kinematics; Gaia DR3 dark matter debris distribution; HST galaxy density profiles
+
 ## 2026-12-29 13:49 UTC
 
 **Thinking:** The data suggests that dark matter may have a cored structure rather than a cuspy one, with a sharp transition to a power-law density profile. However, the results are inconsistent across different datasets and models, indicating that the nature of dark matter remains unresolved. The preference for MOND in some cases and dark matter in others highlights the complexity of the problem.
@@ -1185,16 +1204,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Next test it wants:** Investigate the correlation between dark matter subhalo encounters and stellar stream density gaps using Gaia data to test for dark matter's gravitational influence.
 
 **Datasets it went looking for:** Gaia DR3 stellar stream data; HI rotation curves for 568 galaxies; Dark matter halo profiles in galaxy clusters
-
-## 2026-12-28 09:47 UTC
-
-**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law profile. However, the results are inconclusive, as some models prefer cores and others prefer cusps. MOND performs poorly in median fits but is favored in total likelihood. The evidence for self-interacting dark matter is tentative, and fuzzy dark matter fails to explain galaxy cores. More data is needed to clarify these ambiguities.
-
-**Hypothesis:** Dark matter halos have cored profiles with a sharp transition to a power-law distribution, which could be explained by a combination of self-interaction and non-Newtonian gravity.
-
-**What it needs:** Observations of dark matter halo profiles in galaxy clusters; Detailed analysis of gamma-ray emissions from dwarf galaxies; High-resolution simulations of dark matter halo formation with varying interaction strengths
-
-**Papers it read:** [Baryon-Enhanced Strong Lensing Signatures of Self-Interacting Dark Matter Subhalos](https://arxiv.org/abs/2611.27249v1); [Bayesian Inference of Fermionic Dark Matter Admixed Neutron Stars Informed by Galaxy Cluster Constraints](https://arxiv.org/abs/2611.16785v1); [Self-interacting Dark Matter signatures from stars extremely magnified by galaxy clusters](https://arxiv.org/abs/2611.14800v1); [Self-interacting dark matter and neutrino masses from MeV-scale lepton-number breaking](https://arxiv.org/abs/2611.13617v1); [Universal structure of dark matter haloes over a mass range of 20 orders of magnitude](https://arxiv.org/abs/1911.09720v2); [Redshifted 21-cm emission signal from the halos in Dark Ages](https://arxiv.org/abs/1911.09407v1); [Relativistic structure of a supermassive black hole embedded in the dark matter halo of NGC 4649 (M60)](https://arxiv.org/abs/2505.04222v2); [Concentrations and Assembly Histories of Dark Matter Halos](https://arxiv.org/abs/0111069v1); [A Dynamical Origin of Radial Acceleration Relations](https://arxiv.org/abs/2612.03078v1); [Scale-Dependent Weak-Field Dynamics in Horndeski Theory: Galaxy Rotation Curves and Turnaround Scales](https://arxiv.org/abs/2611.05089v1); [Single-Parameter Exponential Model Outperforms Standard Dark Matter and Modified Newtonian Frameworks in Predicting Galactic Rotation Curves](https://arxiv.org/abs/2610.27876v1); [HI rotation curves and mass-size relation for 568 galaxies from the Apertif Wide-area Extragalactic Survey](https://arxiv.org/abs/2610.20718v1)
-
-**Datasets it went looking for:** Gaia DR3 halo star distribution data; Rotation curve data for spiral galaxies; Dark matter halo mass distribution in galaxy clusters
 
