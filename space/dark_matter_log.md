@@ -681,3 +681,4 @@
 - 2026-12-29 17:08 dark-matter data feeds: 2618 datasets read so far, 0 confirmed relations this slice
 - 2026-12-29 17:36 segment end: 18734 halo shapes tried, 173 beat the standard models on half A (1839 s)
 - 2026-12-29 17:36 segment start (budget 30 min; 18734 halo shapes tried so far)
+- 2026-12-29 17:38 THINKING: Dark matter halos exhibit a core-cusp transition influenced by non-thermal support and environmental factors, which may explain some discrepancies in observed density profiles. — needs: Detailed analysis of dark matter halo structure in galaxy clusters; More data on non-thermal support in dark matter halos; Observations of dark matter substructure in dwarf galaxies — read 0 new arXiv papers (112 s)
