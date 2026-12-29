@@ -29,8 +29,9 @@ WIKI = DIR / "simplewiki.parquet"
 WIKI_URL = ("https://huggingface.co/datasets/wikimedia/wikipedia/resolve/main/20231101.simple/"
             "train-00000-of-00001.parquet")
 
-ARXIV_QUERIES = [("all:%22dark matter%22", 30000), ("cat:astro-ph.GA", 30000), ("cat:astro-ph.CO", 30000),
-                 ("cat:hep-ph", 20000), ("cat:astro-ph.HE", 15000), ("cat:gr-qc", 15000), ("cat:astro-ph.SR", 10000),
+ARXIV_QUERIES = [("all:%22dark matter%22", 10000), ("cat:astro-ph.GA", 10000), ("cat:astro-ph.CO", 10000),
+                 ("cat:hep-ph", 10000), ("cat:astro-ph.HE", 10000), ("cat:gr-qc", 10000), ("cat:astro-ph.SR", 10000),
+                 ("all:%22rotation curve%22", 10000), ("all:%22galaxy formation%22", 10000),
                  ("cat:physics.comp-ph", 5000), ("cat:stat.ME", 5000)]
 
 
@@ -66,6 +67,7 @@ def fetch_arxiv(log=print, page=1000):
     ns = {"a": "http://www.w3.org/2005/Atom"}
     for q, total in ARXIV_QUERIES:
         start = done.get(q, 0)
+        total = min(total, 10000)                   # the arXiv API refuses to page past 10,000 results
         while start < total:
             url = (f"https://export.arxiv.org/api/query?search_query={q.replace(' ', '+')}&start={start}"
                    f"&max_results={page}&sortBy=submittedDate&sortOrder=descending")
