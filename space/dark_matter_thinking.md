@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-29 02:53 UTC
+
+**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and observational methods. MOND performs poorly in median fits but is favored in some cases, indicating a possible need for a hybrid approach. More data on dark matter velocity dispersion and substructure in clusters is needed.
+
+**Hypothesis:** Dark matter halos exhibit a core-cusp transition with a sharp transition to a power-law density profile, possibly influenced by non-thermal support mechanisms.
+
+**What it needs:** Detailed velocity dispersion measurements in galaxy clusters; Substructure detection in dark matter halos using gravitational lensing; Observations of dark matter density profiles in dwarf galaxies
+
+**Papers it read:** [Approximating the peculiar velocity distribution of dark matter halos with Tsallis statistics](https://arxiv.org/abs/2608.26572v1); [Searching For Dark Matter Subhalos In the Fermi-LAT Second Source Catalog](https://arxiv.org/abs/1111.2613v1); [Confronting the Diversity Problem: The Limits of Galaxy Rotation Curves as a tool to Understand Dark Matter Profiles](https://arxiv.org/abs/2404.16247v1); [Dark Matter Heating in Evolving Proto-Neutron Stars: A Two-Fluid Approach](https://arxiv.org/abs/2511.07567v2); [The Centers of Early-Type Galaxies with HST. VI. Bimodal Central Surface Brightness Profiles](https://arxiv.org/abs/0609762v1); [The Gamma-Ray-Flux Probability Distribution Function from Galactic Halo Substructure](https://arxiv.org/abs/0810.1284v2); [Detecting dark matter substructure with lensed quasars in optical bands](https://arxiv.org/abs/2510.09148v1); [Detecting Dark Matter Substructures around the Milky Way with Gaia](https://arxiv.org/abs/1310.2243v2); [Probing Dark Matter Substructure with Pulsar Timing](https://arxiv.org/abs/0702546v2)
+
+**Its takeaways:**
+
+- Abstract 1 suggests that using Tsallis statistics can better model the peculiar velocity distribution of dark matter halos, which may improve our understanding of the cosmic web's gravitational evolution and support cosmological applications.
+- Abstract 2 indicates that dark matter subhalos in the Milky Way may produce gamma rays, but most sources in the Fermi-LAT catalog are not compatible with dark matter particle spectra, suggesting limited observational evidence for such subhalos.
+- Abstract 3 highlights that galaxy rotation curves are a powerful tool for measuring dark matter profiles, but the diversity of observed rotation curves in dwarf galaxies complicates this analysis and challenges the assumption of a universal dark matter profile.
+- Abstract 4 describes a two-fluid approach to dark matter heating in proto-neutron stars, showing how dark matter can influence stellar evolution through gravitational interactions, offering a new avenue to probe dark matter properties.
+
+**Next test it wants:** Conduct a detailed analysis of the gamma-ray emission from dwarf galaxies using the latest Fermi-LAT data to assess the presence of dark matter annihilation signals.
+
+**Datasets it went looking for:** Gaia DR3 velocity dispersion data for galaxy clusters; Dark Energy Survey halo density profiles; Sloan Digital Sky Survey substructure maps
+
 ## 2026-12-29 02:23 UTC
 
 **Thinking:** The data suggests dark matter halos may have cores rather than cusps, with some evidence for non-Newtonian gravity at low accelerations. However, MOND's poor median fit and the failure of ultra-light dark matter to explain galaxy cores indicate unresolved issues. The results are inconclusive about the nature of dark matter.
@@ -1123,25 +1144,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Next test it wants:** Conduct a detailed analysis of the GD-1 stellar stream to determine if the density gap at phi1 ~ -20 deg is indeed caused by a dark subhalo encounter or another astrophysical phenomenon.
 
 **Datasets it went looking for:** SDSS DR18 galaxy velocity dispersion data; Euclid simulated dark matter halo profiles; Dark Energy Survey galaxy cluster data
-
-## 2026-12-27 22:21 UTC
-
-**Thinking:** The data suggests that dark matter halos may have cored structures rather than cuspy ones, with some evidence supporting modified gravity theories like MOND. However, the results are inconsistent, and no single model consistently outperforms others across all datasets. The lack of clear evidence for dark matter annihilation or self-interaction complicates the identification of its nature.
-
-**Hypothesis:** Dark matter may exhibit a combination of self-interactions and non-cuspy halo profiles, which could explain the observed rotation curves and halo structures in galaxies.
-
-**What it needs:** Detailed kinematic data from dwarf galaxies; High-resolution dark matter subhalo observations in galaxy clusters; Long-term tracking of stellar streams for dark matter subhalo interactions
-
-**Papers it read:** [Recovering cores and cusps in dark matter haloes using mock velocity field observations](https://arxiv.org/abs/1012.3471v2); [Halos of Modified Gravity](https://arxiv.org/abs/0805.2668v1); [Halo velocity profiles in screened modified gravity theories](https://arxiv.org/abs/1412.0066v1); [Accelerated Expansion of the Universe in a Higher Dimensional Modified Gravity with Euler-Poincaré Terms](https://arxiv.org/abs/1507.08225v2)
-
-**Its takeaways:**
-
-- Dark matter halo types affect velocity fields differently, supporting the ability to recover halo parameters, which aligns with findings showing core vs. cuspy halo preferences.
-- Modified gravity theories predict halos that could explain dark matter phenomena, but the local cosmological constant in the solar system would need to be much larger than observed, challenging their viability.
-- Screened modified gravity models exhibit distinct velocity field signatures, suggesting potential tests for gravity on cosmological scales, which could complement dark matter halo studies.
-- Higher dimensional modified gravity theories offer alternative explanations for cosmic acceleration, but their relevance to dark matter remains unclear.
-
-**Next test it wants:** Analyze the velocity dispersion of dwarf galaxy satellites to distinguish between dark matter halos and modified gravity models.
-
-**Datasets it went looking for:** Gaia DR3 stellar stream data; Chandra galaxy cluster dark matter observations; Pantheon+ dark energy constraints
 
