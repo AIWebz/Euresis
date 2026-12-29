@@ -112575,6 +112575,74 @@
    "median": 3.56,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Baryonic Feedback with Exponential Corre #19063": {
+   "expr": "1/(1 + x**2 + 0.03*exp(-x**1.3) - 0.015*x**-2.6)",
+   "why": "not a valid halo density"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2.59,3.86,1.14)": {
+   "expr": "x**(-1.14)*(1+x**2.59)**((1.14-3.86)/2.59)",
+   "median": 3.031,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(4.03,3.73,0.32) with cut-off at 22.7 r_s": {
+   "expr": "x**(-0.32)*(1+x**4.03)**((0.32-3.73)/4.03)*exp(-x/22.7)",
+   "median": 4.141,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1.38,3.44,0.88)": {
+   "expr": "x**(-0.88)*(1+x**1.38)**((0.88-3.44)/1.38)",
+   "median": 2.568,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(0.54,1.85,0.95)": {
+   "expr": "x**(-0.95)*(1+x**0.54)**((0.95-1.85)/0.54)",
+   "median": 2.791,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2.84,3.94,1.16)": {
+   "expr": "x**(-1.16)*(1+x**2.84)**((1.16-3.94)/2.84)",
+   "median": 2.639,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(0.79,2.24,0.78)": {
+   "expr": "x**(-0.78)*(1+x**0.79)**((0.78-2.24)/0.79)",
+   "median": 3.028,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.72,2.83,0.63) with cut-off at 26.2 r_s": {
+   "expr": "x**(-0.63)*(1+x**5.72)**((0.63-2.83)/5.72)*exp(-x/26.2)",
+   "median": 3.439,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(0.91,4.06,0.2)": {
+   "expr": "x**(-0.2)*(1+x**0.91)**((0.2-4.06)/0.91)",
+   "median": 2.936,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Baryonic Feedback with Logarithmic Corre #19072": {
+   "expr": "1/(1 + x**2 + 0.02*log(x + 1) - 0.015*x**-2.7)",
+   "why": "not a valid halo density"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.66,2.17,0.91) with cut-off at 21.3 r_s": {
+   "expr": "x**(-0.91)*(1+x**5.66)**((0.91-2.17)/5.66)*exp(-x/21.3)",
+   "median": 2.013,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3.5,2.27,1.0) with cut-off at 15.5 r_s": {
+   "expr": "x**(-1.0)*(1+x**3.5)**((1.0-2.27)/3.5)*exp(-x/15.5)",
+   "median": 2.567,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {

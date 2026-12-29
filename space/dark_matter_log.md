@@ -699,3 +699,4 @@
 - 2026-12-29 19:00 segment start (budget 30 min; 18969 halo shapes tried so far)
 - 2026-12-29 19:02 THINKING: Dark matter halos exhibit a core-cusp transition influenced by galaxy mass and environmental factors, with self-interaction playing a significant role in shaping the density profile. — needs: Detailed analysis of dark matter halo profiles in galaxy clusters; High-resolution data on galaxy rotation curves with varying mass ranges; Observations of dark matter substructure in dwarf galaxies — read 0 new arXiv papers (120 s)
 - 2026-12-29 19:02 dark-matter data feeds: 2623 datasets read so far, 0 confirmed relations this slice
+- 2026-12-29 19:30 segment end: 19075 halo shapes tried, 177 beat the standard models on half A (1789 s)
