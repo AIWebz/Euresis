@@ -2,6 +2,26 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-29 20:58 UTC
+
+**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and data sets, leaving the nature of dark matter ambiguous. The MOND framework performs poorly in fit metrics, but it still has some predictive power in certain cases.
+
+**Hypothesis:** Dark matter halos exhibit a core-cusp transition with a sharp density profile that can be explained by self-interacting dark matter or modified gravity models.
+
+**What it needs:** Precise measurements of dark matter density profiles in galaxy clusters; More data on the kinematics of dwarf galaxies to constrain core-cusp transitions; Observations of dark matter substructure in galaxy clusters
+
+**Papers it read:** [Cosmological evolution of finite temperature Bose-Einstein Condensate dark matter](https://arxiv.org/abs/1203.2984v1); [A Dynamical Origin of Radial Acceleration Relations](https://arxiv.org/abs/2612.03078v1); [The Redshift-Space Cluster-Galaxy Cross-Correlation as a Probe of Gravity on Cosmic Scales](https://arxiv.org/abs/2610.37782v1)
+
+**Its takeaways:**
+
+- This paper suggests that Bose-Einstein Condensate dark matter could address astrophysical issues like the galactic core/cusp problem, which aligns with findings indicating that dark matter halos may have cores rather than cusps.
+- The study presents a framework for understanding galactic dynamics without a universal acceleration scale, which contrasts with MOND but aligns with the observed Radial Acceleration Relation (RAR) and supports the need for nonbaryonic dark matter.
+- The research highlights the potential of the redshift-space cluster-galaxy cross-correlation as a probe of gravity on cosmic scales, which is relevant for testing dark matter models against GR.
+
+**Next test it wants:** Conduct a detailed analysis of the redshift-space cluster-galaxy cross-correlation function using public data to test deviations from General Relativity and validate dark matter models.
+
+**Datasets it went looking for:** SDSS galaxy cluster data; Gaia DR3 stellar kinematics; Dark matter halo profiles in galaxy clusters
+
 ## 2026-12-29 20:36 UTC
 
 **Thinking:** The data suggests dark matter may have a cored profile with a sharp transition to a cuspy halo, but the results are inconclusive. MOND performs poorly in median fits but is favored in some cases. Self-interacting dark matter is plausible but lacks confirmation. The evidence is mixed, with some supporting dark matter and others suggesting modified gravity.
@@ -1170,25 +1190,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Next test it wants:** Measure the distribution of dark matter subhaloes in the Milky Way using Gaia data to test the predictions of interacting dark matter models.
 
 **Datasets it went looking for:** Gaia DR3 stellar stream data; SDSS galaxy rotation curves; Coma cluster kinematic data
-
-## 2026-12-28 16:23 UTC
-
-**Thinking:** The data suggests that dark matter halos may have near-flat cores with a sharp transition to a power-law density profile, which challenges the standard NFW model. While MOND performs better in some aspects, it still struggles with individual galaxy fits. The ambiguity lies in whether dark matter is a fundamental particle or if gravity needs modification. The results imply that dark matter could be self-interacting or have a unique structure.
-
-**Hypothesis:** Dark matter halos possess a core-cusp transition with a sharp density profile, which may be explained by self-interacting dark matter or a modified gravity framework.
-
-**What it needs:** Precise measurements of dark matter halo density profiles in different galaxy types; High-resolution simulations of self-interacting dark matter in galaxy formation; Observations of dark matter distribution in galaxy clusters with complementary data
-
-**Papers it read:** [Self-Interacting Dark Matter in the First Billion Years](https://arxiv.org/abs/2612.33782v1); [Hidden $E_6$ Portals for Collisionless and Self-Interacting Dark Matter (Vacuum Structure and the Symmetry-Protected Axi-Higgs)](https://arxiv.org/abs/2611.40865v1); [Rotation curves of dwarf galaxies and dark matter as a condensate of $q$-deformed bosons: reconstruction and fits of the deformation profile](https://arxiv.org/abs/2611.33999v1); [Dark Matter Model Implications of a Candidate Sub-halo Near the Sun, and the Data Needed to Discriminate Among Them](https://arxiv.org/abs/2611.25359v1); [Distinct radial acceleration relations of galaxies and galaxy clusters supports hyperconical modified gravity](https://arxiv.org/abs/2405.10019v2); [Dynamics of galaxies and clusters in \textit{refracted gravity}](https://arxiv.org/abs/1603.04943v1); [Profiles of Dark Matter Velocity Anisotropy in Simulated Clusters](https://arxiv.org/abs/1106.6048v2); [Dynamics of the NGC 4636 Globular Cluster System - An extremely dark matter dominated galaxy?](https://arxiv.org/abs/0604309v1); [Dark matter distribution in the Coma cluster from galaxy kinematics: breaking the mass-anisotropy degeneracy](https://arxiv.org/abs/0302461v2); [Velocity-dependent Self-interacting Dark Matter from Groups and Clusters of Galaxies](https://arxiv.org/abs/2006.12515v1)
-
-**Its takeaways:**
-
-- The study suggests that self-interacting dark matter (SIDM) can affect halo internal structure and substructure early in the universe's history, which aligns with findings indicating that SIDM halos are rounder and have different structural properties.
-- The hidden $E_6$ portal model provides a framework for collisionless and self-interacting dark matter, offering theoretical support for various dark matter candidates and their interactions.
-- The $q$-deformed boson model for dark matter explains the rotation curves of dwarf galaxies, supporting the idea that dark matter can be a self-interacting Bose-Einstein condensate with modified density profiles.
-- The presence of a dark matter sub-halo near the Sun implies various observational effects, including structure formation and scattering, which are relevant for testing dark matter models.
-
-**Next test it wants:** Observing the distribution and dynamics of dark matter sub-halos in dwarf galaxy stellar streams using high-resolution data to test the predictions of self-interacting dark matter models.
-
-**Datasets it went looking for:** Gaia DR3 galaxy rotation curves; SDSS dark matter halo profiles; Fermi-LAT gamma ray data from dwarf galaxies
 
