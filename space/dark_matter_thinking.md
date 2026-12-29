@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-29 20:04 UTC
+
+**Thinking:** The data suggests dark matter may have a core-cusp transition, with some evidence for non-thermal support. However, the results are inconsistent across different galaxy types and models. MOND performs better in some aspects but fails in others, indicating a complex interplay between dark matter and gravity.
+
+**Hypothesis:** Dark matter may have a core structure with a sharp transition to a cuspy profile, influenced by non-thermal support and self-interactions.
+
+**What it needs:** Detailed kinematic data from galaxy clusters; High-resolution dark matter distribution maps; Observations of dark matter substructures in dwarf galaxies
+
+**Papers it read:** [Central densities of dark matter halos in FIRE-2 simulations of low-mass galaxies with cold dark matter and self-interacting dark matter](https://arxiv.org/abs/2501.16602v2); [Core-Cusp revisited and Dark Matter Phase Transition Constrained at O(0.1) eV with LSB Rotation Curve](https://arxiv.org/abs/1107.5560v2); [Observation of Non-Equilibrium Phonon Loss Across a Solid-Superfluid Interface](https://arxiv.org/abs/2611.17365v1); [Deployment Is Not Destiny: Robot Recomposition in the Field with Unseen Software, Hardware, and Compute Payloads](https://arxiv.org/abs/2608.11063v1); [Particle Production from Inhomogeneities: the off-shell side of gravitational waves](https://arxiv.org/abs/2606.28297v1); [New Construction of Black Hole Solution in Non-Commutative Geometry and Their Thermodynamic Properties](https://arxiv.org/abs/2603.08971v2); [Dark Photon Searches and Dark Matter Constraints across Laboratory and Astrophysical Scales](https://arxiv.org/abs/2612.16554v1); [Baryon-Enhanced Strong Lensing Signatures of Self-Interacting Dark Matter Subhalos](https://arxiv.org/abs/2611.27249v1); [Bayesian Inference of Fermionic Dark Matter Admixed Neutron Stars Informed by Galaxy Cluster Constraints](https://arxiv.org/abs/2611.16785v1); [Self-interacting Dark Matter signatures from stars extremely magnified by galaxy clusters](https://arxiv.org/abs/2611.14800v1)
+
+**Its takeaways:**
+
+- Dark matter halo central structures in CDM and SIDM models are influenced by baryonic feedback and self-interactions, which can transform cusps into cores, with results dependent on stellar mass.
+- The Bound Dark Matter model proposes a phase transition between relativistic and nonrelativistic dark matter, offering a new framework to explain cored halo profiles through relativistic effects.
+- The study of phonon transmission across solid-superfluid interfaces shows that superfluid helium suppresses phonon signals, which has implications for dark matter detection methods involving superfluid targets.
+- Robotic systems can be reconfigured in real-time to integrate new modular components, enhancing adaptability and enabling distributed resource sharing for compute-constrained systems.
+
+**Next test it wants:** Conduct a detailed analysis of the rotation curves of LSB galaxies using the BDM model to test the phase transition hypothesis and compare it with the observed cored profiles.
+
+**Datasets it went looking for:** Gaia DR3 halo star kinematics; SDSS galaxy rotation curves; Dark Energy Survey dark matter maps
+
 ## 2026-12-29 19:34 UTC
 
 **Thinking:** The data suggests dark matter may have a cored profile with a sharp transition to a power-law density distribution, which challenges the standard NFW cuspy halo. However, the results are inconsistent, with some models favoring dark matter and others MOND. The lack of a clear consensus indicates the need for more precise measurements of dark matter halo profiles and dynamics.
@@ -1163,25 +1184,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Next test it wants:** Measure the velocity anisotropy in more galaxy clusters using X-ray data to validate the non-parametric method and compare with simulations.
 
 **Datasets it went looking for:** Gaia DR3 stellar stream density profiles; Dark matter halo mass distribution in dwarf galaxies; Gamma-ray emissions from Milky Way dwarf galaxies
-
-## 2026-12-28 15:29 UTC
-
-**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, and MOND performs better in some cases but fails in others. However, the nature of dark matter remains ambiguous due to conflicting results from different observations and models.
-
-**Hypothesis:** Dark matter halos may have a core-cusp transition that depends on the galaxy's stellar mass and environment.
-
-**What it needs:** Observations of dark matter halo structures in different galaxy types; Data on dark matter halo profiles in clusters of galaxies; More precise measurements of gamma rays from dwarf galaxies
-
-**Papers it read:** [Astrophysical Tests of Screened Modified Gravity](https://arxiv.org/abs/2002.04194v1); [Probing modified gravity via the mass-temperature relation of galaxy clusters](https://arxiv.org/abs/1603.08662v2); [Galaxy Cluster Statistics in Modified Gravity Cosmologies](https://arxiv.org/abs/2205.13015v1); [Modified gravity in galaxy clusters: Joint analysis of Hydrostatics and Caustics](https://arxiv.org/abs/2412.09134v1); [Measurement of the dark matter velocity anisotropy profile in galaxy clusters](https://arxiv.org/abs/0810.3676v1); [A Quantum Approach to Dark Matter](https://arxiv.org/abs/0406139v1); [Production of dark-matter bound states in the early universe by three-body recombination](https://arxiv.org/abs/1806.00609v2)
-
-**Its takeaways:**
-
-- Screened modified gravity theories may be tested through astrophysical objects like stars and galaxies, which are in a partially-screened regime, offering new probes for gravity beyond general relativity.
-- The mass-temperature relation of galaxy clusters can reveal deviations from general relativity, with modified gravity models showing significant differences from the standard prediction.
-- Galaxy cluster statistics, such as mass function and power spectrum, can serve as probes for modified gravity cosmologies, showing systematic differences in gravity models like DGP and f(R) gravity.
-- Joint analysis of hydrostatic and caustic methods in galaxy clusters can reduce mass bias and validate modified gravity models, showing consistency with Chameleon and Vainshtein screening mechanisms.
-
-**Next test it wants:** Testing the mass-temperature relation of galaxy clusters in modified gravity models using public data to compare against standard gravity predictions.
-
-**Datasets it went looking for:** SDSS dark matter halo profiles; Gaia dark matter subhalo encounters; FIRE-2 simulations for dark matter core-cusp
 
