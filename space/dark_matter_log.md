@@ -495,3 +495,5 @@
 - 2026-12-29 00:32 dark-matter data feeds: 2593 datasets read so far, 0 confirmed relations this slice
 - 2026-12-29 00:59 segment end: 14345 halo shapes tried, 127 beat the standard models on half A (1837 s)
 - 2026-12-29 00:59 segment start (budget 30 min; 14345 halo shapes tried so far)
+- 2026-12-29 01:03 THINKING: Dark matter has a cored structure with a sharp transition to a cuspy profile due to non-thermal support mechanisms. — needs: Detailed velocity dispersion measurements in galaxy clusters; High-resolution dark matter halo profiles from simulations; Dark matter annihilation signals in dwarf galaxies — read 4 new arXiv papers (269 s)
+- 2026-12-29 01:03 dark-matter data feeds: 2593 datasets read so far, 0 confirmed relations this slice

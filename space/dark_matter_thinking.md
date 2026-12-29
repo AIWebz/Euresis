@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-29 01:03 UTC
+
+**Thinking:** The data suggests dark matter may have a cored structure with a sharp transition to a cuspy profile, but the results are inconclusive. MOND performs poorly in median fits but has the best total likelihood, suggesting a possible tension between modified gravity and dark matter. The recurring winner in halo shape models is a near-flat core with a sharp transition, which could indicate a new dark matter property.
+
+**Hypothesis:** Dark matter has a cored structure with a sharp transition to a cuspy profile due to non-thermal support mechanisms.
+
+**What it needs:** Detailed velocity dispersion measurements in galaxy clusters; High-resolution dark matter halo profiles from simulations; Dark matter annihilation signals in dwarf galaxies
+
+**Papers it read:** [Dark Matter Polytonality: Signatures of Fractional Self-Interacting Dark Matter on Halo Structure](https://arxiv.org/abs/2612.17819v1); [Extracting Dark-Matter Velocities from Halo Masses: A Reconstruction Conjecture](https://arxiv.org/abs/2101.10337v2); [A Dynamical Origin of Radial Acceleration Relations](https://arxiv.org/abs/2612.03078v1); [The Redshift-Space Cluster-Galaxy Cross-Correlation as a Probe of Gravity on Cosmic Scales](https://arxiv.org/abs/2610.37782v1)
+
+**Its takeaways:**
+
+- fSIDM models provide a framework for understanding dark matter halos with mixed self-interacting and collisionless components, which could explain the observed halo structures.
+- Non-thermal velocity distributions of dark matter can significantly affect structure formation, challenging standard expectations for halo and subhalo mass functions.
+- The Radial Acceleration Relation (RAR) can be explained without a universal acceleration scale, offering an alternative to modified gravity theories like MOND.
+- The redshift-space cluster-galaxy cross-correlation can test General Relativity on cosmic scales, providing insights into gravitational dynamics.
+
+**Next test it wants:** Analyze the impact of non-thermal dark matter velocity distributions on the formation of galaxy clusters using cosmological simulations.
+
+**Datasets it went looking for:** Gaia DR3 halo star velocity data; SPARC galaxy rotation curve data; LZ dark matter detection limits
+
 ## 2026-12-29 00:31 UTC
 
 **Thinking:** The data suggests that dark matter halos may have a near-flat core with a sharp transition to a power-law profile, which is more consistent with some modified gravity models than standard dark matter. However, the results are not conclusive, and there are still unresolved discrepancies between models and observations. The lack of a clear signal in gamma-ray excess and the failure of ultra-light dark matter to match galaxy cores indicate that the nature of dark matter remains elusive.
@@ -1130,25 +1151,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Next test it wants:** Measure the gravitational lensing of galaxy clusters to distinguish between dark matter and modified gravity models.
 
 **Datasets it went looking for:** Gaia DR3 stellar stream data; LZ dark matter detector limits; SPARC galaxy rotation curves
-
-## 2026-12-27 20:27 UTC
-
-**Thinking:** The data suggests dark matter may have a core-cusp transition, with some evidence for a near-flat core and a sharp turn to a power-law density profile. However, the results are inconsistent across different galaxy types and datasets, making it difficult to draw a definitive conclusion. The preference for MOND in some cases and dark matter in others highlights the ambiguity in the underlying physics.
-
-**Hypothesis:** Dark matter halos exhibit a core-cusp transition that depends on the galaxy's stellar mass and environment, with a near-flat core and a sharp transition to a power-law density profile.
-
-**What it needs:** Detailed analysis of galaxy cluster dynamics under different dark matter models; High-resolution observations of dwarf galaxy rotation curves; Data on dark matter distribution in merging systems like the Gaia-Sausage-Enceladus collision
-
-**Papers it read:** [Gravitational, lensing, and stability properties of Bose-Einstein condensate dark matter halos](https://arxiv.org/abs/1505.00944v3); [Star Clusters in Local Group Galaxies](https://arxiv.org/abs/9912529v2); [Optical Radii of Galaxy Clusters](https://arxiv.org/abs/9408090v1); [Simulating Galaxy Clusters](https://arxiv.org/abs/1005.1100v1); [Warm gas in the outskirts of galaxy clusters -- The cluster soft excess phenomenon](https://arxiv.org/abs/0404405v1); [Dark Halos and Galaxy Evolution](https://arxiv.org/abs/9810267v1); [A dynamics-based density profile for dark haloes. I. Algorithm and basic results](https://arxiv.org/abs/2112.03921v2)
-
-**Its takeaways:**
-
-- The Bose-Einstein Condensate dark matter model could provide observational signatures that help distinguish between dark matter models, which may inform our understanding of dark matter's astrophysical properties.
-- The properties of star clusters in Local Group galaxies are influenced by their galactic environment, which may have implications for understanding the formation and evolution of dark matter structures.
-- The density profiles of galaxy clusters are consistent with hydrostatic equilibrium, supporting the idea that galaxies are in balance with the cluster's gravitational potential, which is relevant to dark matter distribution models.
-- Simulations of galaxy clusters provide insights into the dynamics of dark matter and the effects of various physical processes, which can refine our understanding of dark matter behavior in large-scale structures.
-
-**Next test it wants:** Conduct a detailed analysis of the kinematics of dwarf galaxies to further test the predictions of dark matter models against observational data.
-
-**Datasets it went looking for:** Gaia DR3 halo star distribution; SPARC galaxy rotation curves; Dark matter halo mass profiles in galaxy clusters
 
