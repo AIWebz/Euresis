@@ -2,6 +2,27 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-29 06:43 UTC
+
+**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and datasets. The best fits for some data suggest MOND-like behavior, but others favor dark matter models. The ambiguity lies in whether dark matter is a non-baryonic particle or if gravity needs modification.
+
+**Hypothesis:** Dark matter halos exhibit a core-cusp transition influenced by non-thermal support, which could be explained by self-interacting dark matter or alternative gravity theories.
+
+**What it needs:** Detailed velocity dispersion measurements in galaxy clusters to test halo profiles; High-resolution simulations of dark matter halos with non-thermal support; Independent verification of the core-cusp transition in dwarf galaxies
+
+**Papers it read:** [Searching for dark matter subhalos in the Fermi-LAT second source catalog](https://arxiv.org/abs/doi:10.1103/physrevd.86.043504); [Approximating the peculiar velocity distribution of dark matter halos with Tsallis statistics](https://arxiv.org/abs/doi:10.1051/0004-6361/202661215); [Dark matter heating in evolving protoneutron stars: A two-fluid approach](https://arxiv.org/abs/doi:10.1103/bhm3-jzjq); [Triaxiality, principal axis orientation and non-thermal pressure in Abell 383](https://arxiv.org/abs/doi:10.1111/j.1365-2966.2012.20537.x); [Distinct radial acceleration relations of galaxies and galaxy clusters supports hyperconical modified gravity](https://arxiv.org/abs/2405.10019v2); [Dynamics of galaxies and clusters in \textit{refracted gravity}](https://arxiv.org/abs/1603.04943v1)
+
+**Its takeaways:**
+
+- Dark matter subhalos may produce gamma-ray signals, but only a few sources match the expected spectra, suggesting limitations in current models or detection methods.
+- The peculiar velocity distribution of dark matter halos can be modeled using Tsallis statistics, providing insights into non-equilibrium dynamics and cosmic evolution.
+- Dark matter interacts with neutron stars through gravity, affecting their thermal and compositional evolution, offering a unique probe for dark matter properties.
+- Galaxy clusters like Abell 383 exhibit triaxial structures and non-thermal pressure components, challenging spherical models and highlighting complex dark matter dynamics.
+
+**Next test it wants:** Analyze the kinematics of dwarf galaxy stellar streams to detect potential dark matter subhalo interactions, which could provide direct evidence for dark matter's gravitational influence.
+
+**Datasets it went looking for:** SDSS galaxy cluster velocity dispersion data; HST observations of dwarf galaxy kinematics; Gaia DR3 stellar stream density maps
+
 ## 2026-12-29 06:12 UTC
 
 **Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and observational methods. MOND performs poorly in overall fit but shows promise in specific cases, indicating a possible need for a hybrid approach. The lack of a consistent dark matter signal in gamma rays and the failure of fuzzy dark matter to match observations suggest that the true nature of dark matter remains elusive.
@@ -1132,16 +1153,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **Next test it wants:** Conduct a detailed analysis of the gamma-ray emission from dwarf galaxies using the latest data to further constrain dark matter annihilation cross-sections.
 
 **Datasets it went looking for:** Gaia DR3 halo star distribution; Dark matter halo profiles in galaxy clusters; Dark matter self-interaction cross-section measurements
-
-## 2026-12-28 02:12 UTC
-
-**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law profile. However, the results are inconclusive, and MOND performs poorly in median fits but still has the best total likelihood. Further exploration is needed to distinguish between dark matter models and modified gravity.
-
-**Hypothesis:** Dark matter halos exhibit a near-flat core with a sharp transition to a power-law profile, which could be explained by self-interacting dark matter or a unique dark matter particle interaction mechanism.
-
-**What it needs:** Observations of dark matter halo profiles in galaxy clusters to test the core-cusp transition; More data on dark matter annihilation signals in dwarf galaxies; High-resolution simulations of self-interacting dark matter in galaxy formation
-
-**Papers it read:** [Galaxy Formation and Baryonic Dark Matter](https://arxiv.org/abs/0309755v1); [ETHOS - An Effective Theory of Structure Formation: From dark particle physics to the matter distribution of the Universe](https://arxiv.org/abs/1512.05344v4); [A Privacy-Preserving Framework using Non-Interactive Proofs of Knowledge for End-to-End Secure Authentication in Open Banking](https://arxiv.org/abs/2612.41413v1); [Finite Groups have no Nontrivial Periodic Automorphism Towers](https://arxiv.org/abs/2612.41408v1); [CoreCalc: A Core Sequent Calculus Tool](https://arxiv.org/abs/2612.41391v1); [MiniHOL: A Minimal Object Logic for Teaching Practical Formalisation Work in Isabelle/HOL](https://arxiv.org/abs/2612.41388v1)
-
-**Datasets it went looking for:** Gaia DR3 halo star distribution data; SDSS galaxy rotation curve measurements; Dark matter halo mass distribution in clusters
 
