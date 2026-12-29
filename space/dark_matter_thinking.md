@@ -2,6 +2,26 @@
 
 _Each slice the local model reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-29 09:07 UTC
+
+**Thinking:** The data suggests dark matter may have a cored structure rather than a cuspy one, with some support for self-interacting dark matter. However, MOND and RAR perform better overall, and the lack of gamma-ray excess and Newtonian gravity at low accelerations complicates the picture. The results are inconclusive, with no clear resolution between dark matter models and modified gravity.
+
+**Hypothesis:** Dark matter halos have a near-flat core with a sharp transition to a rho ~ r^-2 profile, and self-interacting dark matter with a cross-section of ~0.12 cm²/g at ~198 km/s could explain some observed phenomena.
+
+**What it needs:** Detailed velocity dispersion measurements in galaxy clusters to test dark matter halo structure; High-resolution dark matter substructure detection data from surveys like DES or LSST; More gamma-ray data from dwarf galaxies to test dark matter annihilation
+
+**Papers it read:** [The dark matter halos of spheroidal galaxies and clusters of galaxies](https://arxiv.org/abs/0311052v1); [Measurement of the dark matter velocity anisotropy profile in galaxy clusters](https://arxiv.org/abs/0810.3676v1); [Seeking Observable Imprints of Small-Scale Structure on the Properties of Dark Matter Haloes](https://arxiv.org/abs/1309.1591v1)
+
+**Its takeaways:**
+
+- These results suggest that dark matter in early-type galaxies and clusters can be constrained through lensing and dynamical analysis, aligning with the observed mass-to-light ratios and density profiles, which may support or challenge existing dark matter models.
+- The velocity anisotropy of dark matter in galaxy clusters indicates a complex dynamic behavior, with radial velocities dominating over tangential ones, providing insights into the structure and evolution of dark matter halos.
+- The presence of small-scale dark matter structures may influence galaxy formation, but their observational detection remains challenging, offering a potential test for the Cold Dark Matter model.
+
+**Next test it wants:** Measure the velocity anisotropy in a larger sample of galaxy clusters to confirm the observed trends and assess their implications for dark matter models.
+
+**Datasets it went looking for:** Gaia DR3 stellar stream data for dark subhalo encounters; Dark matter velocity dispersion measurements from galaxy clusters; Gamma-ray excess data from dwarf galaxies
+
 ## 2026-12-29 08:36 UTC
 
 **Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and data sets, indicating ambiguity in the nature of dark matter. MOND performs poorly in fitting data, but it still has some support in specific cases.
@@ -1156,14 +1176,4 @@ _Each slice the local model reads every verified result, says what it thinks and
 **What it needs:** Observations of dark matter halo profiles in galaxy clusters; High-resolution data on the core-cusp transition in dwarf galaxies; Further analysis of gamma-ray emissions from dwarf galaxies
 
 **Datasets it went looking for:** Gaia DR3 halo star data; SPARC galaxy rotation curve data; Dark matter halo profiles in galaxy clusters
-
-## 2026-12-28 04:37 UTC
-
-**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and data sets. MOND performs better in some cases, but the data does not conclusively support it over dark matter. The evidence for self-interacting dark matter is weak and inconsistent.
-
-**Hypothesis:** Dark matter halos have a near-flat core with a sharp transition to a power-law density profile, which could be explained by a combination of dark matter interactions and gravitational effects.
-
-**What it needs:** Detailed measurements of dark matter halo profiles in galaxy clusters; More precise observations of dwarf galaxy rotation curves; High-resolution simulations of dark matter halo formation with varying interaction cross-sections
-
-**Datasets it went looking for:** Gaia DR3 halo star distribution data; SPARC galaxy rotation curve data; LZ dark matter detection limits
 
