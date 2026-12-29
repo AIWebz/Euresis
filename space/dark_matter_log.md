@@ -662,3 +662,4 @@
 - 2026-12-29 15:14 THINKING: Dark matter may have a core structure with a sharp transition to a cuspy profile, possibly due to non-thermal support or self-interactions. — needs: Detailed measurements of dark matter density profiles in galaxy clusters; Data on dark matter substructure detection in different environments; Observations of gamma-ray emissions from dwarf galaxies — read 7 new arXiv papers (234 s)
 - 2026-12-29 15:14 dark-matter data feeds: 2614 datasets read so far, 0 confirmed relations this slice
 - 2026-12-29 15:39 segment end: 18421 halo shapes tried, 171 beat the standard models on half A (1776 s)
+- 2026-12-29 15:40 segment start (budget 30 min; 18421 halo shapes tried so far)
