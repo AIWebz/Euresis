@@ -2,6 +2,18 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-30 01:59 UTC
+
+**Thinking:** The data highlights a recurring near-flat core with a sharp transition to r^-2 in dark matter halos, consistent with SIDM but conflicting with core-cusp tensions in galaxy clusters. MOND's total likelihood is better, but it fails individual galaxy fits. Galaxy cluster velocity dispersion profiles remain ambiguous, with SIDM cross-sections possibly inconsistent with observed transitions. The core-cusp transition radius in clusters is unresolved, requiring new observational constraints.
+
+**Hypothesis:** The GD-1 stellar stream's density gap will show a dark subhalo encounter at 5-10 kpc radius, refutable by data showing no such gap or inconsistent subhalo mass ranges.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (71% the same words): "The velocity dispersion profile of galaxy clusters should show a core with a transition radius of 10-100 kpc, where SIDM cross-sections of 0.12 cm²/g at 198 km/". Give a different one.
+
+**What it needs:** Dark matter subhalo mass estimates from GD-1; SIDM cross-section constraints in cluster environments; Velocity dispersion profiles of GD-1 at 5-10 kpc
+
+**Datasets it went looking for:** Gaia DR3 GD-1 stellar stream data; SDSS dark matter subhalo catalog; NFW vs SIDM halo profiles
+
 ## 2026-12-30 01:26 UTC
 
 **Thinking:** The data suggests dark matter may have a core with a sharp transition to a cusp, possibly due to self-interactions or non-thermal support, but the inconsistency between galaxy-scale and cluster-scale observations remains unresolved. MOND's failure in gamma-ray and binary star tests weakens its viability, while SIDM's cross-section constraints are still unconfirmed.
@@ -1172,25 +1184,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Analyze the impact of dark matter halo shape variations on galaxy rotation curves using the latest observational data.
 
 **Datasets it went looking for:** Gaia DR3 halo velocity profiles; Chandra X-ray observations of galaxy clusters; SDSS dark matter halo mass distribution
-
-## 2026-12-28 20:11 UTC
-
-**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and observations, making it ambiguous whether dark matter is truly cored or if modified gravity theories like MOND could explain the phenomena. The evidence for dark matter is still strong in certain contexts, like galaxy clusters and dwarf galaxies, but not in all.
-
-**Hypothesis:** Dark matter halos have cored structures with a sharp transition to a power-law density profile, which may be explained by self-interacting dark matter or modified gravity theories.
-
-**What it needs:** Detailed velocity anisotropy measurements in galaxy clusters; Observations of dark matter halo structure in isolated dwarf galaxies; High-resolution simulations of cored vs cuspy dark matter halos under different galaxy formation scenarios
-
-**Papers it read:** [X-Ray Constraints on Dark Matter in Galaxy Clusters and Elliptical Galaxies: A View from Chandra and XMM](https://arxiv.org/abs/0310579v1); [Exploring Non-minimal coupling using ultra-diffuse galaxies](https://arxiv.org/abs/2602.14747v2); [A New Empirical Fit to Galaxy Rotation Curves](https://arxiv.org/abs/2601.00522v1); [SciPIC-lite: A flexible Halo Occupation Distribution pipeline aimed at clustering observables](https://arxiv.org/abs/2611.26785v1)
-
-**Its takeaways:**
-
-- X-ray observations of galaxy clusters and elliptical galaxies provide constraints on dark matter density profiles and ellipticities, which can help refine models of self-interacting dark matter.
-- Non-minimal coupling between dark matter and gravity may influence the dynamics of ultra-diffuse galaxies, suggesting alternative theories to explain their observed properties without invoking dark matter.
-- A new empirical model for galaxy rotation curves shows high fidelity fits without altering Newtonian dynamics or invoking dark matter, challenging existing dark matter halo models.
-- SciPIC-lite offers a flexible tool for modeling the galaxy-halo connection, providing insights into the statistical relationship between galaxies and dark matter halos in cosmological simulations.
-
-**Next test it wants:** Conduct a detailed analysis of the kinematic data from ultra-diffuse galaxies using the non-minimal coupling framework to determine if it can consistently explain their observed dynamics without dark matter.
-
-**Datasets it went looking for:** SDSS galaxy velocity dispersion data; Hubble Space Telescope weak lensing surveys; Gaia DR3 stellar stream data
 
