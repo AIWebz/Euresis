@@ -431113,5 +431113,140 @@
   "statement": "In 'Discovery and Characterization of White Dwarf--FGK Main-Sequence Binary Candidates within ' (Zenodo, doi 10.5281/zenodo.17799534): 'E_FEH_LAMOST' follows a power law in 'E_LOGG_LAMOST' (R\u00b2 = 0.907 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24887522",
+   "held_out_r2": 0.9044,
+   "held_out_rows": 446,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-9f453322ac6c",
+  "kind": "empirical",
+  "novelty": "KNOWN: astrometric uncertainties (Gaia-type errors all scale with source brightness) \u2014 not a discovery",
+  "payload": {
+   "dataset": "b2cd26675655c0b0.csv",
+   "doi": "10.5281/zenodo.24887522",
+   "form": "power law",
+   "params": [
+    0.13629409562429154,
+    0.9172781589584872
+   ],
+   "seed": 183732879,
+   "x": "ra_error",
+   "y": "parallax_error"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The GD-1 stellar stream' (Zenodo, doi 10.5281/zenodo.24887522): 'parallax_error' follows a power law in 'ra_error' (R\u00b2 = 0.919 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24887522",
+   "held_out_r2": 0.9516,
+   "held_out_rows": 446,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-2c8fde477527",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "b2cd26675655c0b0.csv",
+   "doi": "10.5281/zenodo.24887522",
+   "form": "linear",
+   "params": [
+    -1.721689519053703,
+    -0.10579950235784022
+   ],
+   "seed": 183732879,
+   "x": "dec",
+   "y": "pmra"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The GD-1 stellar stream' (Zenodo, doi 10.5281/zenodo.24887522): 'pmra' is linear in 'dec' (R\u00b2 = 0.954 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24887522",
+   "held_out_r2": 0.9052,
+   "held_out_rows": 446,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-130916d2cf67",
+  "kind": "empirical",
+  "novelty": "KNOWN: astrometric uncertainties (Gaia-type errors all scale with source brightness) \u2014 not a discovery",
+  "payload": {
+   "dataset": "b2cd26675655c0b0.csv",
+   "doi": "10.5281/zenodo.24887522",
+   "form": "power law",
+   "params": [
+    -0.05163598630912931,
+    0.9962521437771615
+   ],
+   "seed": 183732879,
+   "x": "parallax_error",
+   "y": "pmra_error"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The GD-1 stellar stream' (Zenodo, doi 10.5281/zenodo.24887522): 'pmra_error' follows a power law in 'parallax_error' (R\u00b2 = 0.917 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24887522",
+   "held_out_r2": 0.8841,
+   "held_out_rows": 446,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-f217ae250dbd",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "b2cd26675655c0b0.csv",
+   "doi": "10.5281/zenodo.24887522",
+   "form": "logarithmic",
+   "params": [
+    21.325152153465215,
+    1.4763646922878908
+   ],
+   "seed": 183732879,
+   "x": "pmdec_error",
+   "y": "phot_g_mean_mag"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The GD-1 stellar stream' (Zenodo, doi 10.5281/zenodo.24887522): 'phot_g_mean_mag' grows logarithmically in 'pmdec_error' (R\u00b2 = 0.900 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24887522",
+   "held_out_r2": 0.8827,
+   "held_out_rows": 446,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-cdb0650ab62e",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "b2cd26675655c0b0.csv",
+   "doi": "10.5281/zenodo.24887522",
+   "form": "logarithmic",
+   "params": [
+    21.578595462496832,
+    1.4633879574823296
+   ],
+   "seed": 183732879,
+   "x": "pmdec_error",
+   "y": "phot_bp_mean_mag"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'The GD-1 stellar stream' (Zenodo, doi 10.5281/zenodo.24887522): 'phot_bp_mean_mag' grows logarithmically in 'pmdec_error' (R\u00b2 = 0.900 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
