@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-30 02:52 UTC
+
+**Thinking:** The data suggests dark matter halos may have cores (flat density at centers) with sharp transitions to cuspy outer regions, favoring self-interacting dark matter (SIDM) over collisionless CDM. However, MOND's poor median fit and failed gamma-ray signals complicate conclusions. The recurring halo shape (Zhao profile) and Gaia-Sausage-Enceladus debris hint at environmental effects, but stellar stream gaps remain ambiguous.
+
+**Hypothesis:** The velocity dispersion profiles of galaxy clusters will show a core-cusp transition at 100-200 kpc, inconsistent with SIDM's 0.12 cm²/g cross-section at 198 km/s, refuting its viability in large-scale structures.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (75% the same words): "The velocity dispersion profiles of galaxy clusters will show a core-cusp transition at 100-200 kpc, inconsistent with SIDM's 0.12 cm²/g cross-section at 198 km". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (75% the same words): "The velocity dispersion profiles of galaxy clusters will show a core-cusp transition at 100-200 kpc, inconsistent with SIDM's 0.12 cm²/g cross-section at 198 km". Give a different one.
+
+**What it needs:** Velocity dispersion profiles of galaxy clusters with precise radial resolution; Subhalo mass distributions from GD-1 stellar stream simulations; Dark matter particle mass constraints from dwarf galaxy core growth
+
+**Papers it read:** [From dwarf galaxies to galaxy clusters: Self-Interacting Dark Matter over 7 orders of magnitude in halo mass](https://arxiv.org/abs/2006.06623v2); [Dark matter from non-relativistic embedding gravity](https://arxiv.org/abs/2006.09026v2); [Dark Matter-Induced Baryonic Feedback in Galaxies](https://arxiv.org/abs/2309.08661v2); [Baryonic Pinching of Galactic Dark Matter Halos](https://arxiv.org/abs/0608634v2); [The impact of baryons on dark matter haloes](https://arxiv.org/abs/0902.2100v1); [Dark Matter Annihilation Feedback in Cosmological Simulations II: The Influence on Gas and Halo Structure](https://arxiv.org/abs/1902.02437v1)
+
+**Its takeaways:**
+
+- SIDM simulations show that self-interacting dark matter can produce density profiles consistent with observations across a wide range of halo masses, supporting the possibility of SIDM as a viable dark matter model.
+- Embedding gravity offers an alternative explanation for dark matter by modifying gravity to include non-relativistic matter, suggesting a potential geometric origin for dark matter.
+- Dark matter can influence baryonic processes in galaxies, such as star formation and supernova feedback, providing a new mechanism for galaxy evolution distinct from traditional models.
+- Baryonic effects can significantly alter the density profiles of dark matter halos, leading to cored profiles in galaxy simulations, which challenges the standard CDM model's cuspy predictions.
+
+**Next test it wants:** Measure the impact of dark matter on the kinematics of dwarf galaxies using high-resolution simulations and compare with observational data to test the viability of SIDM and other dark matter models.
+
+**Datasets it went looking for:** SDSS-DR18 galaxy cluster velocity dispersion data; Gaia DR3 stellar stream density maps; LZ dark matter detection limits
+
 ## 2026-12-30 02:29 UTC
 
 **Thinking:** The recurring core with a sharp transition to r^-2 in halo shapes and SIDM's cross-section consistency suggest dark matter may have cores, but the split results and MOND's poor fit leave ambiguity. The velocity dispersion profiles in galaxy clusters could resolve this, but current data is inconclusive.
@@ -1168,25 +1193,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Analyze the angular dependence of dark matter self-interaction cross-sections using galaxy cluster data from the Dark Energy Survey and Sloan Digital Sky Survey.
 
 **Datasets it went looking for:** Gaia DR3 cluster velocity dispersion data; SDSS galaxy rotation curve measurements; Hubble Space Telescope stellar stream observations
-
-## 2026-12-28 21:12 UTC
-
-**Thinking:** The data suggests that dark matter halos may have cored structures rather than cuspy ones, with a sharp transition to a power-law density profile. However, the results are not conclusive, as some models like MOND perform better in certain aspects but fail in others. The ambiguity lies in whether dark matter is a fundamental particle or if gravity needs modification.
-
-**Hypothesis:** Dark matter halos exhibit a near-flat core with a sharp transition to a power-law density profile, which may be explained by self-interacting dark matter or modified gravity.
-
-**What it needs:** Observations of dark matter halo structure in galaxy clusters with high-resolution data; More data on dark matter velocity anisotropy in different environments; Results from direct detection experiments targeting low-mass dark matter particles
-
-**Papers it read:** [Jeans Model for the Shapes of Self-interacting Dark Matter Halos](https://arxiv.org/abs/2511.10765v1); [Mirror Matter as Self Interacting Dark Matter](https://arxiv.org/abs/0111381v2); [Resolving Galactic and Cluster Dynamics Without Dark Matter: Tsallis Entropy as the Unique Foundation of Emergent Gravity](https://arxiv.org/abs/2607.19435v2); [Terrestrial Sagnac delay in scalar-tensor-vector-gravity](https://arxiv.org/abs/2606.27033v1); [CLASH-VLT: The Fifth Force in Chameleon Gravity from Joint Lensing and Kinematics Cluster Mass Profiles](https://arxiv.org/abs/2604.23631v1); [Limits on Collisional Dark Matter from Elliptical Galaxies in Clusters](https://arxiv.org/abs/0010436v2); [Measuring the mass and concentration of dark matter halos from the velocity dispersion profile of their stars](https://arxiv.org/abs/2010.15123v2); [Stellar mass versus stellar velocity dispersion: which is better for linking galaxies to their dark matter halos?](https://arxiv.org/abs/1210.5700v2); [Impact of a Warm Dark Matter late-time velocity dispersion on large-scale structures](https://arxiv.org/abs/1206.0554v2)
-
-**Its takeaways:**
-
-- The Jeans model's generalization to nonspherical SIDM halos suggests that testing SIDM with halo shapes could be key for massive galaxies, aligning with findings that some halo shapes beat standard models.
-- Mirror matter offers a self-interacting dark matter candidate that could address the cuspy halo problem, supporting the need for alternative dark matter models beyond cold dark matter.
-- Tsallis entropy uniquely explains galactic and cluster dynamics without dark matter, indicating that modified gravity frameworks might provide an alternative to dark matter.
-- STVG gravity can explain cosmological phenomena without dark matter, but the parameter range needs further constraints from physical scenarios.
-
-**Next test it wants:** Analyze the kinematics of GD-1 stellar stream in light of dark subhalo encounters to test the presence of substructure in dark matter halos.
-
-**Datasets it went looking for:** SDSS galaxy cluster dark matter halo profiles; Gaia DR3 dark matter halo velocity data; Fermi-LAT dwarf galaxy gamma-ray data
 
