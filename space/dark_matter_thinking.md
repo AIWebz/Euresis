@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-30 08:35 UTC
+
+**Thinking:** The data suggests dark matter halos have cores (flat density at centers) with sharp transitions to cusps, favoring self-interacting dark matter (SIDM) or non-thermal support. However, MOND's poor median fit and velocity dispersion anomalies in clusters complicate conclusions. The recurring halo shape with a near-flat core and r^-2 outer slope hints at SIDM, but the cusp-core ambiguity and failed fuzzy dark matter predictions leave unresolved questions about structure formation mechanisms.
+
+**Hypothesis:** Velocity dispersion profiles in galaxy clusters at radii >150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with a 0.12 cm²/g cross-section at 198 km/s.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters at radii >150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with". Give a different one. 'Cusp' is used for the outer fall-off; a cusp is at the centre.
+
+**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters at radii >150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with". Give a different one. 'Cusp' is used for the outer fall-off; a cusp is at the centre.
+
+**What it needs:** Velocity dispersion measurements in galaxy clusters at radii >150 kpc; Cross-section studies of SIDM at velocities <198 km/s; Mass-to-light ratios of dwarf galaxy cores
+
+**Papers it read:** [Dark Matter Annihilation Rates with Velocity-Dependent Annihilation Cross Sections](https://arxiv.org/abs/0902.0362v3); [Cosmological constraints on dark matter models with velocity-dependent annihilation cross section](https://arxiv.org/abs/1102.4658v2); [XQC and CSR constraints on strongly interacting dark matter with spin and velocity dependent cross sections](https://arxiv.org/abs/2209.04387v3); [Constraints on Dark Matter with a moderately large and velocity-dependent DM-nucleon cross-section](https://arxiv.org/abs/1804.03073v3); [Constraining the Milky Way Mass with Its Hot Gaseous Halo](https://arxiv.org/abs/2006.01000v2); [The Borg Cube Simulation: Cosmological Hydrodynamics with CRK-SPH](https://arxiv.org/abs/1811.03593v2); [The Astrophysics of the Intracluster Plasma](https://arxiv.org/abs/1308.6673v1)
+
+**Its takeaways:**
+
+- Velocity-dependent annihilation cross sections could explain the observed high-energy positron excess, suggesting dark matter interactions that vary with velocity might be relevant to our results.
+- Cosmological constraints on velocity-dependent annihilation cross sections imply that such models must align with BBN and CMB data, which may challenge our findings if they suggest a need for velocity-dependent interactions.
+- Strongly interacting dark matter with velocity-dependent cross sections could evade direct detection constraints, but experiments like XQC and CSR can still probe these models, which may relate to our results on halo structures.
+- Velocity-dependent DM-nucleon cross sections have been constrained by experiments, which may impact our understanding of dark matter interactions and their role in shaping galaxy halos.
+
+**Next test it wants:** Analyze the impact of velocity-dependent annihilation cross sections on the observed gamma-ray emissions from dwarf galaxies to test dark matter annihilation hypotheses.
+
+**Datasets it went looking for:** velocity dispersion data for Abell 1689; SIDM simulation cross-section outputs; Gaia DR3 halo star velocity distributions
+
 ## 2026-12-30 08:10 UTC
 
 **Thinking:** The results suggest a hybrid picture: dark matter halos likely have cores (flat density) with a sharp transition to a cuspy outer slope, consistent with self-interacting dark matter (SIDM) but not fully confirming it. MOND's total likelihood is better, but its poor median fit and failure in wide binaries favor real dark matter. The key ambiguity is whether SIDM's cross-section can explain cluster-scale dynamics and core-cusp transitions without contradicting other observations.
@@ -1221,25 +1246,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Analyze the angular power spectrum of the diffuse gamma-ray background for anisotropies that could indicate dark matter substructure.
 
 **Datasets it went looking for:** Gaia DR3 stellar stream data; Fermi-LAT dark matter subhalo catalog; LZ dark matter detection limits
-
-## 2026-12-29 02:53 UTC
-
-**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and observational methods. MOND performs poorly in median fits but is favored in some cases, indicating a possible need for a hybrid approach. More data on dark matter velocity dispersion and substructure in clusters is needed.
-
-**Hypothesis:** Dark matter halos exhibit a core-cusp transition with a sharp transition to a power-law density profile, possibly influenced by non-thermal support mechanisms.
-
-**What it needs:** Detailed velocity dispersion measurements in galaxy clusters; Substructure detection in dark matter halos using gravitational lensing; Observations of dark matter density profiles in dwarf galaxies
-
-**Papers it read:** [Approximating the peculiar velocity distribution of dark matter halos with Tsallis statistics](https://arxiv.org/abs/2608.26572v1); [Searching For Dark Matter Subhalos In the Fermi-LAT Second Source Catalog](https://arxiv.org/abs/1111.2613v1); [Confronting the Diversity Problem: The Limits of Galaxy Rotation Curves as a tool to Understand Dark Matter Profiles](https://arxiv.org/abs/2404.16247v1); [Dark Matter Heating in Evolving Proto-Neutron Stars: A Two-Fluid Approach](https://arxiv.org/abs/2511.07567v2); [The Centers of Early-Type Galaxies with HST. VI. Bimodal Central Surface Brightness Profiles](https://arxiv.org/abs/0609762v1); [The Gamma-Ray-Flux Probability Distribution Function from Galactic Halo Substructure](https://arxiv.org/abs/0810.1284v2); [Detecting dark matter substructure with lensed quasars in optical bands](https://arxiv.org/abs/2510.09148v1); [Detecting Dark Matter Substructures around the Milky Way with Gaia](https://arxiv.org/abs/1310.2243v2); [Probing Dark Matter Substructure with Pulsar Timing](https://arxiv.org/abs/0702546v2)
-
-**Its takeaways:**
-
-- Abstract 1 suggests that using Tsallis statistics can better model the peculiar velocity distribution of dark matter halos, which may improve our understanding of the cosmic web's gravitational evolution and support cosmological applications.
-- Abstract 2 indicates that dark matter subhalos in the Milky Way may produce gamma rays, but most sources in the Fermi-LAT catalog are not compatible with dark matter particle spectra, suggesting limited observational evidence for such subhalos.
-- Abstract 3 highlights that galaxy rotation curves are a powerful tool for measuring dark matter profiles, but the diversity of observed rotation curves in dwarf galaxies complicates this analysis and challenges the assumption of a universal dark matter profile.
-- Abstract 4 describes a two-fluid approach to dark matter heating in proto-neutron stars, showing how dark matter can influence stellar evolution through gravitational interactions, offering a new avenue to probe dark matter properties.
-
-**Next test it wants:** Conduct a detailed analysis of the gamma-ray emission from dwarf galaxies using the latest Fermi-LAT data to assess the presence of dark matter annihilation signals.
-
-**Datasets it went looking for:** Gaia DR3 velocity dispersion data for galaxy clusters; Dark Energy Survey halo density profiles; Sloan Digital Sky Survey substructure maps
 
