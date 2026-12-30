@@ -137161,26 +137161,6 @@
  "feeds_query": 166,
  "papers": [
   {
-   "id": "1107.5560v2",
-   "title": "Core-Cusp revisited and Dark Matter Phase Transition Constrained at O(0.1) eV with LSB Rotation Curve",
-   "query": "core-cusp transition in dark matter halos"
-  },
-  {
-   "id": "2611.17365v1",
-   "title": "Observation of Non-Equilibrium Phonon Loss Across a Solid-Superfluid Interface",
-   "query": "non-thermal support in dark matter"
-  },
-  {
-   "id": "2608.11063v1",
-   "title": "Deployment Is Not Destiny: Robot Recomposition in the Field with Unseen Software, Hardware, and Compute Payloads",
-   "query": "non-thermal support in dark matter"
-  },
-  {
-   "id": "2606.28297v1",
-   "title": "Particle Production from Inhomogeneities: the off-shell side of gravitational waves",
-   "query": "non-thermal support in dark matter"
-  },
-  {
    "id": "2603.08971v2",
    "title": "New Construction of Black Hole Solution in Non-Commutative Geometry and Their Thermodynamic Properties",
    "query": "non-thermal support in dark matter"
@@ -138159,41 +138139,30 @@
    "id": "0506345v1",
    "title": "The Dark Halo of NGC 5963 as a Constraint on Dark Matter Self-Interaction at the Low Velocity Regime",
    "query": "Self-interaction cross-section constraints at low velocities"
+  },
+  {
+   "id": "1812.06891v2",
+   "title": "Evolution of dark matter velocity dispersion",
+   "query": "self-interacting dark matter velocity dispersion profiles"
+  },
+  {
+   "id": "2102.06215v2",
+   "title": "The Cosmological Evolution of Self-interacting Dark Matter",
+   "query": "self-interacting dark matter velocity dispersion profiles"
+  },
+  {
+   "id": "2011.07718v2",
+   "title": "Super Interacting Dark Sector: An Improvement on Self-Interacting Dark Matter via Scaling Relations of Galaxy Clusters",
+   "query": "self-interacting dark matter velocity dispersion profiles"
+  },
+  {
+   "id": "2203.11962v2",
+   "title": "Self-Interacting Dark Matter from Gravitational Scattering",
+   "query": "self-interacting dark matter velocity dispersion profiles"
   }
  ],
  "pending_queries": [],
  "thoughts": [
-  {
-   "time": "2026-12-29 13:49",
-   "thinking": "The data suggests that dark matter may have a cored structure rather than a cuspy one, with a sharp transition to a power-law density profile. However, the results are inconsistent across different datasets and models, indicating that the nature of dark matter remains unresolved. The preference for MOND in some cases and dark matter in others highlights the complexity of the problem.",
-   "hypothesis": "Dark matter may exhibit a cored density profile with a sharp transition to a power-law distribution, and this structure could be influenced by non-thermal support mechanisms.",
-   "needs": [
-    "Detailed measurements of dark matter density profiles in galaxy clusters",
-    "Observations of dark matter substructure in dwarf galaxies",
-    "High-resolution data on the kinematics of stars in the outskirts of galaxies"
-   ],
-   "arxiv": [
-    [
-     "2605.20217v2",
-     "Effective Field Theory for a Baryon-Correlated Dark Matter Profile"
-    ],
-    [
-     "2604.23631v1",
-     "CLASH-VLT: The Fifth Force in Chameleon Gravity from Joint Lensing and Kinematics Cluster Mass Profiles"
-    ]
-   ],
-   "wikipedia": "Dark matter",
-   "takeaways": [
-    "The proposed empirical law linking dark matter to baryonic potential offers a potential resolution to small-scale issues in \u039bCDM, aligning with observed rotation curves and addressing the core-cusp problem, which could influence the interpretation of dark matter halo structures in galaxy formation models.",
-    "The CLASH-VLT results suggest that chameleon gravity models are consistent with GR at Mpc scales, narrowing the parameter space for modified gravity theories and reinforcing the need for alternative explanations for dark matter's effects."
-   ],
-   "next_test": "Conduct a joint analysis of gravitational lensing and kinematic data from galaxy clusters to further test the viability of dark matter models against modified gravity theories, focusing on the consistency of mass profiles with both observational data and theoretical predictions.",
-   "dataset_queries": [
-    "Gaia DR3 halo star kinematics",
-    "SPARC galaxy rotation curves",
-    "SDSS galaxy cluster dark matter profiles"
-   ]
-  },
   {
    "time": "2026-12-29 14:19",
    "thinking": "The data suggests dark matter may have a core-cusp transition and a near-flat density profile, but the results are inconsistent between different galaxy types. While MOND performs better on some metrics, it fails in others. The lack of a clear dark matter signal in gamma rays and the challenges with self-interacting and fuzzy dark matter models indicate the true nature of dark matter remains elusive.",
@@ -140853,6 +140822,48 @@
    "still_wrong": [
     "The hypothesis repeats an earlier idea (100% the same words): \"Velocity dispersion profiles in dwarf galaxy cores will show a transition radius of 0.3-0.7 kpc for SIDM with 0.12 cm\u00b2/g cross-section, detectable in Gaia DR6 d\". Give a different one."
    ]
+  },
+  {
+   "time": "2026-12-30 19:41",
+   "thinking": "The data suggests dark matter halos have cores with sharp transitions to cusps, favoring self-interacting dark matter (SIDM) over collisionless CDM. However, MOND's total likelihood and velocity dispersion in wide binaries contradict modified gravity. The key ambiguity is whether SIDM's velocity-dependent cross-sections can explain both dwarf galaxies and clusters without conflicting with observations.",
+   "hypothesis": "Velocity dispersion profiles in galaxy clusters above 150 kpc will show a cusp (rho ~ 1/r), refuting SIDM's predicted core formation with a 0.12 cm\u00b2/g cross-section at 198 km/s.",
+   "needs": [
+    "Velocity dispersion profiles in dwarf galaxy cores to confirm sharp core-cusp transitions",
+    "Measurements of SIDM cross-sections at velocities <198 km/s in cluster environments",
+    "Core-cusp transition radii in galaxy clusters using Gaia DR6 data"
+   ],
+   "arxiv": [
+    [
+     "1812.06891v2",
+     "Evolution of dark matter velocity dispersion"
+    ],
+    [
+     "2102.06215v2",
+     "The Cosmological Evolution of Self-interacting Dark Matter"
+    ],
+    [
+     "2011.07718v2",
+     "Super Interacting Dark Sector: An Improvement on Self-Interacting Dark Matter via Scaling Relations of Galaxy Clusters"
+    ],
+    [
+     "2203.11962v2",
+     "Self-Interacting Dark Matter from Gravitational Scattering"
+    ]
+   ],
+   "wikipedia": "Self-interacting dark matter",
+   "takeaways": null,
+   "next_test": null,
+   "dataset_queries": [
+    "Gaia DR6 velocity dispersion data for dwarf galaxy cores",
+    "Chandra/XMM-Newton cluster velocity dispersion catalogs"
+   ],
+   "model": "Qwen3-8B",
+   "corrected": [
+    "The hypothesis repeats an earlier idea (100% the same words): \"Velocity dispersion profiles in galaxy clusters above 150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with a 0\". Give a different one."
+   ],
+   "still_wrong": [
+    "The hypothesis repeats an earlier idea (100% the same words): \"Velocity dispersion profiles in galaxy clusters above 150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with a 0\". Give a different one."
+   ]
   }
  ],
  "feeds_done_queries": [
@@ -141126,6 +141137,8 @@
   "SDSS galaxy cluster velocity dispersion",
   "HST dwarf galaxy density profiles",
   "HI intensity mapping of dwarf galaxy halos",
-  "Simulated SIDM velocity dispersion profiles"
+  "Simulated SIDM velocity dispersion profiles",
+  "Gaia DR6 velocity dispersion data for dwarf galaxy cores",
+  "Chandra/XMM-Newton cluster velocity dispersion catalogs"
  ]
 }

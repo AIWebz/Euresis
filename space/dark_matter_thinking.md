@@ -2,6 +2,22 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-30 19:41 UTC
+
+**Thinking:** The data suggests dark matter halos have cores with sharp transitions to cusps, favoring self-interacting dark matter (SIDM) over collisionless CDM. However, MOND's total likelihood and velocity dispersion in wide binaries contradict modified gravity. The key ambiguity is whether SIDM's velocity-dependent cross-sections can explain both dwarf galaxies and clusters without conflicting with observations.
+
+**Hypothesis:** Velocity dispersion profiles in galaxy clusters above 150 kpc will show a cusp (rho ~ 1/r), refuting SIDM's predicted core formation with a 0.12 cm²/g cross-section at 198 km/s.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters above 150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with a 0". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters above 150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with a 0". Give a different one.
+
+**What it needs:** Velocity dispersion profiles in dwarf galaxy cores to confirm sharp core-cusp transitions; Measurements of SIDM cross-sections at velocities <198 km/s in cluster environments; Core-cusp transition radii in galaxy clusters using Gaia DR6 data
+
+**Papers it read:** [Evolution of dark matter velocity dispersion](https://arxiv.org/abs/1812.06891v2); [The Cosmological Evolution of Self-interacting Dark Matter](https://arxiv.org/abs/2102.06215v2); [Super Interacting Dark Sector: An Improvement on Self-Interacting Dark Matter via Scaling Relations of Galaxy Clusters](https://arxiv.org/abs/2011.07718v2); [Self-Interacting Dark Matter from Gravitational Scattering](https://arxiv.org/abs/2203.11962v2)
+
+**Datasets it went looking for:** Gaia DR6 velocity dispersion data for dwarf galaxy cores; Chandra/XMM-Newton cluster velocity dispersion catalogs
+
 ## 2026-12-30 19:07 UTC
 
 **Thinking:** The results suggest dark matter halos have a core with a sharp transition to r^-2, consistent with self-interacting dark matter (SIDM) but not cold dark matter (CDM) cusps. Ambiguity remains in whether SIDM cross-sections are velocity-dependent and how supernova feedback interacts with core formation.
@@ -1280,23 +1296,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Conduct a detailed analysis of the GD-1 stellar stream density gap to determine if it is indeed caused by a dark subhalo encounter, using public data and advanced gravitational lensing techniques.
 
 **Datasets it went looking for:** SDSS galaxy cluster kinematics; Gaia DR3 dark matter debris distribution; HST galaxy density profiles
-
-## 2026-12-29 13:49 UTC
-
-**Thinking:** The data suggests that dark matter may have a cored structure rather than a cuspy one, with a sharp transition to a power-law density profile. However, the results are inconsistent across different datasets and models, indicating that the nature of dark matter remains unresolved. The preference for MOND in some cases and dark matter in others highlights the complexity of the problem.
-
-**Hypothesis:** Dark matter may exhibit a cored density profile with a sharp transition to a power-law distribution, and this structure could be influenced by non-thermal support mechanisms.
-
-**What it needs:** Detailed measurements of dark matter density profiles in galaxy clusters; Observations of dark matter substructure in dwarf galaxies; High-resolution data on the kinematics of stars in the outskirts of galaxies
-
-**Papers it read:** [Effective Field Theory for a Baryon-Correlated Dark Matter Profile](https://arxiv.org/abs/2605.20217v2); [CLASH-VLT: The Fifth Force in Chameleon Gravity from Joint Lensing and Kinematics Cluster Mass Profiles](https://arxiv.org/abs/2604.23631v1)
-
-**Its takeaways:**
-
-- The proposed empirical law linking dark matter to baryonic potential offers a potential resolution to small-scale issues in ΛCDM, aligning with observed rotation curves and addressing the core-cusp problem, which could influence the interpretation of dark matter halo structures in galaxy formation models.
-- The CLASH-VLT results suggest that chameleon gravity models are consistent with GR at Mpc scales, narrowing the parameter space for modified gravity theories and reinforcing the need for alternative explanations for dark matter's effects.
-
-**Next test it wants:** Conduct a joint analysis of gravitational lensing and kinematic data from galaxy clusters to further test the viability of dark matter models against modified gravity theories, focusing on the consistency of mass profiles with both observational data and theoretical predictions.
-
-**Datasets it went looking for:** Gaia DR3 halo star kinematics; SPARC galaxy rotation curves; SDSS galaxy cluster dark matter profiles
 
