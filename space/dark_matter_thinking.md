@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-30 23:49 UTC
+
+**Thinking:** The data suggests a recurring core-cusp transition in halo structures, favoring self-interacting dark matter (SIDM) with velocity-dependent cross-sections. However, MOND's poor median fit and the failure of fuzzy dark matter complicate conclusions. The key ambiguity lies in whether SIDM's core formation can explain both dwarf galaxies and galaxy clusters without contradicting observational constraints.
+
+**Hypothesis:** Velocity dispersion profiles in galaxy clusters above 150 kpc will show a core-cusp transition at 100-200 kpc, detectable via SDSS data, contradicting NFW's cusp prediction if SIDM cross-sections are velocity-dependent.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (93% the same words): "Velocity dispersion profiles in galaxy clusters above 150 kpc will show a core with a transition radius of 100-200 kpc, detectable via SDSS data, contradicting ". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (93% the same words): "Velocity dispersion profiles in galaxy clusters above 150 kpc will show a core with a transition radius of 100-200 kpc, detectable via SDSS data, contradicting ". Give a different one.
+
+**What it needs:** Precise velocity dispersion measurements in galaxy clusters at 100-200 kpc; Cross-section constraints for SIDM at cluster velocities; Redshift surveys of dwarf galaxy cores for density discontinuities
+
+**Papers it read:** [Testing self-interacting dark matter with galaxy warps](https://arxiv.org/abs/1911.04497v2); [Persistence of Warm Dark Matter Signatures in $z=6$ Quasar Proximity Zones in a Photoheated Intergalactic Medium](https://arxiv.org/abs/2612.31493v1); [Spectral Information in the Sterile-Neutrino Decay Line](https://arxiv.org/abs/2612.30608v1); [Millicharged Fermions as Dark Matter: Theoretical Modeling and Experimental Detection](https://arxiv.org/abs/2611.22807v1); [Boson-Fermion Atomic Dark Matter](https://arxiv.org/abs/2610.09592v1)
+
+**Its takeaways:**
+
+- This study suggests that self-interacting dark matter could explain galaxy warps, which may help refine constraints on dark matter self-interaction cross-sections in our results.
+- Warm dark matter signatures persist in quasar proximity zones, indicating that WDM may still be viable, which could challenge CDM models and influence our understanding of structure formation.
+- Sterile-neutrino decay lines retain spectral information about dark matter production, which could provide new ways to test dark matter models against observational data.
+- Millicharged fermions offer a new framework for dark matter, with implications for halo dynamics and detection methods, which could complement or challenge existing dark matter models.
+
+**Next test it wants:** Measure the impact of self-interacting dark matter on the kinematics of dwarf galaxy satellites using Gaia DR3 data to test the cross-section predictions.
+
+**Datasets it went looking for:** SDSS DR18 velocity dispersion profiles; Gaia DR3 dwarf galaxy kinematics; Chandra X-ray cluster mass distributions
+
 ## 2026-12-30 23:26 UTC
 
 **Thinking:** The results suggest dark matter may have velocity-dependent self-interactions (SIDM) producing cores in halos, but MOND's success in rotation curves complicates this. The recurring halo shape with a sharp core-cusp transition favors SIDM over NFW, yet gamma-ray and dwarf galaxy data contradict annihilation or fuzzy dark matter. The ambiguity lies in reconciling SIDM's core predictions with the lack of clear velocity dispersion signatures in clusters.
@@ -1308,23 +1333,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **What it needs:** High-resolution density profiles of galaxy clusters with known baryonic feedback; Dark matter annihilation signals from dwarf galaxies with precise mass measurements; Observations of tidal disruption in dark matter subhalos within stellar streams
 
 **Datasets it went looking for:** SDSS galaxy cluster density profiles; Fermi-LAT dwarf galaxy gamma-ray data; Gaia stellar stream tidal disruption events
-
-## 2026-12-29 18:10 UTC
-
-**Thinking:** The data suggests dark matter may have a core-cusp transition and non-thermal support, but the nature of dark matter remains ambiguous. While MOND performs poorly in median fits, it still shows promise in certain scenarios. The results are inconclusive about the existence of dark matter versus modified gravity.
-
-**Hypothesis:** Dark matter exhibits a core-cusp transition and non-thermal support, which could explain the observed density profiles in galaxies.
-
-**What it needs:** Detailed observations of dark matter substructure in galaxy clusters; Precise measurements of dark matter density profiles in different galactic environments; High-resolution simulations of dark matter with non-thermal support
-
-**Papers it read:** [Do intervening clusters significantly enhance the millilensing probability for distant compact radio sources?](https://arxiv.org/abs/2612.25326v1); [How heavy can thermal self-interacting dark matter be?](https://arxiv.org/abs/2612.19291v1)
-
-**Its takeaways:**
-
-- This abstract suggests that dark matter models with different predictions for low-mass halos can be tested through millilensing of compact radio sources, which could help determine the correct dark matter model and subhalo density profile.
-- This abstract indicates that the mass of self-interacting dark matter is constrained by the shape of the velocity dependence, which could refine our understanding of dark matter interactions and its implications for halo structures.
-
-**Next test it wants:** Conduct a detailed analysis of the gravitational lensing effects on compact radio sources to determine the subhalo density profile and test the predictions of different dark matter models.
-
-**Datasets it went looking for:** Gaia DR3 halo star distribution; Dark Energy Survey galaxy cluster data; SDSS dark matter halo profiles
 
