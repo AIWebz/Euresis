@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-30 00:35 UTC
+
+**Thinking:** The data suggests dark matter halos have a near-flat core with a sharp transition to r^-2, aligning with self-interacting dark matter (SIDM) predictions. However, the core-cusp transition remains ambiguous due to conflicting results between galaxy clusters and individual systems. MOND's better likelihood contrasts with its poor median fit, leaving modified gravity unproven.
+
+**Hypothesis:** Dark matter halos exhibit a core with a sharp density transition at ~10^11 solar masses, detectable via velocity dispersion profiles in galaxy clusters, with SIDM cross-sections of 0.12 cm²/g at 198 km/s.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (92% the same words): "The core-cusp transition in galaxy clusters occurs at a critical mass of 1e12 solar masses, with SIDM cross-sections exceeding 0.12 cm²/g at 198 km/s, detectabl". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (92% the same words): "The core-cusp transition in galaxy clusters occurs at a critical mass of 1e12 solar masses, with SIDM cross-sections exceeding 0.12 cm²/g at 198 km/s, detectabl". Give a different one.
+
+**What it needs:** Velocity dispersion measurements of galaxy clusters at 10^11 solar masses; SIDM cross-section constraints from dwarf galaxy dynamics; Dark matter halo mass profiles from JWST observations
+
+**Papers it read:** [The Dark Matter Distribution in Galaxy Cluster Cores](https://arxiv.org/abs/0303313v1); [Density profiles and clustering of dark halos and clusters of galaxies](https://arxiv.org/abs/0207202v1); [The dark matter halos of massive, relaxed galaxy clusters observed with Chandra](https://arxiv.org/abs/0610038v2); [The diverse density profiles of galaxy clusters with self-interacting dark matter plus baryons](https://arxiv.org/abs/1711.09096v2)
+
+**Its takeaways:**
+
+- Galaxy cluster mass distributions support the cold dark matter model but highlight complexities in distinguishing cool components, which affects mass profile interpretations.
+- Density profiles of dark halos show universal patterns, with simulations and observations aligning, suggesting a consistent structure formation mechanism.
+- Chandra observations confirm that most galaxy clusters follow the NFW model for dark matter halos, ruling out simpler models like the singular isothermal sphere.
+- Self-interacting dark matter introduces diversity in density profiles due to interactions with baryons, which can be modeled using Jeans analysis.
+
+**Next test it wants:** Measurements of dark matter halo shapes using wide binary stars to test Newtonian gravity at low accelerations and assess the viability of modified gravity theories.
+
+**Datasets it went looking for:** SDSS-IV galaxy cluster velocity data; Gaia DR3 halo kinematics; JWST galaxy mass profiles
+
 ## 2026-12-30 00:01 UTC
 
 **Thinking:** The data suggests dark matter may have a near-flat core with a sharp transition to a power-law profile, consistent with self-interactions, but the core-cusp debate remains unresolved. MOND's total likelihood is better but has poor median fits, while SIDM's cross-section constraints are tentative. The recurring winner in halo shape analyses hints at a universal profile, but its origin (SIDM vs. baryonic feedback) is unclear.
@@ -1161,25 +1186,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Conduct a detailed analysis of the gravitational lensing effects on dwarf galaxies in voids to determine if dark matter halos can host them despite observational challenges.
 
 **Datasets it went looking for:** Gaia DR3 stellar stream data; Rotation curves of low surface brightness galaxies; Dark matter halo mass distribution in galaxy clusters
-
-## 2026-12-28 18:47 UTC
-
-**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and data sets. MOND performs better in some cases, but fails in others, indicating that the true nature of dark matter remains unresolved.
-
-**Hypothesis:** Dark matter halos exhibit a core-cusp transition with a sharp density profile, but the exact parameters depend on galaxy mass and environment.
-
-**What it needs:** Detailed velocity dispersion measurements in galaxy clusters; High-resolution simulations of dark matter halo formation with varying initial conditions; Observations of dwarf galaxy rotation curves at low accelerations
-
-**Papers it read:** [Testing Galaxy Formation and Dark Matter with Low Surface Brightness Galaxies](https://arxiv.org/abs/2103.05003v1); [Dark Coincidences: Small-Scale Solutions with Refracted Gravity and MOND](https://arxiv.org/abs/2301.07115v1); [Measures of luminous and dark matter in galaxies across time](https://arxiv.org/abs/2411.07605v1); [Dark matters on the scale of galaxies](https://arxiv.org/abs/2007.15539v1); [The Distribution of Dark Matter in Galaxies: Constant-Density Dark Halos Envelop the Stellar Disks](https://arxiv.org/abs/0011079v1); [Detecting the Figure Rotation of Dark Matter Halos with Tidal Streams](https://arxiv.org/abs/2009.09004v2); [The dark matter is mostly an axion BEC](https://arxiv.org/abs/1012.1553v1); [Constraints on the Structure of Dark Matter Halos from the Rotation Curves of Low Surface Brightness Galaxies](https://arxiv.org/abs/9911372v1)
-
-**Its takeaways:**
-
-- The failure of dark matter models to predict galaxy properties suggests the need for alternative theories like MOND.
-- ΛCDM faces challenges on galaxy scales, indicating possible issues with dark matter or the need for additional physics.
-- The standard model of dark matter has successes but also inconsistencies, highlighting the need for robust mass measurements.
-- Dark matter halos are essential in modern cosmological models, but their properties remain elusive and under debate.
-
-**Next test it wants:** Conduct a detailed analysis of gamma-ray emissions from dwarf galaxies to further test dark matter annihilation hypotheses.
-
-**Datasets it went looking for:** Gaia DR3 galaxy cluster kinematics; SDSS galaxy rotation curves; HST dwarf galaxy mass profiles
 

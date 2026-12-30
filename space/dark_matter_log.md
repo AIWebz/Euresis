@@ -761,3 +761,5 @@
 - 2026-12-30 00:01 dark-matter data feeds: 2623 datasets read so far, 0 confirmed relations this slice
 - 2026-12-30 00:23 segment end: 20819 halo shapes tried, 199 beat the standard models on half A (1829 s)
 - 2026-12-30 00:23 segment start (budget 22 min; 20819 halo shapes tried so far)
+- 2026-12-30 00:35 THINKING: Dark matter halos exhibit a core with a sharp density transition at ~10^11 solar masses, detectable via velocity dispersion profiles in galaxy clusters, with SIDM cross-sections of 0.12 cm²/g at 198 k — needs: Velocity dispersion measurements of galaxy clusters at 10^11 solar masses; SIDM cross-section constraints from dwarf galaxy dynamics; Dark matter halo mass profiles from JWST observations — read 4 new arXiv papers (679 s)
+- 2026-12-30 00:35 dark-matter data feeds: 2623 datasets read so far, 0 confirmed relations this slice
