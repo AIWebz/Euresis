@@ -2,6 +2,20 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-30 22:57 UTC
+
+**Thinking:** The results suggest a preference for dark matter halos with cores (flat density at the center) over cusps (steep central density), especially in lower mass systems. However, the mixed outcomes between models and the unresolved tension between MOND's total likelihood and individual galaxy fits leave ambiguity. The recurring core structure in halo shapes points toward non-thermal support or self-interaction, but the exact mechanism remains unclear.
+
+**Hypothesis:** Dark matter halos in dwarf galaxies exhibit a sharp core-cusp transition at ~0.5-1.5 kpc radii, detectable via velocity dispersion profiles in the Sloan Digital Sky Survey (SDSS), contradicting NFW's cusp prediction.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (64% the same words): "Velocity dispersion profiles in galaxy clusters above 150 kpc will show a core with a transition radius of 100-200 kpc, detectable via SDSS data, contradicting ". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (64% the same words): "Velocity dispersion profiles in galaxy clusters above 150 kpc will show a core with a transition radius of 100-200 kpc, detectable via SDSS data, contradicting ". Give a different one.
+
+**What it needs:** Velocity dispersion data for dwarf galaxy cores; High-resolution lensing measurements of galaxy clusters; Cross-section constraints from SIDM simulations
+
+**Datasets it went looking for:** SDSS velocity dispersion profiles for dwarf galaxies; Gaia DR3 halo kinematics; LZ dark matter detection limits
+
 ## 2026-12-30 22:24 UTC
 
 **Thinking:** The recurring halo structure with a core and sharp transition to r^-2 suggests self-interacting dark matter (SIDM) with velocity-dependent cross-sections, but MOND's failure in wide binary tests and gamma-ray constraints favor real dark matter. The core-cusp ambiguity remains unresolved without clearer velocity dispersion data.
@@ -1298,23 +1312,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **What it needs:** Detailed analysis of dark matter halo structure in galaxy clusters; More data on non-thermal support in dark matter halos; Observations of dark matter substructure in dwarf galaxies
 
 **Datasets it went looking for:** Galaxy cluster dark matter halo profiles; Non-thermal dark matter support measurements; Dwarf galaxy substructure data
-
-## 2026-12-29 17:08 UTC
-
-**Thinking:** The data suggests dark matter may have a core-cusp transition, with some evidence for cored halos, but the results are mixed. MOND performs poorly in median fits but is favored in some cases. Further investigation is needed to determine the nature of dark matter's density profile and its interaction with baryonic matter.
-
-**Hypothesis:** Dark matter halos exhibit a core-cusp transition influenced by baryonic processes such as supernova feedback and tidal heating, which could explain the observed variations in density profiles.
-
-**What it needs:** Data on dark matter density profiles in galaxy clusters; Observations of tidal heating effects on dark matter halos; Measurements of dark matter substructure in galaxy clusters
-
-**Papers it read:** [Galactic halos of self-interacting dark matter](https://arxiv.org/abs/9912558v1); [DarkSUSY 6 : An Advanced Tool to Compute Dark Matter Properties Numerically](https://arxiv.org/abs/1802.03399v2)
-
-**Its takeaways:**
-
-- Dark matter self-interactions can reduce central concentration in galactic halos, which helps address discrepancies in the standard cold dark matter model.
-- DarkSUSY 6 provides advanced computational tools to predict dark matter properties, aiding in the analysis of astrophysical signals from dark matter candidates.
-
-**Next test it wants:** Conduct a detailed analysis of the gamma-ray emissions from dwarf galaxies using the latest data to further constrain dark matter annihilation models.
-
-**Datasets it went looking for:** Dark matter halo profiles in galaxy clusters; Tidal heating effects on dark matter halos; Substructure detection in galaxy clusters
 
