@@ -2,6 +2,29 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-30 14:47 UTC
+
+**Thinking:** The recurring halo shape with a near-flat core and sharp transition to r^-2 suggests self-interactions or non-thermal support. However, SIDM's cross-section consistency is limited, and MOND's failure in wide binaries complicates alternative gravity. The data doesn't conclusively favor dark matter or modified gravity, but the core-cusp ambiguity remains unresolved.
+
+**Hypothesis:** The velocity dispersion profiles of galaxy clusters above 150 kpc radii will exhibit a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with a 0.12 cm²/g cross-section at 198 km/s.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters above 150 kpc radii will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation wi". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters above 150 kpc radii will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation wi". Give a different one.
+
+**What it needs:** Velocity dispersion data for galaxy clusters above 150 kpc; Precise SIDM cross-section measurements at varying velocities; Detailed GD-1 stellar stream subhalo mass distribution
+
+**Papers it read:** [Star Clusters, Self-Interacting Dark Matter Halos and Black Hole Cusps: The Fluid Conduction Model and its Extension to General Relativity](https://arxiv.org/abs/1809.02618v1); [Constraints on dark matter self-interaction from the internal density profiles of X-COP galaxy clusters](https://arxiv.org/abs/2205.01123v1)
+
+**Its takeaways:**
+
+- The fluid conduction model provides insights into the dynamics of star clusters and self-interacting dark matter halos, which could refine our understanding of dark matter's role in galaxy formation and structure.
+- The internal density profiles of X-COP galaxy clusters suggest constraints on dark matter self-interaction, indicating that self-interacting dark matter may flatten central density profiles, which could help distinguish between different dark matter models.
+
+**Next test it wants:** Conduct a detailed analysis of the density profiles of galaxy clusters using the latest observational data to further constrain dark matter self-interaction cross-sections and compare with theoretical predictions.
+
+**Datasets it went looking for:** Velocity dispersion profiles of galaxy clusters; Gaia DR3 stellar stream data
+
 ## 2026-12-30 14:15 UTC
 
 **Thinking:** The results favor a dark matter halo with a near-flat core transitioning sharply to a cuspy outer profile (rho ~ r^-2), consistent with self-interacting dark matter (SIDM) self-interactions. However, MOND/RAR's overall fit and velocity dispersion data favor Newtonian gravity, creating ambiguity. The core-cusp transition's dependence on galaxy mass and SIDM cross-section remains unresolved.
@@ -1246,24 +1269,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Conduct a detailed analysis of the gamma-ray emissions from dwarf galaxies to further investigate dark matter annihilation signals.
 
 **Datasets it went looking for:** Gaia DR3 stellar stream data; SDSS galaxy rotation curves; LZ dark matter detection limits
-
-## 2026-12-29 09:07 UTC
-
-**Thinking:** The data suggests dark matter may have a cored structure rather than a cuspy one, with some support for self-interacting dark matter. However, MOND and RAR perform better overall, and the lack of gamma-ray excess and Newtonian gravity at low accelerations complicates the picture. The results are inconclusive, with no clear resolution between dark matter models and modified gravity.
-
-**Hypothesis:** Dark matter halos have a near-flat core with a sharp transition to a rho ~ r^-2 profile, and self-interacting dark matter with a cross-section of ~0.12 cm²/g at ~198 km/s could explain some observed phenomena.
-
-**What it needs:** Detailed velocity dispersion measurements in galaxy clusters to test dark matter halo structure; High-resolution dark matter substructure detection data from surveys like DES or LSST; More gamma-ray data from dwarf galaxies to test dark matter annihilation
-
-**Papers it read:** [The dark matter halos of spheroidal galaxies and clusters of galaxies](https://arxiv.org/abs/0311052v1); [Measurement of the dark matter velocity anisotropy profile in galaxy clusters](https://arxiv.org/abs/0810.3676v1); [Seeking Observable Imprints of Small-Scale Structure on the Properties of Dark Matter Haloes](https://arxiv.org/abs/1309.1591v1)
-
-**Its takeaways:**
-
-- These results suggest that dark matter in early-type galaxies and clusters can be constrained through lensing and dynamical analysis, aligning with the observed mass-to-light ratios and density profiles, which may support or challenge existing dark matter models.
-- The velocity anisotropy of dark matter in galaxy clusters indicates a complex dynamic behavior, with radial velocities dominating over tangential ones, providing insights into the structure and evolution of dark matter halos.
-- The presence of small-scale dark matter structures may influence galaxy formation, but their observational detection remains challenging, offering a potential test for the Cold Dark Matter model.
-
-**Next test it wants:** Measure the velocity anisotropy in a larger sample of galaxy clusters to confirm the observed trends and assess their implications for dark matter models.
-
-**Datasets it went looking for:** Gaia DR3 stellar stream data for dark subhalo encounters; Dark matter velocity dispersion measurements from galaxy clusters; Gamma-ray excess data from dwarf galaxies
 
