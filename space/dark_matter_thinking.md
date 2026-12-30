@@ -2,6 +2,34 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-30 16:47 UTC
+
+**Thinking:** The data suggests a recurring halo structure with a near-flat core and sharp transition to r^-2, favoring SIDM's core formation. However, MOND's performance is mixed, and core-cusp ambiguity remains. The key ambiguity is whether self-interactions or supernova feedback explain the cores.
+
+**Hypothesis:** The velocity dispersion profiles of dwarf galaxy cores will show a transition radius of 0.5-1.5 kpc with SIDM's 0.12 cm²/g cross-section, detectable in upcoming Gaia DR6 data.
+
+**What it needs:** Velocity dispersion measurements in dwarf galaxy cores from Gaia DR6; Cross-section constraints from X-COP clusters; Evidence of supernova feedback in galaxy cores
+
+**Papers it read:** [Predicting the frequencies of young and of tiny galaxies](https://arxiv.org/abs/1103.5349v1); [Discrete Supernovae and the Limits of Continuous Models in Low-Mass Dark Matter Halos](https://arxiv.org/abs/2611.15335v1); [Where Did the Outskirts Go? Outer Stellar Haloes as a Sensitive Probe of Supernova Feedback](https://arxiv.org/abs/2103.09833v3); [The recycling of gas and metals in galaxy formation: predictions of a dynamical feedback model](https://arxiv.org/abs/0701407v2)
+
+**Its takeaways:**
+
+- The galaxy formation model highlights the role of gas accretion and feedback mechanisms in shaping the stellar mass distribution in halos, which aligns with findings on the importance of dark matter halo properties in galaxy formation.
+- Discrete supernovae in low-mass halos can significantly affect gas dynamics, suggesting that continuous models may not accurately represent feedback in these environments, which could influence dark matter halo structure predictions.
+- The discrepancy in stellar halo outskirts between simulations and observations points to the need for more accurate supernova feedback models, which could impact the inferred dark matter halo profiles.
+- A dynamical feedback model incorporating supernova-driven galactic winds aligns with observed galaxy luminosity functions, indicating that feedback mechanisms are crucial for understanding the role of dark matter in galaxy formation.
+- Self-interacting dark matter models are consistent with certain halo properties but require further testing, suggesting potential avenues for refining dark matter theories.
+- Fuzzy dark matter fails to explain observed galaxy cores, indicating limitations in its ability to account for dark matter's role in galaxy formation.
+- Newtonian gravity at low accelerations supports the existence of dark matter over modified gravity theories, reinforcing the need for dark matter in galaxy dynamics.
+- The absence of gamma-ray excess from dwarf galaxies suggests that dark matter annihilation is not the dominant process in these systems.
+- Dwarf galaxies are dominated by dark matter, reinforcing the necessity of dark matter in explaining their mass distributions.
+- The LZ detector's limits suggest that dark matter particle masses are not within the range that could be detected by current experiments, highlighting the need for more sensitive instruments.
+- The GD-1 stellar stream's density gap suggests the presence of dark subhalos, supporting the idea that dark matter structures can influence galactic dynamics.
+
+**Next test it wants:** Conduct a detailed analysis of the kinematics of dwarf galaxy satellites to test the predictions of self-interacting dark matter models against observed velocity dispersion profiles.
+
+**Datasets it went looking for:** Gaia DR6 velocity dispersion profiles; X-COP cluster density profiles; LZ detector data on SIDM limits
+
 ## 2026-12-30 16:11 UTC
 
 **Thinking:** The results suggest dark matter halos have a core with a sharp transition to a cuspy profile, possibly due to self-interactions or non-thermal support. However, the inconsistency between MOND's poor median fit and the preference for cores in some galaxies remains unresolved. The recurring winner in halo shape analysis hints at a universal core-cusp transition, but its origin (SIDM, feedback, or modified gravity) is ambiguous.
@@ -1252,25 +1280,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Analyze the kinematics of GD-1 stellar stream to determine if the density gap is caused by a dark subhalo encounter or other phenomena, providing insight into dark matter distribution and interactions.
 
 **Datasets it went looking for:** SDSS galaxy rotation curves with stellar mass estimates; HST observations of dwarf galaxy kinematics; Gaia DR3 stellar stream data with dark matter subhalo models
-
-## 2026-12-29 11:01 UTC
-
-**Thinking:** The data suggests dark matter may have a core-cusp transition, with some evidence for cored halos, but the results are mixed. MOND performs poorly in median fits but has the best total likelihood. There is no clear evidence for dark matter annihilation or self-interaction, but some hints for non-thermal support. The results remain inconclusive.
-
-**Hypothesis:** Dark matter may have a core-cusp transition driven by non-thermal support, with a density profile that transitions from nearly flat to a power law.
-
-**What it needs:** Detailed velocity dispersion measurements in galaxy clusters; High-resolution dark matter substructure detection in dwarf galaxies; Observations of dark matter halo profiles in clusters with non-thermal support
-
-**Papers it read:** [Halo formation and evolution in scalar field dark matter and cold dark matter: New insights from the fluid approach](https://arxiv.org/abs/2305.12982v3); [The MOND research program: A white paper on status and prospects](https://arxiv.org/abs/2612.15663v1); [Testing Refracted Gravity with the kinematics of stacked galaxy clusters](https://arxiv.org/abs/2610.06841v2); [Probing the dynamics of extreme galaxies I. Dark matter content in ultra-diffuse galaxies](https://arxiv.org/abs/2609.10700v2); [On the physical origin of the radial acceleration relation](https://arxiv.org/abs/2608.19245v3)
-
-**Its takeaways:**
-
-- The SFDM-TF model shows potential to resolve the cusp-core problem, but discrepancies in simulations suggest the need for more accurate fluid approaches.
-- MOND offers a framework to explain galaxy dynamics without dark matter, but its success is challenged by the need for new physics at low accelerations.
-- Refracted Gravity attempts to mimic dark matter through modified gravity, but further testing is needed to validate its behavior in galaxy clusters.
-- Ultra-diffuse galaxies suggest dark matter may have complex properties, and alternative models like fuzzy dark matter are not yet supported by observations.
-
-**Next test it wants:** Test MOND predictions against high-resolution kinematics of ultra-diffuse galaxies to determine if modified gravity can explain their dynamics without dark matter.
-
-**Datasets it went looking for:** Gaia DR3 halo star velocity data; SDSS galaxy cluster dark matter profiles; FIRE-2 simulations with self-interacting dark matter
 
