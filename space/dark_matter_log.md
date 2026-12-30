@@ -775,3 +775,4 @@
 - 2026-12-30 01:47 segment end: 20950 halo shapes tried, 200 beat the standard models on half A (1818 s)
 - 2026-12-30 01:47 segment start (budget 30 min; 20950 halo shapes tried so far)
 - 2026-12-30 01:59 THINKING: The GD-1 stellar stream's density gap will show a dark subhalo encounter at 5-10 kpc radius, refutable by data showing no such gap or inconsistent subhalo mass ranges. — needs: Dark matter subhalo mass estimates from GD-1; SIDM cross-section constraints in cluster environments; Velocity dispersion profiles of GD-1 at 5-10 kpc — read 0 new arXiv papers (681 s)
+- 2026-12-30 02:00 dark-matter data feeds: 2624 datasets read so far, 4 confirmed relations this slice
