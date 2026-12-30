@@ -133993,6 +133993,56 @@
    "median": 3.989,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm Dark Matter with Combined Decay": {
+   "expr": "1/(x*(1+x)**2*exp(-x**2/12.0)*(1 + x**2)**(-0.25))",
+   "why": "not a valid halo density"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2.11,2.81,0.19)": {
+   "expr": "x**(-0.19)*(1+x**2.11)**((0.19-2.81)/2.11)",
+   "median": 2.235,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(4.29,1.92,1.08) with cut-off at 20.7 r_s": {
+   "expr": "x**(-1.08)*(1+x**4.29)**((1.08-1.92)/4.29)*exp(-x/20.7)",
+   "median": 2.385,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(0.88,3.61,0.69)": {
+   "expr": "x**(-0.69)*(1+x**0.88)**((0.69-3.61)/0.88)",
+   "median": 2.743,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Fuzzy Dark Matter with Modified Logarith": {
+   "expr": "1/(x*(1+x)**2*exp(-x/15.0)*sqrt(1 + (log(1+x)**2)/12.0))",
+   "why": "not a valid halo density"
+  },
+  "model: Warm Dark Matter with Combined Logarithm": {
+   "expr": "1/(x*(1+x)**2*sqrt(1 + (log(1+x)**2)/14.0))",
+   "median": 2.502,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Baryonic Feedback with Logarithmic Decay #22900": {
+   "expr": "1/(x*(1+x)**2*sqrt(1 + (log(1+x)**2)/16.0))",
+   "median": 2.508,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(0.78,2.48,0.63) with cut-off at 4.5 r_s": {
+   "expr": "x**(-0.63)*(1+x**0.78)**((0.63-2.48)/0.78)*exp(-x/4.5)",
+   "median": 3.088,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2.48,3.79,0.16)": {
+   "expr": "x**(-0.16)*(1+x**2.48)**((0.16-3.79)/2.48)",
+   "median": 4.15,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
