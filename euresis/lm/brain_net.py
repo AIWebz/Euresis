@@ -247,17 +247,21 @@ def load_weights():
     return params, cfg
 
 
-def train(cfg: BrainConfig | None = None, batch=16, micro=4, lr=1e-3, total_tokens=2_000_000_000, warmup=1000,
+def train(cfg: BrainConfig | None = None, batch=16, micro=1, lr=1e-3, total_tokens=2_000_000_000, warmup=1000,
           ckpt_minutes=20, eval_every=100, hours=None, log=print):
     """Train or resume. total_tokens sets the length of the learning-rate schedule (default 2 B tokens). Each step
     sums gradients over batch/micro slices of `micro` sequences, recomputing activations in the backward pass, so the
-    whole process stays near 1 GB and never competes with discovery for memory."""
+    whole process stays near 1.3 GB (measured) and never competes with discovery for memory."""
     import jax
     import jax.numpy as jnp
     import optax
 
     cfg = cfg or BrainConfig()
     pin_to_training_core()
+    try:                                                  # if memory ever runs out, the kernel stops training first,
+        Path("/proc/self/oom_score_adj").write_text("1000")   # never discovery; the supervisor restarts it later
+    except OSError:
+        pass
     data = np.memmap(DATA_DIR / "train.bin", dtype=np.uint16, mode="r")
     test = np.memmap(DATA_DIR / "test.bin", dtype=np.uint16, mode="r")
     steps = total_tokens // (batch * cfg.ctx)
@@ -316,7 +320,7 @@ def train(cfg: BrainConfig | None = None, batch=16, micro=4, lr=1e-3, total_toke
     t_end = time.time() + hours * 3600 if hours else float("inf")
     last_ckpt, losses = time.time(), []
     while step < steps and time.time() < t_end:
-        if PAUSE.exists() or _mem_free_gb() < 1.0:            # discovery needs the memory, or someone asked to pause
+        if PAUSE.exists() or _mem_free_gb() < 0.5:            # discovery needs the memory, or someone asked to pause
             checkpoint()
             log("memory short or pause requested — saved; exiting so the memory is free (the daemon restarts me)")
             return
@@ -344,7 +348,7 @@ def train(cfg: BrainConfig | None = None, batch=16, micro=4, lr=1e-3, total_toke
     log(f"stopped at step {step} ({seen / 1e6:.1f} M tokens)")
 
 
-def supervise(min_free_gb=4.0, log=print):
+def supervise(min_free_gb=2.0, log=print):
     """Keep training going for as long as Euresis runs: start a training process whenever enough memory is free,
     and start it again after it steps aside (it exits when discovery needs the memory). Stops when data/brain/pause
     exists. This process itself uses ~30 MB."""
