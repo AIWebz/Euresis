@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-30 15:21 UTC
+
+**Thinking:** The data suggests dark matter halos have a near-flat core with a sharp transition to r^-2, consistent with self-interacting dark matter (SIDM) but not cold dark matter (CDM) cusps. However, MOND's failure in gamma-ray and velocity dispersion tests weakens its viability. The ambiguity lies in whether SIDM's velocity-dependent cross-section can explain both galaxy and cluster-scale structures without contradiction.
+
+**Hypothesis:** The velocity dispersion profiles of galaxy clusters above 150 kpc will exhibit a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with a 0.12 cm²/g cross-section at 198 km/s.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters above 150 kpc radii will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation wi". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters above 150 kpc radii will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation wi". Give a different one.
+
+**What it needs:** Velocity dispersion data for galaxy clusters beyond 150 kpc; Cross-sectional velocity dependence measurements in dwarf galaxies; Dark subhalo mass distribution in GD-1 stellar stream
+
+**Papers it read:** [Self-Interacting Dark Matter: From Particle Physics Theories to Structure Formation Simulations](https://arxiv.org/abs/2610.16968v4); [Combined constraints on dark photons from high-energy collisions, cosmology, and astrophysics](https://arxiv.org/abs/2601.15066v2); [COZMIC. III. Cosmological Zoom-in Simulations of Self-interacting Dark Matter with Suppressed Initial Conditions](https://arxiv.org/abs/2412.13065v2); [Direct detection of Higgs portal for light self-interacting dark matter](https://arxiv.org/abs/2410.20645v1)
+
+**Its takeaways:**
+
+- This work provides a unified framework for simulating self-interacting dark matter, which could help refine models that align with observed galaxy structures and dark matter distribution.
+- The study explores dark photon interactions and their implications for dark matter, offering potential constraints on dark sector models that could be tested against observational data.
+- The simulations suggest that dark photons and dark fermions can suppress matter power spectra, affecting dwarf galaxy scales, which could be compared with observational data on galaxy formation.
+- The research investigates the direct detection of sub-GeV self-interacting dark matter via the Higgs portal, providing insights into potential experimental targets for dark matter searches.
+
+**Next test it wants:** Conduct a detailed analysis of the gamma-ray emissions from dwarf galaxies to further test the hypothesis of dark matter annihilation or other dark matter interactions.
+
+**Datasets it went looking for:** SDSS-DR18 galaxy cluster velocity dispersion data; Gaia DR3 stellar stream density profiles; X-COP cluster dark matter density profiles
+
 ## 2026-12-30 14:47 UTC
 
 **Thinking:** The recurring halo shape with a near-flat core and sharp transition to r^-2 suggests self-interactions or non-thermal support. However, SIDM's cross-section consistency is limited, and MOND's failure in wide binaries complicates alternative gravity. The data doesn't conclusively favor dark matter or modified gravity, but the core-cusp ambiguity remains unresolved.
@@ -1248,25 +1273,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **What it needs:** Observational data on dark matter halo profiles in galaxy clusters with non-thermal support; Detailed velocity dispersion measurements of dark matter in galaxy clusters; High-resolution simulations of dark matter halo formation with non-thermal effects
 
 **Datasets it went looking for:** Gaia DR3 dark matter velocity dispersion data; SDSS galaxy cluster dark matter halo profiles; FIRE-2 simulations with self-interacting dark matter
-
-## 2026-12-29 09:30 UTC
-
-**Thinking:** The data suggests dark matter may have a cored profile rather than a cuspy one, with some support for non-Newtonian gravity. However, the results are inconsistent across different galaxy types and models. The best fit for some data is MOND, but it fails in other contexts. The nature of dark matter remains ambiguous, with no conclusive evidence for or against specific candidates.
-
-**Hypothesis:** Dark matter may exhibit a universal core-cusp transition influenced by baryonic processes and non-Newtonian dynamics.
-
-**What it needs:** Detailed velocity dispersion measurements in galaxy clusters; High-resolution dark matter density profiles of dwarf galaxies; Cross-correlation of dark matter substructure with stellar streams
-
-**Papers it read:** [A test of invariance of halo surface density for FIRE-2 simulations with cold dark matter and self-interacting dark matter](https://arxiv.org/abs/2510.26545v2); [The impact of baryonic discs on the shapes and profiles of self-interacting dark matter halos](https://arxiv.org/abs/1801.09682v3); [The structure and assembly history of cluster-size haloes in Self-Interacting Dark Matter](https://arxiv.org/abs/1705.00623v2); [The interplay of Self-Interacting Dark Matter and baryons in shaping the halo evolution](https://arxiv.org/abs/1811.02569v2)
-
-**Its takeaways:**
-
-- The surface density of dark matter halos remains nearly constant across different models, suggesting consistency in halo structure regardless of dark matter type.
-- Baryonic discs significantly influence the shape and density profiles of SIDM halos, indicating a strong interaction between baryonic and dark matter components.
-- SIDM models show distinct structural differences from CDM models at large radii, potentially disfavoring SIDM based on observational data.
-- The interplay between SIDM and baryonic physics leads to complex halo evolution, dependent on mass and morphology, with high-mass halos showing cored profiles.
-
-**Next test it wants:** Conduct a detailed analysis of the gamma-ray emissions from dwarf galaxies to further investigate dark matter annihilation signals.
-
-**Datasets it went looking for:** Gaia DR3 stellar stream data; SDSS galaxy rotation curves; LZ dark matter detection limits
 

@@ -895,3 +895,5 @@
 - 2026-12-30 14:47 dark-matter data feeds: 2702 datasets read so far, 0 confirmed relations this slice
 - 2026-12-30 15:09 segment end: 22453 halo shapes tried, 209 beat the standard models on half A (1845 s)
 - 2026-12-30 15:10 segment start (budget 30 min; 22453 halo shapes tried so far)
+- 2026-12-30 15:21 THINKING: The velocity dispersion profiles of galaxy clusters above 150 kpc will exhibit a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with a 0.12 cm²/g cross-section at 198 km — needs: Velocity dispersion data for galaxy clusters beyond 150 kpc; Cross-sectional velocity dependence measurements in dwarf galaxies; Dark subhalo mass distribution in GD-1 stellar stream — read 4 new arXiv papers (668 s)
+- 2026-12-30 15:21 dark-matter data feeds: 2702 datasets read so far, 0 confirmed relations this slice
