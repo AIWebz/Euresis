@@ -876,3 +876,4 @@
 - 2026-12-30 12:53 THINKING: The core-cusp transition radius in dwarf galaxy cores occurs at 0.5-1.5 kpc, detectable via velocity dispersion profiles showing a sharp density discontinuity inconsistent with SIDM's gradual core for — needs: Velocity dispersion data for dwarf galaxy cores (PAndAS, RAdOnS); SIDM cross-section constraints at velocities <198 km/s; Core-cusp transition radii in galaxy clusters (SDSS, DESI) — read 2 new arXiv papers (584 s)
 - 2026-12-30 12:53 dark-matter data feeds: 2701 datasets read so far, 0 confirmed relations this slice
 - 2026-12-30 13:15 segment end: 22238 halo shapes tried, 207 beat the standard models on half A (1881 s)
+- 2026-12-30 13:15 segment start (budget 30 min; 22238 halo shapes tried so far)
