@@ -2,6 +2,18 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-30 04:21 UTC
+
+**Thinking:** The data consistently favor dark matter halos with near-flat cores transitioning sharply to cuspy profiles, likely due to self-interactions or non-thermal support. The tension between MOND's total likelihood and poor median fit remains unresolved. Environmental effects and galaxy mass influence the core-cusp transition, but SIDM's cross-section constraints in dwarf galaxies are still ambiguous.
+
+**Hypothesis:** The core-cusp transition in dwarf galaxy cores will show a sharp density discontinuity at ~1 kpc radii, inconsistent with SIDM's predicted gradual core formation, refuting its viability in low-mass halos.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (93% the same words): "Velocity dispersion profiles in galaxy clusters will show a core-cusp transition inconsistent with SIDM's 0.12 cm²/g cross-section at 198 km/s, refuting its via". Give a different one. 'Cusp' is used for the outer fall-off; a cusp is at the centre.
+
+**What it needs:** SIDM simulation results for dwarf galaxy cores; High-resolution density profiles of dwarf galaxy cores; Cross-section constraints from ultra-light dark matter models
+
+**Datasets it went looking for:** SDSS DR18 dwarf galaxy density profiles; SIDM halo simulations for low-mass systems; Ultra-light dark matter soliton profiles
+
 ## 2026-12-30 03:51 UTC
 
 **Thinking:** The results suggest dark matter halos exhibit a core-cusp transition influenced by self-interactions and non-thermal support, but the preference for cores vs cusps remains ambiguous. MOND's poor median fit and Newtonian gravity in wide binaries favor dark matter, yet no conclusive evidence for SIDM or fuzzy dark matter has emerged.
@@ -1182,23 +1194,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Conduct a detailed analysis of the kinematics of dwarf galaxies using the latest velocity data to further investigate the core-cusp problem and test the consistency of dark matter models against observed galaxy profiles.
 
 **Datasets it went looking for:** Gaia DR3 stellar stream kinematics; FIRE-2 simulations of low-mass galaxies; SDSS LSB galaxy rotation curves
-
-## 2026-12-28 22:37 UTC
-
-**Thinking:** The data suggests dark matter may have a core-cusp transition, with some evidence for non-cuspy halos. However, MOND performs poorly in median fits, and dark matter models show mixed results. The recurring winner in halo shapes is a near-flat core with a sharp turn to rho ~ r^-2, but this is not yet conclusive. The core-cusp problem remains unresolved, and the nature of dark matter is still ambiguous between modified gravity and dark matter.
-
-**Hypothesis:** Dark matter may exhibit a self-interacting nature with a cross-section of ~0.12 cm²/g at ~198 km/s, leading to cored halos.
-
-**What it needs:** Detailed velocity dispersion measurements in galaxy clusters; High-resolution dark matter halo profiles from simulations; Observations of dark matter substructure in dwarf galaxy streams
-
-**Papers it read:** [Galactic halos of self-interacting dark matter](https://arxiv.org/abs/9912558v1); [Improved Bounds on the Dark Matter-Neutrino Cross Section using LSBGs](https://arxiv.org/abs/2611.17922v1)
-
-**Its takeaways:**
-
-- This abstract suggests that self-interacting dark matter could help resolve the issue of overly concentrated galactic halos, aligning with findings that dark matter halos may have near-flat cores with a sharp transition to a cuspy profile.
-- This abstract indicates that improved constraints on the dark matter-neutrino cross-section could provide better insights into dark matter interactions, which may help refine models of dark matter halos in LSBGs.
-
-**Next test it wants:** Conduct a detailed analysis of the dark matter halo profiles in LSBGs using the latest simulations and observational data to test the consistency of self-interacting dark matter models with the observed flat-core structures.
-
-**Datasets it went looking for:** Gaia DR3 velocity dispersion data for galaxy clusters; Dark matter halo profiles from N-body simulations; Stellar stream density maps for dwarf galaxies
 

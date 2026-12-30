@@ -795,3 +795,5 @@
 - 2026-12-30 03:58 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.19)*(1+x**4.07)**((0.19-1.97)/4.07) [Zhao (α,β,γ)=(4.07,1.97,0.19)] — half A: 1.368 vs pseudo-isothermal (cored) 1.874; replication half B: 1.361 vs pseudo-isothermal (cored) 1.881 (wins 0.623) [dar-a9d10a3af8f5] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
 - 2026-12-30 04:11 segment end: 21173 halo shapes tried, 201 beat the standard models on half A (1785 s)
 - 2026-12-30 04:11 segment start (budget 23 min; 21173 halo shapes tried so far)
+- 2026-12-30 04:21 THINKING: The core-cusp transition in dwarf galaxy cores will show a sharp density discontinuity at ~1 kpc radii, inconsistent with SIDM's predicted gradual core formation, refuting its viability in low-mass ha — needs: SIDM simulation results for dwarf galaxy cores; High-resolution density profiles of dwarf galaxy cores; Cross-section constraints from ultra-light dark matter models — read 0 new arXiv papers (604 s)
+- 2026-12-30 04:21 dark-matter data feeds: 2624 datasets read so far, 0 confirmed relations this slice
