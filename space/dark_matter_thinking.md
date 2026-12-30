@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-30 10:57 UTC
+
+**Thinking:** The results suggest a dark matter halo with a near-flat core transitioning to a r^-2 outer slope, aligning with SIDM's core formation but conflicting with NFW cusps. However, velocity dispersion in galaxy clusters and dwarf galaxies remains ambiguous due to conflicting constraints on SIDM cross-sections and MOND's failure in wide binaries.
+
+**Hypothesis:** The velocity dispersion profile of galaxy clusters above 150 kpc radii will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with a 0.12 cm²/g cross-section at 198 km/s.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters at radii >150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters at radii >150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with". Give a different one.
+
+**What it needs:** Velocity dispersion profiles of galaxy clusters beyond 150 kpc; Precise measurements of dwarf galaxy core density gradients; SIDM cross-section constraints at varying velocities
+
+**Papers it read:** [Late-Time Dark Matter Oscillations and the Core-Cusp Problem](https://arxiv.org/abs/2010.12583v3); [Self-interacting Vectorial Dark Matter in a SM-like Dark Sector](https://arxiv.org/abs/2312.10785v1); [The Effective Theory of Self-Interacting Dark Matter](https://arxiv.org/abs/1307.1129v1); [Dark matter haloes and subhaloes](https://arxiv.org/abs/1907.11775v1); [Simulating the complexity of the dark matter sheet II: halo and subhalo mass functions for non-cold dark matter models](https://arxiv.org/abs/2109.09760v2); [Ultra-Light Axion Dark Matter and its impacts on dark halo structure in $N$-body simulation](https://arxiv.org/abs/1611.00892v6); [Structure of Dark Matter Halos in Warm Dark Matter models and in models with Long-Lived Charged Massive Particles](https://arxiv.org/abs/1301.2744v1)
+
+**Its takeaways:**
+
+- The core-cusp problem suggests that dark matter profiles may evolve from cusps to cores through late-time oscillations, which could be tested against observed halo structures.
+- Self-interacting vector dark matter in a dark sector offers a potential solution to the core-cusp and missing satellites problems, with implications for future direct detection experiments.
+- An effective theory of self-interacting dark matter provides a framework to understand long-range interactions and their impact on dark matter dynamics, particularly in addressing the core-cusp problem.
+- The evolution of dark matter haloes and subhaloes is well modeled by N-body simulations, highlighting the importance of understanding dark matter's role in cosmic structure formation.
+
+**Next test it wants:** Analyze the kinematics of dwarf galaxy stellar streams for signs of dark matter subhalo interactions, which could provide evidence for the presence of dark matter halos.
+
+**Datasets it went looking for:** velocity dispersion data from galaxy clusters; dwarf galaxy core density measurements; Gaia DR3 stellar stream density maps
+
 ## 2026-12-30 10:27 UTC
 
 **Thinking:** The data suggests self-interacting dark matter (SIDM) with velocity-dependent cross-sections could explain core-cusp transitions, but galaxy clusters and velocity dispersion profiles remain ambiguous. MOND's poor fit and failed gamma-ray signals favor dark matter, yet SIDM's cross-section constraints are inconsistent with some observations.
@@ -1247,25 +1272,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Analyze the gravitational lensing and intracluster gas data from Abell 1689 with the latest dark matter models to test for discrepancies and validate the consistency of dark matter predictions.
 
 **Datasets it went looking for:** Gaia DR3 halo star velocity data; SDSS galaxy cluster dark matter profiles; Dark matter substructure in galaxy clusters
-
-## 2026-12-29 05:18 UTC
-
-**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and data sets, leaving the nature of dark matter ambiguous. MOND performs poorly in overall fits but shows promise in specific cases, indicating that modified gravity might be a viable alternative to dark matter.
-
-**Hypothesis:** Dark matter halos exhibit a near-flat core with a sharp transition to a power-law density profile due to non-thermal support mechanisms.
-
-**What it needs:** Detailed velocity dispersion measurements in galaxy clusters; High-resolution density profiles of dwarf galaxies; Cross-section measurements for self-interacting dark matter
-
-**Papers it read:** [The Mass-Concentration-Redshift Relation of Cold and Warm Dark Matter Halos](https://arxiv.org/abs/1601.02624v2); [Dark Matter in Elliptical Galaxies](https://arxiv.org/abs/1104.0012v1); [The Supermassive Black Hole and Dark Matter Halo of NGC 4649 (M60)](https://arxiv.org/abs/0910.4168v2); [What sets the central structure of dark matter haloes?](https://arxiv.org/abs/1707.07693v2); [Self-Interacting Cold Dark Matter Halos](https://arxiv.org/abs/0012178v1); [Late-Time Dark Matter Oscillations and the Core-Cusp Problem](https://arxiv.org/abs/2010.12583v3); [Partial Relief of the Hubble Tension and a Natural Self-Interacting Dark Matter Candidate From Staged Symmetry Breaking](https://arxiv.org/abs/2602.01543v2); [Self-interacting Vectorial Dark Matter in a SM-like Dark Sector](https://arxiv.org/abs/2312.10785v1); [Probing Modified Gravity by Combining Supernovae and Galaxy Cluster Surveys](https://arxiv.org/abs/0609028v1); [From dark-matter-deficient galaxies toward baryon-consistent clusters: a unified virial analysis of modified gravity](https://arxiv.org/abs/2612.30738v1)
-
-**Its takeaways:**
-
-- This study shows that dark matter halos in both CDM and WDM models have self-similar mass profiles, but their concentration depends on mass and redshift, which aligns with the observed trends in galaxy dynamics.
-- X-ray observations confirm the presence of dark matter in elliptical galaxies with isothermal-like mass profiles, supporting the need for dark matter to explain the observed total mass distribution.
-- The presence of a dark matter halo in NGC 4649 is confirmed, but the stellar mass dominates within the effective radius, highlighting the importance of accurate modeling of both dark and visible matter.
-- The central structure of dark matter haloes is influenced by the thermal cut-off scale, suggesting that the density profile may deviate from the standard NFW profile in certain scenarios, which could impact the interpretation of galaxy rotation curves.
-
-**Next test it wants:** Conduct a detailed analysis of the kinematics of dwarf galaxies to test the predictions of different dark matter models, particularly focusing on the core-cusp problem and the implications for self-interacting dark matter.
-
-**Datasets it went looking for:** Gaia DR3 stellar kinematics data; SDSS galaxy rotation curve data; HST cluster lensing data
 
