@@ -880,3 +880,4 @@
 - 2026-12-30 13:22 THINKING: The velocity dispersion profile of galaxy clusters above 150 kpc radii will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with a critical cross-section of 0.12 c — needs: Velocity dispersion profiles of galaxy clusters above 150 kpc; Detailed dark matter halo structure in dwarf galaxies; Gaia-Enceladus debris impact on dark matter detection limits — read 0 new arXiv papers (414 s)
 - 2026-12-30 13:22 dark-matter data feeds: 2701 datasets read so far, 0 confirmed relations this slice
 - 2026-12-30 13:46 segment end: 22311 halo shapes tried, 207 beat the standard models on half A (1850 s)
+- 2026-12-30 13:47 segment start (budget 20 min; 22311 halo shapes tried so far)
