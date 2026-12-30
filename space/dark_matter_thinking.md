@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-30 06:38 UTC
+
+**Thinking:** The results suggest dark matter halos may have cores with sharp transitions to r^-2, aligning with self-interacting dark matter (SIDM) but conflicting with NFW cusps. However, velocity dispersion data and gamma-ray constraints challenge SIDM, while MOND's poor median fit complicates its favorability. The core-cusp ambiguity and mixed model outcomes leave the nature of dark matter unresolved.
+
+**Hypothesis:** The velocity dispersion profile of galaxy clusters at radii >150 kpc will show a cusp rather than a core, refuting SIDM's predicted core formation with a 0.12 cm²/g cross-section at 198 km/s.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (79% the same words): "Velocity dispersion profiles in galaxy clusters will show a core-cusp transition at 150-200 kpc radii, inconsistent with SIDM's 0.12 cm²/g cross-section at 198 ". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (79% the same words): "Velocity dispersion profiles in galaxy clusters will show a core-cusp transition at 150-200 kpc radii, inconsistent with SIDM's 0.12 cm²/g cross-section at 198 ". Give a different one.
+
+**What it needs:** Velocity dispersion measurements in galaxy clusters beyond 150 kpc; SIDM cross-sections at varying velocities; Stellar stream density gaps in Gaia DR3
+
+**Papers it read:** [The AIDA-TNG project: Galactic bar pattern speeds in self-interacting dark matter](https://arxiv.org/abs/2611.09852v2); [A Novel Implementation of Self-Interacting Dark Matter in AREPO](https://arxiv.org/abs/2607.05504v1); [Reionization Topology as a Probe of Self-Interacting Dark Matter](https://arxiv.org/abs/2604.10726v2); [Survival of the most compact: the life and death of satellite halos in self-interacting dark matter](https://arxiv.org/abs/2603.19362v1); [Dark matter -- Modified dynamics: Reaction vs. Prediction](https://arxiv.org/abs/1912.00716v1); [Dark Matter and Dark Energy as Effects of Quantum Gravity](https://arxiv.org/abs/1009.1369v1); [Extensions to $Λ$CDM at Intermediate Redshifts to Solve the Tensions ?](https://arxiv.org/abs/2305.02913v1)
+
+**Its takeaways:**
+
+- The fast-bar tension suggests that dark matter self-interactions might resolve discrepancies between simulations and observations of galactic bar dynamics.
+- Self-interacting dark matter (SIDM) can create cored halos and affect small-scale structure, offering potential solutions to cosmic structure formation puzzles.
+- The topology of cosmic reionization is sensitive to dark matter microphysics, with SIDM influencing ionizing photon escape and reionization morphology.
+- SIDM models can lead to unique subhalo evolution and gravitational lensing signatures, providing testable predictions for satellite galaxy dynamics.
+
+**Next test it wants:** Analyze the kinematics of stellar streams and subhalos for signs of dark matter self-interactions using Gaia and lensing data.
+
+**Datasets it went looking for:** Gaia DR3 velocity dispersion profiles; SDSS galaxy cluster velocity data; Dark matter halo density profiles in dwarfs
+
 ## 2026-12-30 06:15 UTC
 
 **Thinking:** The results suggest dark matter halos may have cores with sharp transitions to r^-2, favoring self-interacting dark matter (SIDM) over collisionless CDM. However, MOND's mixed performance and SIDM's unresolved cross-sections leave ambiguity. The recurring core structure in halo shapes and Gaia debris data hint at SIDM, but velocity dispersion profiles in galaxy clusters remain critical to confirm.
@@ -1190,25 +1215,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Papers it read:** [Persistence of Warm Dark Matter Signatures in $z=6$ Quasar Proximity Zones in a Photoheated Intergalactic Medium](https://arxiv.org/abs/2612.31493v1); [Spectral Information in the Sterile-Neutrino Decay Line](https://arxiv.org/abs/2612.30608v1); [Millicharged Fermions as Dark Matter: Theoretical Modeling and Experimental Detection](https://arxiv.org/abs/2611.22807v1); [Boson-Fermion Atomic Dark Matter](https://arxiv.org/abs/2610.09592v1); [Dark Matter and Dark Energy as Effects of Quantum Gravity](https://arxiv.org/abs/1009.1369v1); [Dark Matter in Fractional Gravity I: Astrophysical Tests on Galactic Scales](https://arxiv.org/abs/2303.15767v1); [Empirical Evidence of Non-Minimally Coupled Dark Matter in the Dynamics of Local Spiral Galaxies?](https://arxiv.org/abs/2203.00572v2)
 
 **Datasets it went looking for:** Gaia DR3 halo star velocity data; SDSS galaxy rotation curve data; Chandra X-ray observations of galaxy clusters
-
-## 2026-12-29 01:03 UTC
-
-**Thinking:** The data suggests dark matter may have a cored structure with a sharp transition to a cuspy profile, but the results are inconclusive. MOND performs poorly in median fits but has the best total likelihood, suggesting a possible tension between modified gravity and dark matter. The recurring winner in halo shape models is a near-flat core with a sharp transition, which could indicate a new dark matter property.
-
-**Hypothesis:** Dark matter has a cored structure with a sharp transition to a cuspy profile due to non-thermal support mechanisms.
-
-**What it needs:** Detailed velocity dispersion measurements in galaxy clusters; High-resolution dark matter halo profiles from simulations; Dark matter annihilation signals in dwarf galaxies
-
-**Papers it read:** [Dark Matter Polytonality: Signatures of Fractional Self-Interacting Dark Matter on Halo Structure](https://arxiv.org/abs/2612.17819v1); [Extracting Dark-Matter Velocities from Halo Masses: A Reconstruction Conjecture](https://arxiv.org/abs/2101.10337v2); [A Dynamical Origin of Radial Acceleration Relations](https://arxiv.org/abs/2612.03078v1); [The Redshift-Space Cluster-Galaxy Cross-Correlation as a Probe of Gravity on Cosmic Scales](https://arxiv.org/abs/2610.37782v1)
-
-**Its takeaways:**
-
-- fSIDM models provide a framework for understanding dark matter halos with mixed self-interacting and collisionless components, which could explain the observed halo structures.
-- Non-thermal velocity distributions of dark matter can significantly affect structure formation, challenging standard expectations for halo and subhalo mass functions.
-- The Radial Acceleration Relation (RAR) can be explained without a universal acceleration scale, offering an alternative to modified gravity theories like MOND.
-- The redshift-space cluster-galaxy cross-correlation can test General Relativity on cosmic scales, providing insights into gravitational dynamics.
-
-**Next test it wants:** Analyze the impact of non-thermal dark matter velocity distributions on the formation of galaxy clusters using cosmological simulations.
-
-**Datasets it went looking for:** Gaia DR3 halo star velocity data; SPARC galaxy rotation curve data; LZ dark matter detection limits
 
