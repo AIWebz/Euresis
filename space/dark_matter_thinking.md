@@ -2,6 +2,20 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-30 19:07 UTC
+
+**Thinking:** The results suggest dark matter halos have a core with a sharp transition to r^-2, consistent with self-interacting dark matter (SIDM) but not cold dark matter (CDM) cusps. Ambiguity remains in whether SIDM cross-sections are velocity-dependent and how supernova feedback interacts with core formation.
+
+**Hypothesis:** Velocity dispersion profiles in dwarf galaxy cores will show a transition radius of 0.3-0.7 kpc for SIDM with 0.12 cm²/g cross-section, detectable in Gaia DR6 data.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a transition radius of 0.3-0.7 kpc for SIDM with 0.12 cm²/g cross-section, detectable in Gaia DR6 d". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a transition radius of 0.3-0.7 kpc for SIDM with 0.12 cm²/g cross-section, detectable in Gaia DR6 d". Give a different one.
+
+**What it needs:** Velocity dispersion measurements in dwarf galaxy cores; SIDM cross-section constraints from low-velocity interactions; Gaia DR6 data on stellar kinematics
+
+**Datasets it went looking for:** Gaia DR6 stellar kinematics; HI intensity mapping of dwarf galaxy halos; Simulated SIDM velocity dispersion profiles
+
 ## 2026-12-30 18:39 UTC
 
 **Thinking:** The data suggests a preference for cored dark matter halos (with sharp transitions to r^-2) over cuspy NFW profiles, aligning with SIDM's core formation. However, MOND/RAR's overall likelihood and velocity dispersion anomalies in dwarf galaxies complicate this. The key ambiguity is whether SIDM's cross-section is viable across scales or if feedback mechanisms (like supernova) are better explaining cores.
@@ -1285,25 +1299,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Conduct a joint analysis of gravitational lensing and kinematic data from galaxy clusters to further test the viability of dark matter models against modified gravity theories, focusing on the consistency of mass profiles with both observational data and theoretical predictions.
 
 **Datasets it went looking for:** Gaia DR3 halo star kinematics; SPARC galaxy rotation curves; SDSS galaxy cluster dark matter profiles
-
-## 2026-12-29 13:18 UTC
-
-**Thinking:** The data suggests dark matter may have a core-cusp transition, with some evidence for a near-flat core and a sharp turn to a power-law profile. However, the results are inconsistent across different galaxy types and methods. MOND performs poorly in median fits but has the best total likelihood, while self-interacting dark matter remains a possible candidate with specific constraints. More data is needed to resolve these ambiguities.
-
-**Hypothesis:** Dark matter halos exhibit a core-cusp transition with a near-flat core and a sharp power-law tail, influenced by non-thermal support and galaxy formation processes.
-
-**What it needs:** Detailed velocity dispersion measurements in galaxy clusters; High-resolution dark matter halo profiles from weak lensing surveys; Observations of dark matter substructure in dwarf galaxies
-
-**Papers it read:** [Proto-neutron Stars with Dark Matter Admixture: A Single-Fluid Approach](https://arxiv.org/abs/2506.21378v2); [Non Thermal Support for the Outer Intracluster Medium](https://arxiv.org/abs/1010.4415v1); [Cosmology of Inelastic Self-Interacting Dark Matter: Linear Evolution and Observational Constraints](https://arxiv.org/abs/2604.15006v3); [Flavor structure, Higgs boson mass and dark matter in supersymmetric model with vector-like generations](https://arxiv.org/abs/1611.04322v2); [Measuring Extragalactic Microlens Masses and Motions in Strongly Lensed Quasar Systems with Intensity Interferometry](https://arxiv.org/abs/2608.27577v1); [Evolution of Neutron Star Environment in the Galactic Halo : Implications for Dark Matter Accretion](https://arxiv.org/abs/2608.10781v1); [Identifying lensed gravitational waves with physics-informed posterior learning](https://arxiv.org/abs/2607.03885v1); [First measurement of narrow-line flux ratios for a lensed quasar with JWST/NIRSpec IFS](https://arxiv.org/abs/2606.23808v2)
-
-**Its takeaways:**
-
-- The presence of dark matter in proto-neutron stars affects their thermal evolution by absorbing energy without re-emission, altering neutrino emission and the star's thermal history.
-- Non-thermal support in galaxy clusters, such as turbulence, plays a crucial role in the dynamics of the intracluster medium, particularly during early cosmic times.
-- Inelastic self-interacting dark matter can suppress small-scale structure and generate dark acoustic oscillations, with observable effects on the matter power spectrum.
-- Supersymmetric models with vector-like generations can explain the Higgs mass, dark matter, and flavor structures simultaneously, providing a viable dark matter candidate.
-
-**Next test it wants:** Investigate the impact of dark matter self-interaction cross-sections on the formation and stability of dark matter halos in galaxy clusters using high-resolution simulations.
-
-**Datasets it went looking for:** Gaia DR3 halo star velocity data; weak lensing surveys for galaxy clusters; dark matter halo profiles from SDSS
 
