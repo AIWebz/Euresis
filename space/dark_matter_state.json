@@ -134396,31 +134396,6 @@
  "feeds_query": 165,
  "papers": [
   {
-   "id": "2506.21378v2",
-   "title": "Proto-neutron Stars with Dark Matter Admixture: A Single-Fluid Approach",
-   "query": "non-thermal support in dark matter"
-  },
-  {
-   "id": "1010.4415v1",
-   "title": "Non Thermal Support for the Outer Intracluster Medium",
-   "query": "non-thermal support in dark matter"
-  },
-  {
-   "id": "2604.15006v3",
-   "title": "Cosmology of Inelastic Self-Interacting Dark Matter: Linear Evolution and Observational Constraints",
-   "query": "non-thermal support in dark matter"
-  },
-  {
-   "id": "1611.04322v2",
-   "title": "Flavor structure, Higgs boson mass and dark matter in supersymmetric model with vector-like generations",
-   "query": "non-thermal support in dark matter"
-  },
-  {
-   "id": "2608.27577v1",
-   "title": "Measuring Extragalactic Microlens Masses and Motions in Strongly Lensed Quasar Systems with Intensity Interferometry",
-   "query": "dark matter substructure detection methods"
-  },
-  {
    "id": "2608.10781v1",
    "title": "Evolution of Neutron Star Environment in the Galactic Halo : Implications for Dark Matter Accretion",
    "query": "dark matter substructure detection methods"
@@ -135394,29 +135369,35 @@
    "id": "2206.11298v1",
    "title": "TangoSIDM: Tantalizing models of Self-Interacting Dark Matter",
    "query": "velocity-dependent sidm cross-sections in dwarf galaxies"
+  },
+  {
+   "id": "2406.17024v2",
+   "title": "Self-Interacting Dark Matter, Core Collapse and the Galaxy-Galaxy Strong Lensing Discrepancy",
+   "query": "self-interacting dark matter core-cusp transition"
+  },
+  {
+   "id": "1211.7222v1",
+   "title": "Direct dark matter detection: the next decade",
+   "query": "dark matter halo structure in low-mass galaxies"
+  },
+  {
+   "id": "1309.1591v1",
+   "title": "Seeking Observable Imprints of Small-Scale Structure on the Properties of Dark Matter Haloes",
+   "query": "dark matter halo structure in low-mass galaxies"
+  },
+  {
+   "id": "0011079v1",
+   "title": "The Distribution of Dark Matter in Galaxies: Constant-Density Dark Halos Envelop the Stellar Disks",
+   "query": "dark matter halo structure in low-mass galaxies"
+  },
+  {
+   "id": "0309375v2",
+   "title": "Mass and Redshift Dependence of Dark Halo Structure",
+   "query": "dark matter halo structure in low-mass galaxies"
   }
  ],
  "pending_queries": [],
  "thoughts": [
-  {
-   "time": "2026-12-29 08:06",
-   "thinking": "The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and data sets, indicating the need for more detailed analysis. The absence of gamma-ray excess and the Newtonian gravity at low accelerations challenge some dark matter models, but MOND's poor fit suggests that modified gravity may not fully explain the data.",
-   "hypothesis": "Dark matter halos exhibit a core-cusp transition that depends on galaxy mass and environment, with a non-thermal support mechanism playing a role in shaping their density profiles.",
-   "needs": [
-    "Detailed analysis of dark matter halo profiles in galaxy clusters with non-thermal support",
-    "High-resolution observations of dark matter substructure in dwarf galaxies",
-    "More data on gamma-ray emissions from dwarf galaxies to test dark matter annihilation hypotheses"
-   ],
-   "arxiv": [],
-   "wikipedia": "Dark matter",
-   "takeaways": null,
-   "next_test": null,
-   "dataset_queries": [
-    "Dark matter halo profiles in galaxy clusters",
-    "Gamma-ray emissions from dwarf galaxies",
-    "Stellar velocity dispersion in galaxy clusters"
-   ]
-  },
   {
    "time": "2026-12-29 08:36",
    "thinking": "The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and data sets, indicating ambiguity in the nature of dark matter. MOND performs poorly in fitting data, but it still has some support in specific cases.",
@@ -138002,6 +137983,58 @@
    "still_wrong": [
     "The hypothesis repeats an earlier idea (100% the same words): \"Velocity dispersion profiles in galaxy clusters at radii >150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with\". Give a different one."
    ]
+  },
+  {
+   "time": "2026-12-30 13:54",
+   "thinking": "The data favors a dark matter halo with a core (flat density at center) and a sharp transition to r^-2 outer slope, consistent with self-interacting dark matter (SIDM) but with conflicting results on cusps. MOND performs well globally but fails individually, while SIDM's cross-section constraints remain ambiguous. The core-cusp transition's dependence on galaxy mass and environment remains unresolved.",
+   "hypothesis": "The velocity dispersion profiles of galaxy clusters above 150 kpc radii will exhibit a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with a cross-section of 0.12 cm\u00b2/g at 198 km/s.",
+   "needs": [
+    "Velocity dispersion profiles of galaxy clusters at 100-300 kpc radii",
+    "High-resolution dark matter halo mass profiles of dwarf galaxies",
+    "Constraints on velocity-dependent SIDM cross-sections in low-mass systems"
+   ],
+   "arxiv": [
+    [
+     "2406.17024v2",
+     "Self-Interacting Dark Matter, Core Collapse and the Galaxy-Galaxy Strong Lensing Discrepancy"
+    ],
+    [
+     "1211.7222v1",
+     "Direct dark matter detection: the next decade"
+    ],
+    [
+     "1309.1591v1",
+     "Seeking Observable Imprints of Small-Scale Structure on the Properties of Dark Matter Haloes"
+    ],
+    [
+     "0011079v1",
+     "The Distribution of Dark Matter in Galaxies: Constant-Density Dark Halos Envelop the Stellar Disks"
+    ],
+    [
+     "0309375v2",
+     "Mass and Redshift Dependence of Dark Halo Structure"
+    ]
+   ],
+   "wikipedia": "Dark Matter Halo Structure",
+   "takeaways": [
+    "GGSL observations suggest that the standard CDM model may need modifications, such as self-interacting dark matter, to explain the discrepancies in lensing cross-sections.",
+    "Future direct detection experiments aim to probe WIMP properties with extremely low cross-section limits, potentially leading to discoveries or constraints on dark matter.",
+    "Cosmological simulations suggest that the presence of low-mass dark matter haloes could be tested through their observable properties, offering a robust test of the CDM model.",
+    "The observed dark matter halo profiles in galaxies suggest a constant-density core, which may challenge the standard NFW profile and support alternative models."
+   ],
+   "next_test": "Analyze the kinematics of dwarf galaxies to test the predictions of self-interacting dark matter models against observed velocity dispersion profiles.",
+   "dataset_queries": [
+    "SDSS-IV velocity dispersion profiles of galaxy clusters",
+    "Gaia DR3 stellar stream density maps",
+    "HST/James Webb Space Telescope dwarf galaxy mass distributions"
+   ],
+   "model": "Qwen3-8B",
+   "corrected": [
+    "The hypothesis repeats an earlier idea (100% the same words): \"Velocity dispersion profiles in galaxy clusters above 150 kpc radii will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation wi\". Give a different one."
+   ],
+   "still_wrong": [
+    "The hypothesis repeats an earlier idea (100% the same words): \"Velocity dispersion profiles in galaxy clusters above 150 kpc radii will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation wi\". Give a different one."
+   ]
   }
  ],
  "feeds_done_queries": [
@@ -138252,6 +138285,7 @@
   "core-cusp transition radii in dwarf galaxies",
   "velocity dispersion data for dwarf galaxy cores",
   "core-cusp transition radii in galaxy clusters",
-  "Velocity dispersion profiles of galaxy clusters"
+  "Velocity dispersion profiles of galaxy clusters",
+  "HST/James Webb Space Telescope dwarf galaxy mass distributions"
  ]
 }
