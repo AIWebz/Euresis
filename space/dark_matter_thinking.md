@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-30 04:47 UTC
+
+**Thinking:** The results suggest a hybrid picture: dark matter halos exhibit a near-flat core with a sharp transition to a cuspy outer slope (Zhao profile), consistent with self-interacting dark matter (SIDM) but not fully explained by collisionless CDM. However, MOND's success in rotation curves clashes with its poor median fit. The core-cusp ambiguity and SIDM's uncertain cross-section leave room for environmental effects or non-thermal support.
+
+**Hypothesis:** The core-cusp transition in galaxy clusters occurs at 50-150 kpc radii, with velocity dispersion profiles showing a sharp density change at 100 kpc for SIDM with a cross-section of 0.12 cm²/g, refutable by data showing no such feature.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (85% the same words): "The core-cusp transition radius in galaxy clusters occurs at 50-150 kpc, detectable via velocity dispersion profiles showing a sharp density change at 100 kpc f". Give a different one. 'Cusp' is used for the outer fall-off; a cusp is at the centre.
+
+**Not fixed:** The hypothesis repeats an earlier idea (85% the same words): "The core-cusp transition radius in galaxy clusters occurs at 50-150 kpc, detectable via velocity dispersion profiles showing a sharp density change at 100 kpc f". Give a different one. 'Cusp' is used for the outer fall-off; a cusp is at the centre.
+
+**What it needs:** Velocity dispersion profiles of galaxy clusters with precise radial resolution; Cross-section measurements of SIDM at varying velocities; Core-cusp transition radii in dwarf galaxies vs. clusters
+
+**Papers it read:** [Non-equilibrium ionization in photoionized haloes: implications for shock stability and absorption-line signatures](https://arxiv.org/abs/doi:10.1093/mnras/stag1297); [Multiphase galaxy formation: high-velocity clouds and the missing baryon problem](https://arxiv.org/abs/doi:10.1111/j.1365-2966.2004.08349.x); [Precision cosmology with baryons: non-radiative hydrodynamics of galaxy groups](https://arxiv.org/abs/doi:10.1093/mnras/stx266); [CHEX-MATE: Multiprobe analysis of Abell 1689](https://arxiv.org/abs/doi:10.1051/0004-6361/202554743)
+
+**Its takeaways:**
+
+- Non-equilibrium ionization affects the thermal evolution and absorption-line signatures of gas in dark-matter haloes, which could influence the interpretation of observational data on galaxy formation and dark matter dynamics.
+- Multiphase cooling in galactic haloes introduces new constraints on galaxy mass limits and gas infall, which may impact models of dark matter and baryon distribution.
+- Non-radiative hydrodynamics in galaxy groups affects the matter power spectrum, highlighting the importance of baryonic effects in precision cosmology and dark matter structure formation.
+- Combining weak lensing and intracluster gas properties can reduce systematic uncertainties in dark matter mass reconstructions, offering a more robust test of dark matter models.
+
+**Next test it wants:** Measure the kinematics of high-velocity clouds in galaxy clusters to test the multiphase cooling hypothesis and its implications for dark matter halo structure.
+
+**Datasets it went looking for:** SDSS-IV galaxy cluster velocity dispersion data; Gaia DR3 stellar stream density maps; LZ dark matter detection limits in high-velocity regimes
+
 ## 2026-12-30 04:21 UTC
 
 **Thinking:** The data consistently favor dark matter halos with near-flat cores transitioning sharply to cuspy profiles, likely due to self-interactions or non-thermal support. The tension between MOND's total likelihood and poor median fit remains unresolved. Environmental effects and galaxy mass influence the core-cusp transition, but SIDM's cross-section constraints in dwarf galaxies are still ambiguous.
@@ -1173,25 +1198,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Investigate the impact of self-interacting dark matter on the formation and evolution of dwarf galaxy halos using high-resolution N-body simulations with embedded prompt cusps.
 
 **Datasets it went looking for:** Dark matter halo profiles from N-body simulations; Gaia DR3 data on stellar kinematics in dwarf galaxies; Gamma ray excess data from dwarf galaxies
-
-## 2026-12-28 23:08 UTC
-
-**Thinking:** The data suggests that dark matter may have a core-cusp transition, with some evidence favoring cored halos. However, the results are mixed, and MOND performs poorly in median fits. The recurring pattern of a near-flat core with a sharp turn to rho ~ r^-2 is intriguing but not conclusive. The lack of clear gamma-ray signals and the failure of fuzzy dark matter to match observations add complexity.
-
-**Hypothesis:** Dark matter may consist of a self-interacting component that produces cored halos while maintaining a subdominant non-interacting component.
-
-**What it needs:** Precise measurements of dark matter velocity dispersion in galaxy clusters; High-resolution simulations of dark matter halo formation with self-interaction; Detailed kinematic data from dwarf galaxy streams to detect subhalo encounters
-
-**Papers it read:** [Evolution of galactic halos with collisionless and self-interacting dark matter](https://arxiv.org/abs/2612.23149v1); [Beyond the Inner Slope $γ$: A Schwarzschild-based Probe of the Core-Cusp Problem in the Milky Way Dwarf Spheroidal Galaxies](https://arxiv.org/abs/2611.17835v1); [A giant dark matter core extending far beyond the stars of a dwarf galaxy](https://arxiv.org/abs/2611.15528v1); [Through Ups and Downs: the Transient Lensing Behaviour of SIDM halos undergoing Core Collapse](https://arxiv.org/abs/2611.09546v1); [Dark matter haloes and subhaloes](https://arxiv.org/abs/1907.11775v1); [DarkSUSY 6 : An Advanced Tool to Compute Dark Matter Properties Numerically](https://arxiv.org/abs/1802.03399v2); [Simulating the complexity of the dark matter sheet II: halo and subhalo mass functions for non-cold dark matter models](https://arxiv.org/abs/2109.09760v2); [Ultra-Light Axion Dark Matter and its impacts on dark halo structure in $N$-body simulation](https://arxiv.org/abs/1611.00892v6)
-
-**Its takeaways:**
-
-- Abstract 1 suggests that even a small fraction of self-interacting dark matter (SIDM) can significantly influence the central density of galactic halos, which aligns with findings showing that dark matter halos can exhibit cored profiles.
-- Abstract 2 indicates that the core-cusp problem in dwarf spheroidal galaxies can be addressed using advanced kinematic modeling, which is consistent with the observed preference for cored halos in some galaxies.
-- Abstract 3 highlights the discovery of an extended dark matter core in a dwarf galaxy, supporting the idea that dark matter can form cores that extend beyond the visible stellar components, aligning with the recurring winner in halo shape models.
-- Abstract 4 implies that SIDM halos can become extremely dense through core collapse, which could explain some gravitational lensing phenomena, consistent with the idea that dark matter can exhibit varying density profiles.
-
-**Next test it wants:** Conduct a detailed analysis of the kinematics of dwarf galaxies using the latest velocity data to further investigate the core-cusp problem and test the consistency of dark matter models against observed galaxy profiles.
-
-**Datasets it went looking for:** Gaia DR3 stellar stream kinematics; FIRE-2 simulations of low-mass galaxies; SDSS LSB galaxy rotation curves
 

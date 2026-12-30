@@ -128369,26 +128369,6 @@
  "feeds_query": 165,
  "papers": [
   {
-   "id": "2004.10104v1",
-   "title": "Does modified gravity predict fast stellar bars in spiral galaxies?",
-   "query": "modified gravity halo profiles"
-  },
-  {
-   "id": "2408.02725v3",
-   "title": "Peculiar dark matter halos inferred from gravitational lensing as a manifestation of modified gravity",
-   "query": "modified gravity halo profiles"
-  },
-  {
-   "id": "1108.0769v2",
-   "title": "Triaxiality, principal axis orientation and non-thermal pressure in Abell 383",
-   "query": "non-thermal support in dark matter halos"
-  },
-  {
-   "id": "0602613v2",
-   "title": "The Absence of Adiabatic Contraction of the Radial Dark Matter Profile in the Galaxy Cluster A2589",
-   "query": "non-thermal support in dark matter halos"
-  },
-  {
    "id": "2605.01505v1",
    "title": "Non-Equilibrium Ionisation in Photoionised Haloes: Implications for Shock Stability and Absorption-Line Signatures",
    "query": "non-thermal support in dark matter halos"
@@ -129367,67 +129347,32 @@
    "id": "2205.02957v3",
    "title": "Gravothermal solutions of SIDM halos: mapping from constant to velocity-dependent cross section",
    "query": "SIDM cross-section velocity dependence"
+  },
+  {
+   "id": "doi:10.1093/mnras/stag1297",
+   "title": "Non-equilibrium ionization in photoionized haloes: implications for shock stability and absorption-line signatures",
+   "query": "Non-thermal support in dark matter halos"
+  },
+  {
+   "id": "doi:10.1111/j.1365-2966.2004.08349.x",
+   "title": "Multiphase galaxy formation: high-velocity clouds and the missing baryon problem",
+   "query": "Non-thermal support in dark matter halos"
+  },
+  {
+   "id": "doi:10.1093/mnras/stx266",
+   "title": "Precision cosmology with baryons: non-radiative hydrodynamics of galaxy groups",
+   "query": "Non-thermal support in dark matter halos"
+  },
+  {
+   "id": "doi:10.1051/0004-6361/202554743",
+   "title": "CHEX-MATE: Multiprobe analysis of Abell 1689",
+   "query": "Non-thermal support in dark matter halos"
   }
  ],
- "pending_queries": [],
+ "pending_queries": [
+  "LZ dark matter detection limits in high-velocity regimes"
+ ],
  "thoughts": [
-  {
-   "time": "2026-12-28 23:08",
-   "thinking": "The data suggests that dark matter may have a core-cusp transition, with some evidence favoring cored halos. However, the results are mixed, and MOND performs poorly in median fits. The recurring pattern of a near-flat core with a sharp turn to rho ~ r^-2 is intriguing but not conclusive. The lack of clear gamma-ray signals and the failure of fuzzy dark matter to match observations add complexity.",
-   "hypothesis": "Dark matter may consist of a self-interacting component that produces cored halos while maintaining a subdominant non-interacting component.",
-   "needs": [
-    "Precise measurements of dark matter velocity dispersion in galaxy clusters",
-    "High-resolution simulations of dark matter halo formation with self-interaction",
-    "Detailed kinematic data from dwarf galaxy streams to detect subhalo encounters"
-   ],
-   "arxiv": [
-    [
-     "2612.23149v1",
-     "Evolution of galactic halos with collisionless and self-interacting dark matter"
-    ],
-    [
-     "2611.17835v1",
-     "Beyond the Inner Slope $\u03b3$: A Schwarzschild-based Probe of the Core-Cusp Problem in the Milky Way Dwarf Spheroidal Galaxies"
-    ],
-    [
-     "2611.15528v1",
-     "A giant dark matter core extending far beyond the stars of a dwarf galaxy"
-    ],
-    [
-     "2611.09546v1",
-     "Through Ups and Downs: the Transient Lensing Behaviour of SIDM halos undergoing Core Collapse"
-    ],
-    [
-     "1907.11775v1",
-     "Dark matter haloes and subhaloes"
-    ],
-    [
-     "1802.03399v2",
-     "DarkSUSY 6 : An Advanced Tool to Compute Dark Matter Properties Numerically"
-    ],
-    [
-     "2109.09760v2",
-     "Simulating the complexity of the dark matter sheet II: halo and subhalo mass functions for non-cold dark matter models"
-    ],
-    [
-     "1611.00892v6",
-     "Ultra-Light Axion Dark Matter and its impacts on dark halo structure in $N$-body simulation"
-    ]
-   ],
-   "wikipedia": "Dark matter halo",
-   "takeaways": [
-    "Abstract 1 suggests that even a small fraction of self-interacting dark matter (SIDM) can significantly influence the central density of galactic halos, which aligns with findings showing that dark matter halos can exhibit cored profiles.",
-    "Abstract 2 indicates that the core-cusp problem in dwarf spheroidal galaxies can be addressed using advanced kinematic modeling, which is consistent with the observed preference for cored halos in some galaxies.",
-    "Abstract 3 highlights the discovery of an extended dark matter core in a dwarf galaxy, supporting the idea that dark matter can form cores that extend beyond the visible stellar components, aligning with the recurring winner in halo shape models.",
-    "Abstract 4 implies that SIDM halos can become extremely dense through core collapse, which could explain some gravitational lensing phenomena, consistent with the idea that dark matter can exhibit varying density profiles."
-   ],
-   "next_test": "Conduct a detailed analysis of the kinematics of dwarf galaxies using the latest velocity data to further investigate the core-cusp problem and test the consistency of dark matter models against observed galaxy profiles.",
-   "dataset_queries": [
-    "Gaia DR3 stellar stream kinematics",
-    "FIRE-2 simulations of low-mass galaxies",
-    "SDSS LSB galaxy rotation curves"
-   ]
-  },
   {
    "time": "2026-12-28 23:38",
    "thinking": "The data suggests dark matter may have a core-cusp problem, with some evidence for cored halos. However, the results are inconsistent, and MOND performs poorly in median fits. The recurring winner in halo shapes is a near-flat core with a sharp turn to rho ~ r^-2, which could hint at a new dark matter model. The ambiguity remains in whether dark matter is a particle or a modified gravity phenomenon.",
@@ -132037,6 +131982,56 @@
     "'Cusp' is used for the outer fall-off; a cusp is at the centre."
    ],
    "still_wrong": []
+  },
+  {
+   "time": "2026-12-30 04:47",
+   "thinking": "The results suggest a hybrid picture: dark matter halos exhibit a near-flat core with a sharp transition to a cuspy outer slope (Zhao profile), consistent with self-interacting dark matter (SIDM) but not fully explained by collisionless CDM. However, MOND's success in rotation curves clashes with its poor median fit. The core-cusp ambiguity and SIDM's uncertain cross-section leave room for environmental effects or non-thermal support.",
+   "hypothesis": "The core-cusp transition in galaxy clusters occurs at 50-150 kpc radii, with velocity dispersion profiles showing a sharp density change at 100 kpc for SIDM with a cross-section of 0.12 cm\u00b2/g, refutable by data showing no such feature.",
+   "needs": [
+    "Velocity dispersion profiles of galaxy clusters with precise radial resolution",
+    "Cross-section measurements of SIDM at varying velocities",
+    "Core-cusp transition radii in dwarf galaxies vs. clusters"
+   ],
+   "arxiv": [
+    [
+     "doi:10.1093/mnras/stag1297",
+     "Non-equilibrium ionization in photoionized haloes: implications for shock stability and absorption-line signatures"
+    ],
+    [
+     "doi:10.1111/j.1365-2966.2004.08349.x",
+     "Multiphase galaxy formation: high-velocity clouds and the missing baryon problem"
+    ],
+    [
+     "doi:10.1093/mnras/stx266",
+     "Precision cosmology with baryons: non-radiative hydrodynamics of galaxy groups"
+    ],
+    [
+     "doi:10.1051/0004-6361/202554743",
+     "CHEX-MATE: Multiprobe analysis of Abell 1689"
+    ]
+   ],
+   "wikipedia": "Dark matter halo structure",
+   "takeaways": [
+    "Non-equilibrium ionization affects the thermal evolution and absorption-line signatures of gas in dark-matter haloes, which could influence the interpretation of observational data on galaxy formation and dark matter dynamics.",
+    "Multiphase cooling in galactic haloes introduces new constraints on galaxy mass limits and gas infall, which may impact models of dark matter and baryon distribution.",
+    "Non-radiative hydrodynamics in galaxy groups affects the matter power spectrum, highlighting the importance of baryonic effects in precision cosmology and dark matter structure formation.",
+    "Combining weak lensing and intracluster gas properties can reduce systematic uncertainties in dark matter mass reconstructions, offering a more robust test of dark matter models."
+   ],
+   "next_test": "Measure the kinematics of high-velocity clouds in galaxy clusters to test the multiphase cooling hypothesis and its implications for dark matter halo structure.",
+   "dataset_queries": [
+    "SDSS-IV galaxy cluster velocity dispersion data",
+    "Gaia DR3 stellar stream density maps",
+    "LZ dark matter detection limits in high-velocity regimes"
+   ],
+   "model": "Qwen3-8B",
+   "corrected": [
+    "The hypothesis repeats an earlier idea (85% the same words): \"The core-cusp transition radius in galaxy clusters occurs at 50-150 kpc, detectable via velocity dispersion profiles showing a sharp density change at 100 kpc f\". Give a different one.",
+    "'Cusp' is used for the outer fall-off; a cusp is at the centre."
+   ],
+   "still_wrong": [
+    "The hypothesis repeats an earlier idea (85% the same words): \"The core-cusp transition radius in galaxy clusters occurs at 50-150 kpc, detectable via velocity dispersion profiles showing a sharp density change at 100 kpc f\". Give a different one.",
+    "'Cusp' is used for the outer fall-off; a cusp is at the centre."
+   ]
   }
  ],
  "feeds_done_queries": [
@@ -132243,6 +132238,7 @@
   "dark matter halo profiles from cosmological simulations",
   "SDSS DR18 dwarf galaxy density profiles",
   "SIDM halo simulations for low-mass systems",
-  "Ultra-light dark matter soliton profiles"
+  "Ultra-light dark matter soliton profiles",
+  "SDSS-IV galaxy cluster velocity dispersion data"
  ]
 }
