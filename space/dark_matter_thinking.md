@@ -2,6 +2,22 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-30 20:35 UTC
+
+**Thinking:** The results suggest dark matter halos have a core-cusp transition with a near-flat central density (core) and a steep outer slope (r^-2), favoring self-interacting dark matter (SIDM) over collisionless CDM. However, MOND's poor median fit and the mixed preference for cores/cusps in galaxy samples remain ambiguous. The recurring winner in halo shape fits and SIDM consistency with a velocity-dependent cross-section hint at SIDM's viability, but gamma-ray and dwarf galaxy data do not confirm dark matter annihilation.
+
+**Hypothesis:** Velocity dispersion profiles in galaxy clusters above 150 kpc will show a cusp (rho ~ 1/r) if SIDM with a 0.12 cm²/g cross-section at 198 km/s is correct, refutable by data showing a flat core.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters above 150 kpc will show a cusp (rho ~ 1/r) if SIDM with a 0.12 cm²/g cross-section at 198 km/s is correct, refut". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters above 150 kpc will show a cusp (rho ~ 1/r) if SIDM with a 0.12 cm²/g cross-section at 198 km/s is correct, refut". Give a different one.
+
+**What it needs:** Velocity dispersion profiles in galaxy clusters at >150 kpc; Cross-section velocity dependence measurements for SIDM; Gaia DR6 data on dwarf galaxy core radii
+
+**Papers it read:** [Measuring the mass and concentration of dark matter halos from the velocity dispersion profile of their stars](https://arxiv.org/abs/2010.15123v2); [Velocity dispersion profile in dark matter halos](https://arxiv.org/abs/0311083v1); [Modeling Pairwise Peculiar Velocity Distribution Function of Dark Matter from Halo Density Profiles](https://arxiv.org/abs/0205016v1); [Velocity dispersions of dwarf spheroidal galaxies: dark matter versus MOND](https://arxiv.org/abs/0107479v2)
+
+**Datasets it went looking for:** Gaia DR6 velocity dispersion data; SDSS galaxy cluster velocity profiles; FIRE-2 simulation SIDM core radii
+
 ## 2026-12-30 20:05 UTC
 
 **Thinking:** The data suggests dark matter halos have a core (flat density) with a sharp transition to a cuspy outer slope, favoring self-interacting dark matter (SIDM) or non-thermal support. However, MOND's poor median fit and SIDM's velocity-dependent cross-section inconsistencies remain unresolved. The recurring halo shape and Gaia debris data hint at a core-cusp transition, but replication in different environments is needed.
@@ -1281,31 +1297,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Analyze the kinematics of dwarf galaxy satellites to test for dark matter substructure effects, which could provide direct evidence for dark matter halo interactions.
 
 **Datasets it went looking for:** Gaia DR3 stellar stream data; Dark matter halo profiles in galaxy clusters; Gamma-ray observations of dwarf galaxies
-
-## 2026-12-29 14:51 UTC
-
-**Thinking:** The data suggests dark matter may have a core-cusp transition with a near-flat core and a sharp turn to a power-law profile. However, the results are inconsistent across different galaxy types and models. The evidence leans towards modified gravity (MOND) but not strongly. The recurring winner in halo shapes is a cored profile, but this does not conclusively prove dark matter properties.
-
-**Hypothesis:** Dark matter may exhibit a core-cusp transition with a near-flat core and a sharp turn to a power-law profile due to non-thermal support or interactions.
-
-**What it needs:** Detailed analysis of dark matter substructure in galaxy clusters; High-resolution kinematics data for dwarf galaxies; Observations of dark matter density profiles in low-mass systems
-
-**Papers it read:** [Cusp-to-Core Transition of Dark Matter Halos across Galaxy Mass Scales](https://arxiv.org/abs/2507.22155v2)
-
-**Its takeaways:**
-
-- The diversity in dark matter density profiles suggests a possible cusp-to-core transition across galaxy mass scales, challenging standard models.
-- The Gaia-Sausage-Enceladus collision debris indicates a significant fraction of fast halo stars, with a beta value of 0.86, hinting at the dynamics of the Milky Way's halo.
-- The recurring winner in halo shape tests is a near-flat core with a sharp turn to rho ~ r^-2, suggesting a departure from standard dark matter halo profiles.
-- The cored vs cuspy halo debate remains inconclusive, with some galaxies preferring cores and others not showing a preference.
-- MOND/RAR outperforms dark matter models in total held-out likelihood, but individual galaxies often prefer dark matter halos, indicating complexity in model comparison.
-- Self-interacting dark matter is consistent with certain cross-section parameters, but this is not definitive proof.
-- Fuzzy dark matter fails to explain galaxy core growth with halo mass, suggesting it may not be the correct model.
-- Newtonian gravity at low accelerations, as observed in wide binary stars, favors real dark matter over modified gravity.
-- No gamma-ray excess from dwarf galaxies is observed, which is consistent with the absence of dark matter annihilation signals.
-- Milky Way dwarf galaxies are dominated by dark matter, with mass-to-light ratios ranging from 200 to 400.
-
-**Next test it wants:** Conduct a detailed analysis of the GD-1 stellar stream to determine if the density gap at phi1 ~ -20 deg is indeed caused by a dark subhalo encounter, providing further evidence for dark matter substructure.
-
-**Datasets it went looking for:** SDSS DR18 galaxy rotation curves; Gaia DR5 stellar stream data; Hubble Ultra Deep Field galaxy catalog
 
