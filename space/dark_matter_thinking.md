@@ -2,6 +2,20 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-30 13:22 UTC
+
+**Thinking:** The data suggests a preference for dark matter halos with cores over cusps, aligning with self-interacting dark matter (SIDM) models, but MOND/RAR also shows strong total likelihood. The ambiguity lies in reconciling SIDM's core formation with galaxy cluster observations and the lack of definitive evidence for SIDM's cross-section. The recurring halo shape with a sharp core-cusp transition hints at non-thermal support mechanisms, but stellar stream anomalies like GD-1 remain unexplained.
+
+**Hypothesis:** The velocity dispersion profile of galaxy clusters above 150 kpc radii will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with a critical cross-section of 0.12 cm²/g at 198 km/s.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters at radii >150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters at radii >150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with". Give a different one.
+
+**What it needs:** Velocity dispersion profiles of galaxy clusters above 150 kpc; Detailed dark matter halo structure in dwarf galaxies; Gaia-Enceladus debris impact on dark matter detection limits
+
+**Datasets it went looking for:** Velocity dispersion profiles of galaxy clusters; Dark matter halo mass distribution in dwarf galaxies
+
 ## 2026-12-30 12:53 UTC
 
 **Thinking:** The data suggest dark matter halos exhibit a core-cusp transition with a near-flat central density, aligning with self-interacting dark matter (SIDM) but conflicting with CDM cusps. However, the mixed model preferences and MOND's poor median fit indicate ambiguity. The recurring halo shape with a sharp r^-2 transition hints at non-thermal support or SIDM, but gamma-ray and binary data favor Newtonian gravity.
@@ -1244,24 +1258,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **What it needs:** Detailed analysis of dark matter halo profiles in galaxy clusters with non-thermal support; High-resolution observations of dark matter substructure in dwarf galaxies; More data on gamma-ray emissions from dwarf galaxies to test dark matter annihilation hypotheses
 
 **Datasets it went looking for:** Dark matter halo profiles in galaxy clusters; Gamma-ray emissions from dwarf galaxies; Stellar velocity dispersion in galaxy clusters
-
-## 2026-12-29 07:36 UTC
-
-**Thinking:** The data suggests dark matter may have a cored structure rather than a cuspy one, with some support for modified gravity models like MOND. However, the results are inconsistent, and the lack of clear dark matter signals in some experiments complicates conclusions. The recurring pattern of a near-flat core with a sharp turn in density profiles hints at a possible new dark matter model.
-
-**Hypothesis:** Dark matter may form cored halos with a sharp transition to a power-law density profile, which could be explained by self-interacting dark matter or a modified gravity theory.
-
-**What it needs:** Dark matter velocity dispersion measurements in galaxy clusters; Observations of dark matter substructures in dwarf galaxies; More precise gamma-ray detection limits for dark matter annihilation
-
-**Papers it read:** [Testing the parametric model for self-interacting dark matter using matched halos in cosmological simulations](https://arxiv.org/abs/2406.10753v2); [Status of Cold Dark Matter Cosmology](https://arxiv.org/abs/0205391v1); [Sensitivity and Insensitivity of Galaxy Cluster Surveys to New Physics](https://arxiv.org/abs/0709.3442v2)
-
-**Its takeaways:**
-
-- This study shows that the SIDM model can predict halo density profiles and velocity evolution with reasonable accuracy, which supports the idea that dark matter may have self-interactions, aligning with some of the observed halo properties.
-- The CDM model, while successful on large scales, faces challenges on small scales, such as the cusp-core problem and the overabundance of subhalos, which may indicate the need for alternative models or modifications to dark matter theories.
-- Galaxy cluster surveys are more effective at probing structure formation history than direct modifications to cluster appearance, suggesting that they are limited in testing new physics like dark matter or modified gravity.
-
-**Next test it wants:** Conduct a detailed analysis of the gravitational lensing effects on galaxy clusters to test the predictions of different dark matter models, including SIDM and CDM, against observed data.
-
-**Datasets it went looking for:** Gaia DR3 stellar stream data; LZ dark matter detection limits; Buffalo survey subhalo mass function
 
