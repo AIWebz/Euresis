@@ -902,3 +902,4 @@
 - 2026-12-30 15:50 THINKING: Velocity dispersion profiles in dwarf galaxy cores will show a sharp transition from core (flat) to cusp (r^-2) at 0.5-1.5 kpc, refutable by data showing no such discontinuity or inconsistent subhalo  — needs: Velocity dispersion profiles of dwarf galaxy cores at 0.5-1.5 kpc; SIDM cross-section measurements at velocities <198 km/s; Dark matter halo simulations with non-thermal support — read 2 new arXiv papers (604 s)
 - 2026-12-30 15:50 dark-matter data feeds: 2702 datasets read so far, 0 confirmed relations this slice
 - 2026-12-30 16:03 segment end: 22532 halo shapes tried, 209 beat the standard models on half A (1366 s)
+- 2026-12-30 16:03 segment start (budget 30 min; 22532 halo shapes tried so far)
