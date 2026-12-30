@@ -873,3 +873,5 @@
 - 2026-12-30 12:35 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.17)*(1+x**5.9)**((0.17-1.91)/5.9) [Zhao (α,β,γ)=(5.9,1.91,0.17)] — half A: 1.367 vs pseudo-isothermal (cored) 1.874; replication half B: 1.085 vs pseudo-isothermal (cored) 1.881 (wins 0.638) [dar-770064532483] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
 - 2026-12-30 12:43 segment end: 22170 halo shapes tried, 207 beat the standard models on half A (1815 s)
 - 2026-12-30 12:44 segment start (budget 30 min; 22170 halo shapes tried so far)
+- 2026-12-30 12:53 THINKING: The core-cusp transition radius in dwarf galaxy cores occurs at 0.5-1.5 kpc, detectable via velocity dispersion profiles showing a sharp density discontinuity inconsistent with SIDM's gradual core for — needs: Velocity dispersion data for dwarf galaxy cores (PAndAS, RAdOnS); SIDM cross-section constraints at velocities <198 km/s; Core-cusp transition radii in galaxy clusters (SDSS, DESI) — read 2 new arXiv papers (584 s)
+- 2026-12-30 12:53 dark-matter data feeds: 2701 datasets read so far, 0 confirmed relations this slice
