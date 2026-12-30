@@ -124023,6 +124023,48 @@
    "median": 2.116,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Fuzzy Wave with Polynomial Decay": {
+   "expr": "1/(x*(1+x)**2*(1 + x**(-1.6))**2*exp(-x/1.6))",
+   "why": "not a valid halo density"
+  },
+  "model: Baryonic Feedback Inspired #21048": {
+   "expr": "1/(x*(1+x)**2*(1 + x**(-1.7))**2*exp(-x/1.4))",
+   "why": "not a valid halo density"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(0.73,2.49,0.88) with cut-off at 26.4 r_s": {
+   "expr": "x**(-0.88)*(1+x**0.73)**((0.88-2.49)/0.73)*exp(-x/26.4)",
+   "median": 2.653,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1.72,3.39,1.28)": {
+   "expr": "x**(-1.28)*(1+x**1.72)**((1.28-3.39)/1.72)",
+   "median": 2.098,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm Dark Matter Inspired #21051": {
+   "expr": "1/(x*(1+x)**2*exp(-x/1.6)*(1 + x**(-1.8)))",
+   "why": "not a valid halo density"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(4.84,1.81,0.21)": {
+   "expr": "x**(-0.21)*(1+x**4.84)**((0.21-1.81)/4.84)",
+   "median": 1.799,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(4.13,1.64,1.17)": {
+   "expr": "x**(-1.17)*(1+x**4.13)**((1.17-1.64)/4.13)",
+   "median": 2.674,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2.67,3.19,0.88)": {
+   "expr": "x**(-0.88)*(1+x**2.67)**((0.88-3.19)/2.67)",
+   "median": 2.927,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
