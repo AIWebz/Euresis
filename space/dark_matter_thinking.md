@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-30 05:17 UTC
+
+**Thinking:** The results suggest dark matter halos have cores (flat density at centers) with a sharp transition to r^-2 outer slopes, favoring self-interacting dark matter (SIDM) over cold dark matter (CDM) cusps. However, MOND's poor median fit and Newtonian gravity in wide binaries complicate this. The core-cusp transition's environmental dependence (galaxy vs cluster scales) remains ambiguous.
+
+**Hypothesis:** Velocity dispersion profiles in galaxy clusters will show a core-cusp transition at 100-200 kpc radii, inconsistent with SIDM's 0.12 cm²/g cross-section at 198 km/s, refutable by precise kinematic data.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (86% the same words): "The velocity dispersion profiles of galaxy clusters will show a core-cusp transition at 100-200 kpc, inconsistent with SIDM's 0.12 cm²/g cross-section at 198 km". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (86% the same words): "The velocity dispersion profiles of galaxy clusters will show a core-cusp transition at 100-200 kpc, inconsistent with SIDM's 0.12 cm²/g cross-section at 198 km". Give a different one.
+
+**What it needs:** Velocity dispersion profiles of galaxy clusters at 100-200 kpc radii; Cross-section measurements of SIDM at varying velocities; Core-cusp transition radii in dwarf galaxies
+
+**Papers it read:** [CROCODILE-SIDM: Tidal Formation of Dark Matter-Deficient Galaxies as a Test Case](https://arxiv.org/abs/2609.09729v1); [MARVELously Dark: the density profile evolution of dwarf halos in velocity-dependent SIDM](https://arxiv.org/abs/2601.23264v3); [TangoSIDM Project: Is the Stellar Mass Tully-Fisher relation consistent with SIDM?](https://arxiv.org/abs/2403.09186v1); [Galactic satellite systems in CDM, WDM and SIDM](https://arxiv.org/abs/2208.07376v3); [Approximating the peculiar velocity distribution of dark matter halos with Tsallis statistics](https://arxiv.org/abs/2608.26572v1); [Searching For Dark Matter Subhalos In the Fermi-LAT Second Source Catalog](https://arxiv.org/abs/1111.2613v1); [Confronting the Diversity Problem: The Limits of Galaxy Rotation Curves as a tool to Understand Dark Matter Profiles](https://arxiv.org/abs/2404.16247v1); [Dark Matter Heating in Evolving Proto-Neutron Stars: A Two-Fluid Approach](https://arxiv.org/abs/2511.07567v2)
+
+**Its takeaways:**
+
+- CROCODILE-SIDM suggests that SIDM can influence the tidal formation of dark matter-deficient galaxies, supporting the possibility of velocity-dependent cross-section models in dark matter simulations.
+- MARVELously Dark indicates that SIDM can produce dark matter cores in dwarf halos, which may help resolve tensions with observations, aligning with findings on dark matter core formation.
+- TangoSIDM shows that SIDM can affect galaxy formation and that the stellar mass Tully-Fisher relation imposes constraints on SIDM models, supporting the need for further testing.
+- Galactic satellite systems in CDM, WDM, and SIDM show structural differences in halos, with SIDM affecting central regions, which aligns with the observed core formation in dark matter halos.
+
+**Next test it wants:** Testing the impact of velocity-dependent cross-section models on the tidal disruption of dwarf galaxies using Gaia data and SIDM simulations.
+
+**Datasets it went looking for:** Velocity dispersion data for Abell 1689; Gaia DR3 stellar stream kinematics; SIDM halo simulations with velocity-dependent cross-sections
+
 ## 2026-12-30 04:47 UTC
 
 **Thinking:** The results suggest a hybrid picture: dark matter halos exhibit a near-flat core with a sharp transition to a cuspy outer slope (Zhao profile), consistent with self-interacting dark matter (SIDM) but not fully explained by collisionless CDM. However, MOND's success in rotation curves clashes with its poor median fit. The core-cusp ambiguity and SIDM's uncertain cross-section leave room for environmental effects or non-thermal support.
@@ -1177,25 +1202,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Conduct a detailed analysis of the gamma-ray emissions from dwarf galaxies using the latest data to further investigate dark matter annihilation signals.
 
 **Datasets it went looking for:** Gaia DR3 stellar kinematics data for halo stars; HI observations of low-mass galaxies for ultra-light dark matter testing; Chandra X-ray observations of elliptical galaxies for dark matter halo analysis
-
-## 2026-12-28 23:38 UTC
-
-**Thinking:** The data suggests dark matter may have a core-cusp problem, with some evidence for cored halos. However, the results are inconsistent, and MOND performs poorly in median fits. The recurring winner in halo shapes is a near-flat core with a sharp turn to rho ~ r^-2, which could hint at a new dark matter model. The ambiguity remains in whether dark matter is a particle or a modified gravity phenomenon.
-
-**Hypothesis:** Dark matter may consist of self-interacting particles with a velocity-dependent cross-section that can explain the core-cusp problem and the observed halo shapes.
-
-**What it needs:** Dark matter velocity dispersion measurements in galaxy clusters; Detailed dark matter halo profiles from high-resolution simulations; Observations of dark matter substructure in dwarf galaxies
-
-**Papers it read:** [Scalar-Mediated Inelastic Dark Matter as a Solution to Small-Scale Structure Anomalies](https://arxiv.org/abs/2512.18959v2); [p-Wave Dominant Majorana Dark Matter and Its Self-Interactions in a Gauged $U(1)_{L_μ- L_τ}$ Model](https://arxiv.org/abs/2512.05694v5); [Role of prompt cusps in driving the core collapse of SIDM halos](https://arxiv.org/abs/2512.00145v3); [Axionic Dark Matter Halos in the Gravitational Field of Baryonic Matter](https://arxiv.org/abs/2006.06306v1); [Gravitational Wave Resonance in Ultra-Light Dark Matter Halos](https://arxiv.org/abs/2309.09946v2); [Quantum fluctuations masquerade as halos: Bounds on ultra-light dark matter from quadruply-imaged quasars](https://arxiv.org/abs/2206.11269v2); [Using HI observations of low-mass galaxies to test ultra-light axion dark matter](https://arxiv.org/abs/2403.04956v1); [What X-rays tell us about dark matter halos](https://arxiv.org/abs/0310534v1); [The Nature of Dark Matter in Elliptical Galaxies: Chandra Observations of NGC 4636](https://arxiv.org/abs/0205359v1); [The Phase-Space Density Profiles of Cold Dark Matter Halos](https://arxiv.org/abs/0104002v1); [Simulating Observations of Dark Matter Dominated Galaxies: Towards the Optimal Halo Profile](https://arxiv.org/abs/0212102v2)
-
-**Its takeaways:**
-
-- The scalar-mediated SIDM model with a pseudo-Dirac dark matter candidate and kinematic threshold suppression could explain small-scale structure anomalies, aligning with the observed preference for cored halos in some galaxies.
-- The p-wave dominant Majorana DM in a $U(1)_{L_μ- L_τ}$ model with significant elastic self-interactions provides a mechanism to resolve small-scale structure anomalies, which is consistent with the observed cored halo profiles.
-- Prompt cusps in SIDM halos may influence the core collapse of dark matter halos, offering an explanation for the observed cored profiles, particularly in the context of small-scale structure anomalies.
-- Axionic dark matter halos interacting with baryonic matter can form stable structures, but the model fails to replicate observed galaxy core properties, suggesting limitations in axion-based dark matter explanations.
-
-**Next test it wants:** Investigate the impact of self-interacting dark matter on the formation and evolution of dwarf galaxy halos using high-resolution N-body simulations with embedded prompt cusps.
-
-**Datasets it went looking for:** Dark matter halo profiles from N-body simulations; Gaia DR3 data on stellar kinematics in dwarf galaxies; Gamma ray excess data from dwarf galaxies
 
