@@ -179,7 +179,7 @@ def think(st: dict, minutes: float = 10, echo=print) -> dict | None:
             'title).')
     earlier = [str(t.get("hypothesis") or "") for t in st.get("thoughts", [])]
     j = brain.reason("You are a careful dark-matter physicist. Reply with JSON only.", msg, keys, earlier,
-                     minutes=minutes * 0.7, log=echo)
+                     minutes=minutes * 0.55, log=echo)   # ≤1.5× if its draft is flawed: leaves time to read
     if not j:
         echo("  thinking: model reply was not JSON — skipped")
         return None
@@ -188,7 +188,7 @@ def think(st: dict, minutes: float = 10, echo=print) -> dict | None:
     if isinstance(queries, str):
         queries = [queries]
     for q in [str(x)[:80] for x in queries][:3]:
-        if time.time() - t0 > minutes * 60:
+        if time.time() - t0 > minutes * 60 + 60:         # searches are cheap; the slice keeps 12 min for all of this
             break
         try:
             seen = {x["id"] for x in papers} | {x["id"] for x in found}
@@ -202,7 +202,7 @@ def think(st: dict, minutes: float = 10, echo=print) -> dict | None:
         time.sleep(3)                                     # arXiv asks for ≥3 s between requests
     wiki = wikipedia(str(j.get("wikipedia") or "")) if j.get("wikipedia") else ""
     take = None
-    if found and time.time() - t0 < minutes * 60:
+    if found and time.time() - t0 < minutes * 60 + 60:
         top = found[:4]
         msg2 = ("You asked for information about dark matter. Abstracts found:\n" + "\n\n".join(
             f"[{i + 1}] {p['title']} ({p['published']}): {p['summary'][:700]}" for i, p in enumerate(top))
