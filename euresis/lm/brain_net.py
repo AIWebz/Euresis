@@ -296,9 +296,10 @@ def train(cfg: BrainConfig | None = None, batch=16, micro=1, lr=1e-3, total_toke
         return optax.apply_updates(p, u), s, l
 
     ev = jax.jit(loss_fn)
-    rng = np.random.default_rng(step)
-    tr = rng.integers(0, len(test) - cfg.ctx - 1, 32)
-    test_batches = [np.stack([test[i:i + cfg.ctx + 1] for i in tr[j:j + 8]]).astype(np.int32) for j in range(0, 32, 8)]
+    rng = np.random.default_rng(step)                     # training batches differ after each resume
+    tr = np.random.default_rng(0).integers(0, len(test) - cfg.ctx - 1, 64)   # the SAME test text every time, so
+    test_batches = [np.stack([test[i:i + cfg.ctx + 1] for i in tr[j:j + 8]]).astype(np.int32)   # scores compare
+                    for j in range(0, 64, 8)]
 
     def checkpoint():
         meta = {"config": asdict(cfg), "step": step, "tokens": seen, "history": hist[-2000:], "train_seconds": t_train}
