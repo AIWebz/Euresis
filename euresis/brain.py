@@ -107,14 +107,18 @@ def reason(role: str, task: str, keys: str, earlier: list[str] | None = None, mi
     # the critique costs ~0.7 of the draft (half the thinking budget); a flawed draft may overrun the budget by half
     if time.time() - t0 + 0.7 * draft_time > minutes * 60 * (1.5 if found else 1.0):
         return draft
-    crit = (task + "\n\n" + DEFINITIONS + "\n\nYour draft:\n"
+    repeat = any("repeats an earlier idea" in p for p in found)
+    crit = (task + "\n\n" + DEFINITIONS + ("\n\nIdeas already used:\n" + "\n".join(f"- {u[:170]}" for u in used) if used else "")
+            + "\n\nYour draft:\n"
             + json.dumps({k: v for k, v in draft.items() if not k.endswith("_problems")}, ensure_ascii=False)
             + "\n\nNow attack it like a hostile referee: does any statement contradict the measurements above? Is a term "
               "misused? Is the hypothesis specific enough that public data could prove it wrong?"
             + ("\nAutomatic checks found:\n" + "\n".join(f"- {p}" for p in found) if found else "")
+            + ("\nYour idea is a repeat: replace it with a DIFFERENT mechanism and DIFFERENT numbers from every idea "
+               "listed as used (do not reuse their cross-sections, masses or radii)." if repeat else "")
             + f"\n\nFix every problem and reply with the corrected JSON only, same keys: {keys}")
     r = complete(role, [{"role": "user", "content": crit}], think=True, think_tokens=think_tokens // 2,
-                 max_tokens=answer_tokens, temperature=0.6, log=log)
+                 max_tokens=answer_tokens, temperature=1.0 if repeat else 0.6, log=log)
     final = read_json(r["text"])
     if final is None or not final.get("hypothesis"):
         return draft
