@@ -431032,5 +431032,54 @@
   "statement": "In 'Data release accompanying Mapping the Stellar Magellanic Stream with Distant K Giants' (Zenodo, doi 10.5281/zenodo.24083695): 'Ksmag' follows a power law in 'Jmag' (R\u00b2 = 0.990 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.17799534",
+   "held_out_r2": 0.9306,
+   "held_out_rows": 379,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-36e173e40937",
+  "kind": "empirical",
+  "novelty": "KNOWN: stellar structure relations (radius, log g, mass, luminosity, Teff) \u2014 not a discovery",
+  "payload": {
+   "dataset": "2b5e32bea6495c26.csv",
+   "doi": "10.5281/zenodo.17799534",
+   "form": "power law",
+   "params": [
+    -6.790245237348069,
+    1.0699321554914039
+   ],
+   "seed": 434970080,
+   "x": "E_TEFF_LAMOST",
+   "y": "E_LOGG_LAMOST"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Discovery and Characterization of White Dwarf--FGK Main-Sequence Binary Candidates within ' (Zenodo, doi 10.5281/zenodo.17799534): 'E_LOGG_LAMOST' follows a power law in 'E_TEFF_LAMOST' (R\u00b2 = 0.944 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": null,
+  "id": "emp-131035a3f7c8",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "2b5e32bea6495c26.csv",
+   "doi": "10.5281/zenodo.17799534",
+   "form": "linear",
+   "params": [
+    -0.009164248844073797,
+    0.0011469253292795579
+   ],
+   "seed": 434970080,
+   "x": "E_TEFF_LAMOST",
+   "y": "E_FEH_LAMOST"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Discovery and Characterization of White Dwarf--FGK Main-Sequence Binary Candidates within ' (Zenodo, doi 10.5281/zenodo.17799534): 'E_FEH_LAMOST' is linear in 'E_TEFF_LAMOST' (R\u00b2 = 0.941 on the discovery half)",
+  "status": "candidate",
+  "verifier": null
  }
 ]
