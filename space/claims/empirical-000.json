@@ -431248,5 +431248,32 @@
   "statement": "In 'The GD-1 stellar stream' (Zenodo, doi 10.5281/zenodo.24887522): 'phot_bp_mean_mag' grows logarithmically in 'pmdec_error' (R\u00b2 = 0.900 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.25310659",
+   "held_out_r2": 0.3966,
+   "held_out_rows": 50,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-a552af36c1df",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "5cad65bfe45dc699.csv",
+   "doi": "10.5281/zenodo.25310659",
+   "form": "linear",
+   "params": [
+    5.12021684146742,
+    0.11024275322902961
+   ],
+   "seed": 2907728009,
+   "x": "n_events_lb",
+   "y": "n_events_gc"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'SynthPop+gulls simulated microlensing events and prior distributions for the Roman GBTDS' (Zenodo, doi 10.5281/zenodo.25310659): 'n_events_gc' is linear in 'n_events_lb' (R\u00b2 = 0.987 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
  }
 ]
