@@ -122965,6 +122965,28 @@
    "median": 2.735,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Self-Interacting Hybrid 2": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x/1.6)))**0.6",
+   "median": 2.927,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm Decaying Halo 2": {
+   "expr": "1/(x*(1+x)**2*exp(-x/1.3)*(1 + x**-1.4))**0.5",
+   "why": "not a valid halo density"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2.82,3.06,1.22)": {
+   "expr": "x**(-1.22)*(1+x**2.82)**((1.22-3.06)/2.82)",
+   "median": 2.315,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.7,2.13,1.0)": {
+   "expr": "x**(-1.0)*(1+x**5.7)**((1.0-2.13)/5.7)",
+   "median": 2.805,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
