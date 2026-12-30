@@ -7896,5 +7896,39 @@
   "statement": "New halo density shape \u03c1(x) = x**(-0.05)*(1+x**2.97)**((0.05-2.04)/2.97) (Zhao (\u03b1,\u03b2,\u03b3)=(2.97,2.04,0.05)) predicts held-out outer rotation curves of SPARC galaxies better than pseudo-isothermal (cored) (median \u03c7\u00b2/N 1.42 vs 1.874, wins 66% head-to-head)",
   "status": "refuted",
   "verifier": "held-out-half"
+ },
+ {
+  "evidence": {
+   "best_standard": "pseudo-isothermal (cored)",
+   "best_standard_median": 1.881,
+   "galaxies": 69,
+   "head_to_head_win_rate": 0.493,
+   "median_outer_chi2": 1.695,
+   "p_threshold": 0.00024,
+   "replication_tries": 211,
+   "wilcoxon_p": 0.7996
+  },
+  "id": "dar-e7d877506034",
+  "kind": "dark-matter",
+  "novelty": "new functional form proposed by the model; check the literature (Zhao, Einasto, DC14, coreNFW, SIDM and soliton profiles) before claiming novelty \u2014 a better fit is evidence about the halo shape, not about what dark matter is",
+  "payload": {
+   "a0": 1.155687086983952e-10,
+   "discovery": {
+    "best_standard": "pseudo-isothermal (cored)",
+    "best_standard_median": 1.874,
+    "galaxies": 62,
+    "head_to_head_win_rate": 0.661,
+    "median_outer_chi2": 1.505,
+    "wilcoxon_p": 0.0176
+   },
+   "expr": "1/(1+x**2*sqrt(1 + (log(1+x))**2/3.5))",
+   "name": "model: Log-Enhanced Isothermal",
+   "replication_tries": 211,
+   "test": "new-shape"
+  },
+  "source": "dark_matter.py",
+  "statement": "New halo density shape \u03c1(x) = 1/(1+x**2*sqrt(1 + (log(1+x))**2/3.5)) (model: Log-Enhanced Isothermal) predicts held-out outer rotation curves of SPARC galaxies better than pseudo-isothermal (cored) (median \u03c7\u00b2/N 1.505 vs 1.874, wins 66% head-to-head)",
+  "status": "refuted",
+  "verifier": "held-out-half"
  }
 ]
