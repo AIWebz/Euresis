@@ -139311,31 +139311,6 @@
  "feeds_query": 167,
  "papers": [
   {
-   "id": "0006344v2",
-   "title": "Self-Interacting Dark Matter",
-   "query": "Self-interacting dark matter cross-section constraints in galaxy clusters"
-  },
-  {
-   "id": "1311.6386v2",
-   "title": "Direct detection of dark matter in universal bound states",
-   "query": "Self-interacting dark matter cross-section constraints in galaxy clusters"
-  },
-  {
-   "id": "1911.04497v2",
-   "title": "Testing self-interacting dark matter with galaxy warps",
-   "query": "Self-interacting dark matter cross-section constraints in galaxy clusters"
-  },
-  {
-   "id": "2011.04679v2",
-   "title": "The Semi-Classical Regime for Dark Matter Self-Interactions",
-   "query": "Self-interacting dark matter cross-section constraints in galaxy clusters"
-  },
-  {
-   "id": "1805.00034v2",
-   "title": "Non-thermal pressure support in X-COP galaxy clusters",
-   "query": "non-thermal support halo structure"
-  },
-  {
    "id": "0211439v1",
    "title": "A massive warm baryonic halo in the Coma cluster",
    "query": "non-thermal support halo structure"
@@ -140309,29 +140284,35 @@
    "id": "2607.00755v2",
    "title": "KineticXGPU: A Tensorized Collision Operator for Dark-Sector Self-Scattering",
    "query": "self-interacting dark matter velocity dispersion profiles"
+  },
+  {
+   "id": "2612.36317v1",
+   "title": "Extreme Cusp Lensing Anomalies as Probes of Dense Dark Matter Subhalos",
+   "query": "self-interacting dark matter core-cusp transition"
+  },
+  {
+   "id": "2612.23149v1",
+   "title": "Evolution of galactic halos with collisionless and self-interacting dark matter",
+   "query": "self-interacting dark matter core-cusp transition"
+  },
+  {
+   "id": "2612.17819v1",
+   "title": "Dark Matter Polytonality: Signatures of Fractional Self-Interacting Dark Matter on Halo Structure",
+   "query": "self-interacting dark matter core-cusp transition"
+  },
+  {
+   "id": "2611.17835v1",
+   "title": "Beyond the Inner Slope $\u03b3$: A Schwarzschild-based Probe of the Core-Cusp Problem in the Milky Way Dwarf Spheroidal Galaxies",
+   "query": "self-interacting dark matter core-cusp transition"
+  },
+  {
+   "id": "1802.03399v2",
+   "title": "DarkSUSY 6 : An Advanced Tool to Compute Dark Matter Properties Numerically",
+   "query": "dark matter halo structure with non-thermal support"
   }
  ],
  "pending_queries": [],
  "thoughts": [
-  {
-   "time": "2026-12-29 17:38",
-   "thinking": "The data suggests dark matter may have a core-cusp transition and non-thermal support, but the results are inconsistent across different galaxy types. MOND performs better in some cases, but the evidence for dark matter is still strong in certain contexts. The role of self-interacting dark matter and fuzzy dark matter remains uncertain.",
-   "hypothesis": "Dark matter halos exhibit a core-cusp transition influenced by non-thermal support and environmental factors, which may explain some discrepancies in observed density profiles.",
-   "needs": [
-    "Detailed analysis of dark matter halo structure in galaxy clusters",
-    "More data on non-thermal support in dark matter halos",
-    "Observations of dark matter substructure in dwarf galaxies"
-   ],
-   "arxiv": [],
-   "wikipedia": "Dark matter",
-   "takeaways": null,
-   "next_test": null,
-   "dataset_queries": [
-    "Galaxy cluster dark matter halo profiles",
-    "Non-thermal dark matter support measurements",
-    "Dwarf galaxy substructure data"
-   ]
-  },
   {
    "time": "2026-12-29 18:10",
    "thinking": "The data suggests dark matter may have a core-cusp transition and non-thermal support, but the nature of dark matter remains ambiguous. While MOND performs poorly in median fits, it still shows promise in certain scenarios. The results are inconclusive about the existence of dark matter versus modified gravity.",
@@ -143015,6 +142996,58 @@
    "still_wrong": [
     "The hypothesis repeats an earlier idea (64% the same words): \"Velocity dispersion profiles in galaxy clusters above 150 kpc will show a core with a transition radius of 100-200 kpc, detectable via SDSS data, contradicting \". Give a different one."
    ]
+  },
+  {
+   "time": "2026-12-30 23:26",
+   "thinking": "The results suggest dark matter may have velocity-dependent self-interactions (SIDM) producing cores in halos, but MOND's success in rotation curves complicates this. The recurring halo shape with a sharp core-cusp transition favors SIDM over NFW, yet gamma-ray and dwarf galaxy data contradict annihilation or fuzzy dark matter. The ambiguity lies in reconciling SIDM's core predictions with the lack of clear velocity dispersion signatures in clusters.",
+   "hypothesis": "SIDM cross-sections of 0.12 cm\u00b2/g at 198 km/s will produce a core-cusp transition radius of 0.5-1.0 kpc in dwarf galaxy velocity dispersion profiles, detectable in the Sloan Digital Sky Survey's kinematic data.",
+   "needs": [
+    "Velocity dispersion profiles of dwarf galaxy cores from the Gaia-Enceladus collision debris",
+    "Core-cusp transition radii in galaxy clusters from eROSITA or Planck data",
+    "Dark subhalo mass estimates from GD-1 stellar stream simulations"
+   ],
+   "arxiv": [
+    [
+     "2612.36317v1",
+     "Extreme Cusp Lensing Anomalies as Probes of Dense Dark Matter Subhalos"
+    ],
+    [
+     "2612.23149v1",
+     "Evolution of galactic halos with collisionless and self-interacting dark matter"
+    ],
+    [
+     "2612.17819v1",
+     "Dark Matter Polytonality: Signatures of Fractional Self-Interacting Dark Matter on Halo Structure"
+    ],
+    [
+     "2611.17835v1",
+     "Beyond the Inner Slope $\u03b3$: A Schwarzschild-based Probe of the Core-Cusp Problem in the Milky Way Dwarf Spheroidal Galaxies"
+    ],
+    [
+     "1802.03399v2",
+     "DarkSUSY 6 : An Advanced Tool to Compute Dark Matter Properties Numerically"
+    ]
+   ],
+   "wikipedia": "Self-interacting dark matter",
+   "takeaways": [
+    "Dark matter subhalos can explain flux-ratio anomalies in lensed quasars, supporting the existence of dense dark matter structures.",
+    "Self-interacting dark matter (SIDM) can produce both shallow cores and steep cusps in galactic halos, even with a small fraction of SIDM.",
+    "Fractional self-interacting dark matter (fSIDM) offers a more general framework where only a fraction of dark matter self-interacts, affecting halo structure.",
+    "A Schwarzschild-based method can constrain dark matter density profiles in dwarf spheroidal galaxies, helping to resolve the core-cusp problem."
+   ],
+   "next_test": "Conduct a detailed analysis of the gamma-ray emission from dwarf galaxies to further test for dark matter annihilation signals.",
+   "dataset_queries": [
+    "SDSS DR18 velocity dispersion profiles of dwarf galaxies",
+    "eROSITA cluster velocity dispersion data",
+    "GD-1 stellar stream density maps from Gaia DR3"
+   ],
+   "model": "Qwen3-8B",
+   "corrected": [
+    "The hypothesis repeats an earlier idea (79% the same words): \"SIDM cross-sections of 0.12 cm\u00b2/g at 198 km/s will produce velocity dispersion profiles in dwarf galaxy cores with a sharp transition radius of 0.5-1.0 kpc, det\". Give a different one."
+   ],
+   "still_wrong": [
+    "The hypothesis repeats an earlier idea (79% the same words): \"SIDM cross-sections of 0.12 cm\u00b2/g at 198 km/s will produce velocity dispersion profiles in dwarf galaxy cores with a sharp transition radius of 0.5-1.0 kpc, det\". Give a different one."
+   ]
   }
  ],
  "feeds_done_queries": [
@@ -143301,6 +143334,9 @@
   "SDSS DR18 velocity dispersion data",
   "Gaia DR6 stellar stream density maps",
   "HST/James Webb cluster mass profiles",
-  "SDSS velocity dispersion profiles for dwarf galaxies"
+  "SDSS velocity dispersion profiles for dwarf galaxies",
+  "SDSS DR18 velocity dispersion profiles of dwarf galaxies",
+  "eROSITA cluster velocity dispersion data",
+  "GD-1 stellar stream density maps from Gaia DR3"
  ]
 }

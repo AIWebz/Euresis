@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-30 23:26 UTC
+
+**Thinking:** The results suggest dark matter may have velocity-dependent self-interactions (SIDM) producing cores in halos, but MOND's success in rotation curves complicates this. The recurring halo shape with a sharp core-cusp transition favors SIDM over NFW, yet gamma-ray and dwarf galaxy data contradict annihilation or fuzzy dark matter. The ambiguity lies in reconciling SIDM's core predictions with the lack of clear velocity dispersion signatures in clusters.
+
+**Hypothesis:** SIDM cross-sections of 0.12 cm²/g at 198 km/s will produce a core-cusp transition radius of 0.5-1.0 kpc in dwarf galaxy velocity dispersion profiles, detectable in the Sloan Digital Sky Survey's kinematic data.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (79% the same words): "SIDM cross-sections of 0.12 cm²/g at 198 km/s will produce velocity dispersion profiles in dwarf galaxy cores with a sharp transition radius of 0.5-1.0 kpc, det". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (79% the same words): "SIDM cross-sections of 0.12 cm²/g at 198 km/s will produce velocity dispersion profiles in dwarf galaxy cores with a sharp transition radius of 0.5-1.0 kpc, det". Give a different one.
+
+**What it needs:** Velocity dispersion profiles of dwarf galaxy cores from the Gaia-Enceladus collision debris; Core-cusp transition radii in galaxy clusters from eROSITA or Planck data; Dark subhalo mass estimates from GD-1 stellar stream simulations
+
+**Papers it read:** [Extreme Cusp Lensing Anomalies as Probes of Dense Dark Matter Subhalos](https://arxiv.org/abs/2612.36317v1); [Evolution of galactic halos with collisionless and self-interacting dark matter](https://arxiv.org/abs/2612.23149v1); [Dark Matter Polytonality: Signatures of Fractional Self-Interacting Dark Matter on Halo Structure](https://arxiv.org/abs/2612.17819v1); [Beyond the Inner Slope $γ$: A Schwarzschild-based Probe of the Core-Cusp Problem in the Milky Way Dwarf Spheroidal Galaxies](https://arxiv.org/abs/2611.17835v1); [DarkSUSY 6 : An Advanced Tool to Compute Dark Matter Properties Numerically](https://arxiv.org/abs/1802.03399v2)
+
+**Its takeaways:**
+
+- Dark matter subhalos can explain flux-ratio anomalies in lensed quasars, supporting the existence of dense dark matter structures.
+- Self-interacting dark matter (SIDM) can produce both shallow cores and steep cusps in galactic halos, even with a small fraction of SIDM.
+- Fractional self-interacting dark matter (fSIDM) offers a more general framework where only a fraction of dark matter self-interacts, affecting halo structure.
+- A Schwarzschild-based method can constrain dark matter density profiles in dwarf spheroidal galaxies, helping to resolve the core-cusp problem.
+
+**Next test it wants:** Conduct a detailed analysis of the gamma-ray emission from dwarf galaxies to further test for dark matter annihilation signals.
+
+**Datasets it went looking for:** SDSS DR18 velocity dispersion profiles of dwarf galaxies; eROSITA cluster velocity dispersion data; GD-1 stellar stream density maps from Gaia DR3
+
 ## 2026-12-30 22:57 UTC
 
 **Thinking:** The results suggest a preference for dark matter halos with cores (flat density at the center) over cusps (steep central density), especially in lower mass systems. However, the mixed outcomes between models and the unresolved tension between MOND's total likelihood and individual galaxy fits leave ambiguity. The recurring core structure in halo shapes points toward non-thermal support or self-interaction, but the exact mechanism remains unclear.
@@ -1302,14 +1327,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Conduct a detailed analysis of the gravitational lensing effects on compact radio sources to determine the subhalo density profile and test the predictions of different dark matter models.
 
 **Datasets it went looking for:** Gaia DR3 halo star distribution; Dark Energy Survey galaxy cluster data; SDSS dark matter halo profiles
-
-## 2026-12-29 17:38 UTC
-
-**Thinking:** The data suggests dark matter may have a core-cusp transition and non-thermal support, but the results are inconsistent across different galaxy types. MOND performs better in some cases, but the evidence for dark matter is still strong in certain contexts. The role of self-interacting dark matter and fuzzy dark matter remains uncertain.
-
-**Hypothesis:** Dark matter halos exhibit a core-cusp transition influenced by non-thermal support and environmental factors, which may explain some discrepancies in observed density profiles.
-
-**What it needs:** Detailed analysis of dark matter halo structure in galaxy clusters; More data on non-thermal support in dark matter halos; Observations of dark matter substructure in dwarf galaxies
-
-**Datasets it went looking for:** Galaxy cluster dark matter halo profiles; Non-thermal dark matter support measurements; Dwarf galaxy substructure data
 

@@ -971,3 +971,5 @@
 - 2026-12-30 22:57 dark-matter data feeds: 2704 datasets read so far, 0 confirmed relations this slice
 - 2026-12-30 23:18 segment end: 23207 halo shapes tried, 217 beat the standard models on half A (1811 s)
 - 2026-12-30 23:19 segment start (budget 22 min; 23207 halo shapes tried so far)
+- 2026-12-30 23:26 THINKING: SIDM cross-sections of 0.12 cm²/g at 198 km/s will produce a core-cusp transition radius of 0.5-1.0 kpc in dwarf galaxy velocity dispersion profiles, detectable in the Sloan Digital Sky Survey's kinem — needs: Velocity dispersion profiles of dwarf galaxy cores from the Gaia-Enceladus colli; Core-cusp transition radii in galaxy clusters from eROSITA or Planck data; Dark subhalo mass estimates from GD-1 stellar stream simulations — read 5 new arXiv papers (465 s)
+- 2026-12-30 23:27 dark-matter data feeds: 2704 datasets read so far, 0 confirmed relations this slice
