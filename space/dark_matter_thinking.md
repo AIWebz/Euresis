@@ -2,6 +2,20 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-30 16:11 UTC
+
+**Thinking:** The results suggest dark matter halos have a core with a sharp transition to a cuspy profile, possibly due to self-interactions or non-thermal support. However, the inconsistency between MOND's poor median fit and the preference for cores in some galaxies remains unresolved. The recurring winner in halo shape analysis hints at a universal core-cusp transition, but its origin (SIDM, feedback, or modified gravity) is ambiguous.
+
+**Hypothesis:** The velocity dispersion profiles of galaxy clusters above 150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with a 0.12 cm²/g cross-section at 198 km/s.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters above 150 kpc radii will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation wi". Give a different one. 'Cusp' is used for the outer fall-off; a cusp is at the centre.
+
+**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters above 150 kpc radii will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation wi". Give a different one. 'Cusp' is used for the outer fall-off; a cusp is at the centre.
+
+**What it needs:** Precise velocity dispersion measurements in galaxy clusters beyond 150 kpc; Cross-section constraints for SIDM at varying velocities; Non-thermal support models for core formation in dwarf galaxies
+
+**Datasets it went looking for:** SDSS galaxy cluster velocity dispersion data; Gaia DR3 halo velocity profiles; HST dwarf galaxy density maps
+
 ## 2026-12-30 15:50 UTC
 
 **Thinking:** The data suggests dark matter halos have a core-cusp transition with a near-flat central density (core) and a sharp outer slope (r^-2), consistent with self-interacting dark matter (SIDM) at low velocities. However, MOND's failure in wide binary tests and SIDM's inconsistency in galaxy cores leave ambiguity. The recurring halo shape pattern hints at non-thermal support or SIDM, but velocity-dependent cross-sections remain unproven.
@@ -1259,31 +1273,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Test MOND predictions against high-resolution kinematics of ultra-diffuse galaxies to determine if modified gravity can explain their dynamics without dark matter.
 
 **Datasets it went looking for:** Gaia DR3 halo star velocity data; SDSS galaxy cluster dark matter profiles; FIRE-2 simulations with self-interacting dark matter
-
-## 2026-12-29 10:31 UTC
-
-**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and scales. MOND and RAR provide better overall fits but fail in individual cases. The evidence for self-interacting dark matter is weak, and fuzzy dark matter is inconsistent with observed galaxy cores.
-
-**Hypothesis:** Dark matter halos have a core-cusp transition where the density profile changes sharply from a near-flat core to a power-law distribution, influenced by both gravitational interactions and non-thermal support.
-
-**What it needs:** Observations of dark matter halo profiles in galaxy clusters with non-thermal support; Detailed measurements of dark matter velocity dispersion in clusters; Data on the core-cusp transition in dwarf galaxies
-
-**Papers it read:** [Dark Matter Model Implications of a Candidate Sub-halo Near the Sun, and the Data Needed to Discriminate Among Them](https://arxiv.org/abs/2611.25359v1)
-
-**Its takeaways:**
-
-- The candidate sub-halo near the Sun suggests dark matter may have substructure and specific interaction properties that could be tested against other models.
-- Dark matter halos are fundamental to cosmological models, with subhalos playing a role in galaxy formation and structure.
-- The data suggests a preference for cored halos in some cases, challenging the standard NFW profile, and supports the need for alternative dark matter models.
-- The best overall model fits are from MOND/RAR, but individual galaxies often prefer dark matter halos, highlighting the complexity of dark matter's role.
-- Self-interacting dark matter may be consistent with certain cross-sections, but this is not definitive and requires further validation.
-- Fuzzy dark matter fails to match observations, as galaxy cores do not align with its soliton predictions.
-- Newtonian gravity at low accelerations supports the existence of dark matter over modified gravity theories.
-- No dark matter annihilation signal is detected in dwarf galaxies, ruling out certain models.
-- Milky Way dwarf galaxies are dominated by dark matter, indicating its significant mass contribution.
-- The Gaia-Enceladus debris weakens the dark matter detection limit at lower energies, suggesting possible non-standard interactions.
-
-**Next test it wants:** Conduct a detailed analysis of the GD-1 stellar stream's density gap to determine if it is indeed caused by a dark subhalo encounter, using high-resolution kinematic data.
-
-**Datasets it went looking for:** Gaia DR3 halo star velocity dispersion; FIRE-2 simulations with self-interacting dark matter; SDSS dark matter halo profiles
 
