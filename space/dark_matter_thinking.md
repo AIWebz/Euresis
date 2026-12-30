@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-30 18:39 UTC
+
+**Thinking:** The data suggests a preference for cored dark matter halos (with sharp transitions to r^-2) over cuspy NFW profiles, aligning with SIDM's core formation. However, MOND/RAR's overall likelihood and velocity dispersion anomalies in dwarf galaxies complicate this. The key ambiguity is whether SIDM's cross-section is viable across scales or if feedback mechanisms (like supernova) are better explaining cores.
+
+**Hypothesis:** Velocity dispersion profiles in dwarf galaxy cores will show a transition radius of 0.3-0.7 kpc for SIDM with 0.12 cm²/g cross-section, detectable in Gaia DR6 data.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a sharp transition radius of 0.5-1.5 kpc for SIDM with 0.12 cm²/g cross-section, detectable in Gaia". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a sharp transition radius of 0.5-1.5 kpc for SIDM with 0.12 cm²/g cross-section, detectable in Gaia". Give a different one.
+
+**What it needs:** Detailed velocity dispersion measurements of dwarf galaxy cores; Cross-section constraints for SIDM at velocities <100 km/s; High-resolution simulations of SIDM in low-mass halos
+
+**Papers it read:** [Evolution of Resonant Self-interacting Dark Matter Halos](https://arxiv.org/abs/2304.12621v1); [The nature of core formation in dark matter haloes: adiabatic or impulsive?](https://arxiv.org/abs/1810.10024v2); [Self-Interacting Dark Matter Halos and the Gravothermal Catastrophe](https://arxiv.org/abs/0110561v2); [Exploring the Self Interacting Dark Matter Properties From Low Redshift Observations](https://arxiv.org/abs/2002.11652v1); [Composite strongly interacting dark matter](https://arxiv.org/abs/1312.3325v3); [Weakly interacting massive particle cross section limits from LOFAR observations of dwarf spheroidal galaxies](https://arxiv.org/abs/2303.12155v2); [The Dark Halo of NGC 5963 as a Constraint on Dark Matter Self-Interaction at the Low Velocity Regime](https://arxiv.org/abs/0506345v1)
+
+**Its takeaways:**
+
+- Resonant self-interacting dark matter (rSIDM) could explain the low central densities of rotation-supported galaxies, but the cross-section is velocity-dependent and needs further validation with the inferred dark matter distribution.
+- The central deficit of dark matter in dwarf galaxies suggests either baryonic or new DM physics, with the distinction between impulsive and adiabatic processes being crucial for identifying the underlying mechanism.
+- Self-interacting dark matter halos can relax to a quasistationary gravothermal density profile with a core and power-law halo, which may help resolve discrepancies with observations of dwarf galaxies.
+- Constraints from low redshift observations suggest that SIDM particles must have sub-GeV masses, and their viscosity evolution could provide further insights into their properties.
+
+**Next test it wants:** Measure the velocity distribution of dark matter in dwarf galaxies to test the velocity-dependent cross-section of resonant self-interacting dark matter.
+
+**Datasets it went looking for:** Gaia DR6 stellar kinematics; SDSS galaxy cluster velocity dispersion; HST dwarf galaxy density profiles
+
 ## 2026-12-30 18:10 UTC
 
 **Thinking:** The recurring winner in halo shapes suggests a near-flat core with a sharp transition to r^-2, hinting at self-interacting dark matter (SIDM) or modified dynamics. However, MOND's poor median fit and velocity dispersion data contradicting SIDM's core predictions leave ambiguity. The core-cusp problem remains unresolved, with feedback mechanisms and SIDM cross-sections as potential factors.
@@ -1281,23 +1306,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Investigate the impact of dark matter self-interaction cross-sections on the formation and stability of dark matter halos in galaxy clusters using high-resolution simulations.
 
 **Datasets it went looking for:** Gaia DR3 halo star velocity data; weak lensing surveys for galaxy clusters; dark matter halo profiles from SDSS
-
-## 2026-12-29 12:55 UTC
-
-**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and data sets, indicating the need for more precise measurements. The absence of dark matter annihilation signals and the Newtonian gravity at low accelerations challenge the standard dark matter models and favor modified gravity theories.
-
-**Hypothesis:** Dark matter halos exhibit a core-cusp transition with a sharp density profile, which may be explained by self-interacting dark matter or non-thermal support mechanisms.
-
-**What it needs:** High-resolution dark matter density profiles of galaxy clusters; Precise measurements of dark matter velocity dispersion in dwarf galaxies; Observations of dark matter substructure in galaxy clusters
-
-**Papers it read:** [Resolving Galactic and Cluster Dynamics Without Dark Matter: Tsallis Entropy as the Unique Foundation of Emergent Gravity](https://arxiv.org/abs/2607.19435v2); [Terrestrial Sagnac delay in scalar-tensor-vector-gravity](https://arxiv.org/abs/2606.27033v1)
-
-**Its takeaways:**
-
-- Tsallis entropy provides a unique framework for explaining galactic and cluster dynamics without dark matter, aligning with observed data on rotation curves and baryonic mass.
-- STVG gravity can explain galaxy rotation curves, cluster dynamics, and neutron star observations without dark matter, but its parameter range needs further constraints.
-
-**Next test it wants:** Analyze the gravitational lensing of background galaxies by the Milky Way's dark matter halo to test the predictions of both dark matter and modified gravity models.
-
-**Datasets it went looking for:** Gaia DR3 halo star velocity data; Weak lensing surveys of galaxy clusters; Dark matter substructure detection in dwarf galaxies
 
