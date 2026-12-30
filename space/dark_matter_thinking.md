@@ -2,6 +2,20 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-30 12:18 UTC
+
+**Thinking:** The results suggest dark matter may have a core with a sharp transition to a cuspy outer slope, consistent with self-interacting dark matter (SIDM) but not fully confirmed. MOND's failure in fits and the recurring core structure in halo shapes imply a need for non-thermal support or SIDM. However, the mixed cusp/core preferences and lack of definitive SIDM evidence leave ambiguity.
+
+**Hypothesis:** The velocity dispersion profile of galaxy clusters above 150 kpc radii will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with a cross-section of 0.12 cm²/g at 198 km/s.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters at radii >150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with". Give a different one. 'Cusp' is used for the outer fall-off; a cusp is at the centre.
+
+**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters at radii >150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with". Give a different one. 'Cusp' is used for the outer fall-off; a cusp is at the centre.
+
+**What it needs:** Velocity dispersion profiles of galaxy clusters at 100-300 kpc radii; Detailed core-cusp transition radii in dwarf galaxies; Non-thermal support mechanisms in SIDM models
+
+**Datasets it went looking for:** velocity dispersion profiles of galaxy clusters; core-cusp transition radii in dwarf galaxies
+
 ## 2026-12-30 12:00 UTC
 
 **Thinking:** The data suggests dark matter halos have a core with a sharp transition to r^-2, consistent with self-interacting dark matter (SIDM) but conflicting with cold dark matter (CDM) cusps. However, MOND's overall likelihood is higher, yet individual galaxies prefer dark matter. The ambiguity lies in reconciling SIDM's core formation with velocity-dependent cross-sections and galaxy cluster observations.
@@ -1248,25 +1262,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Analyze the kinematics of GD-1 stellar stream gaps to confirm if they are caused by dark matter subhalo encounters.
 
 **Datasets it went looking for:** Gaia DR3 halo star velocity data; SDSS galaxy rotation curve measurements; Fermi-LAT dwarf galaxy gamma-ray data
-
-## 2026-12-29 06:43 UTC
-
-**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and datasets. The best fits for some data suggest MOND-like behavior, but others favor dark matter models. The ambiguity lies in whether dark matter is a non-baryonic particle or if gravity needs modification.
-
-**Hypothesis:** Dark matter halos exhibit a core-cusp transition influenced by non-thermal support, which could be explained by self-interacting dark matter or alternative gravity theories.
-
-**What it needs:** Detailed velocity dispersion measurements in galaxy clusters to test halo profiles; High-resolution simulations of dark matter halos with non-thermal support; Independent verification of the core-cusp transition in dwarf galaxies
-
-**Papers it read:** [Searching for dark matter subhalos in the Fermi-LAT second source catalog](https://arxiv.org/abs/doi:10.1103/physrevd.86.043504); [Approximating the peculiar velocity distribution of dark matter halos with Tsallis statistics](https://arxiv.org/abs/doi:10.1051/0004-6361/202661215); [Dark matter heating in evolving protoneutron stars: A two-fluid approach](https://arxiv.org/abs/doi:10.1103/bhm3-jzjq); [Triaxiality, principal axis orientation and non-thermal pressure in Abell 383](https://arxiv.org/abs/doi:10.1111/j.1365-2966.2012.20537.x); [Distinct radial acceleration relations of galaxies and galaxy clusters supports hyperconical modified gravity](https://arxiv.org/abs/2405.10019v2); [Dynamics of galaxies and clusters in \textit{refracted gravity}](https://arxiv.org/abs/1603.04943v1)
-
-**Its takeaways:**
-
-- Dark matter subhalos may produce gamma-ray signals, but only a few sources match the expected spectra, suggesting limitations in current models or detection methods.
-- The peculiar velocity distribution of dark matter halos can be modeled using Tsallis statistics, providing insights into non-equilibrium dynamics and cosmic evolution.
-- Dark matter interacts with neutron stars through gravity, affecting their thermal and compositional evolution, offering a unique probe for dark matter properties.
-- Galaxy clusters like Abell 383 exhibit triaxial structures and non-thermal pressure components, challenging spherical models and highlighting complex dark matter dynamics.
-
-**Next test it wants:** Analyze the kinematics of dwarf galaxy stellar streams to detect potential dark matter subhalo interactions, which could provide direct evidence for dark matter's gravitational influence.
-
-**Datasets it went looking for:** SDSS galaxy cluster velocity dispersion data; HST observations of dwarf galaxy kinematics; Gaia DR3 stellar stream density maps
 
