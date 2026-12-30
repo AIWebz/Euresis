@@ -970,3 +970,4 @@
 - 2026-12-30 22:57 THINKING: Dark matter halos in dwarf galaxies exhibit a sharp core-cusp transition at ~0.5-1.5 kpc radii, detectable via velocity dispersion profiles in the Sloan Digital Sky Survey (SDSS), contradicting NFW's  — needs: Velocity dispersion data for dwarf galaxy cores; High-resolution lensing measurements of galaxy clusters; Cross-section constraints from SIDM simulations — read 0 new arXiv papers (516 s)
 - 2026-12-30 22:57 dark-matter data feeds: 2704 datasets read so far, 0 confirmed relations this slice
 - 2026-12-30 23:18 segment end: 23207 halo shapes tried, 217 beat the standard models on half A (1811 s)
+- 2026-12-30 23:19 segment start (budget 22 min; 23207 halo shapes tried so far)
