@@ -7828,5 +7828,73 @@
   "statement": "New halo density shape \u03c1(x) = x**(-0.17)*(1+x**5.9)**((0.17-1.91)/5.9) (Zhao (\u03b1,\u03b2,\u03b3)=(5.9,1.91,0.17)) predicts held-out outer rotation curves of SPARC galaxies better than pseudo-isothermal (cored) (median \u03c7\u00b2/N 1.367 vs 1.874, wins 64% head-to-head)",
   "status": "refuted",
   "verifier": "held-out-half"
+ },
+ {
+  "evidence": {
+   "best_standard": "pseudo-isothermal (cored)",
+   "best_standard_median": 1.881,
+   "galaxies": 69,
+   "head_to_head_win_rate": 0.449,
+   "median_outer_chi2": 1.489,
+   "p_threshold": 0.00024,
+   "replication_tries": 209,
+   "wilcoxon_p": 0.4655
+  },
+  "id": "dar-0fe7288d6d0d",
+  "kind": "dark-matter",
+  "novelty": "KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) \u2014 these exact parameters may not be",
+  "payload": {
+   "a0": 1.155687086983952e-10,
+   "discovery": {
+    "best_standard": "pseudo-isothermal (cored)",
+    "best_standard_median": 1.874,
+    "galaxies": 62,
+    "head_to_head_win_rate": 0.532,
+    "median_outer_chi2": 1.771,
+    "wilcoxon_p": 0.0395
+   },
+   "expr": "x**(-0.25)*(1+x**4.49)**((0.25-2.23)/4.49)",
+   "name": "Zhao (\u03b1,\u03b2,\u03b3)=(4.49,2.23,0.25)",
+   "replication_tries": 209,
+   "test": "new-shape"
+  },
+  "source": "dark_matter.py",
+  "statement": "New halo density shape \u03c1(x) = x**(-0.25)*(1+x**4.49)**((0.25-2.23)/4.49) (Zhao (\u03b1,\u03b2,\u03b3)=(4.49,2.23,0.25)) predicts held-out outer rotation curves of SPARC galaxies better than pseudo-isothermal (cored) (median \u03c7\u00b2/N 1.771 vs 1.874, wins 53% head-to-head)",
+  "status": "refuted",
+  "verifier": "held-out-half"
+ },
+ {
+  "evidence": {
+   "best_standard": "pseudo-isothermal (cored)",
+   "best_standard_median": 1.881,
+   "galaxies": 69,
+   "head_to_head_win_rate": 0.551,
+   "median_outer_chi2": 1.444,
+   "p_threshold": 0.00024,
+   "replication_tries": 210,
+   "wilcoxon_p": 0.1701
+  },
+  "id": "dar-453817800f86",
+  "kind": "dark-matter",
+  "novelty": "KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) \u2014 these exact parameters may not be",
+  "payload": {
+   "a0": 1.155687086983952e-10,
+   "discovery": {
+    "best_standard": "pseudo-isothermal (cored)",
+    "best_standard_median": 1.874,
+    "galaxies": 62,
+    "head_to_head_win_rate": 0.661,
+    "median_outer_chi2": 1.42,
+    "wilcoxon_p": 0.0012
+   },
+   "expr": "x**(-0.05)*(1+x**2.97)**((0.05-2.04)/2.97)",
+   "name": "Zhao (\u03b1,\u03b2,\u03b3)=(2.97,2.04,0.05)",
+   "replication_tries": 210,
+   "test": "new-shape"
+  },
+  "source": "dark_matter.py",
+  "statement": "New halo density shape \u03c1(x) = x**(-0.05)*(1+x**2.97)**((0.05-2.04)/2.97) (Zhao (\u03b1,\u03b2,\u03b3)=(2.97,2.04,0.05)) predicts held-out outer rotation curves of SPARC galaxies better than pseudo-isothermal (cored) (median \u03c7\u00b2/N 1.42 vs 1.874, wins 66% head-to-head)",
+  "status": "refuted",
+  "verifier": "held-out-half"
  }
 ]
