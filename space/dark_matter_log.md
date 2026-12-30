@@ -915,3 +915,5 @@
 - 2026-12-30 17:16 dark-matter data feeds: 2702 datasets read so far, 0 confirmed relations this slice
 - 2026-12-30 17:37 segment end: 22666 halo shapes tried, 209 beat the standard models on half A (1868 s)
 - 2026-12-30 17:37 segment start (budget 20 min; 22666 halo shapes tried so far)
+- 2026-12-30 17:48 THINKING: Velocity dispersion profiles in dwarf galaxy cores will show a sharp transition radius of 0.5-1.5 kpc for SIDM with 0.12 cm²/g cross-section, detectable in Gaia DR6 data. — needs: Velocity dispersion profiles of dwarf galaxy cores; SIDM cross-section constraints at 198 km/s; Galaxy cluster mass scaling relations for core-cusp transitions — read 8 new arXiv papers (650 s)
+- 2026-12-30 17:48 dark-matter data feeds: 2702 datasets read so far, 0 confirmed relations this slice

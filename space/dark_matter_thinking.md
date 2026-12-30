@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-30 17:48 UTC
+
+**Thinking:** The recurring near-flat core with a sharp r^-2 transition suggests a hybrid model where self-interactions modify halos but do not fully eliminate cusps. MOND's failure in velocity dispersion and gamma-ray data weakens its case, while SIDM's cross-section constraints remain inconsistent. The cusp-core ambiguity persists, but galaxy mass scales may determine dominance of feedback vs. self-interactions.
+
+**Hypothesis:** Velocity dispersion profiles in dwarf galaxy cores will show a sharp transition radius of 0.5-1.5 kpc for SIDM with 0.12 cm²/g cross-section, detectable in Gaia DR6 data.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (93% the same words): "The velocity dispersion profiles of dwarf galaxy cores will show a transition radius of 0.5-1.5 kpc with SIDM's 0.12 cm²/g cross-section, detectable in upcoming". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (93% the same words): "The velocity dispersion profiles of dwarf galaxy cores will show a transition radius of 0.5-1.5 kpc with SIDM's 0.12 cm²/g cross-section, detectable in upcoming". Give a different one.
+
+**What it needs:** Velocity dispersion profiles of dwarf galaxy cores; SIDM cross-section constraints at 198 km/s; Galaxy cluster mass scaling relations for core-cusp transitions
+
+**Papers it read:** [The Core-Cusp Problem in Cold Dark Matter Halos and Supernova Feedback: Effects of Oscillation](https://arxiv.org/abs/1206.5412v3); [Embedding globular clusters in dark matter minihalos solves the cusp-core and timing problems in the Fornax dwarf galaxy](https://arxiv.org/abs/1909.07404v2); [Cusp-to-core transition in low-mass dwarf galaxies induced by dynamical heating of cold dark matter by primordial black holes](https://arxiv.org/abs/1909.07395v3); [Fuzzy Dark Matter and Dark Matter Halo Cores](https://arxiv.org/abs/2006.11111v4); [Dwarf Galaxies in Voids: Dark Matter Halos and Gas Cooling](https://arxiv.org/abs/1001.4721v1); [Dwarf Galaxies as Cosmological Probes](https://arxiv.org/abs/1809.07431v2); [On the structure and nature of dark matter halos](https://arxiv.org/abs/9904159v1); [The structure of dark matter halos. Observation versus theory](https://arxiv.org/abs/9703057v1)
+
+**Its takeaways:**
+
+- Abstract 1 suggests that oscillating potentials from gas dynamics can influence dark matter halo structure, which may help explain the core-cusp problem, aligning with findings of cored halos in galaxy simulations.
+- Abstract 2 indicates that dark matter minihalos embedded in globular clusters can resolve the cusp-core and timing problems in Fornax, supporting the idea that dark matter halos can have cores and evolve dynamically.
+- Abstract 3 proposes that primordial black holes can induce cusp-to-core transitions in dwarf galaxies, offering an alternative dark matter candidate that may align with observed halo structures.
+- Abstract 4 highlights that fuzzy dark matter may explain the core-cusp problem by producing flat density cores, which is consistent with observed galaxy halos, though it fails to match some scaling relations.
+
+**Next test it wants:** Conduct a detailed analysis of the kinematics of dwarf galaxy stellar streams to detect the presence of dark matter subhalos, which could provide evidence for the existence of dark matter minihalos or other non-standard dark matter structures.
+
+**Datasets it went looking for:** Gaia DR6 velocity dispersion data; Chandra X-ray galaxy cluster profiles; SDSS galaxy rotation curve catalogs
+
 ## 2026-12-30 17:16 UTC
 
 **Thinking:** The data strongly favors dark matter halos with cores (flat density at the center) over cusps (steep central density), aligning with self-interacting dark matter (SIDM) predictions. However, MOND/modified gravity remains a viable alternative for individual galaxies, though it poorly fits overall data. The recurring halo shape and SIDM cross-section consistency suggest SIDM could explain cores, but the lack of replication in some cases and conflicting cluster data keep the conclusion ambiguous.
@@ -1265,23 +1290,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Investigate the impact of self-interacting dark matter on the observed galaxy-galaxy lensing discrepancies using updated observational data and simulations.
 
 **Datasets it went looking for:** Gaia DR3 halo star velocity dispersion data; SDSS galaxy rotation curve measurements; Dark Energy Survey dark matter halo profiles
-
-## 2026-12-29 11:54 UTC
-
-**Thinking:** The data suggests that dark matter may have a core-cusp transition, with some evidence favoring cored halos. However, the results are mixed, with some models like MOND performing poorly. The recurring pattern of a near-flat core with a sharp turn to a power-law density profile hints at a possible non-standard dark matter behavior. Further investigation is needed to clarify the nature of dark matter.
-
-**Hypothesis:** Dark matter may exhibit a core-cusp transition due to self-interactions or non-thermal support, leading to a near-flat core with a sharp density profile.
-
-**What it needs:** Detailed velocity dispersion measurements in galaxy clusters to test halo structure models; High-resolution simulations of dark matter halos with non-thermal support; Observations of dark matter substructure in dwarf galaxies
-
-**Papers it read:** [Universal Dark-matter Density Profiles of Cosmic Filaments](https://arxiv.org/abs/2604.05033v2); [Constraints on self-interacting Bose-Einstein condensate dark matter using large-scale observables](https://arxiv.org/abs/2108.07496v4)
-
-**Its takeaways:**
-
-- The filament density profiles in TNG50 simulations suggest that re-centering algorithms are crucial for accurately capturing the true dark matter density structures, which could impact our understanding of dark matter distribution in cosmic filaments.
-- The study of self-interacting Bose-Einstein condensate dark matter provides constraints on its cosmic history using large-scale observables, offering insights into potential solutions for the cusp-core problem.
-
-**Next test it wants:** Analyze the impact of self-interacting dark matter on the observed galaxy rotation curves using the SPARC data to test the consistency of the proposed cross-section values.
-
-**Datasets it went looking for:** Gaia DR3 stellar stream data; LZ dark matter detection limits; SDSS galaxy rotation curves
 
