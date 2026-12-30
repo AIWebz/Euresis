@@ -772,3 +772,4 @@
 - 2026-12-30 01:17 segment start (budget 30 min; 20903 halo shapes tried so far)
 - 2026-12-30 01:26 THINKING: The core-cusp transition radius in galaxy clusters occurs at 50-150 kpc, detectable via velocity dispersion profiles showing a sharp density change at 100 kpc for SIDM with σ_x = 0.12 cm²/g. — needs: Velocity dispersion profiles of galaxy clusters at 50-150 kpc; Dark matter density measurements in dwarf galaxy cores; Cross-section variability of SIDM at different velocities — read 4 new arXiv papers (585 s)
 - 2026-12-30 01:26 dark-matter data feeds: 2623 datasets read so far, 0 confirmed relations this slice
+- 2026-12-30 01:47 segment end: 20950 halo shapes tried, 200 beat the standard models on half A (1818 s)
