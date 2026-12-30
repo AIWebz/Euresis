@@ -135439,16 +135439,6 @@
  "feeds_query": 166,
  "papers": [
   {
-   "id": "2605.24174v1",
-   "title": "The Sensitivity of Substructure Lensing to SIDM Core-collapse Model Variation",
-   "query": "dark matter substructure detection methods"
-  },
-  {
-   "id": "2507.22155v2",
-   "title": "Cusp-to-Core Transition of Dark Matter Halos across Galaxy Mass Scales",
-   "query": "Dark matter core-cusp transition in galaxy clusters"
-  },
-  {
    "id": "2601.13868v3",
    "title": "The Characteristic Mass and Energy Conversion Efficiency in the Cusp-Core Transition of Dark Matter Haloes: Implications for Scaling Relations and Supernova feedbacks",
    "query": "Core-cusp transition in dark matter halos"
@@ -136437,29 +136427,20 @@
    "id": "2410.20645v1",
    "title": "Direct detection of Higgs portal for light self-interacting dark matter",
    "query": "Velocity-dependent SIDM cross-section constraints in galaxy clusters"
+  },
+  {
+   "id": "2504.02928v4",
+   "title": "Core collapse in resonant self-interacting dark matter across two decades in halo mass",
+   "query": "velocity-dependent sidm cross-sections in dwarf galaxies"
+  },
+  {
+   "id": "2211.13768v2",
+   "title": "Strong Dark Matter Self-interactions Diversify Halo Populations within and surrounding the Milky Way",
+   "query": "velocity-dependent sidm cross-sections in dwarf galaxies"
   }
  ],
  "pending_queries": [],
  "thoughts": [
-  {
-   "time": "2026-12-29 10:00",
-   "thinking": "The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and scales. MOND and RAR provide better fits in some cases, but they fail to explain certain phenomena like gamma rays from dwarf galaxies. The evidence remains inconclusive about whether dark matter is a particle or a modified gravity effect.",
-   "hypothesis": "Dark matter halos exhibit a core-cusp transition that is influenced by both the nature of dark matter particles and the gravitational interactions within galaxy clusters.",
-   "needs": [
-    "Observational data on dark matter halo profiles in galaxy clusters with non-thermal support",
-    "Detailed velocity dispersion measurements of dark matter in galaxy clusters",
-    "High-resolution simulations of dark matter halo formation with non-thermal effects"
-   ],
-   "arxiv": [],
-   "wikipedia": "Dark matter halo",
-   "takeaways": null,
-   "next_test": null,
-   "dataset_queries": [
-    "Gaia DR3 dark matter velocity dispersion data",
-    "SDSS galaxy cluster dark matter halo profiles",
-    "FIRE-2 simulations with self-interacting dark matter"
-   ]
-  },
   {
    "time": "2026-12-29 10:31",
    "thinking": "The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and scales. MOND and RAR provide better overall fits but fail in individual cases. The evidence for self-interacting dark matter is weak, and fuzzy dark matter is inconsistent with observed galaxy cores.",
@@ -139066,6 +139047,44 @@
    "still_wrong": [
     "The hypothesis repeats an earlier idea (100% the same words): \"Velocity dispersion profiles in galaxy clusters above 150 kpc radii will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation wi\". Give a different one."
    ]
+  },
+  {
+   "time": "2026-12-30 15:50",
+   "thinking": "The data suggests dark matter halos have a core-cusp transition with a near-flat central density (core) and a sharp outer slope (r^-2), consistent with self-interacting dark matter (SIDM) at low velocities. However, MOND's failure in wide binary tests and SIDM's inconsistency in galaxy cores leave ambiguity. The recurring halo shape pattern hints at non-thermal support or SIDM, but velocity-dependent cross-sections remain unproven.",
+   "hypothesis": "Velocity dispersion profiles in dwarf galaxy cores will show a sharp transition from core (flat) to cusp (r^-2) at 0.5-1.5 kpc, refutable by data showing no such discontinuity or inconsistent subhalo mass ranges.",
+   "needs": [
+    "Velocity dispersion profiles of dwarf galaxy cores at 0.5-1.5 kpc",
+    "SIDM cross-section measurements at velocities <198 km/s",
+    "Dark matter halo simulations with non-thermal support"
+   ],
+   "arxiv": [
+    [
+     "2504.02928v4",
+     "Core collapse in resonant self-interacting dark matter across two decades in halo mass"
+    ],
+    [
+     "2211.13768v2",
+     "Strong Dark Matter Self-interactions Diversify Halo Populations within and surrounding the Milky Way"
+    ]
+   ],
+   "wikipedia": "Dark matter halo",
+   "takeaways": [
+    "Resonant self-interacting dark matter can significantly affect the central density of halos, which may explain observed properties of dwarf galaxies and gravitational lensing effects, aligning with findings of core-like structures in halos.",
+    "Strong dark matter self-interactions can diversify halo populations around the Milky Way, influencing satellite and splashback halos, which may relate to the observed diversity in halo properties and central densities."
+   ],
+   "next_test": "Conduct a detailed analysis of the kinematics of GD-1 stellar stream to determine if the density gap can be attributed to dark subhalo encounters, providing further evidence for dark matter's role in shaping galactic structures.",
+   "dataset_queries": [
+    "velocity dispersion profiles of dwarf galaxy cores (SDSS, Gaia)",
+    "SIDM simulation data with velocity-dependent cross-sections",
+    "dark matter halo density profiles from cosmological zoom-ins"
+   ],
+   "model": "Qwen3-8B",
+   "corrected": [
+    "The hypothesis repeats an earlier idea (67% the same words): \"The GD-1 stellar stream's density gap will show a dark subhalo encounter at 5-10 kpc radius, refutable by data showing no such gap or inconsistent subhalo mass \". Give a different one."
+   ],
+   "still_wrong": [
+    "The hypothesis repeats an earlier idea (67% the same words): \"The GD-1 stellar stream's density gap will show a dark subhalo encounter at 5-10 kpc radius, refutable by data showing no such gap or inconsistent subhalo mass \". Give a different one."
+   ]
   }
  ],
  "feeds_done_queries": [
@@ -139319,6 +139338,9 @@
   "Velocity dispersion profiles of galaxy clusters",
   "HST/James Webb Space Telescope dwarf galaxy mass distributions",
   "Gaia DR3 dwarf galaxy mass profiles",
-  "X-COP cluster dark matter density profiles"
+  "X-COP cluster dark matter density profiles",
+  "velocity dispersion profiles of dwarf galaxy cores (SDSS, Gaia)",
+  "SIDM simulation data with velocity-dependent cross-sections",
+  "dark matter halo density profiles from cosmological zoom-ins"
  ]
 }

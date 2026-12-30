@@ -2,6 +2,29 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-30 15:50 UTC
+
+**Thinking:** The data suggests dark matter halos have a core-cusp transition with a near-flat central density (core) and a sharp outer slope (r^-2), consistent with self-interacting dark matter (SIDM) at low velocities. However, MOND's failure in wide binary tests and SIDM's inconsistency in galaxy cores leave ambiguity. The recurring halo shape pattern hints at non-thermal support or SIDM, but velocity-dependent cross-sections remain unproven.
+
+**Hypothesis:** Velocity dispersion profiles in dwarf galaxy cores will show a sharp transition from core (flat) to cusp (r^-2) at 0.5-1.5 kpc, refutable by data showing no such discontinuity or inconsistent subhalo mass ranges.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (67% the same words): "The GD-1 stellar stream's density gap will show a dark subhalo encounter at 5-10 kpc radius, refutable by data showing no such gap or inconsistent subhalo mass ". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (67% the same words): "The GD-1 stellar stream's density gap will show a dark subhalo encounter at 5-10 kpc radius, refutable by data showing no such gap or inconsistent subhalo mass ". Give a different one.
+
+**What it needs:** Velocity dispersion profiles of dwarf galaxy cores at 0.5-1.5 kpc; SIDM cross-section measurements at velocities <198 km/s; Dark matter halo simulations with non-thermal support
+
+**Papers it read:** [Core collapse in resonant self-interacting dark matter across two decades in halo mass](https://arxiv.org/abs/2504.02928v4); [Strong Dark Matter Self-interactions Diversify Halo Populations within and surrounding the Milky Way](https://arxiv.org/abs/2211.13768v2)
+
+**Its takeaways:**
+
+- Resonant self-interacting dark matter can significantly affect the central density of halos, which may explain observed properties of dwarf galaxies and gravitational lensing effects, aligning with findings of core-like structures in halos.
+- Strong dark matter self-interactions can diversify halo populations around the Milky Way, influencing satellite and splashback halos, which may relate to the observed diversity in halo properties and central densities.
+
+**Next test it wants:** Conduct a detailed analysis of the kinematics of GD-1 stellar stream to determine if the density gap can be attributed to dark subhalo encounters, providing further evidence for dark matter's role in shaping galactic structures.
+
+**Datasets it went looking for:** velocity dispersion profiles of dwarf galaxy cores (SDSS, Gaia); SIDM simulation data with velocity-dependent cross-sections; dark matter halo density profiles from cosmological zoom-ins
+
 ## 2026-12-30 15:21 UTC
 
 **Thinking:** The data suggests dark matter halos have a near-flat core with a sharp transition to r^-2, consistent with self-interacting dark matter (SIDM) but not cold dark matter (CDM) cusps. However, MOND's failure in gamma-ray and velocity dispersion tests weakens its viability. The ambiguity lies in whether SIDM's velocity-dependent cross-section can explain both galaxy and cluster-scale structures without contradiction.
@@ -1263,14 +1286,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Conduct a detailed analysis of the GD-1 stellar stream's density gap to determine if it is indeed caused by a dark subhalo encounter, using high-resolution kinematic data.
 
 **Datasets it went looking for:** Gaia DR3 halo star velocity dispersion; FIRE-2 simulations with self-interacting dark matter; SDSS dark matter halo profiles
-
-## 2026-12-29 10:00 UTC
-
-**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and scales. MOND and RAR provide better fits in some cases, but they fail to explain certain phenomena like gamma rays from dwarf galaxies. The evidence remains inconclusive about whether dark matter is a particle or a modified gravity effect.
-
-**Hypothesis:** Dark matter halos exhibit a core-cusp transition that is influenced by both the nature of dark matter particles and the gravitational interactions within galaxy clusters.
-
-**What it needs:** Observational data on dark matter halo profiles in galaxy clusters with non-thermal support; Detailed velocity dispersion measurements of dark matter in galaxy clusters; High-resolution simulations of dark matter halo formation with non-thermal effects
-
-**Datasets it went looking for:** Gaia DR3 dark matter velocity dispersion data; SDSS galaxy cluster dark matter halo profiles; FIRE-2 simulations with self-interacting dark matter
 
