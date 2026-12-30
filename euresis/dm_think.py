@@ -184,7 +184,10 @@ def think(st: dict, minutes: float = 10, echo=print) -> dict | None:
         echo("  thinking: model reply was not JSON — skipped")
         return None
     found = []
-    for q in [str(x)[:80] for x in (j.get("arxiv_queries") or [])][:3]:
+    queries = j.get("arxiv_queries") or j.get("needs") or []    # the model sometimes leaves out the search phrases
+    if isinstance(queries, str):
+        queries = [queries]
+    for q in [str(x)[:80] for x in queries][:3]:
         if time.time() - t0 > minutes * 60:
             break
         try:
