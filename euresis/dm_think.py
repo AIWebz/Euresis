@@ -173,7 +173,7 @@ def think(st: dict, minutes: float = 10, echo=print) -> dict | None:
            f"{summary(st)}\n\nPapers you have already read:\n{read}\n\n"
            "Think like a physicist: which single explanation do these results favour, and what would prove it wrong?")
     keys = ('"thinking" (3-5 sentences: what the results together suggest about what dark matter is, and what is still '
-            'ambiguous), "hypothesis" (one new sentence that predicts a number or range public data could refute), '
+            'ambiguous), "hypothesis" (one new sentence that predicts a number or range public data could refute; if you still favour an earlier explanation, give a prediction of it not made before), '
             '"needs" (list of 2-4 specific pieces of data or information you lack), "arxiv_queries" (2-3 short search '
             'phrases for papers), "dataset_queries" (1-3 phrases to find public datasets), "wikipedia" (one article '
             'title).')

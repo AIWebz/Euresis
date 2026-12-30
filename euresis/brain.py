@@ -114,8 +114,9 @@ def reason(role: str, task: str, keys: str, earlier: list[str] | None = None, mi
             + "\n\nNow attack it like a hostile referee: does any statement contradict the measurements above? Is a term "
               "misused? Is the hypothesis specific enough that public data could prove it wrong?"
             + ("\nAutomatic checks found:\n" + "\n".join(f"- {p}" for p in found) if found else "")
-            + ("\nYour idea is a repeat: replace it with a DIFFERENT mechanism and DIFFERENT numbers from every idea "
-               "listed as used (do not reuse their cross-sections, masses or radii)." if repeat else "")
+            + ("\nYour idea is a repeat. If the measurements still favour the same explanation, keep it but give a NEW "
+               "prediction of it that none of the used ideas made (a different observable, scale or data set, with its "
+               "number); otherwise give a different explanation." if repeat else "")
             + f"\n\nFix every problem and reply with the corrected JSON only, same keys: {keys}")
     r = complete(role, [{"role": "user", "content": crit}], think=True, think_tokens=think_tokens // 2,
                  max_tokens=answer_tokens, temperature=1.0 if repeat else 0.6, log=log)
