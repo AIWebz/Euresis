@@ -2,6 +2,37 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-30 20:05 UTC
+
+**Thinking:** The data suggests dark matter halos have a core (flat density) with a sharp transition to a cuspy outer slope, favoring self-interacting dark matter (SIDM) or non-thermal support. However, MOND's poor median fit and SIDM's velocity-dependent cross-section inconsistencies remain unresolved. The recurring halo shape and Gaia debris data hint at a core-cusp transition, but replication in different environments is needed.
+
+**Hypothesis:** Velocity dispersion profiles in galaxy clusters above 150 kpc will show a cusp (rho ~ 1/r) if SIDM with a 0.12 cm²/g cross-section at 198 km/s is correct, refutable by data showing a flat core.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (79% the same words): "The velocity dispersion profiles of galaxy clusters will show a core-cusp transition at 100-200 kpc, inconsistent with SIDM's 0.12 cm²/g cross-section at 198 km". Give a different one. 'Cusp' is used for the outer fall-off; a cusp is at the centre.
+
+**Not fixed:** The hypothesis repeats an earlier idea (79% the same words): "The velocity dispersion profiles of galaxy clusters will show a core-cusp transition at 100-200 kpc, inconsistent with SIDM's 0.12 cm²/g cross-section at 198 km". Give a different one. 'Cusp' is used for the outer fall-off; a cusp is at the centre.
+
+**What it needs:** Velocity dispersion profiles of galaxy clusters at >150 kpc; Core-cusp transition radii in dwarf galaxies; Dark subhalo mass distribution from GD-1 stream simulations
+
+**Papers it read:** [Central densities of dark matter halos in FIRE-2 simulations of low-mass galaxies with cold dark matter and self-interacting dark matter](https://arxiv.org/abs/2501.16602v2)
+
+**Its takeaways:**
+
+- The central density structure of dark matter halos in CDM and SIDM models shows that baryonic feedback and self-interactions can convert cusps into cores, with the effect depending on stellar mass.
+- Rotation curve data suggest that MOND models have worse median fits compared to dark matter halo models, but MOND / RAR has the best total held-out likelihood.
+- Halo shape analyses indicate a recurring winner of a near-flat core with a sharp turn to rho ~ r^-2, which challenges standard dark matter models.
+- The preference for cored vs. cuspy halos is not settled, with some galaxies showing no preference and others preferring cores.
+- Self-interacting dark matter is consistent with a cross-section of ~0.12 cm²/g at ~198 km/s, but this is not a proof.
+- Fuzzy dark matter fails to explain galaxy cores growing with halo mass, and there is a large discrepancy in predicted particle masses for dwarfs and spirals.
+- Wide binary stars suggest Newtonian gravity at low accelerations, favoring real dark matter over modified gravity.
+- No gamma-ray excess from dwarf galaxies is observed, which is consistent with no dark-matter annihilation signal.
+- Milky Way dwarf galaxies are dominated by dark matter, with mass-to-light ratios of ~200-400.
+- The LZ detector limit with Gaia-Enceladus debris shows weaker sensitivity below ~20 GeV, but no significant change above.
+
+**Next test it wants:** Conduct a detailed analysis of the GD-1 stellar stream to determine if the density gap at phi1 ~ -20 deg is indeed caused by a dark subhalo encounter, which could provide evidence for dark matter substructure.
+
+**Datasets it went looking for:** Gaia DR6 velocity dispersion data for dwarf galaxies; SDSS velocity profiles of galaxy clusters; Dark matter halo mass distribution from N-body simulations
+
 ## 2026-12-30 19:41 UTC
 
 **Thinking:** The data suggests dark matter halos have cores with sharp transitions to cusps, favoring self-interacting dark matter (SIDM) over collisionless CDM. However, MOND's total likelihood and velocity dispersion in wide binaries contradict modified gravity. The key ambiguity is whether SIDM's velocity-dependent cross-sections can explain both dwarf galaxies and clusters without conflicting with observations.
@@ -1277,23 +1308,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Conduct a detailed analysis of the GD-1 stellar stream to determine if the density gap at phi1 ~ -20 deg is indeed caused by a dark subhalo encounter, providing further evidence for dark matter substructure.
 
 **Datasets it went looking for:** SDSS DR18 galaxy rotation curves; Gaia DR5 stellar stream data; Hubble Ultra Deep Field galaxy catalog
-
-## 2026-12-29 14:19 UTC
-
-**Thinking:** The data suggests dark matter may have a core-cusp transition and a near-flat density profile, but the results are inconsistent between different galaxy types. While MOND performs better on some metrics, it fails in others. The lack of a clear dark matter signal in gamma rays and the challenges with self-interacting and fuzzy dark matter models indicate the true nature of dark matter remains elusive.
-
-**Hypothesis:** Dark matter may exhibit a core-cusp transition with a sharp density profile, influenced by non-thermal support mechanisms.
-
-**What it needs:** Detailed kinematic data of dwarf galaxy clusters; High-resolution density profiles of galaxy clusters; Cross-correlation data between dark matter and baryonic structures
-
-**Papers it read:** [Wave-optics imprints of dark matter subhalos on strongly lensed gravitational waves. II. Saddle images and detectability](https://arxiv.org/abs/2606.21519v1); [The Sensitivity of Substructure Lensing to SIDM Core-collapse Model Variation](https://arxiv.org/abs/2605.24174v1)
-
-**Its takeaways:**
-
-- The paper suggests that wave-optics interference in strongly lensed gravitational waves can be used to detect dark matter subhalos, which could provide new insights into the distribution and properties of dark matter structures.
-- The study highlights the sensitivity of substructure lensing to variations in core-collapse models of self-interacting dark matter (SIDM), indicating that accurate modeling of these processes is essential for reliable predictions in dark matter research.
-
-**Next test it wants:** Conduct a detailed analysis of the GD-1 stellar stream density gap to determine if it is indeed caused by a dark subhalo encounter, using public data and advanced gravitational lensing techniques.
-
-**Datasets it went looking for:** SDSS galaxy cluster kinematics; Gaia DR3 dark matter debris distribution; HST galaxy density profiles
 
