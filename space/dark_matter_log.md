@@ -841,3 +841,5 @@
 - 2026-12-30 09:07 dark-matter data feeds: 2697 datasets read so far, 0 confirmed relations this slice
 - 2026-12-30 09:25 segment end: 21782 halo shapes tried, 203 beat the standard models on half A (1816 s)
 - 2026-12-30 09:26 segment start (budget 30 min; 21782 halo shapes tried so far)
+- 2026-12-30 09:38 THINKING: The velocity dispersion profile of dwarf galaxy cores will show a sharp density discontinuity at ~1 kpc radii, inconsistent with SIDM's gradual core formation and confirming non-thermal support mechan — needs: Dwarf galaxy velocity dispersion data at 1 kpc scales; SIDM simulations with non-thermal support; Dark matter particle mass constraints from dwarf galaxy dynamics — read 8 new arXiv papers (721 s)
+- 2026-12-30 09:38 dark-matter data feeds: 2697 datasets read so far, 0 confirmed relations this slice
