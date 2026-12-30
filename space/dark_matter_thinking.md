@@ -2,6 +2,20 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-30 11:26 UTC
+
+**Thinking:** The results suggest dark matter halos may have a core with a sharp transition to a cuspy outer profile, favoring self-interacting dark matter (SIDM) or non-thermal support mechanisms. However, the core-cusp transition remains ambiguous, and MOND's poor median fit complicates alternative gravity explanations. The recurring halo shape pattern hints at SIDM's core formation, but galaxy cluster data could refute this.
+
+**Hypothesis:** The velocity dispersion profile of galaxy clusters above 150 kpc radii will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with a cross-section of 0.12 cm²/g at 198 km/s.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters at radii >150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with". Give a different one. 'Cusp' is used for the outer fall-off; a cusp is at the centre.
+
+**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters at radii >150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with". Give a different one. 'Cusp' is used for the outer fall-off; a cusp is at the centre.
+
+**What it needs:** Velocity dispersion profiles of galaxy clusters beyond 150 kpc; Core-cusp transition radii in dwarf galaxy cores; Dark matter halo density profiles in diverse environments
+
+**Datasets it went looking for:** SDSS galaxy cluster velocity dispersion data; Halo mass function from N-body simulations; Gaia stellar stream density profiles
+
 ## 2026-12-30 10:57 UTC
 
 **Thinking:** The results suggest a dark matter halo with a near-flat core transitioning to a r^-2 outer slope, aligning with SIDM's core formation but conflicting with NFW cusps. However, velocity dispersion in galaxy clusters and dwarf galaxies remains ambiguous due to conflicting constraints on SIDM cross-sections and MOND's failure in wide binaries.
@@ -1251,25 +1265,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Measure the gravitational lensing effects of dark matter halos in galaxy clusters to test the predictions of self-interacting dark matter models against observational data.
 
 **Datasets it went looking for:** Dark matter halo profiles in galaxy clusters; Kinematic data of dwarf galaxies; Gaia DR3 stellar stream density maps
-
-## 2026-12-29 05:43 UTC
-
-**Thinking:** The data suggests dark matter may have a cored profile with a sharp transition to a power-law distribution, but the results are not conclusive. MOND performs poorly in median fits but has the best total likelihood, which complicates the dark matter vs modified gravity debate. The core-cusp problem remains unresolved, and self-interacting dark matter is not yet confirmed.
-
-**Hypothesis:** Dark matter halos have a near-flat core with a sharp transition to a rho ~ r^-2 distribution, and this structure is influenced by self-interactions and non-thermal support.
-
-**What it needs:** Detailed velocity dispersion measurements in galaxy clusters; High-resolution dark matter density profiles in dwarf galaxies; Observations of dark matter substructure in galaxy clusters
-
-**Papers it read:** [The Effective Theory of Self-Interacting Dark Matter](https://arxiv.org/abs/1307.1129v1); [CHEX-MATE: Multi-probe analysis of Abell 1689](https://arxiv.org/abs/2503.22316v1); [The First RELHIC? Cloud-9 is a Starless Gas Cloud](https://arxiv.org/abs/2508.20157v2); [The Frontier-E Simulation: Exascale Hydrodynamics for Cosmological Surveys](https://arxiv.org/abs/2612.34287v1); [Infrared Renormalization-Group Flow and Galactic Rotation Curves in Effective Field Theory of Gravity](https://arxiv.org/abs/2612.14152v1); [Analytic and numerical study of dark matter halos in the Horndeski theory](https://arxiv.org/abs/2610.22819v1); [Cosmological dynamics and structure formation in Tsallis-Cirto entropy-inspired modified gravity](https://arxiv.org/abs/2609.15325v1)
-
-**Its takeaways:**
-
-- Self-interacting dark matter can generate singular potentials and may explain the Sommerfeld enhancement observed in dark matter interactions, which could help address the core vs. cusp problem.
-- Combining weak lensing and intracluster gas properties in galaxy clusters can reduce systematic uncertainties in dark matter mass reconstructions, offering a more robust test of dark matter theories.
-- Cloud-9's characteristics suggest it may be a dark matter candidate or a unique astrophysical object, warranting further investigation into its nature and potential dark matter connections.
-- Frontier-E simulation provides insights into baryonic effects on cosmic structures, enabling detailed studies of high-mass systems and improving our understanding of dark matter's role in galaxy formation.
-
-**Next test it wants:** Analyze the gravitational lensing and intracluster gas data from Abell 1689 with the latest dark matter models to test for discrepancies and validate the consistency of dark matter predictions.
-
-**Datasets it went looking for:** Gaia DR3 halo star velocity data; SDSS galaxy cluster dark matter profiles; Dark matter substructure in galaxy clusters
 
