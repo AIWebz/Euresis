@@ -2,6 +2,20 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-30 22:24 UTC
+
+**Thinking:** The recurring halo structure with a core and sharp transition to r^-2 suggests self-interacting dark matter (SIDM) with velocity-dependent cross-sections, but MOND's failure in wide binary tests and gamma-ray constraints favor real dark matter. The core-cusp ambiguity remains unresolved without clearer velocity dispersion data.
+
+**Hypothesis:** SIDM cross-sections of 0.12 cm²/g at 198 km/s will produce velocity dispersion profiles in dwarf galaxy cores with a sharp transition radius of 0.5-1.0 kpc, detectable in Gaia DR6 data.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (93% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a sharp transition radius of 0.5-1.5 kpc for SIDM with 0.12 cm²/g cross-section, detectable in Gaia". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (93% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a sharp transition radius of 0.5-1.5 kpc for SIDM with 0.12 cm²/g cross-section, detectable in Gaia". Give a different one.
+
+**What it needs:** Velocity dispersion profiles of dwarf galaxy cores; Cross-section measurements at varying velocities; Gaia DR6 data for core transition radii
+
+**Datasets it went looking for:** Gaia DR6 velocity dispersion data; SDSS galaxy cluster velocity profiles; LZ dark matter detection limits
+
 ## 2026-12-30 21:58 UTC
 
 **Thinking:** The data suggests dark matter halos exhibit a core with a sharp density transition (rho ~ r^-2) at ~10^11 solar masses, consistent with self-interacting dark matter (SIDM) but not fuzzy DM. However, the velocity-dependent cross-section required for SIDM remains unresolved, and MOND's failure in individual galaxy fits complicates the interpretation. The recurring pattern in halo shapes points to a near-flat core, but confirming this requires testing in new environments.
@@ -1303,16 +1317,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Conduct a detailed analysis of the gamma-ray emissions from dwarf galaxies using the latest data to further constrain dark matter annihilation models.
 
 **Datasets it went looking for:** Dark matter halo profiles in galaxy clusters; Tidal heating effects on dark matter halos; Substructure detection in galaxy clusters
-
-## 2026-12-29 16:45 UTC
-
-**Thinking:** The data suggests that dark matter may have a core-cusp transition, with a near-flat core and a sharp turn to a power-law density profile. However, the results are ambiguous, as different models perform differently across datasets. MOND and RAR perform well overall, but individual galaxies prefer dark matter halos. The results do not confirm any specific dark matter candidate, and more data is needed to resolve the core-cusp problem.
-
-**Hypothesis:** Dark matter may have a near-flat core with a sharp transition to a power-law density profile, and the core-cusp transition is influenced by non-thermal support mechanisms.
-
-**What it needs:** Measurements of dark matter density profiles in galaxy clusters with non-thermal support; Data on tidal heating effects in dwarf galaxies with fuzzy dark matter; Observations of dark matter substructure in galaxy clusters
-
-**Papers it read:** [Cusp-to-core transition of dark matter halos across galaxy mass scales](https://arxiv.org/abs/doi:10.1093/pasj/psag016); [The characteristic mass and energy conversion efficiency in the cusp–core transition of dark matter haloes: implications for scaling relations and supernova feedbacks](https://arxiv.org/abs/doi:10.1093/mnras/stag301)
-
-**Datasets it went looking for:** Dark matter density profiles in galaxy clusters; Tidal heating data for dwarf galaxies; Substructure detection in galaxy clusters
 
