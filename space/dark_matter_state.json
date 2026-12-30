@@ -138067,26 +138067,6 @@
  "feeds_query": 166,
  "papers": [
   {
-   "id": "2611.17922v1",
-   "title": "Improved Bounds on the Dark Matter-Neutrino Cross Section using LSBGs",
-   "query": "Core-cusp transition in dark matter halos"
-  },
-  {
-   "id": "2307.03202v1",
-   "title": "Do old globular clusters in low mass galaxies disprove modified gravity?",
-   "query": "Modified gravity in galaxy cluster dynamics"
-  },
-  {
-   "id": "1912.09096v2",
-   "title": "Calibration of systematics in constraining modified gravity models with galaxy cluster mass profiles",
-   "query": "Modified gravity in galaxy cluster dynamics"
-  },
-  {
-   "id": "1203.2984v1",
-   "title": "Cosmological evolution of finite temperature Bose-Einstein Condensate dark matter",
-   "query": "core-cusp transition dark matter"
-  },
-  {
    "id": "2612.03078v1",
    "title": "A Dynamical Origin of Radial Acceleration Relations",
    "query": "modified gravity galaxy cluster dynamics"
@@ -139065,59 +139045,30 @@
    "id": "2404.01383v1",
    "title": "Dianoga SIDM: galaxy cluster self-interacting dark matter simulations",
    "query": "Velocity-dependent SIDM cross-sections in galaxy clusters"
+  },
+  {
+   "id": "2611.14800v1",
+   "title": "Self-interacting Dark Matter signatures from stars extremely magnified by galaxy clusters",
+   "query": "velocity-dependent sidm cross-sections in galaxy clusters"
+  },
+  {
+   "id": "1107.5560v2",
+   "title": "Core-Cusp revisited and Dark Matter Phase Transition Constrained at O(0.1) eV with LSB Rotation Curve",
+   "query": "core-cusp transition in dark matter halos"
+  },
+  {
+   "id": "2401.04985v2",
+   "title": "Self-interacting dark matter interpretation of Crater II",
+   "query": "self-interacting dark matter velocity dispersion"
+  },
+  {
+   "id": "2204.06568v2",
+   "title": "Universal gravothermal evolution of isolated self-interacting dark matter halos for velocity-dependent cross sections",
+   "query": "self-interacting dark matter velocity dispersion"
   }
  ],
  "pending_queries": [],
  "thoughts": [
-  {
-   "time": "2026-12-29 15:43",
-   "thinking": "The data suggests dark matter may have a core-cusp transition, with some evidence for non-thermal support and self-interaction, but the results are inconsistent. MOND performs poorly in median fits but outperforms dark matter in total likelihood. The recurring halo profile with a sharp turn to rho ~ r^-2 is intriguing but not yet conclusively explained. Further analysis is needed to resolve these ambiguities.",
-   "hypothesis": "Dark matter halos exhibit a core-cusp transition due to non-thermal support and self-interactions, with a density profile characterized by a sharp turn to rho ~ r^-2.",
-   "needs": [
-    "Detailed measurements of dark matter density profiles in galaxy clusters with non-thermal support",
-    "High-resolution data on dark matter substructure in dwarf galaxies",
-    "Observations of gravitational lensing effects in galaxy clusters to test self-interacting dark matter models"
-   ],
-   "arxiv": [
-    [
-     "1909.07395v3",
-     "Cusp-to-core transition in low-mass dwarf galaxies induced by dynamical heating of cold dark matter by primordial black holes"
-    ],
-    [
-     "1909.07404v2",
-     "Embedding globular clusters in dark matter minihalos solves the cusp-core and timing problems in the Fornax dwarf galaxy"
-    ],
-    [
-     "1206.5412v3",
-     "The Core-Cusp Problem in Cold Dark Matter Halos and Supernova Feedback: Effects of Oscillation"
-    ],
-    [
-     "2006.11111v4",
-     "Fuzzy Dark Matter and Dark Matter Halo Cores"
-    ],
-    [
-     "2404.01383v1",
-     "Dianoga SIDM: galaxy cluster self-interacting dark matter simulations"
-    ],
-    [
-     "2612.00145v1",
-     "A deep learning measurement of self-interacting dark matter in the massive galaxy cluster A2744"
-    ]
-   ],
-   "wikipedia": "Dark matter",
-   "takeaways": [
-    "This suggests that primordial black holes could explain the cusp-core transition in dwarf galaxies, aligning with LIGO detections but requiring a minimum PBH mass fraction.",
-    "Dark matter minihalos embedded in globular clusters can resolve the cusp-core and timing problems in Fornax, implying recent accretion events and interactions.",
-    "Supernova feedback in galaxies can lead to oscillations in the gravitational potential, which may help explain the core-cusp problem in dark matter halos.",
-    "Fuzzy dark matter may explain the observed core structures in dark matter halos, but it fails to align with the scaling relations of galaxy cores."
-   ],
-   "next_test": "Analyze the kinematics of stars in the GD-1 stellar stream to detect the gravitational influence of dark subhalos and test dark matter models.",
-   "dataset_queries": [
-    "Gaia DR3 galaxy cluster data",
-    "Chandra X-ray observations of galaxy clusters",
-    "Dark matter substructure detection in dwarf galaxies"
-   ]
-  },
   {
    "time": "2026-12-29 16:14",
    "thinking": "The data suggests dark matter may have a core-cusp transition and non-thermal support, but the results are inconsistent between galaxy types. MOND performs poorly on median fits but shows promise in model comparison. The core structure and self-interaction parameters remain ambiguous.",
@@ -141780,6 +141731,54 @@
    "still_wrong": [
     "The hypothesis repeats an earlier idea (100% the same words): \"Velocity dispersion profiles in galaxy clusters above 150 kpc will show a cusp (rho ~ 1/r) if SIDM with a 0.12 cm\u00b2/g cross-section at 198 km/s is correct, refut\". Give a different one."
    ]
+  },
+  {
+   "time": "2026-12-30 21:36",
+   "thinking": "The data suggests dark matter halos may have cores (flat density at center) with sharp transitions to r^-2 outer slopes, conflicting with NFW cusps. SIDM's velocity-dependent cross-section aligns with some observations, but fails in others. MOND's total likelihood is strong but median fits are poor, leaving uncertainty between modified gravity and dark matter. The key ambiguity is whether the core-cusp transition is due to SIDM, supernova feedback, or intrinsic dark matter properties.",
+   "hypothesis": "Velocity dispersion profiles in galaxy clusters above 150 kpc will show a core (flat density) with a sharp transition to r^-2 at ~100-200 kpc, refutable by data showing continuous cusp formation.",
+   "needs": [
+    "Velocity dispersion profiles of galaxy clusters at 150-200 kpc",
+    "SIDM cross-section measurements at 198 km/s",
+    "Supernova feedback models in low-mass galaxies"
+   ],
+   "arxiv": [
+    [
+     "2611.14800v1",
+     "Self-interacting Dark Matter signatures from stars extremely magnified by galaxy clusters"
+    ],
+    [
+     "1107.5560v2",
+     "Core-Cusp revisited and Dark Matter Phase Transition Constrained at O(0.1) eV with LSB Rotation Curve"
+    ],
+    [
+     "2401.04985v2",
+     "Self-interacting dark matter interpretation of Crater II"
+    ],
+    [
+     "2204.06568v2",
+     "Universal gravothermal evolution of isolated self-interacting dark matter halos for velocity-dependent cross sections"
+    ]
+   ],
+   "wikipedia": "Core-cusp problem",
+   "takeaways": [
+    "Abstract 1 suggests that wave-like dark matter models better explain lensed star distributions, supporting alternative dark matter theories over standard CDM.",
+    "Abstract 2 introduces the Bound Dark Matter model, which transitions between hot and cold dark matter, offering a new framework for understanding galactic structures.",
+    "Abstract 3 indicates that self-interacting dark matter can explain the diffuse and cold nature of Crater II, providing support for SIDM models.",
+    "Abstract 4 explores the universal evolution of SIDM halos, showing that velocity-dependent cross sections can be mapped onto simpler models, enhancing SIDM viability."
+   ],
+   "next_test": "Conduct a detailed analysis of the gravitational lensing data from the Dragon lensed galaxy to test the wave-like dark matter hypothesis against the observed spatial distribution of lensed stars.",
+   "dataset_queries": [
+    "Gaia DR6 velocity dispersion data",
+    "SDSS galaxy cluster velocity profiles",
+    "HST dwarf galaxy core density measurements"
+   ],
+   "model": "Qwen3-8B",
+   "corrected": [
+    "The hypothesis repeats an earlier idea (73% the same words): \"Velocity dispersion profiles in galaxy clusters above 150 kpc will show a cusp (rho ~ 1/r) if SIDM with a 0.12 cm\u00b2/g cross-section at 198 km/s is correct, refut\". Give a different one."
+   ],
+   "still_wrong": [
+    "The hypothesis repeats an earlier idea (73% the same words): \"Velocity dispersion profiles in galaxy clusters above 150 kpc will show a cusp (rho ~ 1/r) if SIDM with a 0.12 cm\u00b2/g cross-section at 198 km/s is correct, refut\". Give a different one."
+   ]
   }
  ],
  "feeds_done_queries": [
@@ -142061,6 +142060,7 @@
   "Dark matter halo mass distribution from N-body simulations",
   "FIRE-2 simulation SIDM core radii",
   "Simulations of SIDM in galaxy clusters",
-  "Velocity profiles of GD-1 stellar stream"
+  "Velocity profiles of GD-1 stellar stream",
+  "HST dwarf galaxy core density measurements"
  ]
 }
