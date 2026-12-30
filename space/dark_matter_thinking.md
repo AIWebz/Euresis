@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-30 17:16 UTC
+
+**Thinking:** The data strongly favors dark matter halos with cores (flat density at the center) over cusps (steep central density), aligning with self-interacting dark matter (SIDM) predictions. However, MOND/modified gravity remains a viable alternative for individual galaxies, though it poorly fits overall data. The recurring halo shape and SIDM cross-section consistency suggest SIDM could explain cores, but the lack of replication in some cases and conflicting cluster data keep the conclusion ambiguous.
+
+**Hypothesis:** Velocity dispersion profiles in galaxy clusters above 150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with a 0.12 cm²/g cross-section.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters above 150 kpc radii will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation wi". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters above 150 kpc radii will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation wi". Give a different one.
+
+**What it needs:** Velocity dispersion profiles of galaxy clusters above 150 kpc; Precise SIDM cross-section measurements at varying velocities; Core-cusp transition radii in dwarf galaxies
+
+**Papers it read:** [Cusp-to-Core Transition of Dark Matter Halos across Galaxy Mass Scales](https://arxiv.org/abs/2507.22155v2); [The Characteristic Mass and Energy Conversion Efficiency in the Cusp-Core Transition of Dark Matter Haloes: Implications for Scaling Relations and Supernova feedbacks](https://arxiv.org/abs/2601.13868v3); [Universal Dark-matter Density Profiles of Cosmic Filaments](https://arxiv.org/abs/2604.05033v2); [X-Ray Constraints on Dark Matter in Galaxy Clusters and Elliptical Galaxies: A View from Chandra and XMM](https://arxiv.org/abs/0310579v1); [In the Wake of Dark Giants: New Signatures of Dark Matter Self Interactions in Equal Mass Mergers of Galaxy Clusters](https://arxiv.org/abs/1608.08630v1); [Probing Self-interacting Dark Matter with Disk Galaxies in Cluster Environments](https://arxiv.org/abs/1712.04841v3); [On the capture of dark matter by neutron stars](https://arxiv.org/abs/1201.2400v4)
+
+**Its takeaways:**
+
+- The study suggests that dark matter halos in late-type galaxies may exhibit a cusp-to-core transition, which could be influenced by baryonic feedback processes.
+- The energy conversion efficiency from supernova feedback to dark matter potential is estimated at ~0.01, supporting the role of feedback in shaping dark matter density profiles.
+- Cosmic filaments show universal dark matter density profiles that can be modeled with a modified power-law behavior after re-centering algorithms are applied.
+- X-ray observations of galaxy clusters and elliptical galaxies provide constraints on dark matter density profiles, supporting self-interacting dark matter models.
+
+**Next test it wants:** Measure the dark matter density profiles of galaxy clusters using X-ray observations to test the implications of self-interacting dark matter models.
+
+**Datasets it went looking for:** Gaia DR6 velocity dispersion data for galaxy clusters; Halo mass profiles of dwarf galaxies; SIDM simulation outputs for high-velocity environments
+
 ## 2026-12-30 16:47 UTC
 
 **Thinking:** The data suggests a recurring halo structure with a near-flat core and sharp transition to r^-2, favoring SIDM's core formation. However, MOND's performance is mixed, and core-cusp ambiguity remains. The key ambiguity is whether self-interactions or supernova feedback explain the cores.
@@ -1259,25 +1284,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Analyze the impact of self-interacting dark matter on the observed galaxy rotation curves using the SPARC data to test the consistency of the proposed cross-section values.
 
 **Datasets it went looking for:** Gaia DR3 stellar stream data; LZ dark matter detection limits; SDSS galaxy rotation curves
-
-## 2026-12-29 11:24 UTC
-
-**Thinking:** The data suggests that dark matter halos may have a near-flat core with a sharp transition to a power-law density profile, but the evidence is mixed between dark matter and modified gravity models. The results do not definitively confirm or refute dark matter, indicating a need for more precise measurements and alternative explanations.
-
-**Hypothesis:** A self-interacting dark matter model with a specific cross-section could explain the observed core-cusp transition and halo structure in galaxies.
-
-**What it needs:** Precise measurements of dark matter halo profiles in a diverse range of galaxy types; High-resolution simulations of self-interacting dark matter in different cosmological environments; Independent confirmation of the radial acceleration relation across multiple datasets
-
-**Papers it read:** [Galaxies lacking dark matter in the Illustris simulation](https://arxiv.org/abs/1905.03258v2); [Consequences of dark matter self-annihilation for galaxy formation](https://arxiv.org/abs/0711.2302v2); [Self-interacting dark matter and core formation in field low-surface-brightness galaxies](https://arxiv.org/abs/2605.05588v1); [Self-interacting dark matter promotes bar formation in disk galaxies](https://arxiv.org/abs/2606.27480v1); [Effect of dark matter halo substructures on galaxy rotation curves](https://arxiv.org/abs/1009.2099v1); [Co-existence of Gravity and Antigravity: The Unification of Dark Matter and Dark Energy](https://arxiv.org/abs/0506070v2); ['Dark Matter' as a Quantum Foam In-Flow Effect](https://arxiv.org/abs/0405147v2); [Self-interacting dark matter in the center of a Local Group dwarf galaxy and its satellites](https://arxiv.org/abs/2510.05258v1)
-
-**Its takeaways:**
-
-- The existence of dark matter-free tidal dwarf galaxies in ΛCDM simulations supports the idea that dark matter is not always required for galaxy formation, but does not contradict the standard model.
-- Dark matter self-annihilation could provide an alternative heating mechanism for galaxy formation, addressing the need for additional energy sources beyond supernovae and AGN feedback.
-- Field low-surface-brightness galaxies may help distinguish between dark matter self-interactions and baryonic effects in shaping galaxy cores, offering a clean environment for studying dark matter properties.
-- Self-interacting dark matter may enhance bar formation in disk galaxies, providing a new way to probe the nature of dark matter through galactic structures.
-
-**Next test it wants:** Analyze the kinematics of GD-1 stellar stream to determine if the density gap is caused by a dark subhalo encounter or other phenomena, providing insight into dark matter distribution and interactions.
-
-**Datasets it went looking for:** SDSS galaxy rotation curves with stellar mass estimates; HST observations of dwarf galaxy kinematics; Gaia DR3 stellar stream data with dark matter subhalo models
 
