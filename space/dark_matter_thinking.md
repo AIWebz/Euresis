@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-30 01:26 UTC
+
+**Thinking:** The data suggests dark matter may have a core with a sharp transition to a cusp, possibly due to self-interactions or non-thermal support, but the inconsistency between galaxy-scale and cluster-scale observations remains unresolved. MOND's failure in gamma-ray and binary star tests weakens its viability, while SIDM's cross-section constraints are still unconfirmed.
+
+**Hypothesis:** The core-cusp transition radius in galaxy clusters occurs at 50-150 kpc, detectable via velocity dispersion profiles showing a sharp density change at 100 kpc for SIDM with σ_x = 0.12 cm²/g.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (69% the same words): "The core-cusp transition in galaxy clusters occurs at a critical mass of 1e12 solar masses, with SIDM cross-sections exceeding 0.12 cm²/g at 198 km/s, detectabl". Give a different one. 'Cusp' is used for the outer fall-off; a cusp is at the centre.
+
+**Not fixed:** The hypothesis repeats an earlier idea (69% the same words): "The core-cusp transition in galaxy clusters occurs at a critical mass of 1e12 solar masses, with SIDM cross-sections exceeding 0.12 cm²/g at 198 km/s, detectabl". Give a different one. 'Cusp' is used for the outer fall-off; a cusp is at the centre.
+
+**What it needs:** Velocity dispersion profiles of galaxy clusters at 50-150 kpc; Dark matter density measurements in dwarf galaxy cores; Cross-section variability of SIDM at different velocities
+
+**Papers it read:** [Velocity Dispersions and X-Ray Temperatures of Galaxy Clusters](https://arxiv.org/abs/9507031v2); [The velocity dispersion profiles of clusters of galaxies: a cosmological test and the sampling effect](https://arxiv.org/abs/9508104v1); [The Influence of the Dynamic State of Galaxy Clusters on Segregation Phenomena and Velocity Dispersion Profiles](https://arxiv.org/abs/1812.01095v1); [The Kinematics of Cluster Galaxies via Velocity Dispersion Profiles](https://arxiv.org/abs/1808.10381v1)
+
+**Its takeaways:**
+
+- The velocity dispersion profiles of galaxy clusters provide insights into the cosmological models, particularly the density parameter Ω and the cosmological constant Λ, which influence the cluster dynamics and can be compared with dark matter halo properties.
+- The velocity dispersion profiles of galaxy clusters are affected by their dynamic state, such as segregation phenomena and substructures, which can be related to the dark matter halo's structure and the presence of non-Gaussian velocity distributions.
+- The velocity dispersion profiles of galaxy clusters are influenced by their kinematics and substructures, which can be used to assess the dynamical state of clusters and their dark matter halo properties.
+- The velocity dispersion profiles of galaxy clusters can be used to study the kinematics of galaxies and their response to the environment, which can provide insights into the dark matter halo's structure and dynamics.
+
+**Next test it wants:** Measure the velocity dispersion profiles of galaxy clusters in different cosmological models to compare with the predicted dark matter halo properties and test the influence of the cosmological constant Λ.
+
+**Datasets it went looking for:** SDSS-DR18 galaxy cluster velocity data; Dark matter density profiles from DES-Y3; Gaia DR3 stellar stream density maps
+
 ## 2026-12-30 00:57 UTC
 
 **Thinking:** The data suggests dark matter halos exhibit a core-cusp transition with a near-flat central density (core) and a sharp transition to a power-law outer slope (r^-2), consistent with self-interacting dark matter (SIDM) but not fully confirmed. However, the lack of consensus on SIDM cross-sections and the failure of fuzzy dark matter imply non-thermal support or baryonic feedback may play a role. MOND's poor fit and the Gaia debris hints at dark matter substructures, but the core-cusp ambiguity remains unresolved.
@@ -1168,25 +1193,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Conduct a detailed analysis of the kinematic data from ultra-diffuse galaxies using the non-minimal coupling framework to determine if it can consistently explain their observed dynamics without dark matter.
 
 **Datasets it went looking for:** SDSS galaxy velocity dispersion data; Hubble Space Telescope weak lensing surveys; Gaia DR3 stellar stream data
-
-## 2026-12-28 19:48 UTC
-
-**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and data sets. MOND performs poorly in median fits but shows promise in total likelihood comparisons. The evidence for self-interacting dark matter is weak, and ultra-light dark matter fails to explain galaxy cores. More data is needed to resolve these ambiguities.
-
-**Hypothesis:** Dark matter halos are cored with a sharp transition to a power-law density profile, and self-interacting dark matter with a cross-section of ~0.12 cm²/g may explain the observed structure.
-
-**What it needs:** Detailed velocity anisotropy measurements in galaxy clusters; High-resolution dark matter halo profiles from weak lensing observations; More data on dark matter annihilation signals from dwarf galaxies
-
-**Papers it read:** [Recovering cores and cusps in dark matter haloes using mock velocity field observations](https://arxiv.org/abs/1012.3471v2); [Stellar Cores Live Long and Prosper in Cuspy Dark Matter Halos](https://arxiv.org/abs/2512.05719v2); [Tidal evolution of cored and cuspy dark matter halos](https://arxiv.org/abs/2403.09597v2); [Halo velocity profiles in screened modified gravity theories](https://arxiv.org/abs/1412.0066v1)
-
-**Its takeaways:**
-
-- This study shows that the velocity field and halo fits can distinguish between cored and cuspy dark matter haloes, supporting the ability to recover halo parameters accurately.
-- The stability of cored stellar systems within cuspy dark matter halos challenges claims that such systems cannot exist, suggesting that dark matter models may not be falsified by stellar core observations.
-- Tidal evolution of subhalos depends on their density profiles, indicating that the internal structure of dark matter halos is crucial for understanding their interactions and subhalo abundance.
-- Screened modified gravity models can produce distinct velocity field signatures, offering a testable alternative to ΛCDM by probing the fifth force's effects on halo dynamics.
-
-**Next test it wants:** Analyze the tidal disruption of subhalos in different dark matter models using the velocity profiles and density profiles of observed stellar streams, such as GD-1, to test the predictions of cored vs. cuspy halo structures.
-
-**Datasets it went looking for:** Gaia DR3 galaxy cluster data; Weak lensing surveys for dark matter halo structures; Dark matter annihilation signals in dwarf galaxies
 
