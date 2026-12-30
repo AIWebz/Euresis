@@ -131885,6 +131885,28 @@
    "median": 2.136,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Self-Interacting with Polynomial Decay #22500": {
+   "expr": "1/(x*(1+x)**2*(1 + x**2)**(-1.15)*exp(-x/16.0))",
+   "why": "not a valid halo density"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1.48,3.25,1.05)": {
+   "expr": "x**(-1.05)*(1+x**1.48)**((1.05-3.25)/1.48)",
+   "median": 2.395,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3.93,2.67,1.21) with cut-off at 17.6 r_s": {
+   "expr": "x**(-1.21)*(1+x**3.93)**((1.21-2.67)/3.93)*exp(-x/17.6)",
+   "median": 2.581,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3.95,4.37,0.62) with cut-off at 13.3 r_s": {
+   "expr": "x**(-0.62)*(1+x**3.95)**((0.62-4.37)/3.95)*exp(-x/13.3)",
+   "median": 5.501,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
