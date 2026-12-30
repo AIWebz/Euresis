@@ -63,7 +63,8 @@ def problems(draft: dict, earlier: list[str], same: float = 0.6) -> list[str]:
     s, old = closest(hyp, earlier)
     if s >= same:
         out.append(f"The hypothesis repeats an earlier idea ({s:.0%} the same words): \"{old[:160]}\". Give a different one.")
-    if re.search(r"(outer|transition to|turn to|drop to)[^.]{0,25}cusp", text):
+    if re.search(r"(outer|transition to|turn to|drop to)[^.]{0,25}cusp", text) or \
+            re.search(r"(beyond|outside|radii\s*(>|above|greater)|>\s*\d+\s*kpc)[^.]{0,40}\bcusp", text):
         out.append("'Cusp' is used for the outer fall-off; a cusp is at the centre.")
     if re.search(r"(modified gravity|mond)\b[^.]{0,60}\b(and|with|plus)\b[^.]{0,40}(self-interact|particle)", text):
         out.append("Modified gravity and a dark-matter particle are combined; they are competing explanations.")

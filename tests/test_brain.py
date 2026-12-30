@@ -86,3 +86,10 @@ def test_a_flawed_draft_gets_its_rewrite_even_when_time_is_short(monkeypatch):
     bad, good = {"thinking": "t", "hypothesis": OLD[0]}, {"thinking": "t", "hypothesis": "Warm particles of 3 keV erase satellites below 1e8 suns."}
     r = brain.reason("r", "task", "k", OLD, minutes=7, complete=_scripted([json.dumps(bad), json.dumps(good)], []))
     assert r["hypothesis"] == good["hypothesis"]
+
+
+def test_a_cusp_placed_far_out_is_caught_and_a_central_one_is_not():
+    far = {"hypothesis": "Clusters at radii >150 kpc will show a cusp rather than a core, with 0.12 cm2/g."}
+    near = {"hypothesis": "Dwarf galaxies at radii < 1 kpc show a cusp of slope 1."}
+    assert any("cusp" in p.lower() for p in brain.problems(far, []))
+    assert not any("cusp" in p.lower() for p in brain.problems(near, []))
