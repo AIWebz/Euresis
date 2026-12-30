@@ -2,6 +2,37 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-30 18:10 UTC
+
+**Thinking:** The recurring winner in halo shapes suggests a near-flat core with a sharp transition to r^-2, hinting at self-interacting dark matter (SIDM) or modified dynamics. However, MOND's poor median fit and velocity dispersion data contradicting SIDM's core predictions leave ambiguity. The core-cusp problem remains unresolved, with feedback mechanisms and SIDM cross-sections as potential factors.
+
+**Hypothesis:** Velocity dispersion profiles in galaxy clusters above 150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with a 0.12 cm²/g cross-section.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters above 150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with a 0". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters above 150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with a 0". Give a different one.
+
+**What it needs:** Velocity dispersion data from galaxy clusters beyond 150 kpc; Detailed SIDM cross-section constraints in different velocity regimes; Halo structure measurements for dwarf galaxies with varying stellar masses
+
+**Papers it read:** [Self-Interacting Dark Matter and Small-Scale Gravitational Lenses in Galaxy Clusters](https://arxiv.org/abs/2102.02375v2); [A New Robust Constraint on the Self-interaction Cross-section of Dark Matter with Double Radio Relic Clusters](https://arxiv.org/abs/2605.00093v2); [A deep learning measurement of self-interacting dark matter in the massive galaxy cluster A2744](https://arxiv.org/abs/2612.00145v1); [Testing the Collisionless Nature of Dark Matter with the Radial Acceleration Relation in Galaxy Clusters](https://arxiv.org/abs/2207.03506v3); [Evolution of density and velocity profiles of dark matter and dark energy in spherical voids](https://arxiv.org/abs/1610.07920v2)
+
+**Its takeaways:**
+
+- The excess of small-scale gravitational lenses in galaxy clusters suggests that SIDM may produce steeper density profiles compared to CDM, aligning with some of the observed halo structures in our results.
+- The use of double radio relics as a merger chronometer provides a new way to measure the self-interaction cross-section of dark matter, which could help refine constraints on SIDM models that are consistent with our findings.
+- Deep learning methods can robustly detect self-interacting dark matter in galaxy clusters, supporting the potential of such models to explain observed phenomena, including the recurring winner halo shape in our results.
+- The radial acceleration relation in galaxy clusters supports the collisionless nature of dark matter, but SIDM models show reduced central densities, which may align with some of the observed cored halo structures.
+- The consistent cross-section of ~0.12 cm²/g for SIDM at ~198 km/s aligns with our findings, suggesting that self-interacting dark matter remains a viable model.
+- Fuzzy dark matter fails to explain galaxy cores growing with halo mass, contradicting our results that suggest a preference for cored halos.
+- The Newtonian nature of gravity at low accelerations from wide binary stars supports real dark matter over modified gravity models, aligning with our results.
+- The absence of gamma-ray excess from dwarf galaxies suggests no dark-matter annihilation, which is consistent with our results showing no excess in dark-matter signals.
+- The dominance of dark matter in Milky Way dwarf galaxies supports the presence of dark matter halos, aligning with our findings.
+- The LZ detector limit with Gaia-Enceladus debris suggests no significant dark-matter signal below ~20 GeV, consistent with our results showing no excess in dark-matter annihilation.
+
+**Next test it wants:** Conduct a detailed analysis of the GD-1 stellar stream to determine if the density gap at phi1 ~ -20 deg is indeed caused by a dark subhalo encounter, which could provide further evidence for the existence of dark matter substructures.
+
+**Datasets it went looking for:** Gaia DR6 velocity dispersion data; SDSS galaxy cluster velocity profiles; Halo mass distributions in dwarf galaxies
+
 ## 2026-12-30 17:48 UTC
 
 **Thinking:** The recurring near-flat core with a sharp r^-2 transition suggests a hybrid model where self-interactions modify halos but do not fully eliminate cusps. MOND's failure in velocity dispersion and gamma-ray data weakens its case, while SIDM's cross-section constraints remain inconsistent. The cusp-core ambiguity persists, but galaxy mass scales may determine dominance of feedback vs. self-interactions.
@@ -1269,25 +1300,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Analyze the gravitational lensing of background galaxies by the Milky Way's dark matter halo to test the predictions of both dark matter and modified gravity models.
 
 **Datasets it went looking for:** Gaia DR3 halo star velocity data; Weak lensing surveys of galaxy clusters; Dark matter substructure detection in dwarf galaxies
-
-## 2026-12-29 12:25 UTC
-
-**Thinking:** The data suggests that dark matter may have a core-cusp transition, with some evidence favoring cored halos. However, the results are not conclusive, and MOND performs poorly in overall fits. The presence of a sharp density transition in halo profiles hints at non-standard dark matter behavior, but the lack of a definitive signal complicates conclusions.
-
-**Hypothesis:** Dark matter may exhibit a core-cusp transition due to self-interactions or non-thermal support mechanisms, which could explain the observed halo profiles.
-
-**What it needs:** Detailed analysis of dark matter halo substructures in galaxy clusters; High-resolution velocity dispersion measurements in dwarf galaxies; Cross-correlation of dark matter density profiles with galaxy formation simulations
-
-**Papers it read:** [Self-Interacting Dark Matter, Core Collapse and the Galaxy-Galaxy Strong Lensing Discrepancy](https://arxiv.org/abs/2406.17024v2); [Galaxy Galaxy Lensing as a Probe of Galaxy Dark Matter Halos](https://arxiv.org/abs/0606447v1); [The role of galaxy formation in the structure and dynamics of dark matter halos](https://arxiv.org/abs/0902.3433v1); [Dwarf Galaxies in Voids: Dark Matter Halos and Gas Cooling](https://arxiv.org/abs/1001.4721v1); [Probing the dark-matter halos of cluster galaxies with weak lensing](https://arxiv.org/abs/1103.1635v1)
-
-**Its takeaways:**
-
-- Abstract 1 suggests that modifying the internal structure of dark matter sub-halos can resolve the GGSL discrepancy, supporting the idea of self-interacting dark matter.
-- Abstract 2 highlights galaxy-galaxy lensing as a method to map dark matter halos, aligning with the need for better understanding of dark matter distribution.
-- Abstract 3 indicates a discrepancy between theoretical predictions and observational data on galactic scales, suggesting the need for a more nuanced model of dark matter dynamics.
-- Abstract 4 points to the lack of dwarf galaxies in voids, which challenges the assumption that dark matter halos can host such galaxies, prompting further investigation into dark matter formation mechanisms.
-
-**Next test it wants:** Investigate the impact of self-interacting dark matter on the observed galaxy-galaxy lensing discrepancies using updated observational data and simulations.
-
-**Datasets it went looking for:** Gaia DR3 halo star velocity dispersion data; SDSS galaxy rotation curve measurements; Dark Energy Survey dark matter halo profiles
 
