@@ -127171,6 +127171,46 @@
    "median": 2.435,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Self-Interacting with Log Correction": {
+   "expr": "1/(x*(1+x)**2*(1 + log(x + 1)/8.0)**0.5)",
+   "median": 2.53,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1.39,2.82,0.97)": {
+   "expr": "x**(-0.97)*(1+x**1.39)**((0.97-2.82)/1.39)",
+   "median": 2.07,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3.19,4.2,0.3) with cut-off at 27.7 r_s": {
+   "expr": "x**(-0.3)*(1+x**3.19)**((0.3-4.2)/3.19)*exp(-x/27.7)",
+   "median": 4.271,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Self-Interacting Halo with Log Correctio #21647": {
+   "expr": "1/(x*(1+x)**2*(1 + log(x + 1)/8.0)**0.5*exp(-x/4.7))",
+   "why": "not a valid halo density"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.86,1.85,1.06) with cut-off at 13.1 r_s": {
+   "expr": "x**(-1.06)*(1+x**5.86)**((1.06-1.85)/5.86)*exp(-x/13.1)",
+   "median": 2.589,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2.4,3.26,0.68) with cut-off at 11.6 r_s": {
+   "expr": "x**(-0.68)*(1+x**2.4)**((0.68-3.26)/2.4)*exp(-x/11.6)",
+   "median": 4.062,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Einasto \u03b1=0.802": {
+   "expr": "exp(-(2/0.802)*(x**0.802-1))",
+   "median": 4.407,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
