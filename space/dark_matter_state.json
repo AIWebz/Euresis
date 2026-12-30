@@ -134601,6 +134601,86 @@
    "median": 3.229,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm Dark Matter with Modified Exponenti #23002": {
+   "expr": "1/(x*(1+x)**2*exp(-x/15.0)*sqrt(1 + (log(1+x)**2)/16.0))",
+   "why": "not a valid halo density"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1.15,3.39,0.08)": {
+   "expr": "x**(-0.08)*(1+x**1.15)**((0.08-3.39)/1.15)",
+   "median": 3.698,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3.43,3.39,1.16)": {
+   "expr": "x**(-1.16)*(1+x**3.43)**((1.16-3.39)/3.43)",
+   "median": 2.93,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Wave Dark Matter with Exponential Decay #23005": {
+   "expr": "1/(x*(1+x)**2*exp(-x/14.0)*sqrt(1 + (log(1+x)**2)/16.0))",
+   "why": "not a valid halo density"
+  },
+  "model: Self-Interacting Halo with Logarithmic C #23006": {
+   "expr": "1/(x*(1+x)**2*(1 + log(1+x)**2)**(-0.3))",
+   "median": 2.523,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm Dark Matter with Modified Exponent #23007": {
+   "expr": "1/(x*(1+x)**2*exp(-x**2/18.0)*sqrt(1 + (log(1+x)**2)/15.0))",
+   "why": "not a valid halo density"
+  },
+  "model: Fuzzy Dark Matter with Polynomial Decay #23008": {
+   "expr": "1/(x*(1+x)**2*(1 + x**2)**(-0.25)*exp(-x/16.0))",
+   "why": "not a valid halo density"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(0.92,2.72,0.83)": {
+   "expr": "x**(-0.83)*(1+x**0.92)**((0.83-2.72)/0.92)",
+   "median": 2.389,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2.35,2.42,0.14)": {
+   "expr": "x**(-0.14)*(1+x**2.35)**((0.14-2.42)/2.35)",
+   "median": 1.689,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2.73,2.16,0.13)": {
+   "expr": "x**(-0.13)*(1+x**2.73)**((0.13-2.16)/2.73)",
+   "median": 1.626,
+   "ok_A": true,
+   "why": "beats standard models on half A"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.39,1.89,0.12) with cut-off at 26.9 r_s": {
+   "expr": "x**(-0.12)*(1+x**5.39)**((0.12-1.89)/5.39)*exp(-x/26.9)",
+   "median": 1.363,
+   "ok_A": true,
+   "why": "beats standard models on half A"
+  },
+  "model: Burkert with Logarithmic Correction #23013": {
+   "expr": "1/((1+x)*(1+x**2)*sqrt(1 + (log(1+x)**2)/14.0))",
+   "median": 2.354,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1.4,1.95,1.23) with cut-off at 7.3 r_s": {
+   "expr": "x**(-1.23)*(1+x**1.4)**((1.23-1.95)/1.4)*exp(-x/7.3)",
+   "median": 2.231,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2.73,2.34,0.97)": {
+   "expr": "x**(-0.97)*(1+x**2.73)**((0.97-2.34)/2.73)",
+   "median": 2.164,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm Dark Matter with Modified Exponent #23016": {
+   "expr": "1/(x*(1+x)**2*exp(-x**2/20.0))",
+   "why": "not a valid halo density"
   }
  },
  "done": {
