@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-30 06:15 UTC
+
+**Thinking:** The results suggest dark matter halos may have cores with sharp transitions to r^-2, favoring self-interacting dark matter (SIDM) over collisionless CDM. However, MOND's mixed performance and SIDM's unresolved cross-sections leave ambiguity. The recurring core structure in halo shapes and Gaia debris data hint at SIDM, but velocity dispersion profiles in galaxy clusters remain critical to confirm.
+
+**Hypothesis:** Velocity dispersion profiles in galaxy clusters will show a core-cusp transition at 150-200 kpc radii, inconsistent with SIDM's 0.12 cm²/g cross-section at 198 km/s, refuting its viability in large-scale structures.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters will show a core-cusp transition at 150-200 kpc radii, inconsistent with SIDM's 0.12 cm²/g cross-section at 198 ". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters will show a core-cusp transition at 150-200 kpc radii, inconsistent with SIDM's 0.12 cm²/g cross-section at 198 ". Give a different one.
+
+**What it needs:** Velocity dispersion data for galaxy clusters at 100-300 kpc radii; Subhalo mass distribution in GD-1 streams; SIDM cross-section measurements at varying velocities
+
+**Papers it read:** [Observable tests of self-interacting dark matter in galaxy clusters: cosmological simulations with SIDM and baryons](https://arxiv.org/abs/1810.05649v2); [Cosmic Structures in CDM and SIDM](https://arxiv.org/abs/2608.13070v1); [Constraining the cross-section of dark matter with giant radial arcs in galaxy clusters](https://arxiv.org/abs/2006.08596v2); [Gravothermal collapse and the diversity of galactic rotation curves](https://arxiv.org/abs/2407.15005v2); [Axionic extension of the Einstein-aether theory: How does dynamic aether regulate the state of axionic dark matter?](https://arxiv.org/abs/1804.10054v2); [Astrophysical uncertainties on the local dark matter distribution and direct detection experiments](https://arxiv.org/abs/1703.10102v2); [Velocity Dependent Dark Matter Interactions in Single-Electron Resolution Semiconductor Detectors with Directional Sensitivity](https://arxiv.org/abs/1903.08654v1); [Production of dark-matter bound states in the early universe by three-body recombination](https://arxiv.org/abs/1806.00609v2)
+
+**Its takeaways:**
+
+- SIDM simulations show that changes in dark matter distribution do not significantly affect gas or star distribution in galaxy clusters, suggesting limitations in using these observables to constrain SIDM properties.
+- SIDM is proposed as a solution to small-scale discrepancies in the standard ΛCDM model, offering alternative structure formation mechanisms that could address observed anomalies.
+- Giant radial arcs in galaxy clusters can be used to constrain the cross-section of dark matter, with SIDM models showing potential for explaining observed lensing features.
+- Strong SIDM self-interactions can enhance the diversity of galactic rotation curves, aligning with observations of varying halo densities in dwarf galaxies.
+
+**Next test it wants:** Conduct a detailed analysis of the gravitational lensing effects in galaxy clusters to further constrain the cross-section of dark matter using public datasets.
+
+**Datasets it went looking for:** SDSS-IV velocity dispersion maps; HST GD-1 stream subhalo simulations; Euclid dark matter halo catalogs
+
 ## 2026-12-30 05:49 UTC
 
 **Thinking:** The data suggests a core (flat density at the center) with a sharp transition to r^-2 in dark matter halos, consistent with self-interacting dark matter (SIDM) or non-thermal support. However, SIDM's cross-section inconsistencies in galaxy clusters and MOND's mixed performance leave ambiguity. The core-cusp transition remains unresolved without definitive observations.
@@ -1186,25 +1211,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Analyze the impact of non-thermal dark matter velocity distributions on the formation of galaxy clusters using cosmological simulations.
 
 **Datasets it went looking for:** Gaia DR3 halo star velocity data; SPARC galaxy rotation curve data; LZ dark matter detection limits
-
-## 2026-12-29 00:31 UTC
-
-**Thinking:** The data suggests that dark matter halos may have a near-flat core with a sharp transition to a power-law profile, which is more consistent with some modified gravity models than standard dark matter. However, the results are not conclusive, and there are still unresolved discrepancies between models and observations. The lack of a clear signal in gamma-ray excess and the failure of ultra-light dark matter to match galaxy cores indicate that the nature of dark matter remains elusive.
-
-**Hypothesis:** Dark matter may form cored halos with a sharp transition to a power-law density profile due to non-thermal support mechanisms, rather than purely gravitational interactions.
-
-**What it needs:** High-resolution velocity dispersion measurements in galaxy clusters to test anisotropy and core-cusp transitions; Detailed X-ray observations of dark matter-dominated elliptical galaxies to probe halo structure; Observations of dwarf galaxy rotation curves in different environments to test MOND vs dark matter models
-
-**Papers it read:** [Extreme Cusp Lensing Anomalies as Probes of Dense Dark Matter Subhalos](https://arxiv.org/abs/2612.36317v1); [Do old globular clusters in low mass galaxies disprove modified gravity?](https://arxiv.org/abs/2307.03202v1); [Calibration of systematics in constraining modified gravity models with galaxy cluster mass profiles](https://arxiv.org/abs/1912.09096v2); [Structure of Dark Matter Halos in Warm Dark Matter models and in models with Long-Lived Charged Massive Particles](https://arxiv.org/abs/1301.2744v1); [On the Structure of Dark Matter Halos at the Damping Scale of the Power Spectrum with and without Relict Velocities](https://arxiv.org/abs/0709.4027v1); [Evolution of Dark Matter Halos and their Radio Emissions](https://arxiv.org/abs/1409.4691v3); [Dark matter cooling during early matter-domination boosts sub-earth halos](https://arxiv.org/abs/2408.08360v2)
-
-**Its takeaways:**
-
-- Dark matter subhalos can explain flux-ratio anomalies in lensed quasars, supporting the existence of dense dark matter structures, which aligns with some dark matter models but challenges smooth CDM predictions.
-- Modified gravity theories, like MOND, predict stronger dynamical friction on globular clusters, which is not observed, suggesting dark matter may still be the better explanation for galaxy dynamics.
-- Systematic errors in galaxy cluster mass profile reconstructions can lead to false detections of modified gravity, highlighting the need for careful calibration in testing alternative theories.
-- Warm dark matter models and CHAMP scenarios can suppress small-scale structure formation, offering alternatives to CDM, but their predictions for halo structure differ from observed data.
-
-**Next test it wants:** Conduct a detailed analysis of the kinematics of dwarf galaxy satellites to test whether their orbital characteristics are better explained by dark matter halos or modified gravity models.
-
-**Datasets it went looking for:** Gaia DR3 stellar stream velocity data; Chandra X-ray observations of NGC 4636; HI observations of low-mass galaxies
 
