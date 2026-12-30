@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-30 05:49 UTC
+
+**Thinking:** The data suggests a core (flat density at the center) with a sharp transition to r^-2 in dark matter halos, consistent with self-interacting dark matter (SIDM) or non-thermal support. However, SIDM's cross-section inconsistencies in galaxy clusters and MOND's mixed performance leave ambiguity. The core-cusp transition remains unresolved without definitive observations.
+
+**Hypothesis:** Velocity dispersion profiles in galaxy clusters will show a core-cusp transition at 150-200 kpc radii, inconsistent with SIDM's 0.12 cm²/g cross-section at 198 km/s, refuting its viability in large-scale structures.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "The velocity dispersion profiles of galaxy clusters will show a core-cusp transition at 100-200 kpc, inconsistent with SIDM's 0.12 cm²/g cross-section at 198 km". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "The velocity dispersion profiles of galaxy clusters will show a core-cusp transition at 100-200 kpc, inconsistent with SIDM's 0.12 cm²/g cross-section at 198 km". Give a different one.
+
+**What it needs:** Velocity dispersion data for galaxy clusters at 100-200 kpc radii; Precise cross-section measurements for SIDM at varying velocities; Core-cusp transition radius in dwarf galaxy cores
+
+**Papers it read:** [From dwarf galaxies to galaxy clusters: Self-Interacting Dark Matter over 7 orders of magnitude in halo mass](https://arxiv.org/abs/doi:10.1088/1475-7516/2021/01/043); [SIRIUS: Dark matter cusp evolution in dense dwarf galaxies](https://arxiv.org/abs/doi:10.1093/pasj/psag125); [Triaxiality, principal axis orientation and non-thermal pressure in Abell 383](https://arxiv.org/abs/1108.0769v2); [The Absence of Adiabatic Contraction of the Radial Dark Matter Profile in the Galaxy Cluster A2589](https://arxiv.org/abs/0602613v2); [Non-Equilibrium Ionisation in Photoionised Haloes: Implications for Shock Stability and Absorption-Line Signatures](https://arxiv.org/abs/2605.01505v1); [Precision cosmology with baryons: non-radiative hydrodynamics of galaxy groups](https://arxiv.org/abs/1701.05337v2)
+
+**Its takeaways:**
+
+- SIDM simulations show that dark matter density profiles vary across halo masses, which could help explain discrepancies between CDM and observational data.
+- Baryonic processes significantly affect the inner dark matter distribution in dwarf galaxies, suggesting that dark matter behavior may be more complex than previously thought.
+- The triaxial structure and non-thermal pressure in galaxy clusters challenge the assumption of spherical symmetry and hydrostatic equilibrium in dark matter modeling.
+- The absence of adiabatic contraction in A2589 supports the NFW model and aligns with LCDM predictions, reinforcing the standard cosmological framework.
+
+**Next test it wants:** Measure the dark matter density profiles of dwarf galaxies using gravitational lensing to test the effects of baryonic processes on dark matter distribution.
+
+**Datasets it went looking for:** SDSS-DR18 velocity dispersion data; Planck Collaboration cluster mass profiles; Gaia DR3 stellar stream density maps
+
 ## 2026-12-30 05:17 UTC
 
 **Thinking:** The results suggest dark matter halos have cores (flat density at centers) with a sharp transition to r^-2 outer slopes, favoring self-interacting dark matter (SIDM) over cold dark matter (CDM) cusps. However, MOND's poor median fit and Newtonian gravity in wide binaries complicate this. The core-cusp transition's environmental dependence (galaxy vs cluster scales) remains ambiguous.
@@ -1182,24 +1207,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Conduct a detailed analysis of the kinematics of dwarf galaxy satellites to test whether their orbital characteristics are better explained by dark matter halos or modified gravity models.
 
 **Datasets it went looking for:** Gaia DR3 stellar stream velocity data; Chandra X-ray observations of NGC 4636; HI observations of low-mass galaxies
-
-## 2026-12-29 00:01 UTC
-
-**Thinking:** The data suggests that dark matter halos may have near-flat cores with a sharp transition to a power-law density profile, which is inconsistent with the cuspy predictions of cold dark matter simulations. While MOND and RAR perform better in some cases, the results are mixed, and the evidence for dark matter remains strong in certain contexts. The presence of self-interacting dark matter and the failure of ultra-light dark matter models indicate that the nature of dark matter is still ambiguous and requires further investigation.
-
-**Hypothesis:** Dark matter halos exhibit a near-flat core with a sharp transition to a power-law density profile, which may be explained by self-interacting dark matter or a non-standard dark matter particle interaction.
-
-**What it needs:** Detailed velocity dispersion measurements in galaxy clusters to test dark matter halo structure; Observations of dark matter distribution in dwarf galaxies with high-resolution imaging; Further analysis of gamma-ray emissions from dwarf galaxies to search for dark matter annihilation signals
-
-**Papers it read:** [The impact of inelastic self-interacting dark matter on the dark matter structure of a Milky Way halo](https://arxiv.org/abs/2010.08562v1); [ETHOS - An Effective Theory of Structure Formation: Dark matter physics as a possible explanation of the small-scale CDM problems](https://arxiv.org/abs/1512.05349v2); [Breaking the mass / anisotropy degeneracy in the Coma cluster](https://arxiv.org/abs/0404415v1)
-
-**Its takeaways:**
-
-- The study suggests that inelastic self-interacting dark matter may alter the internal structure of dark matter halos, offering a potential solution to sub-galactic scale problems faced by cold dark matter models.
-- The ETHOS simulations indicate that dark matter self-interactions and interactions with dark radiation can significantly affect galactic-scale structures, but have minimal impact on large-scale structure formation.
-- The analysis of the Coma cluster provides insights into the mass and anisotropy of dark matter distributions, showing that the orbits are quasi-isotropic with a higher concentration parameter than expected in standard simulations.
-
-**Next test it wants:** Conduct a detailed analysis of the gamma-ray emissions from dwarf galaxies using the latest data to further investigate dark matter annihilation signals.
-
-**Datasets it went looking for:** Gaia DR3 stellar kinematics data for halo stars; HI observations of low-mass galaxies for ultra-light dark matter testing; Chandra X-ray observations of elliptical galaxies for dark matter halo analysis
 

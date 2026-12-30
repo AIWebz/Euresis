@@ -808,3 +808,5 @@
 - 2026-12-30 05:20 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.09)*(1+x**3.08)**((0.09-2.28)/3.08) [Zhao (α,β,γ)=(3.08,2.28,0.09)] — half A: 1.532 vs pseudo-isothermal (cored) 1.874; replication half B: 1.518 vs pseudo-isothermal (cored) 1.881 (wins 0.464) [dar-01ae2111fe80] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
 - 2026-12-30 05:36 segment end: 21329 halo shapes tried, 202 beat the standard models on half A (1861 s)
 - 2026-12-30 05:37 segment start (budget 30 min; 21329 halo shapes tried so far)
+- 2026-12-30 05:49 THINKING: Velocity dispersion profiles in galaxy clusters will show a core-cusp transition at 150-200 kpc radii, inconsistent with SIDM's 0.12 cm²/g cross-section at 198 km/s, refuting its viability in large-sc — needs: Velocity dispersion data for galaxy clusters at 100-200 kpc radii; Precise cross-section measurements for SIDM at varying velocities; Core-cusp transition radius in dwarf galaxy cores — read 6 new arXiv papers (766 s)
+- 2026-12-30 05:49 dark-matter data feeds: 2636 datasets read so far, 0 confirmed relations this slice
