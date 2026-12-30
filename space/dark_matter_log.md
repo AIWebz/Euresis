@@ -858,3 +858,4 @@
 - 2026-12-30 10:49 segment start (budget 30 min; 21933 halo shapes tried so far)
 - 2026-12-30 10:57 THINKING: The velocity dispersion profile of galaxy clusters above 150 kpc radii will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with a 0.12 cm²/g cross-section at 198  — needs: Velocity dispersion profiles of galaxy clusters beyond 150 kpc; Precise measurements of dwarf galaxy core density gradients; SIDM cross-section constraints at varying velocities — read 7 new arXiv papers (461 s)
 - 2026-12-30 10:57 dark-matter data feeds: 2701 datasets read so far, 0 confirmed relations this slice
+- 2026-12-30 11:20 segment end: 21998 halo shapes tried, 206 beat the standard models on half A (1825 s)
