@@ -955,3 +955,5 @@
 - 2026-12-30 21:44 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.12)*(1+x**5.39)**((0.12-1.89)/5.39)*exp(-x/26.9) [Zhao (α,β,γ)=(5.39,1.89,0.12) with cut-off at 26.9 r_s] — half A: 1.363 vs pseudo-isothermal (cored) 1.874; replication half B: 1.513 vs pseudo-isothermal (cored) 1.881 (wins 0.493) [dar-fd40142c2b4f] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
 - 2026-12-30 21:46 segment end: 23017 halo shapes tried, 213 beat the standard models on half A (1228 s)
 - 2026-12-30 21:47 segment start (budget 30 min; 23017 halo shapes tried so far)
+- 2026-12-30 21:58 THINKING: Velocity dispersion profiles in galaxy clusters above 150 kpc will show a core with a transition radius of 100-200 kpc, detectable via SDSS data, contradicting NFW's cusp prediction. — needs: SDSS velocity dispersion data for galaxy clusters; Cross-section constraints from dwarf galaxy core dynamics; High-resolution SIDM simulations with velocity-dependent interactions — read 5 new arXiv papers (657 s)
+- 2026-12-30 21:58 dark-matter data feeds: 2702 datasets read so far, 0 confirmed relations this slice
