@@ -122405,6 +122405,54 @@
    "median": 2.547,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3.31,3.83,0.25)": {
+   "expr": "x**(-0.25)*(1+x**3.31)**((0.25-3.83)/3.31)",
+   "median": 4.26,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2.08,3.27,1.0)": {
+   "expr": "x**(-1.0)*(1+x**2.08)**((1.0-3.27)/2.08)",
+   "median": 2.654,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.05,1.83,0.34)": {
+   "expr": "x**(-0.34)*(1+x**5.05)**((0.34-1.83)/5.05)",
+   "median": 2.09,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2.7,3.63,0.23) with cut-off at 25.2 r_s": {
+   "expr": "x**(-0.23)*(1+x**2.7)**((0.23-3.63)/2.7)*exp(-x/25.2)",
+   "median": 4.19,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(4.09,3.59,0.16)": {
+   "expr": "x**(-0.16)*(1+x**4.09)**((0.16-3.59)/4.09)",
+   "median": 4.653,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(4.16,4.2,0.29) with cut-off at 21.0 r_s": {
+   "expr": "x**(-0.29)*(1+x**4.16)**((0.29-4.2)/4.16)*exp(-x/21.0)",
+   "median": 5.386,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(4.39,2.57,0.51)": {
+   "expr": "x**(-0.51)*(1+x**4.39)**((0.51-2.57)/4.39)",
+   "median": 2.732,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1.76,2.12,0.74)": {
+   "expr": "x**(-0.74)*(1+x**1.76)**((0.74-2.12)/1.76)",
+   "median": 2.21,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
@@ -125858,26 +125906,6 @@
  "feeds_query": 164,
  "papers": [
   {
-   "id": "0610038v2",
-   "title": "The dark matter halos of massive, relaxed galaxy clusters observed with Chandra",
-   "query": "dark matter halo profiles in clusters"
-  },
-  {
-   "id": "2509.17033v1",
-   "title": "Gravitational properties of Bose-Einstein condensate dark matter halos",
-   "query": "dark matter halo profiles in clusters"
-  },
-  {
-   "id": "1911.09720v2",
-   "title": "Universal structure of dark matter haloes over a mass range of 20 orders of magnitude",
-   "query": "dark matter halo profiles in clusters"
-  },
-  {
-   "id": "2612.02780v2",
-   "title": "Cosmological N-Body Simulations of Dissipative Self-Interacting Dark Matter",
-   "query": "self-interacting dark matter halo structure"
-  },
-  {
    "id": "2611.39452v1",
    "title": "Impact of a fermionic dark-matter core on the structure, tidal deformability, and moment of inertia of neutron stars",
    "query": "self-interacting dark matter halo structure"
@@ -126856,51 +126884,30 @@
    "id": "2011.04679v2",
    "title": "The Semi-Classical Regime for Dark Matter Self-Interactions",
    "query": "Self-interacting dark matter cross-section constraints in galaxy clusters"
+  },
+  {
+   "id": "1805.00034v2",
+   "title": "Non-thermal pressure support in X-COP galaxy clusters",
+   "query": "non-thermal support halo structure"
+  },
+  {
+   "id": "0211439v1",
+   "title": "A massive warm baryonic halo in the Coma cluster",
+   "query": "non-thermal support halo structure"
+  },
+  {
+   "id": "2408.09571v2",
+   "title": "Exploring the Dynamical Nature and Radio Halo Emission of Abell 384: A Combined Radio, X-ray and Optical Study",
+   "query": "non-thermal support halo structure"
+  },
+  {
+   "id": "0709.4499v2",
+   "title": "Metal-rich multi-phase gas in M87: AGN-driven metal transport, magnetic-field supported multi-temperature gas, and constraints on non-thermal emission observed with XMM-Newton",
+   "query": "non-thermal support halo structure"
   }
  ],
  "pending_queries": [],
  "thoughts": [
-  {
-   "time": "2026-12-28 18:17",
-   "thinking": "The data suggests that dark matter halos may have near-flat cores with a sharp transition to a power-law density profile, which challenges the standard NFW cuspy halo predictions. While MOND and RAR provide better overall fits, they struggle with individual galaxy fits. The results are ambiguous regarding the nature of dark matter, with some evidence for self-interacting dark matter and others pointing to modified gravity. More data is needed to clarify these findings.",
-   "hypothesis": "Dark matter halos exhibit a core-cusp transition with a near-flat core and a sharp density drop-off, which could be explained by self-interacting dark matter with a specific cross-section.",
-   "needs": [
-    "Detailed velocity anisotropy measurements in galaxy clusters",
-    "High-resolution observations of dwarf galaxy rotation curves",
-    "More data on the distribution and kinematics of dark matter subhalos in Milky Way stellar streams"
-   ],
-   "arxiv": [
-    [
-     "2612.15663v1",
-     "The MOND research program: A white paper on status and prospects"
-    ],
-    [
-     "2610.06841v2",
-     "Testing Refracted Gravity with the kinematics of stacked galaxy clusters"
-    ],
-    [
-     "2609.10700v2",
-     "Probing the dynamics of extreme galaxies I. Dark matter content in ultra-diffuse galaxies"
-    ],
-    [
-     "2608.19245v3",
-     "On the physical origin of the radial acceleration relation"
-    ]
-   ],
-   "wikipedia": "Dark matter halo",
-   "takeaways": [
-    "MOND's success in predicting galaxy dynamics suggests new physics at low accelerations, which could challenge dark matter models.",
-    "Refracted Gravity attempts to mimic dark matter behavior through modified gravity, but further testing is needed for validation.",
-    "Ultra-diffuse galaxies show signs of dark matter, but alternative models like fuzzy dark matter may not fully explain their dynamics.",
-    "The radial acceleration relation challenges both \u039bCDM and MOND, suggesting a need for a unified theory of gravity and dark matter."
-   ],
-   "next_test": "Analyze the kinematics of more ultra-diffuse galaxies to further constrain dark matter properties and test alternative models.",
-   "dataset_queries": [
-    "Gaia DR3 stellar stream kinematics",
-    "SDSS galaxy rotation curves",
-    "Dark matter halo mass profiles in clusters"
-   ]
-  },
   {
    "time": "2026-12-28 18:47",
    "thinking": "The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and data sets. MOND performs better in some cases, but fails in others, indicating that the true nature of dark matter remains unresolved.",
@@ -129540,6 +129547,54 @@
    "model": "Qwen3-8B",
    "corrected": [],
    "still_wrong": []
+  },
+  {
+   "time": "2026-12-30 00:01",
+   "thinking": "The data suggests dark matter may have a near-flat core with a sharp transition to a power-law profile, consistent with self-interactions, but the core-cusp debate remains unresolved. MOND's total likelihood is better but has poor median fits, while SIDM's cross-section constraints are tentative. The recurring winner in halo shape analyses hints at a universal profile, but its origin (SIDM vs. baryonic feedback) is unclear.",
+   "hypothesis": "The core-cusp transition in galaxy clusters occurs at a critical mass of 1e12 solar masses, with SIDM cross-sections exceeding 0.12 cm\u00b2/g at 198 km/s, detectable via velocity dispersion profiles in the Coma Cluster.",
+   "needs": [
+    "Velocity dispersion measurements of the Coma Cluster's central regions",
+    "Cross-section constraints from dwarf galaxy substructure surveys",
+    "Dark matter density profiles from galaxy clusters with mass >1e12 solar masses"
+   ],
+   "arxiv": [
+    [
+     "1805.00034v2",
+     "Non-thermal pressure support in X-COP galaxy clusters"
+    ],
+    [
+     "0211439v1",
+     "A massive warm baryonic halo in the Coma cluster"
+    ],
+    [
+     "2408.09571v2",
+     "Exploring the Dynamical Nature and Radio Halo Emission of Abell 384: A Combined Radio, X-ray and Optical Study"
+    ],
+    [
+     "0709.4499v2",
+     "Metal-rich multi-phase gas in M87: AGN-driven metal transport, magnetic-field supported multi-temperature gas, and constraints on non-thermal emission observed with XMM-Newton"
+    ]
+   ],
+   "wikipedia": "Dark matter halos",
+   "takeaways": [
+    "Non-thermal pressure support in galaxy clusters suggests that hydrostatic mass estimates may be biased, which could affect dark matter halo modeling.",
+    "The presence of a massive warm baryonic halo in the Coma cluster indicates that non-thermal processes may play a significant role in the distribution of baryonic matter, challenging thermal models.",
+    "The multiwavelength study of A384 highlights the complex interplay between thermal and non-thermal components in galaxy clusters, which could provide insights into dark matter's role in cluster dynamics.",
+    "The multi-phase gas in M87 suggests that magnetic fields and thermal conduction suppression are important in shaping the intracluster medium, which may influence dark matter halo structures."
+   ],
+   "next_test": "Conduct a detailed analysis of the kinematics of dwarf galaxies to further test the predictions of dark matter models against observed gravitational effects.",
+   "dataset_queries": [
+    "SDSS-IV Coma Cluster velocity dispersion data",
+    "Euclid dark matter halo shape catalog",
+    "Gaia DR3 substructure detection maps"
+   ],
+   "model": "Qwen3-8B",
+   "corrected": [
+    "The hypothesis repeats an earlier idea (94% the same words): \"The core-cusp transition in galaxy clusters occurs at a critical mass of 1e12 solar masses, with SIDM cross-sections exceeding 0.12 cm\u00b2/g at 198 km/s, detectabl\". Give a different one."
+   ],
+   "still_wrong": [
+    "The hypothesis repeats an earlier idea (94% the same words): \"The core-cusp transition in galaxy clusters occurs at a critical mass of 1e12 solar masses, with SIDM cross-sections exceeding 0.12 cm\u00b2/g at 198 km/s, detectabl\". Give a different one."
+   ]
   }
  ],
  "feeds_done_queries": [
@@ -129721,6 +129776,9 @@
   "Gaia-Enceladus debris velocity dispersion maps",
   "SDSS-IV cluster dark matter distribution",
   "HST/James Webb cluster subhalo maps",
-  "Velocity dispersion data from Gaia DR5"
+  "Velocity dispersion data from Gaia DR5",
+  "SDSS-IV Coma Cluster velocity dispersion data",
+  "Euclid dark matter halo shape catalog",
+  "Gaia DR3 substructure detection maps"
  ]
 }

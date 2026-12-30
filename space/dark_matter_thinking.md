@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-30 00:01 UTC
+
+**Thinking:** The data suggests dark matter may have a near-flat core with a sharp transition to a power-law profile, consistent with self-interactions, but the core-cusp debate remains unresolved. MOND's total likelihood is better but has poor median fits, while SIDM's cross-section constraints are tentative. The recurring winner in halo shape analyses hints at a universal profile, but its origin (SIDM vs. baryonic feedback) is unclear.
+
+**Hypothesis:** The core-cusp transition in galaxy clusters occurs at a critical mass of 1e12 solar masses, with SIDM cross-sections exceeding 0.12 cm²/g at 198 km/s, detectable via velocity dispersion profiles in the Coma Cluster.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (94% the same words): "The core-cusp transition in galaxy clusters occurs at a critical mass of 1e12 solar masses, with SIDM cross-sections exceeding 0.12 cm²/g at 198 km/s, detectabl". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (94% the same words): "The core-cusp transition in galaxy clusters occurs at a critical mass of 1e12 solar masses, with SIDM cross-sections exceeding 0.12 cm²/g at 198 km/s, detectabl". Give a different one.
+
+**What it needs:** Velocity dispersion measurements of the Coma Cluster's central regions; Cross-section constraints from dwarf galaxy substructure surveys; Dark matter density profiles from galaxy clusters with mass >1e12 solar masses
+
+**Papers it read:** [Non-thermal pressure support in X-COP galaxy clusters](https://arxiv.org/abs/1805.00034v2); [A massive warm baryonic halo in the Coma cluster](https://arxiv.org/abs/0211439v1); [Exploring the Dynamical Nature and Radio Halo Emission of Abell 384: A Combined Radio, X-ray and Optical Study](https://arxiv.org/abs/2408.09571v2); [Metal-rich multi-phase gas in M87: AGN-driven metal transport, magnetic-field supported multi-temperature gas, and constraints on non-thermal emission observed with XMM-Newton](https://arxiv.org/abs/0709.4499v2)
+
+**Its takeaways:**
+
+- Non-thermal pressure support in galaxy clusters suggests that hydrostatic mass estimates may be biased, which could affect dark matter halo modeling.
+- The presence of a massive warm baryonic halo in the Coma cluster indicates that non-thermal processes may play a significant role in the distribution of baryonic matter, challenging thermal models.
+- The multiwavelength study of A384 highlights the complex interplay between thermal and non-thermal components in galaxy clusters, which could provide insights into dark matter's role in cluster dynamics.
+- The multi-phase gas in M87 suggests that magnetic fields and thermal conduction suppression are important in shaping the intracluster medium, which may influence dark matter halo structures.
+
+**Next test it wants:** Conduct a detailed analysis of the kinematics of dwarf galaxies to further test the predictions of dark matter models against observed gravitational effects.
+
+**Datasets it went looking for:** SDSS-IV Coma Cluster velocity dispersion data; Euclid dark matter halo shape catalog; Gaia DR3 substructure detection maps
+
 ## 2026-12-29 23:29 UTC
 
 **Thinking:** The results suggest dark matter halos have cores with sharp transitions to cusps, likely due to self-interactions, but SIDM's cross-section remains unconfirmed. MOND's failure in wide binary tests and gamma-ray limits favor dark matter, yet model comparisons show inconsistency. The core-cusp transition's dependence on galaxy mass and environment is unresolved.
@@ -1157,25 +1182,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Conduct a detailed analysis of gamma-ray emissions from dwarf galaxies to further test dark matter annihilation hypotheses.
 
 **Datasets it went looking for:** Gaia DR3 galaxy cluster kinematics; SDSS galaxy rotation curves; HST dwarf galaxy mass profiles
-
-## 2026-12-28 18:17 UTC
-
-**Thinking:** The data suggests that dark matter halos may have near-flat cores with a sharp transition to a power-law density profile, which challenges the standard NFW cuspy halo predictions. While MOND and RAR provide better overall fits, they struggle with individual galaxy fits. The results are ambiguous regarding the nature of dark matter, with some evidence for self-interacting dark matter and others pointing to modified gravity. More data is needed to clarify these findings.
-
-**Hypothesis:** Dark matter halos exhibit a core-cusp transition with a near-flat core and a sharp density drop-off, which could be explained by self-interacting dark matter with a specific cross-section.
-
-**What it needs:** Detailed velocity anisotropy measurements in galaxy clusters; High-resolution observations of dwarf galaxy rotation curves; More data on the distribution and kinematics of dark matter subhalos in Milky Way stellar streams
-
-**Papers it read:** [The MOND research program: A white paper on status and prospects](https://arxiv.org/abs/2612.15663v1); [Testing Refracted Gravity with the kinematics of stacked galaxy clusters](https://arxiv.org/abs/2610.06841v2); [Probing the dynamics of extreme galaxies I. Dark matter content in ultra-diffuse galaxies](https://arxiv.org/abs/2609.10700v2); [On the physical origin of the radial acceleration relation](https://arxiv.org/abs/2608.19245v3)
-
-**Its takeaways:**
-
-- MOND's success in predicting galaxy dynamics suggests new physics at low accelerations, which could challenge dark matter models.
-- Refracted Gravity attempts to mimic dark matter behavior through modified gravity, but further testing is needed for validation.
-- Ultra-diffuse galaxies show signs of dark matter, but alternative models like fuzzy dark matter may not fully explain their dynamics.
-- The radial acceleration relation challenges both ΛCDM and MOND, suggesting a need for a unified theory of gravity and dark matter.
-
-**Next test it wants:** Analyze the kinematics of more ultra-diffuse galaxies to further constrain dark matter properties and test alternative models.
-
-**Datasets it went looking for:** Gaia DR3 stellar stream kinematics; SDSS galaxy rotation curves; Dark matter halo mass profiles in clusters
 
