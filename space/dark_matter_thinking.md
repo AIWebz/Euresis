@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-30 00:57 UTC
+
+**Thinking:** The data suggests dark matter halos exhibit a core-cusp transition with a near-flat central density (core) and a sharp transition to a power-law outer slope (r^-2), consistent with self-interacting dark matter (SIDM) but not fully confirmed. However, the lack of consensus on SIDM cross-sections and the failure of fuzzy dark matter imply non-thermal support or baryonic feedback may play a role. MOND's poor fit and the Gaia debris hints at dark matter substructures, but the core-cusp ambiguity remains unresolved.
+
+**Hypothesis:** The velocity dispersion profile of galaxy clusters should show a core with a transition radius of 10-100 kpc, where SIDM cross-sections of 0.12 cm²/g at 198 km/s would suppress cusps in massive systems (e.g., Abell 3827).
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (67% the same words): "Dark matter halos exhibit a core with a sharp density transition at ~10^11 solar masses, detectable via velocity dispersion profiles in galaxy clusters, with SI". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (67% the same words): "Dark matter halos exhibit a core with a sharp density transition at ~10^11 solar masses, detectable via velocity dispersion profiles in galaxy clusters, with SI". Give a different one.
+
+**What it needs:** Velocity dispersion measurements of galaxy clusters across mass ranges; SIDM cross-section constraints in different environments; Non-thermal support mechanisms in dark matter halos
+
+**Papers it read:** [Velocity dispersion profiles of dwarf spheroidal galaxies with self-interacting ultralight dark matter](https://arxiv.org/abs/doi:10.1103/7fp7-klxf); [Composite strongly interacting dark matter](https://arxiv.org/abs/doi:10.1103/physrevd.90.015023); [The cosmological evolution of self-interacting dark matter](https://arxiv.org/abs/doi:10.1088/1475-7516/2021/05/013); [Self‐Interacting Dark Matter Halos and the Gravothermal Catastrophe](https://arxiv.org/abs/doi:10.1086/339038)
+
+**Its takeaways:**
+
+- Self-interacting ultralight dark matter models are consistent with observed velocity dispersion profiles of dwarf spheroidal galaxies, suggesting noninteracting ULDM with a specific boson mass.
+- Strongly interacting dark matter could resolve the 'too-big-to-fail' problem by modifying halo profiles, but requires large cross sections that may be naturally explained by composite dark matter structures.
+- Self-interacting dark matter models exhibit dark acoustic oscillations in the matter-power spectrum, which can be tested against observational data to determine the strength of self-scatterings.
+- Self-interacting dark matter halos can relax to quasi-stationary density profiles with cores and power-law halos, which may explain observed structures in dwarf galaxies.
+
+**Next test it wants:** Measure the velocity dispersion profiles of additional dwarf spheroidal galaxies to further constrain the parameters of self-interacting ultralight dark matter models.
+
+**Datasets it went looking for:** Chandra galaxy cluster velocity dispersion data; SIDM cross-section experimental limits; Gaia stellar stream density profiles
+
 ## 2026-12-30 00:35 UTC
 
 **Thinking:** The data suggests dark matter halos have a near-flat core with a sharp transition to r^-2, aligning with self-interacting dark matter (SIDM) predictions. However, the core-cusp transition remains ambiguous due to conflicting results between galaxy clusters and individual systems. MOND's better likelihood contrasts with its poor median fit, leaving modified gravity unproven.
@@ -1164,26 +1189,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Analyze the tidal disruption of subhalos in different dark matter models using the velocity profiles and density profiles of observed stellar streams, such as GD-1, to test the predictions of cored vs. cuspy halo structures.
 
 **Datasets it went looking for:** Gaia DR3 galaxy cluster data; Weak lensing surveys for dark matter halo structures; Dark matter annihilation signals in dwarf galaxies
-
-## 2026-12-28 19:18 UTC
-
-**Thinking:** The data suggests that dark matter halos may have near-flat cores with a sharp transition to a power-law density profile, which challenges the standard NFW cuspy halo model. However, the results are not conclusive, as some models like MOND perform poorly on individual galaxy fits but better overall. The presence of a sharp core and the inconsistency of self-interacting dark matter and fuzzy dark matter models indicate the need for further investigation into the nature of dark matter.
-
-**Hypothesis:** Dark matter halos may exhibit a near-flat core with a sharp transition to a power-law density profile, which could be explained by a combination of dark matter properties and gravitational interactions.
-
-**What it needs:** Detailed velocity dispersion measurements of dwarf galaxy halos; High-resolution simulations of dark matter halo structures with varying core properties; Observational data on dark matter halo anisotropy in galaxy clusters
-
-**Papers it read:** [Galaxy Galaxy Lensing as a Probe of Galaxy Dark Matter Halos](https://arxiv.org/abs/0606447v1); [The role of galaxy formation in the structure and dynamics of dark matter halos](https://arxiv.org/abs/0902.3433v1); [Dwarf Galaxies in Voids: Dark Matter Halos and Gas Cooling](https://arxiv.org/abs/1001.4721v1); [Probing the dark-matter halos of cluster galaxies with weak lensing](https://arxiv.org/abs/1103.1635v1); [Self-Interacting Dark Matter, Core Collapse and the Galaxy-Galaxy Strong Lensing Discrepancy](https://arxiv.org/abs/2406.17024v2)
-
-**Its takeaways:**
-
-- Galaxy-galaxy lensing provides a method to map dark matter halos, which aligns with the findings that dark matter halos have a near-flat core with a sharp turn to rho ~ r^-2.
-- Galaxy formation processes significantly influence the structure and dynamics of dark matter halos, suggesting that baryonic effects may modify dark matter halo properties, which is relevant to the observed discrepancies between simulations and observations.
-- Dark matter halos in voids may host dwarf galaxies, but observations suggest otherwise, indicating that gas cooling or other environmental factors might suppress dwarf galaxy formation in voids.
-- Weak lensing can be used to probe dark matter halos in clusters, which supports the need for more precise methods to distinguish between cluster and satellite halo signals.
-- Dark matter is a fundamental component of the universe, affecting galaxy formation and structure, which aligns with the need for dark matter halos to explain observed phenomena.
-
-**Next test it wants:** Conduct a detailed analysis of the gravitational lensing effects on dwarf galaxies in voids to determine if dark matter halos can host them despite observational challenges.
-
-**Datasets it went looking for:** Gaia DR3 stellar stream data; Rotation curves of low surface brightness galaxies; Dark matter halo mass distribution in galaxy clusters
 
