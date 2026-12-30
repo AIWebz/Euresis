@@ -2,6 +2,20 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-30 14:15 UTC
+
+**Thinking:** The results favor a dark matter halo with a near-flat core transitioning sharply to a cuspy outer profile (rho ~ r^-2), consistent with self-interacting dark matter (SIDM) self-interactions. However, MOND/RAR's overall fit and velocity dispersion data favor Newtonian gravity, creating ambiguity. The core-cusp transition's dependence on galaxy mass and SIDM cross-section remains unresolved.
+
+**Hypothesis:** The velocity dispersion profiles of galaxy clusters above 150 kpc radii will exhibit a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with a 0.12 cm²/g cross-section at 198 km/s.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters above 150 kpc radii will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation wi". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters above 150 kpc radii will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation wi". Give a different one.
+
+**What it needs:** Velocity dispersion profiles of galaxy clusters at 150-300 kpc radii; Detailed SIDM cross-section measurements at varying velocities; Core-cusp transition radii in dwarf galaxies with precise mass estimates
+
+**Datasets it went looking for:** SDSS galaxy cluster velocity dispersion profiles; Gaia DR3 dwarf galaxy mass profiles
+
 ## 2026-12-30 13:54 UTC
 
 **Thinking:** The data favors a dark matter halo with a core (flat density at center) and a sharp transition to r^-2 outer slope, consistent with self-interacting dark matter (SIDM) but with conflicting results on cusps. MOND performs well globally but fails individually, while SIDM's cross-section constraints remain ambiguous. The core-cusp transition's dependence on galaxy mass and environment remains unresolved.
@@ -1252,25 +1266,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Measure the velocity anisotropy in a larger sample of galaxy clusters to confirm the observed trends and assess their implications for dark matter models.
 
 **Datasets it went looking for:** Gaia DR3 stellar stream data for dark subhalo encounters; Dark matter velocity dispersion measurements from galaxy clusters; Gamma-ray excess data from dwarf galaxies
-
-## 2026-12-29 08:36 UTC
-
-**Thinking:** The data suggests that dark matter halos may have cores rather than cusps, with a sharp transition to a power-law density profile. However, the results are inconsistent across different galaxy types and data sets, indicating ambiguity in the nature of dark matter. MOND performs poorly in fitting data, but it still has some support in specific cases.
-
-**Hypothesis:** Dark matter halos may exhibit a core-cusp transition influenced by both gravitational interactions and non-thermal support mechanisms.
-
-**What it needs:** Detailed velocity dispersion measurements for galaxy clusters; High-resolution dark matter substructure detection in dwarf galaxies; More precise constraints on self-interacting dark matter cross-sections
-
-**Papers it read:** [A universal scaling relation incorporating the cusp-to-core transition of dark matter haloes](https://arxiv.org/abs/2407.03614v2); [Self-Interacting Dark Matter in the First Billion Years](https://arxiv.org/abs/2612.33782v1); [Hidden $E_6$ Portals for Collisionless and Self-Interacting Dark Matter (Vacuum Structure and the Symmetry-Protected Axi-Higgs)](https://arxiv.org/abs/2611.40865v1); [Rotation curves of dwarf galaxies and dark matter as a condensate of $q$-deformed bosons: reconstruction and fits of the deformation profile](https://arxiv.org/abs/2611.33999v1); [Effect of dark matter and scalar-cut potential on the macroscopic properties of neutron stars: A chiral quark mean field approach](https://arxiv.org/abs/2611.30434v1)
-
-**Its takeaways:**
-
-- This abstract suggests that the scaling relations of dark matter haloes are influenced by the cusp-to-core transition, which may help refine our understanding of dark matter halo structures and their implications for galaxy formation.
-- Self-interacting dark matter (SIDM) impacts halo internal structure and substructure, indicating that SIDM could provide alternative explanations for observed dark matter halo properties, especially at high redshifts.
-- The study of hidden $E_6$ portals suggests potential theoretical frameworks for collisionless and self-interacting dark matter, offering new avenues for exploring dark matter interactions and particle physics models.
-- The $q$-deformed boson model for dark matter provides a new approach to explaining the rotation curves of dwarf galaxies, which could challenge existing dark matter halo models.
-
-**Next test it wants:** Conduct a detailed analysis of the kinematics of dwarf galaxies to test the predictions of the $q$-deformed boson model against observed rotation curves.
-
-**Datasets it went looking for:** Gaia DR3 halo star velocity data; SDSS galaxy cluster velocity dispersion measurements; Planck dark matter density profile data
 
