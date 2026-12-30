@@ -768,3 +768,4 @@
 - 2026-12-30 00:46 segment start (budget 30 min; 20852 halo shapes tried so far)
 - 2026-12-30 00:57 THINKING: The velocity dispersion profile of galaxy clusters should show a core with a transition radius of 10-100 kpc, where SIDM cross-sections of 0.12 cm²/g at 198 km/s would suppress cusps in massive system — needs: Velocity dispersion measurements of galaxy clusters across mass ranges; SIDM cross-section constraints in different environments; Non-thermal support mechanisms in dark matter halos — read 4 new arXiv papers (695 s)
 - 2026-12-30 00:58 dark-matter data feeds: 2623 datasets read so far, 0 confirmed relations this slice
+- 2026-12-30 01:16 segment end: 20903 halo shapes tried, 200 beat the standard models on half A (1815 s)
