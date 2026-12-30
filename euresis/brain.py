@@ -104,7 +104,8 @@ def reason(role: str, task: str, keys: str, earlier: list[str] | None = None, mi
     draft_time = time.time() - t0
     found = problems(draft, earlier)
     draft["draft_problems"], draft["remaining_problems"] = found, found
-    if time.time() - t0 + draft_time > minutes * 60:       # the critique costs about as much as the draft
+    # the critique costs ~0.7 of the draft (half the thinking budget); a flawed draft may overrun the budget by half
+    if time.time() - t0 + 0.7 * draft_time > minutes * 60 * (1.5 if found else 1.0):
         return draft
     crit = (task + "\n\n" + DEFINITIONS + "\n\nYour draft:\n"
             + json.dumps({k: v for k, v in draft.items() if not k.endswith("_problems")}, ensure_ascii=False)

@@ -78,3 +78,11 @@ def test_busy_mark_is_set_while_writing_and_cleared_after(tmp_path, monkeypatch)
     assert not local_llm.busy()
     (tmp_path / "busy").write_text(str(os.getpid()))
     assert local_llm.busy()
+
+
+def test_a_flawed_draft_gets_its_rewrite_even_when_time_is_short(monkeypatch):
+    clock = iter([0, 0, 400, 400, 400, 400, 400])                    # the draft "took" 400 s of a 420 s budget
+    monkeypatch.setattr(brain.time, "time", lambda: next(clock))
+    bad, good = {"thinking": "t", "hypothesis": OLD[0]}, {"thinking": "t", "hypothesis": "Warm particles of 3 keV erase satellites below 1e8 suns."}
+    r = brain.reason("r", "task", "k", OLD, minutes=7, complete=_scripted([json.dumps(bad), json.dumps(good)], []))
+    assert r["hypothesis"] == good["hypothesis"]
