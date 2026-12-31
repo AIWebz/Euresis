@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-31 01:22 UTC
+
+**Thinking:** The results suggest dark matter halos may have cores (flat density at the center) with a sharp transition to a steeper outer slope, favoring self-interacting dark matter (SIDM) or supernova feedback mechanisms. However, MOND's overall likelihood is better, but it fails in low-acceleration tests. The ambiguity lies in whether SIDM's core-cusp transition is observable in velocity dispersion profiles or if feedback is the dominant factor.
+
+**Hypothesis:** Velocity dispersion profiles in dwarf galaxy cores will show a discontinuity at ~1 kpc radii, inconsistent with SIDM's gradual core formation and confirming supernova feedback as the core-formation mechanism.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a sharp density discontinuity at ~1 kpc radii, inconsistent with SIDM's gradual core formation and ". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a sharp density discontinuity at ~1 kpc radii, inconsistent with SIDM's gradual core formation and ". Give a different one.
+
+**What it needs:** Precise velocity dispersion measurements in dwarf galaxy cores; SIDM cross-section constraints at low velocities; Supernova feedback models for halo mass ranges
+
+**Papers it read:** [Feedback Effects of First Supernovae on the Neighboring Dark Matter Halos](https://arxiv.org/abs/0904.2355v1); [Stochastic Star Formation & Feedback: Mapping Low-Mass Galaxies to Dark Matter Haloes](https://arxiv.org/abs/1406.7097v1); [The DREAMS Project: Disentangling the Impact of Halo-to-Halo Variance and Baryonic Feedback on Milky Way Dark Matter Density Profiles](https://arxiv.org/abs/2512.03132v2); [The response of dark matter haloes to elliptical galaxy formation: a new test for quenching scenarios](https://arxiv.org/abs/1506.06760v2); [The Onset of Gravothermal Core Collapse in Velocity Dependent Self-Interacting Dark Matter Subhaloes](https://arxiv.org/abs/2010.02924v2); [Strong lensing signatures of self-interacting dark matter in low-mass halos](https://arxiv.org/abs/2105.05259v3); [Cosmological Simulations with Self-Interacting Dark Matter I: Constant Density Cores and Substructure](https://arxiv.org/abs/1208.3025v1)
+
+**Its takeaways:**
+
+- The feedback from the first supernovae may influence star formation in neighboring dark matter halos, which could affect the formation and structure of low-mass galaxies.
+- Stochastic star formation and feedback in high-redshift progenitors contribute to the stochasticity in satellite galaxy distribution, suggesting complex interactions between dark matter halos and baryonic processes.
+- Dark matter density profiles in Milky Way-mass halos are largely insensitive to astrophysical and cosmological variations, with halo-to-halo variance being the dominant source of scatter.
+- The formation of elliptical galaxies affects dark matter halos, and simulations show that feedback mechanisms are crucial for addressing the overcooling problem.
+
+**Next test it wants:** Investigate the impact of dark matter halo substructures on the dynamics of stellar streams like GD-1 using high-resolution simulations and observational data.
+
+**Datasets it went looking for:** Gaia DR3 velocity dispersion data for dwarf galaxies; SDSS galaxy cluster velocity profiles; HST stellar stream density maps
+
 ## 2026-12-31 00:49 UTC
 
 **Thinking:** The results suggest that dark matter halos may have cores rather than cusps, favoring self-interacting dark matter (SIDM) with velocity-dependent cross-sections. However, the core-cusp problem remains unresolved, with conflicting evidence between galaxy samples. MOND/modified gravity is not ruled out but has worse median fits. The key ambiguity is whether SIDM’s core formation can be distinguished from collisionless CDM in low-mass galaxies.
@@ -1320,25 +1345,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Conduct a detailed analysis of the rotation curves of LSB galaxies using the BDM model to test the phase transition hypothesis and compare it with the observed cored profiles.
 
 **Datasets it went looking for:** Gaia DR3 halo star kinematics; SDSS galaxy rotation curves; Dark Energy Survey dark matter maps
-
-## 2026-12-29 19:34 UTC
-
-**Thinking:** The data suggests dark matter may have a cored profile with a sharp transition to a power-law density distribution, which challenges the standard NFW cuspy halo. However, the results are inconsistent, with some models favoring dark matter and others MOND. The lack of a clear consensus indicates the need for more precise measurements of dark matter halo profiles and dynamics.
-
-**Hypothesis:** Dark matter halos exhibit a cored structure with a sharp transition to a power-law density profile, possibly due to self-interactions or non-thermal support mechanisms.
-
-**What it needs:** Precise measurements of dark matter halo profiles in different galaxy types; Detailed observations of galaxy cluster dynamics under modified gravity theories; High-resolution data on dark matter substructure detection
-
-**Papers it read:** [Through Ups and Downs: the Transient Lensing Behaviour of SIDM halos undergoing Core Collapse](https://arxiv.org/abs/2611.09546v1); [Scalar-Mediated Inelastic Dark Matter as a Solution to Small-Scale Structure Anomalies](https://arxiv.org/abs/2512.18959v2); [p-Wave Dominant Majorana Dark Matter and Its Self-Interactions in a Gauged $U(1)_{L_μ- L_τ}$ Model](https://arxiv.org/abs/2512.05694v5); [Role of prompt cusps in driving the core collapse of SIDM halos](https://arxiv.org/abs/2512.00145v3)
-
-**Its takeaways:**
-
-- SIDM halos undergoing core collapse can become extremely dense, potentially explaining unusually concentrated gravitational lenses, which aligns with the need for dark matter models that can account for observed lensing effects.
-- A scalar-mediated SIDM model addresses small-scale structure anomalies by enabling resonant self-interactions in dwarf galaxies while suppressing them in ultra-faint satellites, supporting the viability of SIDM in resolving dark matter challenges.
-- A p-wave dominant Majorana dark matter model with a macroscopic mass gap can resolve small-scale structure anomalies through significant elastic self-interactions, reinforcing the potential of SIDM as a dark matter candidate.
-- Prompt cusps in SIDM halos can drive core collapse, suggesting that early dark matter structures may significantly influence the evolution of dark matter halos, offering new insights into SIDM dynamics.
-
-**Next test it wants:** Analyze the kinematics of dwarf galaxy satellite systems to determine if self-interacting dark matter can explain their observed velocity dispersion profiles.
-
-**Datasets it went looking for:** Dark matter halo profiles in galaxy clusters; Galaxy cluster dynamics data; Dark matter substructure detection datasets
 
