@@ -136845,6 +136845,54 @@
    "median": 1.611,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Fuzzy Dark Matter with Power Law Decay #23397": {
+   "expr": "1/(x*(1+x)**2*(1 + x**2/14.0)**(-0.7))",
+   "median": 2.157,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Baryonic Feedback with Adaptive Decay #23398": {
+   "expr": "1/(x*(1+x)**2*exp(-x/12.0)*(1 + log(1+x)/6.0)**(-0.6))",
+   "why": "not a valid halo density"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2.92,2.33,0.05) with cut-off at 28.7 r_s": {
+   "expr": "x**(-0.05)*(1+x**2.92)**((0.05-2.33)/2.92)*exp(-x/28.7)",
+   "median": 1.894,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1.01,3.81,1.26)": {
+   "expr": "x**(-1.26)*(1+x**1.01)**((1.26-3.81)/1.01)",
+   "median": 2.525,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Fuzzy Dark Matter with Logarithmic Decay #23401": {
+   "expr": "1/(x*(1+x)**2*exp(-x/15.0)*(1 + log(1+x)/5.0)**(-0.4))",
+   "why": "not a valid halo density"
+  },
+  "model: Warm Dark Matter with Adaptive Decay": {
+   "expr": "1/(x*(1+x)**2*exp(-x/12.0)*(1 + log(1+x)/6.0)**(-0.5))",
+   "why": "not a valid halo density"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(0.62,2.38,0.56) with cut-off at 22.8 r_s": {
+   "expr": "x**(-0.56)*(1+x**0.62)**((0.56-2.38)/0.62)*exp(-x/22.8)",
+   "median": 3.19,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(4.0,2.18,0.96)": {
+   "expr": "x**(-0.96)*(1+x**4.0)**((0.96-2.18)/4.0)",
+   "median": 2.46,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2.46,2.19,1.1) with cut-off at 13.3 r_s": {
+   "expr": "x**(-1.1)*(1+x**2.46)**((1.1-2.19)/2.46)*exp(-x/13.3)",
+   "median": 2.263,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
