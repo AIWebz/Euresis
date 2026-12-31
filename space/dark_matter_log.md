@@ -993,3 +993,4 @@
 - 2026-12-31 01:36 segment end: 23534 halo shapes tried, 218 beat the standard models on half A (1298 s)
 - 2026-12-31 01:36 segment start (budget 30 min; 23534 halo shapes tried so far)
 - 2026-12-31 01:44 THINKING: Velocity dispersion profiles in dwarf galaxy cores will show a sharp transition from core (flat) to cusp (r^-2) at 0.5-1.5 kpc, refutable by data showing no such discontinuity. — needs: Velocity dispersion measurements in dwarf galaxy cores; SIDM cross-section constraints from galaxy clusters; Supernova feedback models for low-mass galaxies — read 5 new arXiv papers (459 s)
+- 2026-12-31 01:44 dark-matter data feeds: 2704 datasets read so far, 0 confirmed relations this slice
