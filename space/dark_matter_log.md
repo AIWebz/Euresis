@@ -1130,3 +1130,4 @@
 - 2026-12-31 17:05 THINKING: Velocity dispersion profiles in dwarf galaxy cores will show a sharp transition from core to cusp at ~1.5 kpc radii, refutable by SDSS data showing no such discontinuity in the Sculptor dwarf galaxy. — needs: Precise velocity dispersion measurements of Sculptor dwarf galaxy cores; SIDM cross-section constraints from dwarf galaxy simulations; Dark subhalo mass estimates from GD-1 stream density gaps — read 4 new arXiv papers (558 s)
 - 2026-12-31 17:05 dark-matter data feeds: 2774 datasets read so far, 0 confirmed relations this slice
 - 2026-12-31 17:25 segment end: 24970 halo shapes tried, 225 beat the standard models on half A (1773 s)
+- 2026-12-31 17:25 segment start (budget 30 min; 24970 halo shapes tried so far)
