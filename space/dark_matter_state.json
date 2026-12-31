@@ -137317,6 +137317,52 @@
    "median": 2.634,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Self-Interacting Exponential Decay #23482": {
+   "expr": "1/(x*(1+x)**2*exp(-x/15.0)*(1 + x**2/25.0)**(-0.6))",
+   "why": "not a valid halo density"
+  },
+  "model: Fuzzy Dark Matter with Logarithmic Decay #23483": {
+   "expr": "1/(x*(1+x)**2*(1 + log(1+x)/10.0)**(-0.5)*(1 + x**2/18.0)**(-0.6))",
+   "median": 2.273,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm Dark Matter with Polynomial Decay #23484": {
+   "expr": "1/(x*(1+x)**2*(1 + x**2/16.0)**(-0.5)*(1 + x**3/100.0)**(-0.4))",
+   "median": 2.276,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Baryonic Feedback Tail #23485": {
+   "expr": "1/(x*(1+x)**2*(1 + x**2/12.0)**(-0.6)*(1 + log(1+x)/12.0)**(-0.5))",
+   "median": 2.032,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1.53,1.64,0.66)": {
+   "expr": "x**(-0.66)*(1+x**1.53)**((0.66-1.64)/1.53)",
+   "median": 4.247,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Baryonic Feedback Modified NFW #23487": {
+   "expr": "1/(x*(1+x)**2*(1 + x**3/100.0)**(-0.4))",
+   "median": 2.742,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.7,3.77,0.06) with cut-off at 27.5 r_s": {
+   "expr": "x**(-0.06)*(1+x**5.7)**((0.06-3.77)/5.7)*exp(-x/27.5)",
+   "median": 9.14,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1.9,3.12,0.53)": {
+   "expr": "x**(-0.53)*(1+x**1.9)**((0.53-3.12)/1.9)",
+   "median": 3.432,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
