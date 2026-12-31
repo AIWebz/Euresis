@@ -2,6 +2,32 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-31 10:28 UTC
+
+**Thinking:** The results suggest dark matter halos may have cores (not cusps) due to self-interactions or supernova feedback, but this is ambiguous. MOND's poor median fit contrasts with its better total likelihood, yet wide binaries and gamma rays favor dark matter over modified gravity. The recurring halo shape winner hints at a core-cusp transition, but replication failures complicate conclusions.
+
+**Hypothesis:** Velocity dispersion profiles in dwarf galaxy cores will show a core-cusp transition at 1.2-2.0 kpc radii, refutable by data showing no such discontinuity in the Sculptor dwarf galaxy.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a core-cusp transition at 1.2-2.0 kpc radii, refutable by data showing no such discontinuity in the". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a core-cusp transition at 1.2-2.0 kpc radii, refutable by data showing no such discontinuity in the". Give a different one.
+
+**What it needs:** Velocity dispersion data for dwarf galaxy cores; Cross-section constraints from velocity-dependent SIDM simulations; High-resolution halo structure surveys of low-mass galaxies
+
+**Papers it read:** [Degeneracies Between Self-interacting Dark Matter and Supernova Feedback as cusp-core transformation mechanisms](https://arxiv.org/abs/2108.07358v2); [Dark Photon Searches and Dark Matter Constraints across Laboratory and Astrophysical Scales](https://arxiv.org/abs/2612.16554v1); [Self-interacting dark matter and neutrino masses from MeV-scale lepton-number breaking](https://arxiv.org/abs/2611.13617v1); [Self-interacting $O(N)$ scalar dark matter multiplet in a Higgs-portal model with a light scalar mediator](https://arxiv.org/abs/2609.38050v1); [Fermi-eROSITA cross-correlations suggest annihilation lines of $\sim70$ GeV WIMPs](https://arxiv.org/abs/2606.17044v5)
+
+**Its takeaways:**
+
+- This study suggests that self-interacting dark matter (SIDM) and supernova feedback may both contribute to the cusp-core transformation in dwarf galaxies, indicating that multiple mechanisms could explain the observed halo structures.
+- The research highlights the constraints on dark photon parameters and dark matter interactions, providing insights into the viability of dark sectors and the limits on dark matter self-interactions.
+- A scalar field breaking lepton number at the MeV scale can mediate self-interacting dark matter, linking neutrino masses to dark matter properties and offering a new framework for dark matter models.
+- The study explores self-interacting dark matter in an $O(N)$ scalar multiplet model, emphasizing the role of a light scalar mediator and the constraints from various experimental and observational data.
+- Self-interacting dark matter is consistent with certain cross-section values and velocity dependencies, supporting the possibility of SIDM as a viable alternative to standard dark matter models.
+
+**Next test it wants:** Analyze the kinematic properties of dark matter subhalos in the GD-1 stellar stream to detect potential dark matter subhalo encounters using Gaia data.
+
+**Datasets it went looking for:** SDSS velocity dispersion profiles for dwarf galaxies; Gaia DR3 stellar stream density maps; HST/James Webb halo mass profiles for low-mass galaxies
+
 ## 2026-12-31 09:57 UTC
 
 **Thinking:** The data suggests a tension between cold dark matter (CDM) cusps and observed core-like structures in galaxy halos, with SIDM and supernova feedback as plausible mediators. MOND's empirical success at low accelerations conflicts with its poor median fit, while dark matter halos remain preferred for individual galaxies. The recurring 'near-flat core with sharp r^-2 outer slope' hints at non-standard halo structures, but replication challenges persist.
@@ -1381,29 +1407,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Conduct a detailed analysis of the gravitational lensing effects in galaxy clusters to further constrain the cross-section of dark matter using public datasets.
 
 **Datasets it went looking for:** SDSS-IV velocity dispersion maps; HST GD-1 stream subhalo simulations; Euclid dark matter halo catalogs
-
-## 2026-12-30 05:49 UTC
-
-**Thinking:** The data suggests a core (flat density at the center) with a sharp transition to r^-2 in dark matter halos, consistent with self-interacting dark matter (SIDM) or non-thermal support. However, SIDM's cross-section inconsistencies in galaxy clusters and MOND's mixed performance leave ambiguity. The core-cusp transition remains unresolved without definitive observations.
-
-**Hypothesis:** Velocity dispersion profiles in galaxy clusters will show a core-cusp transition at 150-200 kpc radii, inconsistent with SIDM's 0.12 cm²/g cross-section at 198 km/s, refuting its viability in large-scale structures.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "The velocity dispersion profiles of galaxy clusters will show a core-cusp transition at 100-200 kpc, inconsistent with SIDM's 0.12 cm²/g cross-section at 198 km". Give a different one.
-
-**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "The velocity dispersion profiles of galaxy clusters will show a core-cusp transition at 100-200 kpc, inconsistent with SIDM's 0.12 cm²/g cross-section at 198 km". Give a different one.
-
-**What it needs:** Velocity dispersion data for galaxy clusters at 100-200 kpc radii; Precise cross-section measurements for SIDM at varying velocities; Core-cusp transition radius in dwarf galaxy cores
-
-**Papers it read:** [From dwarf galaxies to galaxy clusters: Self-Interacting Dark Matter over 7 orders of magnitude in halo mass](https://arxiv.org/abs/doi:10.1088/1475-7516/2021/01/043); [SIRIUS: Dark matter cusp evolution in dense dwarf galaxies](https://arxiv.org/abs/doi:10.1093/pasj/psag125); [Triaxiality, principal axis orientation and non-thermal pressure in Abell 383](https://arxiv.org/abs/1108.0769v2); [The Absence of Adiabatic Contraction of the Radial Dark Matter Profile in the Galaxy Cluster A2589](https://arxiv.org/abs/0602613v2); [Non-Equilibrium Ionisation in Photoionised Haloes: Implications for Shock Stability and Absorption-Line Signatures](https://arxiv.org/abs/2605.01505v1); [Precision cosmology with baryons: non-radiative hydrodynamics of galaxy groups](https://arxiv.org/abs/1701.05337v2)
-
-**Its takeaways:**
-
-- SIDM simulations show that dark matter density profiles vary across halo masses, which could help explain discrepancies between CDM and observational data.
-- Baryonic processes significantly affect the inner dark matter distribution in dwarf galaxies, suggesting that dark matter behavior may be more complex than previously thought.
-- The triaxial structure and non-thermal pressure in galaxy clusters challenge the assumption of spherical symmetry and hydrostatic equilibrium in dark matter modeling.
-- The absence of adiabatic contraction in A2589 supports the NFW model and aligns with LCDM predictions, reinforcing the standard cosmological framework.
-
-**Next test it wants:** Measure the dark matter density profiles of dwarf galaxies using gravitational lensing to test the effects of baryonic processes on dark matter distribution.
-
-**Datasets it went looking for:** SDSS-DR18 velocity dispersion data; Planck Collaboration cluster mass profiles; Gaia DR3 stellar stream density maps
 

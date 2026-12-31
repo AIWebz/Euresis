@@ -1070,3 +1070,5 @@
 - 2026-12-31 09:57 dark-matter data feeds: 2770 datasets read so far, 0 confirmed relations this slice
 - 2026-12-31 10:19 segment end: 24398 halo shapes tried, 224 beat the standard models on half A (1854 s)
 - 2026-12-31 10:19 segment start (budget 30 min; 24398 halo shapes tried so far)
+- 2026-12-31 10:28 THINKING: Velocity dispersion profiles in dwarf galaxy cores will show a core-cusp transition at 1.2-2.0 kpc radii, refutable by data showing no such discontinuity in the Sculptor dwarf galaxy. — needs: Velocity dispersion data for dwarf galaxy cores; Cross-section constraints from velocity-dependent SIDM simulations; High-resolution halo structure surveys of low-mass galaxies — read 5 new arXiv papers (562 s)
+- 2026-12-31 10:28 dark-matter data feeds: 2770 datasets read so far, 0 confirmed relations this slice
