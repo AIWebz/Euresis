@@ -1101,3 +1101,4 @@
 - 2026-12-31 13:35 segment start (budget 30 min; 24668 halo shapes tried so far)
 - 2026-12-31 13:44 THINKING: The velocity dispersion profiles in galaxy clusters will show a core-cusp transition at 150-200 kpc radii, inconsistent with SIDM's 0.12 cm²/g cross-section at 198 km/s, refuting its ability to produc — needs: Detailed velocity dispersion profiles of galaxy clusters; Supernova feedback models for dark matter halo structure; High-resolution density maps of dwarf galaxy cores — read 8 new arXiv papers (528 s)
 - 2026-12-31 13:44 dark-matter data feeds: 2774 datasets read so far, 0 confirmed relations this slice
+- 2026-12-31 14:05 segment end: 24709 halo shapes tried, 225 beat the standard models on half A (1777 s)
