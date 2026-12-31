@@ -1081,3 +1081,4 @@
 - 2026-12-31 11:11 segment start (budget 30 min; 24464 halo shapes tried so far)
 - 2026-12-31 11:21 THINKING: SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a core-cusp transition radius of 1.5-2.5 kpc in dwarf galaxies, detectable via velocity dispersion profiles in the S — needs: Velocity dispersion data for Sculptor's core; Cross-section constraints from dwarf galaxy simulations; Dark matter particle mass estimates from fuzzy dark matter failures — read 8 new arXiv papers (589 s)
 - 2026-12-31 11:21 dark-matter data feeds: 2770 datasets read so far, 0 confirmed relations this slice
+- 2026-12-31 11:41 segment end: 24495 halo shapes tried, 225 beat the standard models on half A (1799 s)
