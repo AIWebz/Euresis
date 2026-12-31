@@ -2,6 +2,20 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-31 00:17 UTC
+
+**Thinking:** The results favor a cored dark matter halo structure (flat density at the center) with a sharp transition to a cuspy outer slope, aligning with self-interacting dark matter (SIDM) models. However, MOND/RAR's total likelihood and Newtonian gravity in wide binaries suggest modified gravity or real dark matter cannot be dismissed. The ambiguity lies in reconciling SIDM's core formation with the failure of fuzzy dark matter and the unresolved core-cusp tension in galaxy clusters.
+
+**Hypothesis:** Velocity dispersion profiles in dwarf galaxy cores will show a sharp density discontinuity at ~1 kpc radii, inconsistent with SIDM's gradual core formation and confirming a non-thermal mechanism like supernova feedback.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (94% the same words): "The velocity dispersion profile of dwarf galaxy cores will show a sharp density discontinuity at ~1 kpc radii, inconsistent with SIDM's gradual core formation a". Give a different one. 'Cusp' is used for the outer fall-off; a cusp is at the centre.
+
+**Not fixed:** The hypothesis repeats an earlier idea (94% the same words): "The velocity dispersion profile of dwarf galaxy cores will show a sharp density discontinuity at ~1 kpc radii, inconsistent with SIDM's gradual core formation a". Give a different one. 'Cusp' is used for the outer fall-off; a cusp is at the centre.
+
+**What it needs:** High-resolution velocity dispersion data for dwarf galaxy cores; Galaxy cluster velocity profiles above 150 kpc; Cross-section measurements for SIDM at varying velocities
+
+**Datasets it went looking for:** SDSS galaxy cluster velocity dispersion data; Gaia DR3 dwarf galaxy kinematics; HST stellar stream density maps
+
 ## 2026-12-30 23:49 UTC
 
 **Thinking:** The data suggests a recurring core-cusp transition in halo structures, favoring self-interacting dark matter (SIDM) with velocity-dependent cross-sections. However, MOND's poor median fit and the failure of fuzzy dark matter complicate conclusions. The key ambiguity lies in whether SIDM's core formation can explain both dwarf galaxies and galaxy clusters without contradicting observational constraints.
@@ -1323,14 +1337,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **What it needs:** Detailed analysis of dark matter halo profiles in galaxy clusters; High-resolution data on galaxy rotation curves with varying mass ranges; Observations of dark matter substructure in dwarf galaxies
 
 **Datasets it went looking for:** Gaia DR3 halo star distribution data; SPARC galaxy rotation curve data; LZ dark matter detection limits
-
-## 2026-12-29 18:41 UTC
-
-**Thinking:** The data suggests dark matter may have a core-cusp transition, with some evidence favoring cored profiles. However, the results are inconsistent, and MOND performs poorly in median fits. The lack of dark matter annihilation signals and Newtonian gravity at low accelerations challenge dark matter models. The recurring winner in halo shape analysis hints at a near-flat core with a sharp density drop, but this remains unconfirmed.
-
-**Hypothesis:** Dark matter halos exhibit a core-cusp transition influenced by baryonic feedback processes, which can be tested by comparing the density profiles of galaxy clusters with and without such feedback.
-
-**What it needs:** High-resolution density profiles of galaxy clusters with known baryonic feedback; Dark matter annihilation signals from dwarf galaxies with precise mass measurements; Observations of tidal disruption in dark matter subhalos within stellar streams
-
-**Datasets it went looking for:** SDSS galaxy cluster density profiles; Fermi-LAT dwarf galaxy gamma-ray data; Gaia stellar stream tidal disruption events
 
