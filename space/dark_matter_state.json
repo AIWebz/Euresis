@@ -140779,6 +140779,36 @@
    "median": 4.234,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Fuzzy Wave with Logarithmic Decay #24075": {
+   "expr": "1/(x*(1+x)**2*(1 + log(1 + x/14.0)**2/180.0)**(-0.6))",
+   "median": 2.574,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm Dark Matter with Logarithmic Tail #24076": {
+   "expr": "1/(x*(1+x)**2*(1 + log(1 + x/15.0)**2/170.0)**(-0.7))",
+   "median": 2.574,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3.98,3.6,0.98)": {
+   "expr": "x**(-0.98)*(1+x**3.98)**((0.98-3.6)/3.98)",
+   "median": 3.633,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.58,2.33,0.75) with cut-off at 15.1 r_s": {
+   "expr": "x**(-0.75)*(1+x**5.58)**((0.75-2.33)/5.58)*exp(-x/15.1)",
+   "median": 2.765,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2.44,4.25,0.92) with cut-off at 20.9 r_s": {
+   "expr": "x**(-0.92)*(1+x**2.44)**((0.92-4.25)/2.44)*exp(-x/20.9)",
+   "median": 3.452,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
