@@ -1120,3 +1120,4 @@
 - 2026-12-31 16:02 segment end: 24868 halo shapes tried, 225 beat the standard models on half A (1855 s)
 - 2026-12-31 16:03 segment start (budget 30 min; 24868 halo shapes tried so far)
 - 2026-12-31 16:12 THINKING: Supernova feedback-induced core formation in dwarf galaxies will produce velocity dispersion profiles with a discontinuity at 1.5-2.0 kpc, refutable by SDSS data. — needs: Velocity dispersion data for dwarf galaxies beyond 2 kpc; SIDM cross-section constraints in high-velocity environments; Supernova feedback simulation outputs for halo structure — read 2 new arXiv papers (568 s)
+- 2026-12-31 16:12 dark-matter data feeds: 2774 datasets read so far, 0 confirmed relations this slice
