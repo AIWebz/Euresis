@@ -1182,3 +1182,5 @@
 - 2026-12-31 22:46 dark-matter data feeds: 2783 datasets read so far, 0 confirmed relations this slice
 - 2026-12-31 23:08 segment end: 25796 halo shapes tried, 228 beat the standard models on half A (1820 s)
 - 2026-12-31 23:08 segment start (budget 30 min; 25796 halo shapes tried so far)
+- 2026-12-31 23:19 THINKING: Dark matter halos in dwarf galaxies will show a core radius of 1.2 ± 0.3 kpc, detectable via velocity dispersion profiles in the Gaia DR3 dataset, refutable by no such core radius observed. — needs: Gaia DR3 velocity dispersion data for dwarf galaxies; SIDM simulation results for core radius dependence; Supernova feedback models for halo core formation — read 12 new arXiv papers (619 s)
+- 2026-12-31 23:19 dark-matter data feeds: 2783 datasets read so far, 0 confirmed relations this slice
