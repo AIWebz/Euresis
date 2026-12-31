@@ -2,6 +2,20 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-31 00:49 UTC
+
+**Thinking:** The results suggest that dark matter halos may have cores rather than cusps, favoring self-interacting dark matter (SIDM) with velocity-dependent cross-sections. However, the core-cusp problem remains unresolved, with conflicting evidence between galaxy samples. MOND/modified gravity is not ruled out but has worse median fits. The key ambiguity is whether SIDM’s core formation can be distinguished from collisionless CDM in low-mass galaxies.
+
+**Hypothesis:** Velocity dispersion profiles in dwarf galaxy cores will show a sharp density discontinuity at ~1 kpc radii, inconsistent with SIDM’s gradual core formation and confirming collisionless CDM’s cusp.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (88% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a sharp density discontinuity at ~1 kpc radii, inconsistent with SIDM's gradual core formation and ". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (88% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a sharp density discontinuity at ~1 kpc radii, inconsistent with SIDM's gradual core formation and ". Give a different one.
+
+**What it needs:** Velocity dispersion measurements in dwarf galaxy cores; SIDM cross-section constraints from galaxy cluster dynamics; Gaia data on stellar stream density gaps
+
+**Datasets it went looking for:** Gaia DR3 stellar stream density maps; SDSS velocity dispersion profiles for dwarf galaxies; LZ dark matter detection limits
+
 ## 2026-12-31 00:17 UTC
 
 **Thinking:** The results favor a cored dark matter halo structure (flat density at the center) with a sharp transition to a cuspy outer slope, aligning with self-interacting dark matter (SIDM) models. However, MOND/RAR's total likelihood and Newtonian gravity in wide binaries suggest modified gravity or real dark matter cannot be dismissed. The ambiguity lies in reconciling SIDM's core formation with the failure of fuzzy dark matter and the unresolved core-cusp tension in galaxy clusters.
@@ -1327,14 +1341,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Analyze the kinematics of dwarf galaxy satellite systems to determine if self-interacting dark matter can explain their observed velocity dispersion profiles.
 
 **Datasets it went looking for:** Dark matter halo profiles in galaxy clusters; Galaxy cluster dynamics data; Dark matter substructure detection datasets
-
-## 2026-12-29 19:02 UTC
-
-**Thinking:** The data suggests dark matter may have a core-cusp transition, with some evidence favoring cored profiles. However, the results are inconsistent across different galaxy types and models. MOND performs better in some aspects, but the evidence for dark matter remains strong in certain contexts. More data is needed to resolve these ambiguities.
-
-**Hypothesis:** Dark matter halos exhibit a core-cusp transition influenced by galaxy mass and environmental factors, with self-interaction playing a significant role in shaping the density profile.
-
-**What it needs:** Detailed analysis of dark matter halo profiles in galaxy clusters; High-resolution data on galaxy rotation curves with varying mass ranges; Observations of dark matter substructure in dwarf galaxies
-
-**Datasets it went looking for:** Gaia DR3 halo star distribution data; SPARC galaxy rotation curve data; LZ dark matter detection limits
 
