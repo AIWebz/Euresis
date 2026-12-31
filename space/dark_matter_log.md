@@ -1086,3 +1086,4 @@
 - 2026-12-31 11:49 THINKING: Velocity dispersion profiles in dwarf galaxy cores will show a core-cusp transition at 1.2-2.0 kpc radii, refutable by data showing no such discontinuity in the Sculptor dwarf galaxy's 100 km/s veloci — needs: Velocity dispersion profiles of dwarf galaxy cores from SDSS or Gaia DR3; SIDM cross-section constraints in galaxy clusters; Supernova feedback models for low-mass halo formation — read 9 new arXiv papers (459 s)
 - 2026-12-31 11:49 dark-matter data feeds: 2770 datasets read so far, 0 confirmed relations this slice
 - 2026-12-31 12:11 segment end: 24551 halo shapes tried, 225 beat the standard models on half A (1793 s)
+- 2026-12-31 12:12 segment start (budget 30 min; 24551 halo shapes tried so far)
