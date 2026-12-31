@@ -1105,3 +1105,4 @@
 - 2026-12-31 14:05 segment start (budget 30 min; 24709 halo shapes tried so far)
 - 2026-12-31 14:14 THINKING: Velocity dispersion profiles in galaxy clusters above 150 kpc will show a core with a transition radius of 100-200 kpc, detectable via SDSS data, contradicting NFW's cusp and confirming SIDM's core fo — needs: SDSS velocity dispersion data for galaxy clusters at 150-200 kpc; Gaia DR3 stellar stream density maps for dark subhalo encounters; SIDM velocity-dependent cross-section constraints from dwarf galaxy simulations — read 2 new arXiv papers (514 s)
 - 2026-12-31 14:14 dark-matter data feeds: 2774 datasets read so far, 0 confirmed relations this slice
+- 2026-12-31 14:36 segment end: 24755 halo shapes tried, 225 beat the standard models on half A (1849 s)
