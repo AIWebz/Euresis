@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-31 16:43 UTC
+
+**Thinking:** The recurring core structure in halo shapes and SIDM's consistency with velocity-dependent cross-sections suggest dark matter might form cores, but supernova feedback could also explain this. However, MOND's better total likelihood vs. dark matter models and the failure of fuzzy dark matter create ambiguity. The data don't resolve whether SIDM or feedback-driven cores are primary.
+
+**Hypothesis:** Dark matter halos in dwarf galaxies will show a core-cusp transition at 0.8-1.2 kpc radii, detectable via velocity dispersion profiles in the Sloan Digital Sky Survey, contradicting NFW's cusp prediction.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (93% the same words): "Dark matter halos in dwarf galaxies exhibit a sharp core-cusp transition at ~0.5-1.5 kpc radii, detectable via velocity dispersion profiles in the Sloan Digital". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (93% the same words): "Dark matter halos in dwarf galaxies exhibit a sharp core-cusp transition at ~0.5-1.5 kpc radii, detectable via velocity dispersion profiles in the Sloan Digital". Give a different one.
+
+**What it needs:** Velocity dispersion profiles of dwarf galaxy cores from SDSS; Cross-section measurements of SIDM in dwarf galaxy clusters; Supernova feedback simulations for core formation in 1e10-1e11 solar mass galaxies
+
+**Papers it read:** [Strong Dark Matter Self-interactions Diversify Halo Populations within and surrounding the Milky Way](https://arxiv.org/abs/2211.13768v2); [Feebly Self-Interacting Cold Dark Matter: New theory for the Core-Halo structure in GLSB Galaxies](https://arxiv.org/abs/1307.7469v2); [HSTPROMO Internal Proper Motion Kinematics of Dwarf Spheroidal Galaxies: I. Velocity Anisotropy and Dark Matter Cusp Slope of Draco](https://arxiv.org/abs/2407.07769v1); [Interacting light thermal-relic dark matter: self-consistent cosmological bounds](https://arxiv.org/abs/2402.14223v2); [Towards a more rigorous treatment of uncertainties on the velocity distribution of dark matter particles for capture in stars](https://arxiv.org/abs/2007.15927v2)
+
+**Its takeaways:**
+
+- Strong dark matter self-interactions can explain diverse halo populations in the Milky Way, aligning with observed variations in dwarf galaxy densities.
+- Feebly self-interacting cold dark matter offers a new explanation for core-halo structures in LSB galaxies, supporting a collisionless nature at small scales.
+- The velocity anisotropy and dark matter cusp slope in Draco suggest a complex mass distribution, providing constraints on dark matter profiles.
+- Interacting light thermal-relic dark matter can be constrained using CMB data, offering insights into its mass and interaction strengths.
+
+**Next test it wants:** Analyze the kinematics of stellar streams in dwarf galaxies to detect potential dark matter subhalo interactions.
+
+**Datasets it went looking for:** SDSS DR18 velocity dispersion profiles; Gaia DR3 dwarf galaxy kinematics; Hubble Ultra Deep Field dark matter halo density maps
+
 ## 2026-12-31 16:12 UTC
 
 **Thinking:** The results suggest dark matter halos exhibit a core-cusp transition, possibly due to supernova feedback rather than SIDM or MOND. However, the inconsistency between model fits and replication remains ambiguous, with no single theory dominating all datasets.
@@ -1377,29 +1402,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **What it needs:** Velocity dispersion profiles of galaxy clusters at 100-300 kpc radii; Detailed core-cusp transition radii in dwarf galaxies; Non-thermal support mechanisms in SIDM models
 
 **Datasets it went looking for:** velocity dispersion profiles of galaxy clusters; core-cusp transition radii in dwarf galaxies
-
-## 2026-12-30 12:00 UTC
-
-**Thinking:** The data suggests dark matter halos have a core with a sharp transition to r^-2, consistent with self-interacting dark matter (SIDM) but conflicting with cold dark matter (CDM) cusps. However, MOND's overall likelihood is higher, yet individual galaxies prefer dark matter. The ambiguity lies in reconciling SIDM's core formation with velocity-dependent cross-sections and galaxy cluster observations.
-
-**Hypothesis:** The velocity dispersion profile of galaxy clusters above 150 kpc radii will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with a cross-section of 0.12 cm²/g at 198 km/s.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters at radii >150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with". Give a different one.
-
-**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters at radii >150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with". Give a different one.
-
-**What it needs:** Velocity dispersion profiles of galaxy clusters at >150 kpc radii; Cross-section measurements for SIDM at varying velocities; Detailed core-cusp transition radii in dwarf galaxies
-
-**Papers it read:** [Constraints on self-interacting Bose-Einstein condensate dark matter using large-scale observables](https://arxiv.org/abs/2108.07496v4); [On the Structure of Dark Matter Halos at the Damping Scale of the Power Spectrum with and without Relict Velocities](https://arxiv.org/abs/0709.4027v1); [Evolution of Dark Matter Halos and their Radio Emissions](https://arxiv.org/abs/1409.4691v3); [Dark matter cooling during early matter-domination boosts sub-earth halos](https://arxiv.org/abs/2408.08360v2); [Extracting Dark-Matter Velocities from Halo Masses: A Reconstruction Conjecture](https://arxiv.org/abs/2101.10337v2)
-
-**Its takeaways:**
-
-- This study suggests that self-interacting dark matter can be constrained using large-scale observables, which could help refine models of dark matter interactions and their impact on cosmic structures.
-- The structure of dark matter halos near the damping scale is influenced by relict velocities, indicating that velocity dispersion plays a significant role in halo formation and properties.
-- Radio emissions from dark matter halos can be used to detect dark matter through synchrotron radiation, offering a new observational avenue for studying dark matter properties.
-- An early matter-dominated epoch may enhance dark matter cooling, leading to the formation of sub-Earth halos and affecting the thermal history of dark matter.
-
-**Next test it wants:** Investigate the impact of self-interacting dark matter on the formation of small-scale structures using high-resolution simulations and compare with observational data on dwarf galaxy dynamics.
-
-**Datasets it went looking for:** SDSS-IV velocity dispersion data for galaxy clusters; Gaia DR3 velocity profiles of dwarf galaxy cores; HST/James Webb stellar stream density maps
 
