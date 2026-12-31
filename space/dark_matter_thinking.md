@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-31 18:58 UTC
+
+**Thinking:** The results suggest dark matter halos are cored (flat density at centers) rather than cuspy (steep density), favoring self-interacting dark matter (SIDM) or supernova feedback mechanisms. However, MOND/RAR has better total likelihood but worse median fits. The recurring 'core with sharp r^-2 outer slope' pattern implies SIDM or feedback-driven core formation, but individual galaxy fits remain ambiguous.
+
+**Hypothesis:** The core-cusp transition radius in dwarf galaxy velocity dispersion profiles occurs at 1.5-2.0 kpc, detectable via Gaia DR3 data, which would refute SIDM's gradual core formation.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "The core-cusp transition radius in dwarf galaxy velocity dispersion profiles occurs at 1.2-1.8 kpc, detectable via Gaia DR3 data, which would refute SIDM's grad". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "The core-cusp transition radius in dwarf galaxy velocity dispersion profiles occurs at 1.2-1.8 kpc, detectable via Gaia DR3 data, which would refute SIDM's grad". Give a different one.
+
+**What it needs:** Velocity dispersion profiles of dwarf galaxies at 1.5-2.0 kpc radii; Cross-section constraints from galaxy clusters with varying velocities; Dark matter halo mass-to-light ratios in Milky Way satellites
+
+**Papers it read:** [ETHOS - An Effective Theory of Structure Formation: Dark matter physics as a possible explanation of the small-scale CDM problems](https://arxiv.org/abs/1512.05349v2); [Simulations of core formation for frequent dark matter self-interactions](https://arxiv.org/abs/1902.02330v2); [Self-Interacting Cold Dark Matter Halos](https://arxiv.org/abs/0012178v1); [Self-interacting dark matter and core formation in field low-surface-brightness galaxies](https://arxiv.org/abs/2605.05588v1); [Cold dark matter: controversies on small scales](https://arxiv.org/abs/1306.0913v1); [Constraints on the Structure of Dark Matter Halos from the Rotation Curves of Low Surface Brightness Galaxies](https://arxiv.org/abs/9911372v1); [Effects of Baryon Mass Loss on Profiles of Large Galactic Dark Matter Haloes](https://arxiv.org/abs/1202.1527v2); [The joint evolution of baryons and dark matter haloes](https://arxiv.org/abs/0910.4380v3); [A deep learning measurement of self-interacting dark matter in the massive galaxy cluster A2744](https://arxiv.org/abs/2612.00145v1); [Sensitivity of the Cherenkov Telescope Array Observatory to Gamma-Ray Signals in Dwarf Irregular Galaxies](https://arxiv.org/abs/2605.04890v1)
+
+**Its takeaways:**
+
+- ETHOS simulations show that alternative dark matter models have minimal impact on large-scale structure but significant effects on galactic scales, which aligns with findings of core formation in dark matter halos.
+- Simulations of frequent dark matter self-interactions demonstrate the formation of isothermal cores, supporting the idea that self-interactions could explain observed core structures in galaxies.
+- Weak self-interacting dark matter can form isothermal cores in halos, matching observations of dwarf galaxy rotation curves, but subsequent core collapse challenges this model.
+- Low-surface-brightness galaxies are ideal for studying dark matter self-interactions, as they evolve with minimal baryonic disturbances, which is relevant for understanding core formation in galaxies.
+
+**Next test it wants:** Measure the velocity dispersion of stars in the outskirts of dwarf galaxies to test for dark matter self-interactions and core formation predictions.
+
+**Datasets it went looking for:** Gaia DR3 velocity dispersion profiles for dwarf galaxies; SDSS velocity dispersion data for galaxy clusters; HST stellar density maps of Milky Way satellites
+
 ## 2026-12-31 18:34 UTC
 
 **Thinking:** The results suggest a cored dark matter halo with a sharp transition to a cuspy outer slope, consistent with self-interacting dark matter (SIDM) and supernova feedback. However, MOND's poor median fit and the inconsistency between galaxy-scale and cluster-scale data remain ambiguous.
@@ -1410,18 +1435,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Conduct a detailed analysis of the density profiles of galaxy clusters using the latest observational data to further constrain dark matter self-interaction cross-sections and compare with theoretical predictions.
 
 **Datasets it went looking for:** Velocity dispersion profiles of galaxy clusters; Gaia DR3 stellar stream data
-
-## 2026-12-30 14:15 UTC
-
-**Thinking:** The results favor a dark matter halo with a near-flat core transitioning sharply to a cuspy outer profile (rho ~ r^-2), consistent with self-interacting dark matter (SIDM) self-interactions. However, MOND/RAR's overall fit and velocity dispersion data favor Newtonian gravity, creating ambiguity. The core-cusp transition's dependence on galaxy mass and SIDM cross-section remains unresolved.
-
-**Hypothesis:** The velocity dispersion profiles of galaxy clusters above 150 kpc radii will exhibit a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with a 0.12 cm²/g cross-section at 198 km/s.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters above 150 kpc radii will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation wi". Give a different one.
-
-**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters above 150 kpc radii will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation wi". Give a different one.
-
-**What it needs:** Velocity dispersion profiles of galaxy clusters at 150-300 kpc radii; Detailed SIDM cross-section measurements at varying velocities; Core-cusp transition radii in dwarf galaxies with precise mass estimates
-
-**Datasets it went looking for:** SDSS galaxy cluster velocity dispersion profiles; Gaia DR3 dwarf galaxy mass profiles
 
