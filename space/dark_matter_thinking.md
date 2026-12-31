@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-31 03:39 UTC
+
+**Thinking:** The data suggests dark matter halos may have cores (flat density at center) with a sharp transition to r^-2 outer slope, consistent with self-interacting dark matter (SIDM) or non-thermal support. However, model comparisons show no clear preference between dark matter and MOND, and SIDM's cross-sections remain unproven. The recurring halo shape pattern hints at a universal core-cusp transition, but supernova feedback and velocity-dependent interactions complicate explanations.
+
+**Hypothesis:** Velocity dispersion profiles in dwarf galaxy cores will show a discontinuity at ~1 kpc radii, inconsistent with SIDM's gradual core formation and confirming supernova feedback as the core mechanism.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a sharp density discontinuity at ~1 kpc radii, inconsistent with SIDM's gradual core formation and ". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a sharp density discontinuity at ~1 kpc radii, inconsistent with SIDM's gradual core formation and ". Give a different one.
+
+**What it needs:** Precise velocity dispersion measurements for dwarf galaxy cores; Constraints on SIDM cross-sections at low velocities; Evidence of core-cusp transitions in high-mass galaxies
+
+**Papers it read:** [Accurate mass estimates from the proper motions of dispersion-supported galaxies](https://arxiv.org/abs/1907.08841v3); [HSTPROMO Internal Proper Motion Kinematics of Dwarf Spheroidal Galaxies: II. Velocity Anisotropy and Dark Matter Cusp Slope of Sculptor](https://arxiv.org/abs/2508.20711v2); [From dwarf galaxies to galaxy clusters: Self-Interacting Dark Matter over 7 orders of magnitude in halo mass](https://arxiv.org/abs/2006.06623v2); [The effect of feedback and reionization on star formation in low-mass dwarf galaxy haloes](https://arxiv.org/abs/1211.1071v2); [The Role of Stellar Feedback in the Chemical Evolution of a Low Mass Dwarf Galaxy](https://arxiv.org/abs/2007.03702v1); [Gas Loss by Ram Pressure Stripping and Internal Feedback From Low Mass Milky Way Satellites](https://arxiv.org/abs/1605.02746v1); [Modeling High-Mass Star Formation and Ultracompact HII Regions](https://arxiv.org/abs/1007.3530v1)
+
+**Its takeaways:**
+
+- The mass estimates from proper motions of dispersion-supported galaxies suggest a method to determine dark matter halo properties using velocity dispersion at specific radii, which could refine our understanding of dark matter distribution.
+- The velocity anisotropy and dark matter cusp slope in Sculptor dwarf spheroidal galaxies highlight the importance of considering galaxy inclination in modeling dark matter profiles, which could affect our interpretation of dark matter halo shapes.
+- Self-interacting dark matter (SIDM) simulations across a wide mass range show potential consistency with observed density profiles, suggesting SIDM could be a viable alternative to CDM in certain scenarios.
+- Feedback and reionization significantly impact star formation in low-mass dwarf galaxies, which could influence the observed properties of dark matter halos and their interactions with baryonic matter.
+
+**Next test it wants:** Conduct a detailed analysis of the velocity dispersion profiles of additional dwarf spheroidal galaxies to test the degeneracy in dark matter halo modeling caused by unknown inclination angles.
+
+**Datasets it went looking for:** Gaia DR3 velocity dispersion data for dwarf galaxies; SDSS galaxy rotation curve datasets; HST stellar stream density maps
+
 ## 2026-12-31 03:17 UTC
 
 **Thinking:** The data favors cored halos (flat densities at centers) over cusps (steep central densities), aligning with self-interacting dark matter (SIDM) models. However, MOND/RAR's poor median fit and velocity dispersion anomalies challenge modified gravity. Supernova feedback might explain some core formation, but SIDM's cross-section constraints remain unresolved. The recurring 'near-flat core with r^-2 outer slope' suggests a hybrid model, but replication failures complicate conclusions.
@@ -1346,14 +1371,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Analyze the correlation between galaxy warps and dark matter halo properties using a large sample of observed galaxies to refine constraints on self-interacting dark matter.
 
 **Datasets it went looking for:** SDSS-IV cluster dark matter distribution; HST/James Webb cluster subhalo maps; Velocity dispersion data from Gaia DR5
-
-## 2026-12-29 23:13 UTC
-
-**Thinking:** The recurring winner in halo shape searches suggests a near-flat core with a sharp transition to r^-2, aligning with self-interacting dark matter (SIDM) predictions. However, MOND's worse median fit and the failure of fuzzy DM contradict modified gravity. The core-cusp ambiguity in galaxy clusters and substructure detection gaps remain unresolved.
-
-**Hypothesis:** Dark matter halos have a core with a sharp transition to r^-2, with self-interactions producing cores, but SIDM's cross-section of 0.12 cm²/g at 198 km/s is inconsistent with galaxy cluster cores (refutable by cluster density profile measurements).
-
-**What it needs:** Cluster core density profiles at 10-100 kpc scales; SIDM substructure detection in galaxy clusters; Dark matter mass distribution in dwarf galaxies
-
-**Datasets it went looking for:** SDSS-IV galaxy cluster density profiles; HST/James Webb dwarf galaxy mass distributions; Gaia-Enceladus debris velocity dispersion maps
 

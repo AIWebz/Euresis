@@ -1010,3 +1010,5 @@
 - 2026-12-31 03:17 dark-matter data feeds: 2707 datasets read so far, 0 confirmed relations this slice
 - 2026-12-31 03:31 segment end: 23778 halo shapes tried, 220 beat the standard models on half A (1324 s)
 - 2026-12-31 03:31 segment start (budget 30 min; 23778 halo shapes tried so far)
+- 2026-12-31 03:39 THINKING: Velocity dispersion profiles in dwarf galaxy cores will show a discontinuity at ~1 kpc radii, inconsistent with SIDM's gradual core formation and confirming supernova feedback as the core mechanism. — needs: Precise velocity dispersion measurements for dwarf galaxy cores; Constraints on SIDM cross-sections at low velocities; Evidence of core-cusp transitions in high-mass galaxies — read 7 new arXiv papers (501 s)
+- 2026-12-31 03:39 dark-matter data feeds: 2707 datasets read so far, 0 confirmed relations this slice
