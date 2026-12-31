@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-31 13:15 UTC
+
+**Thinking:** The data suggests dark matter halos are cored rather than cuspy, with SIDM's velocity-dependent cross-section plausible but inconsistent with dwarf galaxy core growth. MOND's failure in wide binary tests and gamma-ray data weakens modified gravity, but its overall likelihood remains competitive. The core-cusp transition's dependence on galaxy mass and feedback mechanisms remains unresolved.
+
+**Hypothesis:** SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a core-cusp transition radius of 150-200 kpc in galaxy clusters, detectable via SDSS velocity dispersion profiles, contradicting NFW's cusp prediction.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (88% the same words): "Velocity dispersion profiles in galaxy clusters above 150 kpc will show a core-cusp transition at 100-200 kpc, detectable via SDSS data, contradicting NFW's cus". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (88% the same words): "Velocity dispersion profiles in galaxy clusters above 150 kpc will show a core-cusp transition at 100-200 kpc, detectable via SDSS data, contradicting NFW's cus". Give a different one.
+
+**What it needs:** Velocity dispersion profiles of galaxy clusters above 150 kpc; Supernova feedback efficiency in low-mass galaxies; Dark matter particle mass constraints from dwarf galaxy cores
+
+**Papers it read:** [Velocity-dependent Self-interacting Dark Matter from Groups and Clusters of Galaxies](https://arxiv.org/abs/2006.12515v1); [Measurement of the dark matter velocity anisotropy in galaxy clusters](https://arxiv.org/abs/0808.2049v1); [A tight scaling relation of dark matter in galaxy clusters](https://arxiv.org/abs/1403.4352v1); [Consequences of short range interactions between dark matter and protons in galaxy clusters](https://arxiv.org/abs/0408184v2); [A Critical Assessment of Solutions to the Galaxy Diversity Problem](https://arxiv.org/abs/2202.00012v2)
+
+**Its takeaways:**
+
+- This study provides the first constraint on self-interacting dark matter (SIDM) at an intermediate scale, suggesting a mild preference for a nonzero cross section compared with cold collisionless dark matter.
+- The velocity anisotropy of dark matter in galaxy clusters can be inferred from X-ray observables, indicating that dark matter structures may not be perfectly relaxed and have non-zero velocity anisotropy.
+- A tight scaling relation for dark matter in galaxy clusters suggests that the product $ρ_c r_c$ is not a constant, contradicting the velocity-dependent cross section of dark matter if core formation is due to self-interaction.
+- Short-range interactions between dark matter and protons can potentially offset radiative cooling in galaxy clusters, but stable thermal balance requires a power-law dependence on relative velocity.
+
+**Next test it wants:** Measure the velocity distribution of dark matter in galaxy clusters using X-ray data to test the velocity anisotropy predictions and their implications for dark matter self-interaction.
+
+**Datasets it went looking for:** SDSS velocity dispersion profiles; Gaia DR3 cluster kinematics; Fermi LAT dwarf galaxy gamma-ray data
+
 ## 2026-12-31 12:51 UTC
 
 **Thinking:** The data suggests dark matter halos may have cores (flat density centers) with sharp transitions to cusps, aligning with self-interacting dark matter (SIDM) or supernova feedback. However, MOND's failure in velocity dispersion tests and the mixed results between galaxy-scale and cluster-scale observations leave uncertainty about the true nature of dark matter. The recurring cored profiles challenge cold dark matter (CDM) cusps but don't conclusively favor SIDM or MOND.
@@ -1376,29 +1401,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Conduct a detailed analysis of the X-ray data from relaxed galaxy groups to refine the constraints on SIDM cross-sections and compare with the predicted values from the simulations.
 
 **Datasets it went looking for:** velocity dispersion profiles of galaxy clusters from SDSS or eROSITA; stellar stream density gap measurements from Gaia DR3; dark matter halo mass functions from N-body simulations
-
-## 2026-12-30 08:35 UTC
-
-**Thinking:** The data suggests dark matter halos have cores (flat density at centers) with sharp transitions to cusps, favoring self-interacting dark matter (SIDM) or non-thermal support. However, MOND's poor median fit and velocity dispersion anomalies in clusters complicate conclusions. The recurring halo shape with a near-flat core and r^-2 outer slope hints at SIDM, but the cusp-core ambiguity and failed fuzzy dark matter predictions leave unresolved questions about structure formation mechanisms.
-
-**Hypothesis:** Velocity dispersion profiles in galaxy clusters at radii >150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with a 0.12 cm²/g cross-section at 198 km/s.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters at radii >150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with". Give a different one. 'Cusp' is used for the outer fall-off; a cusp is at the centre.
-
-**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters at radii >150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with". Give a different one. 'Cusp' is used for the outer fall-off; a cusp is at the centre.
-
-**What it needs:** Velocity dispersion measurements in galaxy clusters at radii >150 kpc; Cross-section studies of SIDM at velocities <198 km/s; Mass-to-light ratios of dwarf galaxy cores
-
-**Papers it read:** [Dark Matter Annihilation Rates with Velocity-Dependent Annihilation Cross Sections](https://arxiv.org/abs/0902.0362v3); [Cosmological constraints on dark matter models with velocity-dependent annihilation cross section](https://arxiv.org/abs/1102.4658v2); [XQC and CSR constraints on strongly interacting dark matter with spin and velocity dependent cross sections](https://arxiv.org/abs/2209.04387v3); [Constraints on Dark Matter with a moderately large and velocity-dependent DM-nucleon cross-section](https://arxiv.org/abs/1804.03073v3); [Constraining the Milky Way Mass with Its Hot Gaseous Halo](https://arxiv.org/abs/2006.01000v2); [The Borg Cube Simulation: Cosmological Hydrodynamics with CRK-SPH](https://arxiv.org/abs/1811.03593v2); [The Astrophysics of the Intracluster Plasma](https://arxiv.org/abs/1308.6673v1)
-
-**Its takeaways:**
-
-- Velocity-dependent annihilation cross sections could explain the observed high-energy positron excess, suggesting dark matter interactions that vary with velocity might be relevant to our results.
-- Cosmological constraints on velocity-dependent annihilation cross sections imply that such models must align with BBN and CMB data, which may challenge our findings if they suggest a need for velocity-dependent interactions.
-- Strongly interacting dark matter with velocity-dependent cross sections could evade direct detection constraints, but experiments like XQC and CSR can still probe these models, which may relate to our results on halo structures.
-- Velocity-dependent DM-nucleon cross sections have been constrained by experiments, which may impact our understanding of dark matter interactions and their role in shaping galaxy halos.
-
-**Next test it wants:** Analyze the impact of velocity-dependent annihilation cross sections on the observed gamma-ray emissions from dwarf galaxies to test dark matter annihilation hypotheses.
-
-**Datasets it went looking for:** velocity dispersion data for Abell 1689; SIDM simulation cross-section outputs; Gaia DR3 halo star velocity distributions
 
