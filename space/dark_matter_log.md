@@ -1111,3 +1111,5 @@
 - 2026-12-31 14:46 dark-matter data feeds: 2774 datasets read so far, 0 confirmed relations this slice
 - 2026-12-31 15:00 segment end: 24777 halo shapes tried, 225 beat the standard models on half A (1406 s)
 - 2026-12-31 15:00 segment start (budget 30 min; 24777 halo shapes tried so far)
+- 2026-12-31 15:09 THINKING: Supernova feedback-induced core formation in dark matter halos will show a velocity dispersion profile discontinuity at 1.5-2.0 kpc in dwarf galaxies, refutable by data showing smooth transitions in t — needs: Velocity dispersion profiles of Andromeda's dwarf galaxies; SIDM cross-section constraints from galaxy clusters; Gamma-ray flux measurements from dark matter subhalos — read 8 new arXiv papers (534 s)
+- 2026-12-31 15:09 dark-matter data feeds: 2774 datasets read so far, 0 confirmed relations this slice
