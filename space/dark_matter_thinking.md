@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-31 09:03 UTC
+
+**Thinking:** The recurring core structure in halos (Zhao parameters) and SIDM consistency suggest dark matter may form cores via self-interaction or feedback, but MOND's success in rotation curves and Newtonian gravity in binaries complicates this. The lack of dark matter annihilation signals and the cusp-core tension remain unresolved.
+
+**Hypothesis:** Velocity dispersion profiles in dwarf galaxy cores will show a sharp core-cusp transition at 0.5-1.5 kpc radii, refutable by data showing no such discontinuity in the Sloan Digital Sky Survey.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a sharp core-cusp transition at 0.5-1.5 kpc radii, refutable by data showing no such discontinuity ". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a sharp core-cusp transition at 0.5-1.5 kpc radii, refutable by data showing no such discontinuity ". Give a different one.
+
+**What it needs:** Velocity dispersion profiles of dwarf galaxy cores; Dark matter microphysics constraints from galaxy cluster collisions; Gaia stellar stream density maps for subhalo encounters
+
+**Papers it read:** [Halo Formation in Warm Dark Matter Models](https://arxiv.org/abs/0010389v3); [Dark matter cores in the Fornax and Sculptor dwarf galaxies: joining halo assembly and detailed star formation histories](https://arxiv.org/abs/1309.5958v2); [New Dark Matter Physics: Clues from Halo Structure](https://arxiv.org/abs/0002330v2); [Soliton Formation and the Core-Halo Mass Relation: An Eigenstate Perspective](https://arxiv.org/abs/2212.09349v2); [The accretion history of dark matter halos I: The physical origin of the universal function](https://arxiv.org/abs/1409.5228v3); [A dark matter disc in the Milky Way](https://arxiv.org/abs/0901.2938v1); [Small-scale Substructure in Dark Matter Haloes: Where Does Galaxy Formation Come to an End?](https://arxiv.org/abs/0312086v1); [Dark Matter in the Light of COBE](https://arxiv.org/abs/9408002v1)
+
+**Its takeaways:**
+
+- Warm dark matter models predict different halo structures compared to cold dark matter, which could explain discrepancies in sub-galactic scale observations.
+- Supernova energy injection can create dark matter cores in dwarf galaxies, supporting the possibility of core formation in cold dark matter halos.
+- Primordial velocity dispersion and self-interactions in dark matter affect halo structure, reducing substructure and eliminating central cusps.
+- UltraLight dark matter models predict solitonic cores and specific core-halo mass relations, which may be tested through halo merger simulations.
+
+**Next test it wants:** Investigate the correlation between halo mass and core radius in dwarf galaxies using high-resolution simulations and observational data to test predictions of ultra-light dark matter models.
+
+**Datasets it went looking for:** SDSS velocity dispersion data for dwarf galaxy cores; Gaia DR3 stellar stream density maps; LZ dark matter detection limits in halo debris
+
 ## 2026-12-31 08:32 UTC
 
 **Thinking:** The results suggest dark matter halos may have cores (flat density at centers) with sharp transitions to outer cusps, aligning with self-interacting dark matter (SIDM) or supernova feedback. However, MOND's poor median fit and mixed model preferences leave ambiguity. The recurring halo shape (core + r^-2 outer slope) hints at non-thermal support or SIDM, but replication of velocity dispersion profiles in galaxy clusters could resolve this.
@@ -1381,16 +1406,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Measure the kinematics of high-velocity clouds in galaxy clusters to test the multiphase cooling hypothesis and its implications for dark matter halo structure.
 
 **Datasets it went looking for:** SDSS-IV galaxy cluster velocity dispersion data; Gaia DR3 stellar stream density maps; LZ dark matter detection limits in high-velocity regimes
-
-## 2026-12-30 04:21 UTC
-
-**Thinking:** The data consistently favor dark matter halos with near-flat cores transitioning sharply to cuspy profiles, likely due to self-interactions or non-thermal support. The tension between MOND's total likelihood and poor median fit remains unresolved. Environmental effects and galaxy mass influence the core-cusp transition, but SIDM's cross-section constraints in dwarf galaxies are still ambiguous.
-
-**Hypothesis:** The core-cusp transition in dwarf galaxy cores will show a sharp density discontinuity at ~1 kpc radii, inconsistent with SIDM's predicted gradual core formation, refuting its viability in low-mass halos.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (93% the same words): "Velocity dispersion profiles in galaxy clusters will show a core-cusp transition inconsistent with SIDM's 0.12 cm²/g cross-section at 198 km/s, refuting its via". Give a different one. 'Cusp' is used for the outer fall-off; a cusp is at the centre.
-
-**What it needs:** SIDM simulation results for dwarf galaxy cores; High-resolution density profiles of dwarf galaxy cores; Cross-section constraints from ultra-light dark matter models
-
-**Datasets it went looking for:** SDSS DR18 dwarf galaxy density profiles; SIDM halo simulations for low-mass systems; Ultra-light dark matter soliton profiles
 
