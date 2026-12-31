@@ -1156,3 +1156,4 @@
 - 2026-12-31 20:01 THINKING: Galaxy cluster velocity dispersion profiles above 150 kpc will show a cusp (rho ~ 1/r) if SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s is correct, detectable via DES Y3 data  — needs: DES Y3 velocity dispersion data for galaxy clusters; Constraints on SIDM cross-sections from velocity anisotropy in dwarf galaxies; High-resolution simulations of baryonic feedback in massive halos — read 6 new arXiv papers (574 s)
 - 2026-12-31 20:01 dark-matter data feeds: 2774 datasets read so far, 0 confirmed relations this slice
 - 2026-12-31 20:21 segment end: 25433 halo shapes tried, 227 beat the standard models on half A (1782 s)
+- 2026-12-31 20:21 segment start (budget 22 min; 25433 halo shapes tried so far)
