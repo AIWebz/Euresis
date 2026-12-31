@@ -1157,3 +1157,5 @@
 - 2026-12-31 20:01 dark-matter data feeds: 2774 datasets read so far, 0 confirmed relations this slice
 - 2026-12-31 20:21 segment end: 25433 halo shapes tried, 227 beat the standard models on half A (1782 s)
 - 2026-12-31 20:21 segment start (budget 22 min; 25433 halo shapes tried so far)
+- 2026-12-31 20:31 THINKING: Velocity anisotropy profiles in galaxy clusters will differ from collisionless NFW models at radii >150 kpc, refutable by SDSS data showing no such deviation. — needs: Velocity anisotropy measurements in galaxy clusters; SIDM simulations with supernova feedback; Dark matter halo profiles from lensing surveys — read 8 new arXiv papers (586 s)
+- 2026-12-31 20:31 dark-matter data feeds: 2774 datasets read so far, 0 confirmed relations this slice
