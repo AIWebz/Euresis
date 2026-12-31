@@ -978,3 +978,4 @@
 - 2026-12-30 23:41 segment start (budget 30 min; 23253 halo shapes tried so far)
 - 2026-12-30 23:49 THINKING: Velocity dispersion profiles in galaxy clusters above 150 kpc will show a core-cusp transition at 100-200 kpc, detectable via SDSS data, contradicting NFW's cusp prediction if SIDM cross-sections are  — needs: Precise velocity dispersion measurements in galaxy clusters at 100-200 kpc; Cross-section constraints for SIDM at cluster velocities; Redshift surveys of dwarf galaxy cores for density discontinuities — read 5 new arXiv papers (469 s)
 - 2026-12-30 23:49 dark-matter data feeds: 2704 datasets read so far, 0 confirmed relations this slice
+- 2026-12-31 00:12 segment end: 23329 halo shapes tried, 218 beat the standard models on half A (1825 s)
