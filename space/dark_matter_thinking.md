@@ -2,6 +2,32 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-31 05:38 UTC
+
+**Thinking:** The data suggests dark matter halos may have cores (flat density centers) with sharp transitions to cusps, aligning with SIDM or supernova feedback. However, MOND's overall likelihood is better but fails individual fits. The recurring halo shape pattern and SIDM's velocity-dependent cross-sections hint at a non-thermal core, but confirmation requires testing in new environments.
+
+**Hypothesis:** Velocity dispersion profiles in galaxy clusters will show a core-cusp transition at 150-200 kpc radii, inconsistent with SIDM's 0.12 cm²/g cross-section at 198 km/s, refuting its ability to form cores in massive halos.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (87% the same words): "Velocity dispersion profiles in galaxy clusters will show a core-cusp transition inconsistent with SIDM's 0.12 cm²/g cross-section at 198 km/s, refuting its via". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (87% the same words): "Velocity dispersion profiles in galaxy clusters will show a core-cusp transition inconsistent with SIDM's 0.12 cm²/g cross-section at 198 km/s, refuting its via". Give a different one.
+
+**What it needs:** Velocity dispersion data for galaxy clusters; Velocity-dependent SIDM cross-section constraints from simulations; High-resolution dark matter halo structure in galaxy clusters
+
+**Papers it read:** [Observational Constraints on the Self‐interacting Dark Matter Scenario and the Growth of Supermassive Black Holes](https://arxiv.org/abs/doi:10.1086/340226); [Gravothermal evolution of dark matter halos with differential elastic scattering](https://arxiv.org/abs/doi:10.1088/1475-7516/2022/09/077); [TangoSIDM: tantalizing models of self-interacting dark matter](https://arxiv.org/abs/doi:10.1093/mnras/stac2830); [TangoSIDM Project: is the stellar mass Tully–Fisher relation consistent with SIDM?](https://arxiv.org/abs/doi:10.1093/mnras/stae2811); [Velocity dispersion profiles of dwarf spheroidal galaxies with self-interacting ultralight dark matter](https://arxiv.org/abs/doi:10.1103/7fp7-klxf); [Composite strongly interacting dark matter](https://arxiv.org/abs/doi:10.1103/physrevd.90.015023); [Self‐Interacting Dark Matter Halos and the Gravothermal Catastrophe](https://arxiv.org/abs/doi:10.1086/339038); [Evidence of self-interacting cold dark matter from galactic to galaxy cluster scales](https://arxiv.org/abs/doi:10.1046/j.1365-8711.2000.03555.x)
+
+**Its takeaways:**
+
+- This study shows that self-interacting dark matter (SIDM) can produce supermassive black holes that are too large for certain combinations of σ0v and a, providing new constraints on dark matter interactions.
+- The simulations reveal that the viscosity cross section provides a more accurate approximation for modeling angular-dependent dark matter scattering, which is crucial for understanding gravothermal evolution.
+- The TangoSIDM project demonstrates that SIDM models can accurately model core formation in haloes and gravothermal core collapse, especially with velocity-dependent cross-sections avoiding large-scale constraints.
+- The stellar mass Tully–Fisher relation imposes robust constraints on velocity-dependent SIDM models, indicating the need for further refinement of SIDM parameters to align with observed galaxy properties.
+- SIDM is consistent with a cross-section of ~0.12 cm²/g at ~198 km/s, falling with speed, suggesting potential viability for dark matter interactions but not definitive proof.
+
+**Next test it wants:** Conduct a detailed analysis of the gamma-ray emissions from dwarf galaxies to further test the hypothesis of dark matter annihilation and refine constraints on dark matter properties.
+
+**Datasets it went looking for:** velocity dispersion in galaxy clusters; dark matter halo profiles from simulations; sidm cross-section constraints from large-scale surveys
+
 ## 2026-12-31 05:13 UTC
 
 **Thinking:** The data favors cored dark matter halos (via SIDM or feedback) over cusps, but MOND's failure in velocity dispersion tests and gamma-ray constraints suggest dark matter remains necessary. The recurring core structure in halo shapes and supernova feedback's role in core formation hint at non-cold DM or environmental effects, though SIDM's velocity-dependent cross-sections remain unproven.
@@ -1358,29 +1384,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Measure the velocity dispersion profiles of galaxy clusters in different cosmological models to compare with the predicted dark matter halo properties and test the influence of the cosmological constant Λ.
 
 **Datasets it went looking for:** SDSS-DR18 galaxy cluster velocity data; Dark matter density profiles from DES-Y3; Gaia DR3 stellar stream density maps
-
-## 2026-12-30 00:57 UTC
-
-**Thinking:** The data suggests dark matter halos exhibit a core-cusp transition with a near-flat central density (core) and a sharp transition to a power-law outer slope (r^-2), consistent with self-interacting dark matter (SIDM) but not fully confirmed. However, the lack of consensus on SIDM cross-sections and the failure of fuzzy dark matter imply non-thermal support or baryonic feedback may play a role. MOND's poor fit and the Gaia debris hints at dark matter substructures, but the core-cusp ambiguity remains unresolved.
-
-**Hypothesis:** The velocity dispersion profile of galaxy clusters should show a core with a transition radius of 10-100 kpc, where SIDM cross-sections of 0.12 cm²/g at 198 km/s would suppress cusps in massive systems (e.g., Abell 3827).
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (67% the same words): "Dark matter halos exhibit a core with a sharp density transition at ~10^11 solar masses, detectable via velocity dispersion profiles in galaxy clusters, with SI". Give a different one.
-
-**Not fixed:** The hypothesis repeats an earlier idea (67% the same words): "Dark matter halos exhibit a core with a sharp density transition at ~10^11 solar masses, detectable via velocity dispersion profiles in galaxy clusters, with SI". Give a different one.
-
-**What it needs:** Velocity dispersion measurements of galaxy clusters across mass ranges; SIDM cross-section constraints in different environments; Non-thermal support mechanisms in dark matter halos
-
-**Papers it read:** [Velocity dispersion profiles of dwarf spheroidal galaxies with self-interacting ultralight dark matter](https://arxiv.org/abs/doi:10.1103/7fp7-klxf); [Composite strongly interacting dark matter](https://arxiv.org/abs/doi:10.1103/physrevd.90.015023); [The cosmological evolution of self-interacting dark matter](https://arxiv.org/abs/doi:10.1088/1475-7516/2021/05/013); [Self‐Interacting Dark Matter Halos and the Gravothermal Catastrophe](https://arxiv.org/abs/doi:10.1086/339038)
-
-**Its takeaways:**
-
-- Self-interacting ultralight dark matter models are consistent with observed velocity dispersion profiles of dwarf spheroidal galaxies, suggesting noninteracting ULDM with a specific boson mass.
-- Strongly interacting dark matter could resolve the 'too-big-to-fail' problem by modifying halo profiles, but requires large cross sections that may be naturally explained by composite dark matter structures.
-- Self-interacting dark matter models exhibit dark acoustic oscillations in the matter-power spectrum, which can be tested against observational data to determine the strength of self-scatterings.
-- Self-interacting dark matter halos can relax to quasi-stationary density profiles with cores and power-law halos, which may explain observed structures in dwarf galaxies.
-
-**Next test it wants:** Measure the velocity dispersion profiles of additional dwarf spheroidal galaxies to further constrain the parameters of self-interacting ultralight dark matter models.
-
-**Datasets it went looking for:** Chandra galaxy cluster velocity dispersion data; SIDM cross-section experimental limits; Gaia stellar stream density profiles
 
