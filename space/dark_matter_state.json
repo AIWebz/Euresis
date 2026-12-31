@@ -142338,26 +142338,6 @@
  "feeds_query": 169,
  "papers": [
   {
-   "id": "1907.08841v3",
-   "title": "Accurate mass estimates from the proper motions of dispersion-supported galaxies",
-   "query": "SIDM velocity dispersion profiles"
-  },
-  {
-   "id": "2508.20711v2",
-   "title": "HSTPROMO Internal Proper Motion Kinematics of Dwarf Spheroidal Galaxies: II. Velocity Anisotropy and Dark Matter Cusp Slope of Sculptor",
-   "query": "SIDM velocity dispersion profiles"
-  },
-  {
-   "id": "0108203v2",
-   "title": "Observational Constraints on the Self Interacting Dark Matter Scenario and the Growth of Supermassive Black Holes",
-   "query": "SIDM velocity dispersion profiles"
-  },
-  {
-   "id": "9710125v1",
-   "title": "Environmental Influences on Dark Matter Halos and Consequences for the Galaxies Within Them",
-   "query": "dark matter halo structure in different environments"
-  },
-  {
    "id": "1011.2493v2",
    "title": "The Peaks Formalism and the Formation of Cold Dark Matter Haloes",
    "query": "dark matter halo structure in different environments"
@@ -143336,46 +143316,30 @@
    "id": "2511.15430v1",
    "title": "21 cm Cosmology Sensitivity to Small-Scale Structure: Warm vs Neutrino-Interacting Dark Matter",
    "query": "dark matter halo structure with non-thermal support"
+  },
+  {
+   "id": "2309.08661v2",
+   "title": "Dark Matter-Induced Baryonic Feedback in Galaxies",
+   "query": "supernova feedback dark matter halo structure"
+  },
+  {
+   "id": "0902.2100v1",
+   "title": "The impact of baryons on dark matter haloes",
+   "query": "supernova feedback dark matter halo structure"
+  },
+  {
+   "id": "1206.6495v2",
+   "title": "The abundance of (not just) dark matter haloes",
+   "query": "supernova feedback dark matter halo structure"
+  },
+  {
+   "id": "1706.08296v1",
+   "title": "Testing baryon-induced core formation in $\u039b$CDM: A comparison of the DC14 and coreNFW dark matter halo models on galaxy rotation curves",
+   "query": "supernova feedback dark matter halo structure"
   }
  ],
  "pending_queries": [],
  "thoughts": [
-  {
-   "time": "2026-12-29 21:28",
-   "thinking": "The data suggests dark matter may have a core-cusp transition and a near-flat density profile, but the results are inconsistent between galaxy types. MOND performs better in some tests, but fails others. The true nature of dark matter remains ambiguous, with both modified gravity and dark matter candidates still viable.",
-   "hypothesis": "Dark matter has a core-cusp transition and a near-flat density profile, with self-interactions that could explain some observed phenomena.",
-   "needs": [
-    "Dark matter density profiles in galaxy clusters with non-thermal support",
-    "More data on dark matter substructure detection methods",
-    "Gamma ray data from dwarf galaxies for dark matter annihilation"
-   ],
-   "arxiv": [
-    [
-     "2010.08562v1",
-     "The impact of inelastic self-interacting dark matter on the dark matter structure of a Milky Way halo"
-    ],
-    [
-     "1512.05349v2",
-     "ETHOS - An Effective Theory of Structure Formation: Dark matter physics as a possible explanation of the small-scale CDM problems"
-    ],
-    [
-     "2612.17819v1",
-     "Dark Matter Polytonality: Signatures of Fractional Self-Interacting Dark Matter on Halo Structure"
-    ]
-   ],
-   "wikipedia": "Dark matter",
-   "takeaways": [
-    "The study suggests that inelastic self-interacting dark matter can influence the internal structure of dark matter halos, providing a potential solution to sub-galactic scale problems faced by cold dark matter models.",
-    "The ETHOS simulations indicate that alternative dark matter models have minimal impact on large-scale structure formation but significantly affect galactic-scale structures, highlighting the need for more detailed studies on smaller scales.",
-    "Fractional self-interacting dark matter (fSIDM) offers a more generalized framework for dark matter interactions, which could explain the observed halo structures and address the challenges of traditional SIDM models."
-   ],
-   "next_test": "Conduct a detailed analysis of the gamma-ray emissions from dwarf galaxies using the latest data to further test dark matter annihilation hypotheses.",
-   "dataset_queries": [
-    "Gaia DR3 halo star distribution data",
-    "Dark matter substructure detection datasets",
-    "Gamma ray emission from dwarf galaxies"
-   ]
-  },
   {
    "time": "2026-12-29 23:13",
    "thinking": "The recurring winner in halo shape searches suggests a near-flat core with a sharp transition to r^-2, aligning with self-interacting dark matter (SIDM) predictions. However, MOND's worse median fit and the failure of fuzzy DM contradict modified gravity. The core-cusp ambiguity in galaxy clusters and substructure detection gaps remain unresolved.",
@@ -146154,6 +146118,54 @@
    "still_wrong": [
     "The hypothesis repeats an earlier idea (93% the same words): \"The velocity dispersion profiles of galaxy clusters will show a core-cusp transition at 100-200 kpc, inconsistent with SIDM's 0.12 cm\u00b2/g cross-section at 198 km\". Give a different one."
    ]
+  },
+  {
+   "time": "2026-12-31 03:17",
+   "thinking": "The data favors cored halos (flat densities at centers) over cusps (steep central densities), aligning with self-interacting dark matter (SIDM) models. However, MOND/RAR's poor median fit and velocity dispersion anomalies challenge modified gravity. Supernova feedback might explain some core formation, but SIDM's cross-section constraints remain unresolved. The recurring 'near-flat core with r^-2 outer slope' suggests a hybrid model, but replication failures complicate conclusions.",
+   "hypothesis": "Velocity dispersion profiles in dwarf galaxy cores will show a discontinuity at ~1 kpc radii, inconsistent with SIDM's gradual core formation and confirming supernova feedback as the dominant mechanism.",
+   "needs": [
+    "Velocity dispersion profiles in dwarf galaxy cores",
+    "Cross-section constraints from velocity-dependent SIDM interactions",
+    "High-resolution GD-1 stream density gap data"
+   ],
+   "arxiv": [
+    [
+     "2309.08661v2",
+     "Dark Matter-Induced Baryonic Feedback in Galaxies"
+    ],
+    [
+     "0902.2100v1",
+     "The impact of baryons on dark matter haloes"
+    ],
+    [
+     "1206.6495v2",
+     "The abundance of (not just) dark matter haloes"
+    ],
+    [
+     "1706.08296v1",
+     "Testing baryon-induced core formation in $\u039b$CDM: A comparison of the DC14 and coreNFW dark matter halo models on galaxy rotation curves"
+    ]
+   ],
+   "wikipedia": "Dark matter halo structure",
+   "takeaways": [
+    "Dark matter interactions with baryonic matter can significantly influence galaxy structure and star formation, offering an alternative to traditional supernova feedback mechanisms.",
+    "Baryons affect dark matter halo profiles, with their distribution and mass influencing the concentration and shape of dark matter haloes.",
+    "Baryonic processes like gas pressure, reionisation, and supernova feedback reduce the abundance of structures in dark matter simulations, altering galaxy formation predictions.",
+    "Baryonic processes, particularly supernova feedback, can transform dark matter halo cusps into cores, addressing the cusp-core controversy."
+   ],
+   "next_test": "Analyze the kinematics of dwarf galaxy satellite systems to test the predictions of dark matter halo models against observed velocity dispersion profiles.",
+   "dataset_queries": [
+    "Gaia DR3 velocity dispersion data for dwarf galaxies",
+    "MACS J0138-2155 strong lensing kinematics",
+    "GD-1 stellar stream density maps"
+   ],
+   "model": "Qwen3-8B",
+   "corrected": [
+    "The hypothesis repeats an earlier idea (100% the same words): \"Velocity dispersion profiles in dwarf galaxy cores will show a discontinuity at ~1 kpc radii, inconsistent with SIDM's gradual core formation and confirming sup\". Give a different one."
+   ],
+   "still_wrong": [
+    "The hypothesis repeats an earlier idea (100% the same words): \"Velocity dispersion profiles in dwarf galaxy cores will show a discontinuity at ~1 kpc radii, inconsistent with SIDM's gradual core formation and confirming sup\". Give a different one."
+   ]
   }
  ],
  "feeds_done_queries": [
@@ -146451,6 +146463,7 @@
   "Gaia DR4 stellar stream data",
   "SDSS velocity dispersion data for galaxy clusters",
   "Gaia stellar stream density maps",
-  "LZ detector limits for dark matter annihilation"
+  "LZ detector limits for dark matter annihilation",
+  "MACS J0138-2155 strong lensing kinematics"
  ]
 }
