@@ -140755,6 +140755,30 @@
    "median": 3.068,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Self-Interacting with Oscillatory Decay": {
+   "expr": "1/(x*(1+x)**2*(1 + (x/15.0)**2/170.0)**(-0.5)*(1 + exp(-x/14.0)**2/180.0)**(-0.7))",
+   "median": 2.573,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Fuzzy Wave with Exponential Decay #24072": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x/13.0)**2/160.0)**(-0.5)*(1 + (x/12.0)**2/170.0)**(-0.6))",
+   "median": 2.573,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Baryonic Feedback with Oscillatory Decay #24073": {
+   "expr": "1/(x*(1+x)**2*(1 + log(1 + x/14.0)**2/180.0)**(-0.5)*(1 + (x/13.0)**2/160.0)**(-0.7))",
+   "median": 2.574,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1.29,4.38,0.31)": {
+   "expr": "x**(-0.31)*(1+x**1.29)**((0.31-4.38)/1.29)",
+   "median": 4.234,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
