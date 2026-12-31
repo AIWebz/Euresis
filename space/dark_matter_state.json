@@ -136893,6 +136893,28 @@
    "median": 2.263,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Modified Self-Interacting Halo #23406": {
+   "expr": "1/(x*(1+x)**2*exp(-x/14.0)*(1 + log(1+x)/7.0)**(-0.5))",
+   "why": "not a valid halo density"
+  },
+  "model: Baryonic Feedback with Adaptive Decay #23407": {
+   "expr": "1/(x*(1+x)**2*(1 + x**2/10.0)**(-0.6)*(1 + log(1+x)/5.0)**(-0.4))",
+   "median": 2.154,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(0.99,2.06,0.66) with cut-off at 3.5 r_s": {
+   "expr": "x**(-0.66)*(1+x**0.99)**((0.66-2.06)/0.99)*exp(-x/3.5)",
+   "median": 2.963,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3.59,3.06,1.11)": {
+   "expr": "x**(-1.11)*(1+x**3.59)**((1.11-3.06)/3.59)",
+   "median": 3.476,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
