@@ -1176,3 +1176,4 @@
 - 2026-12-31 22:13 segment start (budget 24 min; 25683 halo shapes tried so far)
 - 2026-12-31 22:21 THINKING: Supernova feedback creates cores in dark matter halos of 1e10-1e11 solar masses, producing velocity dispersion profiles with a discontinuity at 1.5-2.0 kpc in dwarf galaxies, detectable via Gaia DR3 d — needs: Velocity dispersion data from dwarf galaxies at 1.5-2.0 kpc radii; SIDM cross-section constraints from dwarf galaxy simulations; Gaia DR3 stellar stream density maps for dark subhalo encounters — read 4 new arXiv papers (465 s)
 - 2026-12-31 22:21 dark-matter data feeds: 2783 datasets read so far, 0 confirmed relations this slice
+- 2026-12-31 22:37 segment end: 25732 halo shapes tried, 228 beat the standard models on half A (1423 s)
