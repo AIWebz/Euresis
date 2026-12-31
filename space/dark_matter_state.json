@@ -148173,16 +148173,6 @@
  "feeds_query": 170,
  "papers": [
   {
-   "id": "2011.07718v2",
-   "title": "Super Interacting Dark Sector: An Improvement on Self-Interacting Dark Matter via Scaling Relations of Galaxy Clusters",
-   "query": "self-interacting dark matter velocity dispersion profiles"
-  },
-  {
-   "id": "2203.11962v2",
-   "title": "Self-Interacting Dark Matter from Gravitational Scattering",
-   "query": "self-interacting dark matter velocity dispersion profiles"
-  },
-  {
    "id": "2501.16602v2",
    "title": "Central densities of dark matter halos in FIRE-2 simulations of low-mass galaxies with cold dark matter and self-interacting dark matter",
    "query": "SIDM core-cusp transition in dwarf galaxies"
@@ -149171,75 +149161,23 @@
    "id": "2010.08562v1",
    "title": "The impact of inelastic self-interacting dark matter on the dark matter structure of a Milky Way halo",
    "query": "velocity anisotropy in SIDM halos"
+  },
+  {
+   "id": "2401.06041v2",
+   "title": "Bursting with Feedback: The Relationship between Feedback Model and Bursty Star Formation Histories in Dwarf Galaxies",
+   "query": "supernova feedback dark matter core formation mechanisms"
+  },
+  {
+   "id": "2611.09852v2",
+   "title": "The AIDA-TNG project: Galactic bar pattern speeds in self-interacting dark matter",
+   "query": "velocity anisotropy in SIDM halos"
   }
  ],
- "pending_queries": [],
+ "pending_queries": [
+  "Gaia DR3 stellar stream density catalog",
+  "HST dwarf galaxy rotation curve data"
+ ],
  "thoughts": [
-  {
-   "time": "2026-12-30 09:38",
-   "thinking": "The recurring core structure with a sharp r^-2 transition suggests SIDM's self-interactions might explain galaxy halos, but MOND's poor fit and Newtonian gravity in wide binaries complicate conclusions. The mixed cusp/core preferences and failed fuzzy dark matter predictions highlight the need for clearer tests.",
-   "hypothesis": "The velocity dispersion profile of dwarf galaxy cores will show a sharp density discontinuity at ~1 kpc radii, inconsistent with SIDM's gradual core formation and confirming non-thermal support mechanisms.",
-   "needs": [
-    "Dwarf galaxy velocity dispersion data at 1 kpc scales",
-    "SIDM simulations with non-thermal support",
-    "Dark matter particle mass constraints from dwarf galaxy dynamics"
-   ],
-   "arxiv": [
-    [
-     "0012178v1",
-     "Self-Interacting Cold Dark Matter Halos"
-    ],
-    [
-     "2012.02093v1",
-     "3-3-1 Self Interacting Dark Matter and the Galaxy Core-Cusp problem"
-    ],
-    [
-     "1911.00544v1",
-     "Dark Matter Cores and Cusps in Spiral Galaxies and their Explanations"
-    ],
-    [
-     "2108.07358v2",
-     "Degeneracies Between Self-interacting Dark Matter and Supernova Feedback as cusp-core transformation mechanisms"
-    ],
-    [
-     "2007.02958v1",
-     "Constraining Velocity-dependent Self-Interacting Dark Matter with the Milky Way's dwarf spheroidal galaxies"
-    ],
-    [
-     "1405.5216v2",
-     "Dwarf galaxies in CDM and SIDM with baryons: observational probes of the nature of dark matter"
-    ],
-    [
-     "1211.6426v2",
-     "Constraining Self-Interacting Dark Matter with the Milky Way's dwarf spheroidals"
-    ],
-    [
-     "1508.03339v1",
-     "Dark Matter Halos as Particle Colliders: A Unified Solution to Small-Scale Structure Puzzles from Dwarfs to Clusters"
-    ]
-   ],
-   "wikipedia": "Dark matter halo",
-   "takeaways": [
-    "Self-interacting dark matter (SIDM) can explain the observed flat dark matter cores in dwarf galaxies, but core collapse may still lead to discrepancies.",
-    "The core-cusp problem remains unresolved in standard \u039bCDM, and SIDM is a proposed solution that could smooth out density profiles in dark matter halos.",
-    "SIDM models show strong correlations between core size and stellar surface density, providing a better fit to data compared to CDM simulations.",
-    "Both SIDM and supernova feedback can transform cuspy dark matter halos into cored ones, with SIDM playing a significant role in shaping halo profiles."
-   ],
-   "next_test": "Conduct a detailed analysis of the gamma-ray excess in dwarf galaxies to further constrain or rule out dark matter annihilation as a source of observed signals.",
-   "dataset_queries": [
-    "SDSS-IV dwarf galaxy velocity data",
-    "Gaia DR3 dwarf galaxy kinematics",
-    "LZ direct detection limits for SIDM"
-   ],
-   "model": "Qwen3-8B",
-   "corrected": [
-    "The hypothesis repeats an earlier idea (100% the same words): \"Velocity dispersion profiles in galaxy clusters at radii >150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with\". Give a different one.",
-    "'Cusp' is used for the outer fall-off; a cusp is at the centre."
-   ],
-   "still_wrong": [
-    "The hypothesis repeats an earlier idea (71% the same words): \"Dark matter may exhibit a core-cusp transition with a sharp density profile, influenced by non-thermal support mechanisms.\". Give a different one."
-   ]
-  },
   {
    "time": "2026-12-30 10:05",
    "thinking": "The results suggest dark matter may have a core-cusp transition with a near-flat density profile, aligning with SIDM's core formation but conflicting with CDM's cusps. However, MOND's poor median fit and gamma-ray null results complicate this. The recurring halo shape pattern and SIDM consistency at 0.12 cm\u00b2/g cross-section hint toward self-interactions, but dwarf galaxy core growth discrepancies challenge fuzzy dark matter.",
@@ -152153,6 +152091,44 @@
    "still_wrong": [
     "The hypothesis repeats an earlier idea (94% the same words): \"Velocity dispersion profiles in galaxy clusters will show a core-cusp transition at 150-200 kpc radii, inconsistent with SIDM's 0.12 cm\u00b2/g cross-section at 198 \". Give a different one."
    ]
+  },
+  {
+   "time": "2026-12-31 14:14",
+   "thinking": "The data suggests a preference for cored halos over cuspy NFW profiles, with SIDM and supernova feedback as potential mechanisms. However, MOND's poor median fit and gamma-ray constraints complicate a unified explanation. The recurring halo shape and velocity dispersion anomalies hint at a combination of self-interaction and environmental effects, but the exact nature remains ambiguous.",
+   "hypothesis": "Velocity dispersion profiles in galaxy clusters above 150 kpc will show a core with a transition radius of 100-200 kpc, detectable via SDSS data, contradicting NFW's cusp and confirming SIDM's core formation at 0.12 cm\u00b2/g cross-section.",
+   "needs": [
+    "SDSS velocity dispersion data for galaxy clusters at 150-200 kpc",
+    "Gaia DR3 stellar stream density maps for dark subhalo encounters",
+    "SIDM velocity-dependent cross-section constraints from dwarf galaxy simulations"
+   ],
+   "arxiv": [
+    [
+     "2401.06041v2",
+     "Bursting with Feedback: The Relationship between Feedback Model and Bursty Star Formation Histories in Dwarf Galaxies"
+    ],
+    [
+     "2611.09852v2",
+     "The AIDA-TNG project: Galactic bar pattern speeds in self-interacting dark matter"
+    ]
+   ],
+   "wikipedia": "Dark matter halo structure",
+   "takeaways": [
+    "Feedback models influence dwarf galaxy structure and dark matter core sustainability, indicating that stellar feedback mechanisms may play a key role in shaping dark matter halo properties.",
+    "Self-interacting dark matter could potentially resolve the fast-bar tension, suggesting that dark matter properties significantly affect galactic dynamics and bar evolution."
+   ],
+   "next_test": "Conduct a detailed analysis of the GD-1 stellar stream to determine if the density gap is indeed caused by a dark subhalo encounter, providing further evidence for dark matter's gravitational influence.",
+   "dataset_queries": [
+    "SDSS DR18 galaxy cluster velocity dispersion",
+    "Gaia DR3 stellar stream density catalog",
+    "HST dwarf galaxy rotation curve data"
+   ],
+   "model": "Qwen3-8B",
+   "corrected": [
+    "The hypothesis repeats an earlier idea (93% the same words): \"Velocity dispersion profiles in galaxy clusters above 150 kpc will show a core with a transition radius of 100-200 kpc, detectable via SDSS data, contradicting \". Give a different one."
+   ],
+   "still_wrong": [
+    "The hypothesis repeats an earlier idea (93% the same words): \"Velocity dispersion profiles in galaxy clusters above 150 kpc will show a core with a transition radius of 100-200 kpc, detectable via SDSS data, contradicting \". Give a different one."
+   ]
   }
  ],
  "feeds_done_queries": [
@@ -152492,6 +152468,7 @@
   "Gaia DR3 cluster kinematics",
   "Fermi LAT dwarf galaxy gamma-ray data",
   "Gaia DR3 data on dwarf galaxy velocity dispersions",
-  "HST density maps of dwarf galaxy cores"
+  "HST density maps of dwarf galaxy cores",
+  "SDSS DR18 galaxy cluster velocity dispersion"
  ]
 }
