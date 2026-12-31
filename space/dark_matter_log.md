@@ -1152,3 +1152,4 @@
 - 2026-12-31 19:28 THINKING: SIDM halos with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a core-cusp transition in dwarf galaxy velocity dispersion profiles at 1.5-2.0 kpc radii, detectable via Gaia  — needs: Precise velocity dispersion profiles of dwarf galaxies at 1.5-2.0 kpc radii; Cross-section measurements in galaxy clusters at varying velocities; Dark matter annihilation gamma-ray flux from dwarf galaxies — read 4 new arXiv papers (501 s)
 - 2026-12-31 19:28 dark-matter data feeds: 2774 datasets read so far, 0 confirmed relations this slice
 - 2026-12-31 19:51 segment end: 25367 halo shapes tried, 227 beat the standard models on half A (1844 s)
+- 2026-12-31 19:51 segment start (budget 30 min; 25367 halo shapes tried so far)
