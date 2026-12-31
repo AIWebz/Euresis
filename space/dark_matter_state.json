@@ -140189,6 +140189,42 @@
    "median": 4.521,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Self-Interacting Halo with Logarithmic D #23976": {
+   "expr": "1/(x*(1+x)**2*(1 + log(1 + x/12.0)**2/160.0)**(-0.6))",
+   "median": 2.574,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Wave Oscillatory with Exponential Decay #23977": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x/14.0)**2/170.0)**(-0.5)*(1 + exp(-x/15.0)**2/180.0)**(-0.7))",
+   "median": 2.572,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm Dark Matter with Exponential Tail #23978": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x/13.0)**2/160.0)**(-0.5)*(1 + exp(-x/12.0)**2/180.0)**(-0.6))",
+   "median": 2.572,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Fuzzy Wave with Logarithmic Oscillation": {
+   "expr": "1/(x*(1+x)**2*(1 + log(1 + x/14.0)**2/170.0)**(-0.5)*(1 + log(1 + x/13.0)**2/160.0)**(-0.6))",
+   "median": 2.574,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(0.64,4.49,0.62)": {
+   "expr": "x**(-0.62)*(1+x**0.64)**((0.62-4.49)/0.64)",
+   "median": 2.559,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3.7,3.96,1.09)": {
+   "expr": "x**(-1.09)*(1+x**3.7)**((1.09-3.96)/3.7)",
+   "median": 3.117,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
