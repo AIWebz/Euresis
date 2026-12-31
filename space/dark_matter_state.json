@@ -147197,6 +147197,42 @@
    "median": 3.268,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Modified Burkert with Exponential Decay #25147": {
+   "expr": "1/((1+x)*(1+x**2)*(1+exp(-x/10.0)))",
+   "median": 1.96,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: NFW with Logarithmic Correction #25148": {
+   "expr": "1/(x*(1+x)**2*(1+log(1+x)**2/150.0))",
+   "median": 2.56,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm Dark Matter with Polynomial Decay #25149": {
+   "expr": "1/(x*(1+x)**2*(1+(x/12.0)**2/180.0)**0.35)",
+   "median": 2.573,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Fuzzy Dark Matter with Logarithmic Decay #25150": {
+   "expr": "1/(x*(1+x)**2*(1+log(1+x)**2/160.0)**0.4)",
+   "median": 2.568,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.24,3.04,0.57)": {
+   "expr": "x**(-0.57)*(1+x**5.24)**((0.57-3.04)/5.24)",
+   "median": 3.616,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(4.2,2.14,0.56)": {
+   "expr": "x**(-0.56)*(1+x**4.2)**((0.56-2.14)/4.2)",
+   "median": 2.665,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
