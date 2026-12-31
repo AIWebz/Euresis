@@ -2,6 +2,22 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-31 17:05 UTC
+
+**Thinking:** The results suggest a preference for dark matter halos with cores (not cusps) in galaxies, consistent with self-interacting dark matter (SIDM) but conflicting with standard cold dark matter (CDM). However, MOND/RAR outperforms dark matter models on aggregate data, while individual galaxies often favor dark matter. The recurring core structure in halo shapes and SIDM cross-section constraints hint at a hybrid picture, but the failure of MOND in wide binary tests and gamma-ray searches weakens its case.
+
+**Hypothesis:** Velocity dispersion profiles in dwarf galaxy cores will show a sharp transition from core to cusp at ~1.5 kpc radii, refutable by SDSS data showing no such discontinuity in the Sculptor dwarf galaxy.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a core-cusp transition at 1.2-2.0 kpc radii, refutable by data showing no such discontinuity in the". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a core-cusp transition at 1.2-2.0 kpc radii, refutable by data showing no such discontinuity in the". Give a different one.
+
+**What it needs:** Precise velocity dispersion measurements of Sculptor dwarf galaxy cores; SIDM cross-section constraints from dwarf galaxy simulations; Dark subhalo mass estimates from GD-1 stream density gaps
+
+**Papers it read:** [Novel constraints on the particle nature of dark matter from stellar streams](https://arxiv.org/abs/1911.02663v2); [Forecasting Dark Matter Subhalo Constraints from Stellar Streams using Implicit Likelihood Inference](https://arxiv.org/abs/2512.07960v1); [Evidence of a population of dark subhalos from Gaia and Pan-STARRS observations of the GD-1 stream](https://arxiv.org/abs/1911.02662v2); [Towards characterizing dark matter subhalo perturbations in stellar streams with graph neural networks](https://arxiv.org/abs/2502.03522v2)
+
+**Datasets it went looking for:** SDSS DR18 velocity dispersion profiles for Sculptor dwarf galaxy; Gaia DR3 stellar stream density maps; LZ detector null results for dark matter annihilation
+
 ## 2026-12-31 16:43 UTC
 
 **Thinking:** The recurring core structure in halo shapes and SIDM's consistency with velocity-dependent cross-sections suggest dark matter might form cores, but supernova feedback could also explain this. However, MOND's better total likelihood vs. dark matter models and the failure of fuzzy dark matter create ambiguity. The data don't resolve whether SIDM or feedback-driven cores are primary.
@@ -1388,18 +1404,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Analyze the kinematics of dwarf galaxy stellar streams to test for dark matter subhalo interactions and core properties.
 
 **Datasets it went looking for:** velocity dispersion data for dwarf galaxy cores; core-cusp transition radii in galaxy clusters
-
-## 2026-12-30 12:18 UTC
-
-**Thinking:** The results suggest dark matter may have a core with a sharp transition to a cuspy outer slope, consistent with self-interacting dark matter (SIDM) but not fully confirmed. MOND's failure in fits and the recurring core structure in halo shapes imply a need for non-thermal support or SIDM. However, the mixed cusp/core preferences and lack of definitive SIDM evidence leave ambiguity.
-
-**Hypothesis:** The velocity dispersion profile of galaxy clusters above 150 kpc radii will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with a cross-section of 0.12 cm²/g at 198 km/s.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters at radii >150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with". Give a different one. 'Cusp' is used for the outer fall-off; a cusp is at the centre.
-
-**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters at radii >150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with". Give a different one. 'Cusp' is used for the outer fall-off; a cusp is at the centre.
-
-**What it needs:** Velocity dispersion profiles of galaxy clusters at 100-300 kpc radii; Detailed core-cusp transition radii in dwarf galaxies; Non-thermal support mechanisms in SIDM models
-
-**Datasets it went looking for:** velocity dispersion profiles of galaxy clusters; core-cusp transition radii in dwarf galaxies
 

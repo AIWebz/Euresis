@@ -149481,26 +149481,6 @@
  "feeds_query": 170,
  "papers": [
   {
-   "id": "0904.2355v1",
-   "title": "Feedback Effects of First Supernovae on the Neighboring Dark Matter Halos",
-   "query": "Supernova feedback in dark matter halo formation"
-  },
-  {
-   "id": "1406.7097v1",
-   "title": "Stochastic Star Formation & Feedback: Mapping Low-Mass Galaxies to Dark Matter Haloes",
-   "query": "Supernova feedback in dark matter halo formation"
-  },
-  {
-   "id": "2512.03132v2",
-   "title": "The DREAMS Project: Disentangling the Impact of Halo-to-Halo Variance and Baryonic Feedback on Milky Way Dark Matter Density Profiles",
-   "query": "Supernova feedback in dark matter halo formation"
-  },
-  {
-   "id": "1506.06760v2",
-   "title": "The response of dark matter haloes to elliptical galaxy formation: a new test for quenching scenarios",
-   "query": "Supernova feedback in dark matter halo formation"
-  },
-  {
    "id": "2010.02924v2",
    "title": "The Onset of Gravothermal Core Collapse in Velocity Dependent Self-Interacting Dark Matter Subhaloes",
    "query": "Velocity-dependent SIDM cross-sections in low-mass systems"
@@ -150479,37 +150459,30 @@
    "id": "2007.15927v2",
    "title": "Towards a more rigorous treatment of uncertainties on the velocity distribution of dark matter particles for capture in stars",
    "query": "self-interacting dark matter velocity anisotropy"
+  },
+  {
+   "id": "1911.02663v2",
+   "title": "Novel constraints on the particle nature of dark matter from stellar streams",
+   "query": "Dark subhalo mass constraints from stellar streams"
+  },
+  {
+   "id": "2512.07960v1",
+   "title": "Forecasting Dark Matter Subhalo Constraints from Stellar Streams using Implicit Likelihood Inference",
+   "query": "Dark subhalo mass constraints from stellar streams"
+  },
+  {
+   "id": "1911.02662v2",
+   "title": "Evidence of a population of dark subhalos from Gaia and Pan-STARRS observations of the GD-1 stream",
+   "query": "Dark subhalo mass constraints from stellar streams"
+  },
+  {
+   "id": "2502.03522v2",
+   "title": "Towards characterizing dark matter subhalo perturbations in stellar streams with graph neural networks",
+   "query": "Dark subhalo mass constraints from stellar streams"
   }
  ],
  "pending_queries": [],
  "thoughts": [
-  {
-   "time": "2026-12-30 12:18",
-   "thinking": "The results suggest dark matter may have a core with a sharp transition to a cuspy outer slope, consistent with self-interacting dark matter (SIDM) but not fully confirmed. MOND's failure in fits and the recurring core structure in halo shapes imply a need for non-thermal support or SIDM. However, the mixed cusp/core preferences and lack of definitive SIDM evidence leave ambiguity.",
-   "hypothesis": "The velocity dispersion profile of galaxy clusters above 150 kpc radii will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with a cross-section of 0.12 cm\u00b2/g at 198 km/s.",
-   "needs": [
-    "Velocity dispersion profiles of galaxy clusters at 100-300 kpc radii",
-    "Detailed core-cusp transition radii in dwarf galaxies",
-    "Non-thermal support mechanisms in SIDM models"
-   ],
-   "arxiv": [],
-   "wikipedia": "Dark matter halo structure",
-   "takeaways": null,
-   "next_test": null,
-   "dataset_queries": [
-    "velocity dispersion profiles of galaxy clusters",
-    "core-cusp transition radii in dwarf galaxies"
-   ],
-   "model": "Qwen3-8B",
-   "corrected": [
-    "The hypothesis repeats an earlier idea (100% the same words): \"Velocity dispersion profiles in galaxy clusters at radii >150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with\". Give a different one.",
-    "'Cusp' is used for the outer fall-off; a cusp is at the centre."
-   ],
-   "still_wrong": [
-    "The hypothesis repeats an earlier idea (100% the same words): \"Velocity dispersion profiles in galaxy clusters at radii >150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with\". Give a different one.",
-    "'Cusp' is used for the outer fall-off; a cusp is at the centre."
-   ]
-  },
   {
    "time": "2026-12-30 12:53",
    "thinking": "The data suggest dark matter halos exhibit a core-cusp transition with a near-flat central density, aligning with self-interacting dark matter (SIDM) but conflicting with CDM cusps. However, the mixed model preferences and MOND's poor median fit indicate ambiguity. The recurring halo shape with a sharp r^-2 transition hints at non-thermal support or SIDM, but gamma-ray and binary data favor Newtonian gravity.",
@@ -153462,6 +153435,49 @@
    "still_wrong": [
     "The hypothesis repeats an earlier idea (93% the same words): \"Dark matter halos in dwarf galaxies exhibit a sharp core-cusp transition at ~0.5-1.5 kpc radii, detectable via velocity dispersion profiles in the Sloan Digital\". Give a different one."
    ]
+  },
+  {
+   "time": "2026-12-31 17:05",
+   "thinking": "The results suggest a preference for dark matter halos with cores (not cusps) in galaxies, consistent with self-interacting dark matter (SIDM) but conflicting with standard cold dark matter (CDM). However, MOND/RAR outperforms dark matter models on aggregate data, while individual galaxies often favor dark matter. The recurring core structure in halo shapes and SIDM cross-section constraints hint at a hybrid picture, but the failure of MOND in wide binary tests and gamma-ray searches weakens its case.",
+   "hypothesis": "Velocity dispersion profiles in dwarf galaxy cores will show a sharp transition from core to cusp at ~1.5 kpc radii, refutable by SDSS data showing no such discontinuity in the Sculptor dwarf galaxy.",
+   "needs": [
+    "Precise velocity dispersion measurements of Sculptor dwarf galaxy cores",
+    "SIDM cross-section constraints from dwarf galaxy simulations",
+    "Dark subhalo mass estimates from GD-1 stream density gaps"
+   ],
+   "arxiv": [
+    [
+     "1911.02663v2",
+     "Novel constraints on the particle nature of dark matter from stellar streams"
+    ],
+    [
+     "2512.07960v1",
+     "Forecasting Dark Matter Subhalo Constraints from Stellar Streams using Implicit Likelihood Inference"
+    ],
+    [
+     "1911.02662v2",
+     "Evidence of a population of dark subhalos from Gaia and Pan-STARRS observations of the GD-1 stream"
+    ],
+    [
+     "2502.03522v2",
+     "Towards characterizing dark matter subhalo perturbations in stellar streams with graph neural networks"
+    ]
+   ],
+   "wikipedia": "Modified Newtonian Dynamics",
+   "takeaways": null,
+   "next_test": null,
+   "dataset_queries": [
+    "SDSS DR18 velocity dispersion profiles for Sculptor dwarf galaxy",
+    "Gaia DR3 stellar stream density maps",
+    "LZ detector null results for dark matter annihilation"
+   ],
+   "model": "Qwen3-8B",
+   "corrected": [
+    "The hypothesis repeats an earlier idea (100% the same words): \"Velocity dispersion profiles in dwarf galaxy cores will show a core-cusp transition at 1.2-2.0 kpc radii, refutable by data showing no such discontinuity in the\". Give a different one."
+   ],
+   "still_wrong": [
+    "The hypothesis repeats an earlier idea (100% the same words): \"Velocity dispersion profiles in dwarf galaxy cores will show a core-cusp transition at 1.2-2.0 kpc radii, refutable by data showing no such discontinuity in the\". Give a different one."
+   ]
   }
  ],
  "feeds_done_queries": [
@@ -153812,6 +153828,8 @@
   "Dark matter halo mass distributions in galaxy clusters",
   "SDSS DR18 velocity dispersion profiles for dwarf galaxies",
   "X-COP cluster velocity dispersion data",
-  "Hubble Ultra Deep Field dark matter halo density maps"
+  "Hubble Ultra Deep Field dark matter halo density maps",
+  "SDSS DR18 velocity dispersion profiles for Sculptor dwarf galaxy",
+  "LZ detector null results for dark matter annihilation"
  ]
 }
