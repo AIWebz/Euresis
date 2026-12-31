@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-31 20:51 UTC
+
+**Thinking:** The results suggest dark matter halos have cores (flat density at centers) with sharp transitions to cusps, likely shaped by supernova feedback rather than SIDM or fuzzy dark matter. While MOND/modified gravity fits global trends, individual galaxies still prefer dark matter. The recurring core structure and failure of fuzzy dark matter imply feedback mechanisms, but confirming this requires direct evidence.
+
+**Hypothesis:** The sharp core-cusp transition in dwarf galaxy velocity dispersion profiles at ~1.5 kpc radii is caused by supernova feedback, not SIDM, and can be refuted by showing no such transition in isolated dwarf galaxies with minimal feedback.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (69% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a sharp core-cusp transition at 0.5-1.5 kpc radii, inconsistent with SIDM's gradual core formation ". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (69% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a sharp core-cusp transition at 0.5-1.5 kpc radii, inconsistent with SIDM's gradual core formation ". Give a different one.
+
+**What it needs:** Velocity dispersion profiles of isolated dwarf galaxies with minimal supernova feedback; Cross-section constraints for SIDM in dwarf galaxy cores; Evidence of feedback mechanisms in low-mass halos
+
+**Papers it read:** [Gas Loss by Ram Pressure Stripping and Internal Feedback From Low Mass Milky Way Satellites](https://arxiv.org/abs/1605.02746v1); [The effect of feedback and reionization on star formation in low-mass dwarf galaxy haloes](https://arxiv.org/abs/1211.1071v2); [Feedback Effects of First Supernovae on the Neighboring Dark Matter Halos](https://arxiv.org/abs/0904.2355v1); [Stochastic Star Formation & Feedback: Mapping Low-Mass Galaxies to Dark Matter Haloes](https://arxiv.org/abs/1406.7097v1); [The Chemical and Dynamical Evolution of Isolated Dwarf Galaxies](https://arxiv.org/abs/1107.4538v1); [The Structural and Kinematic Evolution of Central Star Clusters in Dwarf Galaxies and Their Dependence on Dark Matter Halo Profiles](https://arxiv.org/abs/1807.02526v1); [Simulations of the formation and evolution of isolated dwarf galaxies](https://arxiv.org/abs/0807.0397v1); [Dissipative Dark Matter on FIRE: II. Observational signatures and constraints from local dwarf galaxies](https://arxiv.org/abs/2206.05327v2); [All about baryons: revisiting SIDM predictions at small halo masses](https://arxiv.org/abs/1501.00497v2); [Constraints on dark matter models from the stellar cores observed in ultra-faint dwarf galaxies: Self-interacting dark matter](https://arxiv.org/abs/2510.05682v1); [Core-collapse, evaporation and tidal effects: the life story of a self-interacting dark matter subhalo](https://arxiv.org/abs/2110.00259v3); [TNGC-SIDM I: Evolution of massive cluster mergers under the self-interacting dark matter paradigm](https://arxiv.org/abs/2610.18957v1)
+
+**Its takeaways:**
+
+- Gas loss in low mass galaxies is influenced by both external environmental factors and internal supernova feedback, which may affect star formation rates and galaxy evolution.
+- Reionization and supernova feedback are critical in shaping the star formation histories of low-mass dwarf galaxies, with significant implications for their evolution in cosmological simulations.
+- The feedback from the first supernovae can influence neighboring dark matter halos, either by expelling gas or promoting molecular hydrogen formation, affecting star formation in low-mass halos.
+- Stochastic star formation and feedback in high-redshift progenitors of low-mass halos contribute to the observed diversity in satellite galaxies, suggesting a complex interplay between dark matter and baryonic processes.
+
+**Next test it wants:** Investigate the impact of self-interacting dark matter on the kinematics of stellar streams and subhalo encounters using Gaia and SDSS data.
+
+**Datasets it went looking for:** Gaia DR3 velocity dispersion data for isolated dwarfs; Simulations of SIDM with supernova feedback; LZ detector limits in dwarf galaxy regions
+
 ## 2026-12-31 20:31 UTC
 
 **Thinking:** The data strongly favor dark matter halos with cores, likely due to self-interactions or supernova feedback, but MOND's overall success complicates this. The recurring near-flat core with a sharp cusp transition suggests a hybrid model, yet individual galaxy fits remain inconsistent. The absence of gamma-ray signals and velocity dispersion discontinuities weakens SIDM, but the core-cusp tension persists across scales.
@@ -1424,18 +1449,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Conduct a detailed analysis of the kinematics of dwarf galaxy satellites to test the predictions of self-interacting dark matter models against observed velocity dispersion profiles.
 
 **Datasets it went looking for:** Gaia DR6 velocity dispersion profiles; X-COP cluster density profiles; LZ detector data on SIDM limits
-
-## 2026-12-30 16:11 UTC
-
-**Thinking:** The results suggest dark matter halos have a core with a sharp transition to a cuspy profile, possibly due to self-interactions or non-thermal support. However, the inconsistency between MOND's poor median fit and the preference for cores in some galaxies remains unresolved. The recurring winner in halo shape analysis hints at a universal core-cusp transition, but its origin (SIDM, feedback, or modified gravity) is ambiguous.
-
-**Hypothesis:** The velocity dispersion profiles of galaxy clusters above 150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with a 0.12 cm²/g cross-section at 198 km/s.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters above 150 kpc radii will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation wi". Give a different one. 'Cusp' is used for the outer fall-off; a cusp is at the centre.
-
-**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters above 150 kpc radii will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation wi". Give a different one. 'Cusp' is used for the outer fall-off; a cusp is at the centre.
-
-**What it needs:** Precise velocity dispersion measurements in galaxy clusters beyond 150 kpc; Cross-section constraints for SIDM at varying velocities; Non-thermal support models for core formation in dwarf galaxies
-
-**Datasets it went looking for:** SDSS galaxy cluster velocity dispersion data; Gaia DR3 halo velocity profiles; HST dwarf galaxy density maps
 
