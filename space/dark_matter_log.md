@@ -1165,3 +1165,4 @@
 - 2026-12-31 20:51 THINKING: The sharp core-cusp transition in dwarf galaxy velocity dispersion profiles at ~1.5 kpc radii is caused by supernova feedback, not SIDM, and can be refuted by showing no such transition in isolated dw — needs: Velocity dispersion profiles of isolated dwarf galaxies with minimal supernova f; Cross-section constraints for SIDM in dwarf galaxy cores; Evidence of feedback mechanisms in low-mass halos — read 12 new arXiv papers (461 s)
 - 2026-12-31 20:51 dark-matter data feeds: 2778 datasets read so far, 0 confirmed relations this slice
 - 2026-12-31 21:13 segment end: 25552 halo shapes tried, 228 beat the standard models on half A (1774 s)
+- 2026-12-31 21:14 segment start (budget 30 min; 25552 halo shapes tried so far)
