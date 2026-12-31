@@ -2,6 +2,32 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-31 22:46 UTC
+
+**Thinking:** The results suggest dark matter halos may have cores rather than cusps, favoring self-interacting dark matter (SIDM) or supernova feedback mechanisms. However, MOND's poor median fit and the lack of gamma-ray excess challenge modified gravity. The recurring core profile in halo shapes implies a new density profile, but its origin remains ambiguous between SIDM, feedback, or unknown physics.
+
+**Hypothesis:** SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a core-cusp transition in dwarf galaxy velocity dispersion profiles at 1.5-2.5 kpc radii, detectable via Gaia DR3 data.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "SIDM halos with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a core-cusp transition in dwarf galaxy velocity dispersion profiles at". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "SIDM halos with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a core-cusp transition in dwarf galaxy velocity dispersion profiles at". Give a different one.
+
+**What it needs:** Velocity dispersion profiles of dwarf galaxies at 1.5-2.5 kpc radii; Cross-section constraints from galaxy cluster simulations; Gaia DR3 data on stellar stream perturbations in SIDM halos
+
+**Papers it read:** [Scalar-Mediated Inelastic Dark Matter as a Solution to Small-Scale Structure Anomalies](https://arxiv.org/abs/2512.18959v2)
+
+**Its takeaways:**
+
+- This model provides a potential explanation for small-scale structure anomalies by introducing a scalar mediator and pseudo-Dirac dark matter with specific mass splitting and symmetry constraints.
+- The results suggest that MOND models have worse median fits compared to dark matter models, but dark matter halos are preferred for individual galaxies.
+- The recurring winner in halo shape analysis is a near-flat core with a sharp transition to a rho ~ r^-2 profile, which is not fully explained by standard dark matter models.
+- The data supports the existence of dark matter in dwarf galaxies, as they are dominated by dark matter with high mass-to-light ratios.
+- The absence of gamma-ray excess from dwarf galaxies suggests no evidence for dark matter annihilation, challenging some dark matter models.
+
+**Next test it wants:** Conduct a detailed analysis of the GD-1 stellar stream's density gap to determine if it is caused by a dark subhalo encounter or other phenomena.
+
+**Datasets it went looking for:** Gaia DR3 stellar stream perturbation data; SDSS galaxy cluster velocity dispersion profiles; HSTPROMO dwarf galaxy kinematics
+
 ## 2026-12-31 22:21 UTC
 
 **Thinking:** The results suggest dark matter halos may have cores rather than cusps, favoring self-interacting dark matter (SIDM) or supernova feedback mechanisms. However, MOND/modified gravity remains competitive in total likelihood, while SIDM's velocity-dependent cross-section is only marginally consistent. The ambiguity lies in whether core formation is due to SIDM, feedback, or a combination, and whether dark matter truly exists or if modified gravity explains all phenomena.
@@ -1409,35 +1435,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Measure the velocity distribution of dark matter in dwarf galaxies to test the velocity-dependent cross-section of resonant self-interacting dark matter.
 
 **Datasets it went looking for:** Gaia DR6 stellar kinematics; SDSS galaxy cluster velocity dispersion; HST dwarf galaxy density profiles
-
-## 2026-12-30 18:10 UTC
-
-**Thinking:** The recurring winner in halo shapes suggests a near-flat core with a sharp transition to r^-2, hinting at self-interacting dark matter (SIDM) or modified dynamics. However, MOND's poor median fit and velocity dispersion data contradicting SIDM's core predictions leave ambiguity. The core-cusp problem remains unresolved, with feedback mechanisms and SIDM cross-sections as potential factors.
-
-**Hypothesis:** Velocity dispersion profiles in galaxy clusters above 150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with a 0.12 cm²/g cross-section.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters above 150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with a 0". Give a different one.
-
-**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters above 150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with a 0". Give a different one.
-
-**What it needs:** Velocity dispersion data from galaxy clusters beyond 150 kpc; Detailed SIDM cross-section constraints in different velocity regimes; Halo structure measurements for dwarf galaxies with varying stellar masses
-
-**Papers it read:** [Self-Interacting Dark Matter and Small-Scale Gravitational Lenses in Galaxy Clusters](https://arxiv.org/abs/2102.02375v2); [A New Robust Constraint on the Self-interaction Cross-section of Dark Matter with Double Radio Relic Clusters](https://arxiv.org/abs/2605.00093v2); [A deep learning measurement of self-interacting dark matter in the massive galaxy cluster A2744](https://arxiv.org/abs/2612.00145v1); [Testing the Collisionless Nature of Dark Matter with the Radial Acceleration Relation in Galaxy Clusters](https://arxiv.org/abs/2207.03506v3); [Evolution of density and velocity profiles of dark matter and dark energy in spherical voids](https://arxiv.org/abs/1610.07920v2)
-
-**Its takeaways:**
-
-- The excess of small-scale gravitational lenses in galaxy clusters suggests that SIDM may produce steeper density profiles compared to CDM, aligning with some of the observed halo structures in our results.
-- The use of double radio relics as a merger chronometer provides a new way to measure the self-interaction cross-section of dark matter, which could help refine constraints on SIDM models that are consistent with our findings.
-- Deep learning methods can robustly detect self-interacting dark matter in galaxy clusters, supporting the potential of such models to explain observed phenomena, including the recurring winner halo shape in our results.
-- The radial acceleration relation in galaxy clusters supports the collisionless nature of dark matter, but SIDM models show reduced central densities, which may align with some of the observed cored halo structures.
-- The consistent cross-section of ~0.12 cm²/g for SIDM at ~198 km/s aligns with our findings, suggesting that self-interacting dark matter remains a viable model.
-- Fuzzy dark matter fails to explain galaxy cores growing with halo mass, contradicting our results that suggest a preference for cored halos.
-- The Newtonian nature of gravity at low accelerations from wide binary stars supports real dark matter over modified gravity models, aligning with our results.
-- The absence of gamma-ray excess from dwarf galaxies suggests no dark-matter annihilation, which is consistent with our results showing no excess in dark-matter signals.
-- The dominance of dark matter in Milky Way dwarf galaxies supports the presence of dark matter halos, aligning with our findings.
-- The LZ detector limit with Gaia-Enceladus debris suggests no significant dark-matter signal below ~20 GeV, consistent with our results showing no excess in dark-matter annihilation.
-
-**Next test it wants:** Conduct a detailed analysis of the GD-1 stellar stream to determine if the density gap at phi1 ~ -20 deg is indeed caused by a dark subhalo encounter, which could provide further evidence for the existence of dark matter substructures.
-
-**Datasets it went looking for:** Gaia DR6 velocity dispersion data; SDSS galaxy cluster velocity profiles; Halo mass distributions in dwarf galaxies
 
