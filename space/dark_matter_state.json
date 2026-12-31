@@ -144977,6 +144977,36 @@
    "median": 3.343,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Self-Interacting Halo with Logarithmic C #24777": {
+   "expr": "1/(x*(1+x)**2*(1 + log(1 + x/10.0)**2/120.0)**(-0.6))",
+   "median": 2.574,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm Dark Matter with Logarithmic Decay #24778": {
+   "expr": "1/(x*(1+x)**2*(1 + log(1 + x/11.0)**2/130.0)**(-0.6)*(1 + exp(-x/13.0))**(-0.5))",
+   "median": 2.519,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Baryonic Feedback Modified NFW #24779": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x/10.0))**(-0.5)*(1 + (x/15.0)**2/160.0)**(-0.7))",
+   "median": 2.519,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3.92,2.17,1.0)": {
+   "expr": "x**(-1.0)*(1+x**3.92)**((1.0-2.17)/3.92)",
+   "median": 2.2,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(4.08,4.21,1.15) with cut-off at 3.5 r_s": {
+   "expr": "x**(-1.15)*(1+x**4.08)**((1.15-4.21)/4.08)*exp(-x/3.5)",
+   "median": 3.795,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
