@@ -147365,6 +147365,108 @@
    "median": 3.896,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Modified Zhao with Logarithmic Correctio #25175": {
+   "expr": "1/(x*(1+x)**2*(1 + log(1 + x/10.0)**2/200.0)**0.45)",
+   "median": 2.573,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Fuzzy Wave with Logarithmic Decay #25176": {
+   "expr": "1/(x*(1+x)**2*(1 + log(1 + x/15.0)**2/180.0)**0.45)",
+   "median": 2.573,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.34,3.05,0.12) with cut-off at 10.0 r_s": {
+   "expr": "x**(-0.12)*(1+x**5.34)**((0.12-3.05)/5.34)*exp(-x/10.0)",
+   "median": 5.088,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3.19,3.82,0.47)": {
+   "expr": "x**(-0.47)*(1+x**3.19)**((0.47-3.82)/3.19)",
+   "median": 4.077,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2.24,3.17,0.58) with cut-off at 23.4 r_s": {
+   "expr": "x**(-0.58)*(1+x**2.24)**((0.58-3.17)/2.24)*exp(-x/23.4)",
+   "median": 3.302,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Fuzzy Wave with Exponential Decay #25180": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x/15.0))**0.3)",
+   "median": 2.602,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2.51,4.33,0.35)": {
+   "expr": "x**(-0.35)*(1+x**2.51)**((0.35-4.33)/2.51)",
+   "median": 3.886,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Self-Interacting Halo with Logarithmic C #25182": {
+   "expr": "1/(x*(1+x)**2*(1 + log(1 + x/10.0)**2/150.0))",
+   "median": 2.573,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.27,2.39,0.66)": {
+   "expr": "x**(-0.66)*(1+x**5.27)**((0.66-2.39)/5.27)",
+   "median": 2.122,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Modified Self-Interacting Halo #25184": {
+   "expr": "1/(x*(1+x)**2*(1 + (x/10.0)**2/150.0)**0.35)",
+   "median": 2.573,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm Dark Matter with Exponential Decay #25185": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x/14.0))**0.3)",
+   "median": 2.603,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Baryonic Feedback Halo #25186": {
+   "expr": "1/(x*(1+x)**2*(1 + (x/9.0)**2/120.0)**0.45)",
+   "median": 2.573,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3.48,2.84,0.03)": {
+   "expr": "x**(-0.03)*(1+x**3.48)**((0.03-2.84)/3.48)",
+   "median": 2.256,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.57,3.47,1.25)": {
+   "expr": "x**(-1.25)*(1+x**5.57)**((1.25-3.47)/5.57)",
+   "median": 2.452,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3.77,2.52,0.85) with cut-off at 14.4 r_s": {
+   "expr": "x**(-0.85)*(1+x**3.77)**((0.85-2.52)/3.77)*exp(-x/14.4)",
+   "median": 2.589,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Modified Self-Interacting Halo #25190": {
+   "expr": "1/(x*(1+x)**2*(1 + (x/10.0)**2/120.0)**0.35)",
+   "median": 2.573,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Baryonic Feedback Halo #25191": {
+   "expr": "1/(x*(1+x)**2*(1 + (x/8.0)**2/120.0)**0.45)",
+   "median": 2.573,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
