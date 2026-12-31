@@ -1166,3 +1166,4 @@
 - 2026-12-31 20:51 dark-matter data feeds: 2778 datasets read so far, 0 confirmed relations this slice
 - 2026-12-31 21:13 segment end: 25552 halo shapes tried, 228 beat the standard models on half A (1774 s)
 - 2026-12-31 21:14 segment start (budget 30 min; 25552 halo shapes tried so far)
+- 2026-12-31 21:24 THINKING: SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a core-cusp transition in galaxy cluster velocity dispersion profiles at 150-200 kpc radii, detectable via SDSS data — needs: SDSS galaxy cluster velocity dispersion data >150 kpc; Cross-section constraints for SIDM in dwarf galaxies with velocity-dependent int; Simulations of SIDM core formation in 1e12 solar mass halos — read 6 new arXiv papers (650 s)
