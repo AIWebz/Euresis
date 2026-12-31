@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-31 08:32 UTC
+
+**Thinking:** The results suggest dark matter halos may have cores (flat density at centers) with sharp transitions to outer cusps, aligning with self-interacting dark matter (SIDM) or supernova feedback. However, MOND's poor median fit and mixed model preferences leave ambiguity. The recurring halo shape (core + r^-2 outer slope) hints at non-thermal support or SIDM, but replication of velocity dispersion profiles in galaxy clusters could resolve this.
+
+**Hypothesis:** SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a core-cusp transition radius of 1.5-2.5 kpc in dwarf galaxies, detectable via velocity dispersion profiles in the Sloan Digital Sky Survey (SDSS) for dwarf galaxy cores.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (88% the same words): "SIDM cross-sections of 0.12 cm²/g at 198 km/s will produce a core-cusp transition radius of 0.5-1.0 kpc in dwarf galaxy velocity dispersion profiles, detectable". Give a different one. 'Cusp' is used for the outer fall-off; a cusp is at the centre.
+
+**Not fixed:** The hypothesis repeats an earlier idea (88% the same words): "SIDM cross-sections of 0.12 cm²/g at 198 km/s will produce a core-cusp transition radius of 0.5-1.0 kpc in dwarf galaxy velocity dispersion profiles, detectable". Give a different one. 'Cusp' is used for the outer fall-off; a cusp is at the centre.
+
+**What it needs:** Velocity dispersion profiles in dwarf galaxy cores beyond 1.5 kpc; SDSS data for galaxy clusters above 150 kpc; Precise measurements of dark matter halo structure in low-mass galaxies
+
+**Papers it read:** [Angular momentum transfer in cosmological simulations of Milky Way-mass discs](https://arxiv.org/abs/2405.01632v2); [Hungry or Not: How Stellar-Mass Black Holes Grow (or Don't) in Dark Matter Mini-Haloes at High-Resolution](https://arxiv.org/abs/2401.04183v2); [Interpretation of the gamma-ray excess and AMS-02 antiprotons: Velocity dependent dark matter annihilations](https://arxiv.org/abs/1703.06938v4); [Prospects for measuring dark matter microphysics with observations of dwarf spheroidal galaxies](https://arxiv.org/abs/2103.11646v2); [H.E.S.S. constraints on Dark Matter annihilations towards the Sculptor and Carina Dwarf Galaxies](https://arxiv.org/abs/1012.5602v1); [A dark matter model that reconciles tensions between the cosmic-ray $e^\pm$ excess and the gamma-ray and CMB constraints](https://arxiv.org/abs/1707.09313v1)
+
+**Its takeaways:**
+
+- This study shows that angular momentum transfer in the inner circumgalactic medium (iCGM) plays a crucial role in fueling star formation in Milky Way-mass galaxies, which aligns with the observed need for gas accretion in our simulations.
+- The growth of stellar-mass black holes in dark matter mini-haloes is influenced by high-resolution simulations, suggesting that dark matter dynamics significantly impact the formation and evolution of black holes.
+- The gamma-ray and antiproton anomalies may be explained by dark matter annihilations, but this interpretation conflicts with observations of dwarf spheroidal galaxies, indicating a need for more complex models.
+- Observations of dwarf spheroidal galaxies can help determine the velocity dependence of dark matter annihilation cross sections, which is critical for understanding dark matter properties.
+
+**Next test it wants:** Conduct a detailed analysis of gamma-ray emissions from dwarf galaxies using the latest data to test for dark matter annihilation signals, focusing on velocity-dependent cross-sections.
+
+**Datasets it went looking for:** SDSS velocity dispersion profiles for dwarf galaxies; Gaia DR3 stellar stream density maps; LZ dark matter detection limits for sub-GeV particles
+
 ## 2026-12-31 08:02 UTC
 
 **Thinking:** The results suggest dark matter halos are cored rather than cuspy, with SIDM or supernova feedback as possible causes. However, MOND's failure in gamma-ray and binary star tests weakens modified gravity. The recurring halo shape implies a transition from core to r^-2 outer slope, but the ambiguity remains between SIDM, feedback, and intrinsic dark matter properties.
@@ -1368,29 +1393,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **What it needs:** SIDM simulation results for dwarf galaxy cores; High-resolution density profiles of dwarf galaxy cores; Cross-section constraints from ultra-light dark matter models
 
 **Datasets it went looking for:** SDSS DR18 dwarf galaxy density profiles; SIDM halo simulations for low-mass systems; Ultra-light dark matter soliton profiles
-
-## 2026-12-30 03:51 UTC
-
-**Thinking:** The results suggest dark matter halos exhibit a core-cusp transition influenced by self-interactions and non-thermal support, but the preference for cores vs cusps remains ambiguous. MOND's poor median fit and Newtonian gravity in wide binaries favor dark matter, yet no conclusive evidence for SIDM or fuzzy dark matter has emerged.
-
-**Hypothesis:** Velocity dispersion profiles in galaxy clusters will show a core-cusp transition inconsistent with SIDM's 0.12 cm²/g cross-section at 198 km/s, refuting its viability in massive systems.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (87% the same words): "The velocity dispersion profiles of galaxy clusters will show a core-cusp transition at 100-200 kpc, inconsistent with SIDM's 0.12 cm²/g cross-section at 198 km". Give a different one.
-
-**Not fixed:** The hypothesis repeats an earlier idea (87% the same words): "The velocity dispersion profiles of galaxy clusters will show a core-cusp transition at 100-200 kpc, inconsistent with SIDM's 0.12 cm²/g cross-section at 198 km". Give a different one.
-
-**What it needs:** Velocity dispersion data for galaxy clusters at 100-200 kpc radii; SIDM cross-section measurements at varying velocities; Simulated halo profiles with non-thermal support
-
-**Papers it read:** [A quantitative comparison between velocity dependent SIDM cross sections constrained by the gravothermal and isothermal models](https://arxiv.org/abs/2305.05067v3); [All about baryons: revisiting SIDM predictions at small halo masses](https://arxiv.org/abs/1501.00497v2); [sidmkit: A Reproducible Toolkit for SIDM Phenomenology and Galaxy Rotation-Curve Modeling](https://arxiv.org/abs/2601.04735v1); [Gravothermal solutions of SIDM halos: mapping from constant to velocity-dependent cross section](https://arxiv.org/abs/2205.02957v3)
-
-**Its takeaways:**
-
-- This work highlights the challenges in distinguishing SIDM effects from baryonic influences, which is critical for interpreting our results on halo structures.
-- The study shows that SIDM with a constant cross section does not significantly reduce central dark matter density in low-mass halos, which aligns with our findings on the lack of clear SIDM signatures in small halos.
-- The development of sidmkit supports the integration of microphysical models with observational data, which is essential for refining our understanding of SIDM and its implications for galaxy rotation curves.
-- The mapping method for velocity-dependent cross sections validates the use of gravothermal solutions in SIDM models, reinforcing the need for such approaches in our analysis of dark matter halo structures.
-
-**Next test it wants:** Conduct a detailed analysis of the velocity-dependent cross-section effects on the gravothermal solutions using the latest N-body simulations and compare with the observed halo shapes and rotation curves.
-
-**Datasets it went looking for:** velocity dispersion profiles of galaxy clusters; dark matter halo profiles from cosmological simulations
 
