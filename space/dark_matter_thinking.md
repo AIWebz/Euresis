@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-31 01:44 UTC
+
+**Thinking:** The recurring near-flat core with a sharp transition to rho ~ r^-2 suggests dark matter halos may have cores, possibly from self-interacting dark matter (SIDM) or supernova feedback. However, the cored vs cuspy debate remains unresolved, and MOND's poor median fit complicates its favorability. The data hints at SIDM's core formation but lacks direct confirmation.
+
+**Hypothesis:** Velocity dispersion profiles in dwarf galaxy cores will show a sharp transition from core (flat) to cusp (r^-2) at 0.5-1.5 kpc, refutable by data showing no such discontinuity.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a sharp transition from core (flat) to cusp (r^-2) at 0.5-1.5 kpc, refutable by data showing no suc". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a sharp transition from core (flat) to cusp (r^-2) at 0.5-1.5 kpc, refutable by data showing no suc". Give a different one.
+
+**What it needs:** Velocity dispersion measurements in dwarf galaxy cores; SIDM cross-section constraints from galaxy clusters; Supernova feedback models for low-mass galaxies
+
+**Papers it read:** [Cold dark matter: controversies on small scales](https://arxiv.org/abs/1306.0913v1); [Constraints on the Structure of Dark Matter Halos from the Rotation Curves of Low Surface Brightness Galaxies](https://arxiv.org/abs/9911372v1); [Effects of Baryon Mass Loss on Profiles of Large Galactic Dark Matter Haloes](https://arxiv.org/abs/1202.1527v2); [The joint evolution of baryons and dark matter haloes](https://arxiv.org/abs/0910.4380v3); [Effective power-law dependence of Lyapunov exponents on the central mass in galaxies](https://arxiv.org/abs/1501.05577v1)
+
+**Its takeaways:**
+
+- The CDM model faces challenges in small-scale structures, suggesting possible baryonic effects or alternative dark matter properties.
+- LSB galaxies' rotation curves support dark halos with steep central cusps, but data resolution limits constraints on their density profiles.
+- Baryon mass loss due to feedback mechanisms can alter the inner structure of dark matter halos, affecting their density profiles.
+- Baryons influence the concentration of dark matter halos, with their formation history playing a key role in shaping galaxy structures.
+
+**Next test it wants:** Conduct a detailed analysis of the kinematics of dwarf galaxy stellar streams to test for dark matter subhalo interactions and constrain dark matter properties.
+
+**Datasets it went looking for:** SDSS velocity dispersion profiles for dwarf galaxies; Gaia DR3 stellar stream density maps; LZ dark matter detection limits
+
 ## 2026-12-31 01:22 UTC
 
 **Thinking:** The results suggest dark matter halos may have cores (flat density at the center) with a sharp transition to a steeper outer slope, favoring self-interacting dark matter (SIDM) or supernova feedback mechanisms. However, MOND's overall likelihood is better, but it fails in low-acceleration tests. The ambiguity lies in whether SIDM's core-cusp transition is observable in velocity dispersion profiles or if feedback is the dominant factor.
@@ -1324,25 +1349,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Conduct a detailed analysis of the dark matter halo shapes in LSBGs using the latest observational data to further constrain dark matter properties and interactions.
 
 **Datasets it went looking for:** Gaia DR3 stellar kinematics data; SDSS galaxy rotation curve measurements; Dark matter subhalo detection in galaxy clusters
-
-## 2026-12-29 20:04 UTC
-
-**Thinking:** The data suggests dark matter may have a core-cusp transition, with some evidence for non-thermal support. However, the results are inconsistent across different galaxy types and models. MOND performs better in some aspects but fails in others, indicating a complex interplay between dark matter and gravity.
-
-**Hypothesis:** Dark matter may have a core structure with a sharp transition to a cuspy profile, influenced by non-thermal support and self-interactions.
-
-**What it needs:** Detailed kinematic data from galaxy clusters; High-resolution dark matter distribution maps; Observations of dark matter substructures in dwarf galaxies
-
-**Papers it read:** [Central densities of dark matter halos in FIRE-2 simulations of low-mass galaxies with cold dark matter and self-interacting dark matter](https://arxiv.org/abs/2501.16602v2); [Core-Cusp revisited and Dark Matter Phase Transition Constrained at O(0.1) eV with LSB Rotation Curve](https://arxiv.org/abs/1107.5560v2); [Observation of Non-Equilibrium Phonon Loss Across a Solid-Superfluid Interface](https://arxiv.org/abs/2611.17365v1); [Deployment Is Not Destiny: Robot Recomposition in the Field with Unseen Software, Hardware, and Compute Payloads](https://arxiv.org/abs/2608.11063v1); [Particle Production from Inhomogeneities: the off-shell side of gravitational waves](https://arxiv.org/abs/2606.28297v1); [New Construction of Black Hole Solution in Non-Commutative Geometry and Their Thermodynamic Properties](https://arxiv.org/abs/2603.08971v2); [Dark Photon Searches and Dark Matter Constraints across Laboratory and Astrophysical Scales](https://arxiv.org/abs/2612.16554v1); [Baryon-Enhanced Strong Lensing Signatures of Self-Interacting Dark Matter Subhalos](https://arxiv.org/abs/2611.27249v1); [Bayesian Inference of Fermionic Dark Matter Admixed Neutron Stars Informed by Galaxy Cluster Constraints](https://arxiv.org/abs/2611.16785v1); [Self-interacting Dark Matter signatures from stars extremely magnified by galaxy clusters](https://arxiv.org/abs/2611.14800v1)
-
-**Its takeaways:**
-
-- Dark matter halo central structures in CDM and SIDM models are influenced by baryonic feedback and self-interactions, which can transform cusps into cores, with results dependent on stellar mass.
-- The Bound Dark Matter model proposes a phase transition between relativistic and nonrelativistic dark matter, offering a new framework to explain cored halo profiles through relativistic effects.
-- The study of phonon transmission across solid-superfluid interfaces shows that superfluid helium suppresses phonon signals, which has implications for dark matter detection methods involving superfluid targets.
-- Robotic systems can be reconfigured in real-time to integrate new modular components, enhancing adaptability and enabling distributed resource sharing for compute-constrained systems.
-
-**Next test it wants:** Conduct a detailed analysis of the rotation curves of LSB galaxies using the BDM model to test the phase transition hypothesis and compare it with the observed cored profiles.
-
-**Datasets it went looking for:** Gaia DR3 halo star kinematics; SDSS galaxy rotation curves; Dark Energy Survey dark matter maps
 
