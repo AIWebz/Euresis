@@ -1044,3 +1044,4 @@
 - 2026-12-31 07:07 THINKING: Velocity dispersion profiles in dwarf galaxy cores will show a core-cusp transition at 0.5-1.5 kpc radii, refutable by data showing no such discontinuity in the Sloan Digital Sky Survey's dwarf galaxy — needs: Velocity dispersion measurements of dwarf galaxy cores from Gaia DR3; High-resolution simulations of SIDM in low-mass galaxies; Gamma-ray flux limits from dwarf galaxies with varying dark matter densities — read 2 new arXiv papers (474 s)
 - 2026-12-31 07:09 dark-matter data feeds: 2770 datasets read so far, 5 confirmed relations this slice
 - 2026-12-31 07:21 segment end: 24143 halo shapes tried, 223 beat the standard models on half A (1360 s)
+- 2026-12-31 07:22 segment start (budget 30 min; 24143 halo shapes tried so far)
