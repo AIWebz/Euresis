@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-31 09:57 UTC
+
+**Thinking:** The data suggests a tension between cold dark matter (CDM) cusps and observed core-like structures in galaxy halos, with SIDM and supernova feedback as plausible mediators. MOND's empirical success at low accelerations conflicts with its poor median fit, while dark matter halos remain preferred for individual galaxies. The recurring 'near-flat core with sharp r^-2 outer slope' hints at non-standard halo structures, but replication challenges persist.
+
+**Hypothesis:** Velocity dispersion profiles in dwarf galaxy cores will show a core-cusp transition at 1.2-2.0 kpc radii, refutable by data showing no such discontinuity in the Sculptor dwarf galaxy.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a core-cusp transition at 1.2-2.0 kpc radii, refutable by data showing no such discontinuity in the". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a core-cusp transition at 1.2-2.0 kpc radii, refutable by data showing no such discontinuity in the". Give a different one.
+
+**What it needs:** Velocity dispersion data for Sculptor dwarf galaxy cores; SIDM cross-section constraints from galaxy cluster simulations; Supernova feedback models for low-mass galaxy halos
+
+**Papers it read:** [EDGE -- Dark matter or astrophysics? Breaking dark matter heating degeneracies with HI rotation in faint dwarf galaxies](https://arxiv.org/abs/2309.00041v2); [Lambda-Cold Dark Matter, Stellar Feedback, and the Galactic Halo Abundance Pattern](https://arxiv.org/abs/0501398v2); [Simulations of galaxy cluster mergers with velocity-dependent, rare and frequent self-interactions](https://arxiv.org/abs/2310.07769v2); [Constraining Velocity-dependent Self-Interacting Dark Matter with the Milky Way's dwarf spheroidal galaxies](https://arxiv.org/abs/2007.02958v1)
+
+**Its takeaways:**
+
+- The study suggests that dark matter halos in low-mass dwarf galaxies remain cuspy and are minimally affected by galaxy formation processes, supporting the standard dark matter model but not ruling out alternative explanations.
+- The research demonstrates that the Lambda-Cold Dark Matter (LCDM) model can explain the abundance patterns of the stellar halo and dwarf galaxies, aligning with the chemical evolution and mass accretion histories of the Milky Way.
+- The simulations reveal that velocity-dependent self-interacting dark matter (SIDM) can influence the dynamics of merging galaxy clusters, particularly when considering anisotropic and frequent scattering events, which may help address small-scale issues in the LCDM model.
+- The analysis of dwarf spheroidal galaxies suggests that the anti-correlation between their central dark matter densities and orbital pericenter distances could be explained by self-interacting dark matter, offering a potential signature for SIDM.
+
+**Next test it wants:** Conduct a detailed analysis of the kinematics of dwarf galaxies to further test the predictions of self-interacting dark matter models against observational data.
+
+**Datasets it went looking for:** SDSS velocity dispersion profiles for galaxy clusters; Gaia DR3 dwarf galaxy kinematics; HST halo density maps for low-mass galaxies
+
 ## 2026-12-31 09:26 UTC
 
 **Thinking:** The data suggests a cored dark matter halo structure (sharp transition to r^-2) dominates, favoring SIDM or supernova feedback. However, MOND's failure in velocity dispersion and gamma-ray constraints weakens modified gravity. The core-cusp ambiguity remains, but SIDM's velocity-dependent cross-section aligns with some data.
@@ -1381,29 +1406,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Measure the dark matter density profiles of dwarf galaxies using gravitational lensing to test the effects of baryonic processes on dark matter distribution.
 
 **Datasets it went looking for:** SDSS-DR18 velocity dispersion data; Planck Collaboration cluster mass profiles; Gaia DR3 stellar stream density maps
-
-## 2026-12-30 05:17 UTC
-
-**Thinking:** The results suggest dark matter halos have cores (flat density at centers) with a sharp transition to r^-2 outer slopes, favoring self-interacting dark matter (SIDM) over cold dark matter (CDM) cusps. However, MOND's poor median fit and Newtonian gravity in wide binaries complicate this. The core-cusp transition's environmental dependence (galaxy vs cluster scales) remains ambiguous.
-
-**Hypothesis:** Velocity dispersion profiles in galaxy clusters will show a core-cusp transition at 100-200 kpc radii, inconsistent with SIDM's 0.12 cm²/g cross-section at 198 km/s, refutable by precise kinematic data.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (86% the same words): "The velocity dispersion profiles of galaxy clusters will show a core-cusp transition at 100-200 kpc, inconsistent with SIDM's 0.12 cm²/g cross-section at 198 km". Give a different one.
-
-**Not fixed:** The hypothesis repeats an earlier idea (86% the same words): "The velocity dispersion profiles of galaxy clusters will show a core-cusp transition at 100-200 kpc, inconsistent with SIDM's 0.12 cm²/g cross-section at 198 km". Give a different one.
-
-**What it needs:** Velocity dispersion profiles of galaxy clusters at 100-200 kpc radii; Cross-section measurements of SIDM at varying velocities; Core-cusp transition radii in dwarf galaxies
-
-**Papers it read:** [CROCODILE-SIDM: Tidal Formation of Dark Matter-Deficient Galaxies as a Test Case](https://arxiv.org/abs/2609.09729v1); [MARVELously Dark: the density profile evolution of dwarf halos in velocity-dependent SIDM](https://arxiv.org/abs/2601.23264v3); [TangoSIDM Project: Is the Stellar Mass Tully-Fisher relation consistent with SIDM?](https://arxiv.org/abs/2403.09186v1); [Galactic satellite systems in CDM, WDM and SIDM](https://arxiv.org/abs/2208.07376v3); [Approximating the peculiar velocity distribution of dark matter halos with Tsallis statistics](https://arxiv.org/abs/2608.26572v1); [Searching For Dark Matter Subhalos In the Fermi-LAT Second Source Catalog](https://arxiv.org/abs/1111.2613v1); [Confronting the Diversity Problem: The Limits of Galaxy Rotation Curves as a tool to Understand Dark Matter Profiles](https://arxiv.org/abs/2404.16247v1); [Dark Matter Heating in Evolving Proto-Neutron Stars: A Two-Fluid Approach](https://arxiv.org/abs/2511.07567v2)
-
-**Its takeaways:**
-
-- CROCODILE-SIDM suggests that SIDM can influence the tidal formation of dark matter-deficient galaxies, supporting the possibility of velocity-dependent cross-section models in dark matter simulations.
-- MARVELously Dark indicates that SIDM can produce dark matter cores in dwarf halos, which may help resolve tensions with observations, aligning with findings on dark matter core formation.
-- TangoSIDM shows that SIDM can affect galaxy formation and that the stellar mass Tully-Fisher relation imposes constraints on SIDM models, supporting the need for further testing.
-- Galactic satellite systems in CDM, WDM, and SIDM show structural differences in halos, with SIDM affecting central regions, which aligns with the observed core formation in dark matter halos.
-
-**Next test it wants:** Testing the impact of velocity-dependent cross-section models on the tidal disruption of dwarf galaxies using Gaia data and SIDM simulations.
-
-**Datasets it went looking for:** Velocity dispersion data for Abell 1689; Gaia DR3 stellar stream kinematics; SIDM halo simulations with velocity-dependent cross-sections
 
