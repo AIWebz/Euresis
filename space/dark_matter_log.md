@@ -1118,3 +1118,4 @@
 - 2026-12-31 15:41 THINKING: Velocity dispersion profiles in dwarf galaxy cores will show a sharp transition at 0.5-1.5 kpc radii, inconsistent with SIDM's gradual core formation, refutable by SDSS or Gaia data. — needs: Precise velocity dispersion measurements in dwarf galaxy cores; Constraints on SIDM cross-sections in high-velocity environments; Dark matter halo profiles from galaxy clusters with varying mass — read 6 new arXiv papers (548 s)
 - 2026-12-31 15:41 dark-matter data feeds: 2774 datasets read so far, 0 confirmed relations this slice
 - 2026-12-31 16:02 segment end: 24868 halo shapes tried, 225 beat the standard models on half A (1855 s)
+- 2026-12-31 16:03 segment start (budget 30 min; 24868 halo shapes tried so far)
