@@ -2,6 +2,29 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-31 16:12 UTC
+
+**Thinking:** The results suggest dark matter halos exhibit a core-cusp transition, possibly due to supernova feedback rather than SIDM or MOND. However, the inconsistency between model fits and replication remains ambiguous, with no single theory dominating all datasets.
+
+**Hypothesis:** Supernova feedback-induced core formation in dwarf galaxies will produce velocity dispersion profiles with a discontinuity at 1.5-2.0 kpc, refutable by SDSS data.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (85% the same words): "Supernova feedback-induced core formation in dark matter halos will show a velocity dispersion profile discontinuity at 1.5-2.0 kpc in dwarf galaxies, refutable". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (85% the same words): "Supernova feedback-induced core formation in dark matter halos will show a velocity dispersion profile discontinuity at 1.5-2.0 kpc in dwarf galaxies, refutable". Give a different one.
+
+**What it needs:** Velocity dispersion data for dwarf galaxies beyond 2 kpc; SIDM cross-section constraints in high-velocity environments; Supernova feedback simulation outputs for halo structure
+
+**Papers it read:** [Formation of the Little Red Dots from the Core-collapse of Self-interacting Dark Matter Halos](https://arxiv.org/abs/2503.23710v4); [Revisiting self-interacting dark matter with DESI DR2 baryon acoustic oscillation observations](https://arxiv.org/abs/2610.26877v1)
+
+**Its takeaways:**
+
+- This study suggests that self-interacting dark matter (SIDM) halos can naturally lead to black hole formation in high-concentration halos, which may explain the abundance of little red dots (LRDs) as early active galactic nuclei hosting supermassive BHs.
+- The constraints on SIDM scenarios using BAO and supernova data indicate that the effective annihilation cross section is around -4.32, with implications for the behavior of SIDM as a dark energy component.
+
+**Next test it wants:** Conduct a detailed analysis of the gamma-ray emissions from dwarf galaxies to further test for dark matter annihilation signals, given the lack of excess observed so far.
+
+**Datasets it went looking for:** SDSS DR18 velocity dispersion profiles for dwarf galaxies; Gaia DR3 stellar stream density maps; X-COP cluster velocity dispersion data
+
 ## 2026-12-31 15:41 UTC
 
 **Thinking:** The data suggests a preference for cored dark matter halos with sharp transitions, consistent with supernova feedback-induced core formation. However, MOND's poor fit and the failure of fuzzy dark matter complicate conclusions. The recurring halo shape pattern and SIDM's velocity-dependent cross-sections hint at non-cold dark matter, but replication remains elusive.
@@ -1379,18 +1402,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Investigate the impact of self-interacting dark matter on the formation of small-scale structures using high-resolution simulations and compare with observational data on dwarf galaxy dynamics.
 
 **Datasets it went looking for:** SDSS-IV velocity dispersion data for galaxy clusters; Gaia DR3 velocity profiles of dwarf galaxy cores; HST/James Webb stellar stream density maps
-
-## 2026-12-30 11:26 UTC
-
-**Thinking:** The results suggest dark matter halos may have a core with a sharp transition to a cuspy outer profile, favoring self-interacting dark matter (SIDM) or non-thermal support mechanisms. However, the core-cusp transition remains ambiguous, and MOND's poor median fit complicates alternative gravity explanations. The recurring halo shape pattern hints at SIDM's core formation, but galaxy cluster data could refute this.
-
-**Hypothesis:** The velocity dispersion profile of galaxy clusters above 150 kpc radii will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with a cross-section of 0.12 cm²/g at 198 km/s.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters at radii >150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with". Give a different one. 'Cusp' is used for the outer fall-off; a cusp is at the centre.
-
-**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters at radii >150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with". Give a different one. 'Cusp' is used for the outer fall-off; a cusp is at the centre.
-
-**What it needs:** Velocity dispersion profiles of galaxy clusters beyond 150 kpc; Core-cusp transition radii in dwarf galaxy cores; Dark matter halo density profiles in diverse environments
-
-**Datasets it went looking for:** SDSS galaxy cluster velocity dispersion data; Halo mass function from N-body simulations; Gaia stellar stream density profiles
 
