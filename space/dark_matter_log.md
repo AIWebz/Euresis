@@ -1135,3 +1135,5 @@
 - 2026-12-31 17:33 dark-matter data feeds: 2774 datasets read so far, 0 confirmed relations this slice
 - 2026-12-31 17:56 segment end: 25053 halo shapes tried, 225 beat the standard models on half A (1834 s)
 - 2026-12-31 17:56 segment start (budget 30 min; 25053 halo shapes tried so far)
+- 2026-12-31 18:04 THINKING: SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a core-cusp transition in dwarf galaxy velocity dispersion profiles at 0.5-1.5 kpc radii, detectable in the Sloan Di — needs: Velocity dispersion profiles of dwarf galaxies at 0.5-1.5 kpc radii; SIDM simulations with velocity-dependent cross-sections in galaxy clusters; Cross-section constraints from dwarf galaxy velocity anisotropy — read 9 new arXiv papers (482 s)
+- 2026-12-31 18:04 dark-matter data feeds: 2774 datasets read so far, 0 confirmed relations this slice

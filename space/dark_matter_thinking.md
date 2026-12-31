@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-31 18:04 UTC
+
+**Thinking:** The data suggests dark matter halos may have cores (not cusps) due to SIDM or supernova feedback, but MOND's poor median fit and gamma-ray null results complicate this. The recurring core+sharp outer slope in halo shapes and Gaia-Sausage debris hint at SIDM's role, yet galaxy halves show conflicting preferences.
+
+**Hypothesis:** SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a core-cusp transition in dwarf galaxy velocity dispersion profiles at 0.5-1.5 kpc radii, detectable in the Sloan Digital Sky Survey.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (94% the same words): "SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a core-cusp transition radius of 1.5-2.5 kpc in dwarf galaxies, detectable v". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (94% the same words): "SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a core-cusp transition radius of 1.5-2.5 kpc in dwarf galaxies, detectable v". Give a different one.
+
+**What it needs:** Velocity dispersion profiles of dwarf galaxies at 0.5-1.5 kpc radii; SIDM simulations with velocity-dependent cross-sections in galaxy clusters; Cross-section constraints from dwarf galaxy velocity anisotropy
+
+**Papers it read:** [Beyond the Inner Slope $γ$: A Schwarzschild-based Probe of the Core-Cusp Problem in the Milky Way Dwarf Spheroidal Galaxies](https://arxiv.org/abs/2611.17835v1); [Cusp-to-core transition in low-mass dwarf galaxies induced by dynamical heating of cold dark matter by primordial black holes](https://arxiv.org/abs/1909.07395v3); [Embedding globular clusters in dark matter minihalos solves the cusp-core and timing problems in the Fornax dwarf galaxy](https://arxiv.org/abs/1909.07404v2); [Cusp-to-Core Transition of Dark Matter Halos across Galaxy Mass Scales](https://arxiv.org/abs/2507.22155v2); [Central densities of dark matter halos in FIRE-2 simulations of low-mass galaxies with cold dark matter and self-interacting dark matter](https://arxiv.org/abs/2501.16602v2); [Constraints on Self-Interacting dark matter from relaxed galaxy groups](https://arxiv.org/abs/2307.05880v1); [Gravothermal evolution of dark matter halos with differential elastic scattering](https://arxiv.org/abs/2205.03392v3); [Dark Matter Polytonality: Signatures of Fractional Self-Interacting Dark Matter on Halo Structure](https://arxiv.org/abs/2612.17819v1); [Self-interacting Dark Matter signatures from stars extremely magnified by galaxy clusters](https://arxiv.org/abs/2611.14800v1)
+
+**Its takeaways:**
+
+- This study suggests that using Schwarzschild-based methods can help constrain dark matter density profiles in dwarf spheroidal galaxies, which could refine our understanding of the core-cusp problem.
+- The cusp-to-core transition in dwarf galaxies may be explained by primordial black holes heating cold dark matter, offering an alternative to traditional dark matter models.
+- Embedding globular clusters in dark matter minihalos can resolve both the timing and cusp-core problems in the Fornax dwarf galaxy, implying a dynamic interaction between dark matter and stellar structures.
+- The diversity of dark matter density profiles across galaxy mass scales indicates that the cusp-to-core transition is not universal and may depend on environmental factors.
+
+**Next test it wants:** Conduct a detailed analysis of the kinematic data from the GD-1 stellar stream to determine if the density gap can be attributed to dark subhalo encounters, providing further evidence for dark matter's gravitational influence.
+
+**Datasets it went looking for:** SDSS DR18 velocity dispersion data; Gaia DR3 dwarf galaxy kinematics; Hubble Ultra Deep Field dark matter halo profiles
+
 ## 2026-12-31 17:32 UTC
 
 **Thinking:** The results suggest dark matter halos are cored rather than cuspy, favoring self-interacting dark matter (SIDM) with velocity-dependent cross-sections. However, MOND's poor median fit and the failure of fuzzy dark matter complicate conclusions. The recurring core structure in halo shapes and Gaia-Sausage debris data hint at SIDM's viability, but the ambiguity remains in individual galaxy fits and the lack of definitive gamma-ray signals.
@@ -1392,18 +1417,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Analyze the kinematics of dwarf galaxies to test the predictions of self-interacting dark matter models against observed velocity dispersion profiles.
 
 **Datasets it went looking for:** SDSS-IV velocity dispersion profiles of galaxy clusters; Gaia DR3 stellar stream density maps; HST/James Webb Space Telescope dwarf galaxy mass distributions
-
-## 2026-12-30 13:22 UTC
-
-**Thinking:** The data suggests a preference for dark matter halos with cores over cusps, aligning with self-interacting dark matter (SIDM) models, but MOND/RAR also shows strong total likelihood. The ambiguity lies in reconciling SIDM's core formation with galaxy cluster observations and the lack of definitive evidence for SIDM's cross-section. The recurring halo shape with a sharp core-cusp transition hints at non-thermal support mechanisms, but stellar stream anomalies like GD-1 remain unexplained.
-
-**Hypothesis:** The velocity dispersion profile of galaxy clusters above 150 kpc radii will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with a critical cross-section of 0.12 cm²/g at 198 km/s.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters at radii >150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with". Give a different one.
-
-**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters at radii >150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with". Give a different one.
-
-**What it needs:** Velocity dispersion profiles of galaxy clusters above 150 kpc; Detailed dark matter halo structure in dwarf galaxies; Gaia-Enceladus debris impact on dark matter detection limits
-
-**Datasets it went looking for:** Velocity dispersion profiles of galaxy clusters; Dark matter halo mass distribution in dwarf galaxies
 
