@@ -139403,6 +139403,24 @@
    "median": 6.133,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm Dark Matter Decay #23844": {
+   "expr": "1/(x*(1+x)**2*(1 + x**2/180.0)**(-0.5))",
+   "median": 2.481,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Baryonic Feedback Decay #23845": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x/12.0)**2/200.0)**(-0.7))",
+   "median": 2.573,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(4.47,1.85,0.17)": {
+   "expr": "x**(-0.17)*(1+x**4.47)**((0.17-1.85)/4.47)",
+   "median": 1.626,
+   "ok_A": true,
+   "why": "beats standard models on half A"
   }
  },
  "done": {
