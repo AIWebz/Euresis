@@ -1072,3 +1072,5 @@
 - 2026-12-31 10:19 segment start (budget 30 min; 24398 halo shapes tried so far)
 - 2026-12-31 10:28 THINKING: Velocity dispersion profiles in dwarf galaxy cores will show a core-cusp transition at 1.2-2.0 kpc radii, refutable by data showing no such discontinuity in the Sculptor dwarf galaxy. — needs: Velocity dispersion data for dwarf galaxy cores; Cross-section constraints from velocity-dependent SIDM simulations; High-resolution halo structure surveys of low-mass galaxies — read 5 new arXiv papers (562 s)
 - 2026-12-31 10:28 dark-matter data feeds: 2770 datasets read so far, 0 confirmed relations this slice
+- 2026-12-31 10:46 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.26)*(1+x**3.74)**((0.26-2.04)/3.74) [Zhao (α,β,γ)=(3.74,2.04,0.26)] — half A: 1.613 vs pseudo-isothermal (cored) 1.874; replication half B: 1.196 vs pseudo-isothermal (cored) 1.881 (wins 0.522) [dar-a3b243ada49a] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
+- 2026-12-31 10:50 segment end: 24439 halo shapes tried, 225 beat the standard models on half A (1844 s)
