@@ -2,6 +2,27 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-31 22:21 UTC
+
+**Thinking:** The results suggest dark matter halos may have cores rather than cusps, favoring self-interacting dark matter (SIDM) or supernova feedback mechanisms. However, MOND/modified gravity remains competitive in total likelihood, while SIDM's velocity-dependent cross-section is only marginally consistent. The ambiguity lies in whether core formation is due to SIDM, feedback, or a combination, and whether dark matter truly exists or if modified gravity explains all phenomena.
+
+**Hypothesis:** Supernova feedback creates cores in dark matter halos of 1e10-1e11 solar masses, producing velocity dispersion profiles with a discontinuity at 1.5-2.0 kpc in dwarf galaxies, detectable via Gaia DR3 data.
+
+**What it needs:** Velocity dispersion data from dwarf galaxies at 1.5-2.0 kpc radii; SIDM cross-section constraints from dwarf galaxy simulations; Gaia DR3 stellar stream density maps for dark subhalo encounters
+
+**Papers it read:** [Stringent Constraints on Self-Interacting Dark Matter Using Milky-Way Satellite Galaxies Kinematics](https://arxiv.org/abs/2503.13650v1); [HSTPROMO Internal Proper Motion Kinematics of Dwarf Spheroidal Galaxies: II. Velocity Anisotropy and Dark Matter Cusp Slope of Sculptor](https://arxiv.org/abs/2508.20711v2); [Density spikes near black holes in self-interacting dark matter halos and indirect detection constraints](https://arxiv.org/abs/2012.15050v3); [A Constraint on Dark Matter Self-Interaction from Combined Strong Lensing and Stellar Kinematics in MACS J0138-2155](https://arxiv.org/abs/2508.20179v2)
+
+**Its takeaways:**
+
+- This study suggests that self-interacting dark matter (SIDM) may have different cross-section preferences in ultrafaint and classical dwarf galaxies, which could influence our understanding of dark matter's behavior in different galactic environments.
+- The analysis of Sculptor dwarf spheroidal galaxy's velocity anisotropy and dark matter cusp slope highlights the challenges in determining the mass profile due to uncertainties in galaxy inclination, which is critical for accurate dark matter modeling.
+- The presence of a density spike near black holes in SIDM halos could relax indirect detection constraints on dark matter annihilations, offering new insights into the viability of SIDM as an alternative to CDM.
+- The combined analysis of strong lensing and stellar kinematics in MACS J0138-2155 provides new constraints on SIDM cross-sections, supporting the need for more precise measurements across different scales.
+
+**Next test it wants:** Measure the kinematics of dwarf galaxy stellar streams to test for dark subhalo encounters and assess the impact of dark matter halo structures on tidal forces.
+
+**Datasets it went looking for:** Gaia DR3 velocity dispersion profiles for dwarf galaxies; SDSS galaxy cluster velocity data >150 kpc; LZ dark matter detection limits with Gaia-Enceladus debris
+
 ## 2026-12-31 21:51 UTC
 
 **Thinking:** The results suggest dark matter may have self-interactions (SIDM) with a velocity-dependent cross-section, aligning with the recurring core-cusp transition in halos. However, the ambiguity remains between SIDM, supernova feedback, and MOND. The strongest evidence is the sharp core in halos, but MOND's failure in wide binary tests weakens its case.
@@ -1419,29 +1440,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Conduct a detailed analysis of the GD-1 stellar stream to determine if the density gap at phi1 ~ -20 deg is indeed caused by a dark subhalo encounter, which could provide further evidence for the existence of dark matter substructures.
 
 **Datasets it went looking for:** Gaia DR6 velocity dispersion data; SDSS galaxy cluster velocity profiles; Halo mass distributions in dwarf galaxies
-
-## 2026-12-30 17:48 UTC
-
-**Thinking:** The recurring near-flat core with a sharp r^-2 transition suggests a hybrid model where self-interactions modify halos but do not fully eliminate cusps. MOND's failure in velocity dispersion and gamma-ray data weakens its case, while SIDM's cross-section constraints remain inconsistent. The cusp-core ambiguity persists, but galaxy mass scales may determine dominance of feedback vs. self-interactions.
-
-**Hypothesis:** Velocity dispersion profiles in dwarf galaxy cores will show a sharp transition radius of 0.5-1.5 kpc for SIDM with 0.12 cm²/g cross-section, detectable in Gaia DR6 data.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (93% the same words): "The velocity dispersion profiles of dwarf galaxy cores will show a transition radius of 0.5-1.5 kpc with SIDM's 0.12 cm²/g cross-section, detectable in upcoming". Give a different one.
-
-**Not fixed:** The hypothesis repeats an earlier idea (93% the same words): "The velocity dispersion profiles of dwarf galaxy cores will show a transition radius of 0.5-1.5 kpc with SIDM's 0.12 cm²/g cross-section, detectable in upcoming". Give a different one.
-
-**What it needs:** Velocity dispersion profiles of dwarf galaxy cores; SIDM cross-section constraints at 198 km/s; Galaxy cluster mass scaling relations for core-cusp transitions
-
-**Papers it read:** [The Core-Cusp Problem in Cold Dark Matter Halos and Supernova Feedback: Effects of Oscillation](https://arxiv.org/abs/1206.5412v3); [Embedding globular clusters in dark matter minihalos solves the cusp-core and timing problems in the Fornax dwarf galaxy](https://arxiv.org/abs/1909.07404v2); [Cusp-to-core transition in low-mass dwarf galaxies induced by dynamical heating of cold dark matter by primordial black holes](https://arxiv.org/abs/1909.07395v3); [Fuzzy Dark Matter and Dark Matter Halo Cores](https://arxiv.org/abs/2006.11111v4); [Dwarf Galaxies in Voids: Dark Matter Halos and Gas Cooling](https://arxiv.org/abs/1001.4721v1); [Dwarf Galaxies as Cosmological Probes](https://arxiv.org/abs/1809.07431v2); [On the structure and nature of dark matter halos](https://arxiv.org/abs/9904159v1); [The structure of dark matter halos. Observation versus theory](https://arxiv.org/abs/9703057v1)
-
-**Its takeaways:**
-
-- Abstract 1 suggests that oscillating potentials from gas dynamics can influence dark matter halo structure, which may help explain the core-cusp problem, aligning with findings of cored halos in galaxy simulations.
-- Abstract 2 indicates that dark matter minihalos embedded in globular clusters can resolve the cusp-core and timing problems in Fornax, supporting the idea that dark matter halos can have cores and evolve dynamically.
-- Abstract 3 proposes that primordial black holes can induce cusp-to-core transitions in dwarf galaxies, offering an alternative dark matter candidate that may align with observed halo structures.
-- Abstract 4 highlights that fuzzy dark matter may explain the core-cusp problem by producing flat density cores, which is consistent with observed galaxy halos, though it fails to match some scaling relations.
-
-**Next test it wants:** Conduct a detailed analysis of the kinematics of dwarf galaxy stellar streams to detect the presence of dark matter subhalos, which could provide evidence for the existence of dark matter minihalos or other non-standard dark matter structures.
-
-**Datasets it went looking for:** Gaia DR6 velocity dispersion data; Chandra X-ray galaxy cluster profiles; SDSS galaxy rotation curve catalogs
 
