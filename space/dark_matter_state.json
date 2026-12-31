@@ -149739,31 +149739,6 @@
  "feeds_query": 170,
  "papers": [
   {
-   "id": "2010.02924v2",
-   "title": "The Onset of Gravothermal Core Collapse in Velocity Dependent Self-Interacting Dark Matter Subhaloes",
-   "query": "Velocity-dependent SIDM cross-sections in low-mass systems"
-  },
-  {
-   "id": "2105.05259v3",
-   "title": "Strong lensing signatures of self-interacting dark matter in low-mass halos",
-   "query": "Velocity-dependent SIDM cross-sections in low-mass systems"
-  },
-  {
-   "id": "1208.3025v1",
-   "title": "Cosmological Simulations with Self-Interacting Dark Matter I: Constant Density Cores and Substructure",
-   "query": "Velocity-dependent SIDM cross-sections in low-mass systems"
-  },
-  {
-   "id": "1306.0913v1",
-   "title": "Cold dark matter: controversies on small scales",
-   "query": "Supernova feedback and dark matter halo structure"
-  },
-  {
-   "id": "9911372v1",
-   "title": "Constraints on the Structure of Dark Matter Halos from the Rotation Curves of Low Surface Brightness Galaxies",
-   "query": "Supernova feedback and dark matter halo structure"
-  },
-  {
    "id": "1202.1527v2",
    "title": "Effects of Baryon Mass Loss on Profiles of Large Galactic Dark Matter Haloes",
    "query": "Supernova feedback and dark matter halo structure"
@@ -150737,47 +150712,35 @@
    "id": "2502.03522v2",
    "title": "Towards characterizing dark matter subhalo perturbations in stellar streams with graph neural networks",
    "query": "Dark subhalo mass constraints from stellar streams"
+  },
+  {
+   "id": "2404.01383v1",
+   "title": "Dianoga SIDM: galaxy cluster self-interacting dark matter simulations",
+   "query": "velocity-dependent sidm cross-sections in galaxy clusters"
+  },
+  {
+   "id": "1911.04497v2",
+   "title": "Testing self-interacting dark matter with galaxy warps",
+   "query": "velocity-dependent sidm cross-sections in galaxy clusters"
+  },
+  {
+   "id": "2409.19493v2",
+   "title": "The GD-1 stellar stream perturber as a core-collapsed self-interacting dark matter halo",
+   "query": "stellar stream perturbations in sidm halos"
+  },
+  {
+   "id": "2510.11006v2",
+   "title": "Three Birds with One Stone: Core-Collapsed SIDM Halos as the Common Origin of Dense Perturbers in Lenses, Streams, and Satellites",
+   "query": "stellar stream perturbations in sidm halos"
+  },
+  {
+   "id": "2506.06269v5",
+   "title": "Accurately simulating core-collapse self-interacting dark matter halos",
+   "query": "stellar stream perturbations in sidm halos"
   }
  ],
  "pending_queries": [],
  "thoughts": [
-  {
-   "time": "2026-12-30 12:53",
-   "thinking": "The data suggest dark matter halos exhibit a core-cusp transition with a near-flat central density, aligning with self-interacting dark matter (SIDM) but conflicting with CDM cusps. However, the mixed model preferences and MOND's poor median fit indicate ambiguity. The recurring halo shape with a sharp r^-2 transition hints at non-thermal support or SIDM, but gamma-ray and binary data favor Newtonian gravity.",
-   "hypothesis": "The core-cusp transition radius in dwarf galaxy cores occurs at 0.5-1.5 kpc, detectable via velocity dispersion profiles showing a sharp density discontinuity inconsistent with SIDM's gradual core formation.",
-   "needs": [
-    "Velocity dispersion data for dwarf galaxy cores (PAndAS, RAdOnS)",
-    "SIDM cross-section constraints at velocities <198 km/s",
-    "Core-cusp transition radii in galaxy clusters (SDSS, DESI)"
-   ],
-   "arxiv": [
-    [
-     "2510.05258v1",
-     "Self-interacting dark matter in the center of a Local Group dwarf galaxy and its satellites"
-    ],
-    [
-     "2206.11298v1",
-     "TangoSIDM: Tantalizing models of Self-Interacting Dark Matter"
-    ]
-   ],
-   "wikipedia": "Dark matter halo structure",
-   "takeaways": [
-    "SIDM models produce a central dark matter core in dwarf galaxies, which aligns with some observed halo structures but does not fully explain baryonic differences.",
-    "TangoSIDM explores the impact of dark matter scattering cross sections, showing that velocity-dependent interactions can model core formation and gravothermal core collapse."
-   ],
-   "next_test": "Analyze the kinematics of dwarf galaxy stellar streams to test for dark matter subhalo interactions and core properties.",
-   "dataset_queries": [
-    "velocity dispersion data for dwarf galaxy cores",
-    "core-cusp transition radii in galaxy clusters"
-   ],
-   "model": "Qwen3-8B",
-   "corrected": [
-    "The hypothesis repeats an earlier idea (100% the same words): \"Velocity dispersion profiles in galaxy clusters at radii >150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with\". Give a different one."
-   ],
-   "still_wrong": [
-    "The hypothesis repeats an earlier idea (85% the same words): \"The core-cusp transition radius in galaxy clusters occurs at 50-150 kpc, detectable via velocity dispersion profiles showing a sharp density change at 100 kpc f\". Give a different one."
-   ]
-  },
   {
    "time": "2026-12-30 13:22",
    "thinking": "The data suggests a preference for dark matter halos with cores over cusps, aligning with self-interacting dark matter (SIDM) models, but MOND/RAR also shows strong total likelihood. The ambiguity lies in reconciling SIDM's core formation with galaxy cluster observations and the lack of definitive evidence for SIDM's cross-section. The recurring halo shape with a sharp core-cusp transition hints at non-thermal support mechanisms, but stellar stream anomalies like GD-1 remain unexplained.",
@@ -153736,6 +153699,58 @@
    "still_wrong": [
     "The hypothesis repeats an earlier idea (100% the same words): \"Velocity dispersion profiles in dwarf galaxy cores will show a core-cusp transition at 1.2-2.0 kpc radii, refutable by data showing no such discontinuity in the\". Give a different one."
    ]
+  },
+  {
+   "time": "2026-12-31 17:32",
+   "thinking": "The results suggest dark matter halos are cored rather than cuspy, favoring self-interacting dark matter (SIDM) with velocity-dependent cross-sections. However, MOND's poor median fit and the failure of fuzzy dark matter complicate conclusions. The recurring core structure in halo shapes and Gaia-Sausage debris data hint at SIDM's viability, but the ambiguity remains in individual galaxy fits and the lack of definitive gamma-ray signals.",
+   "hypothesis": "SIDM with a velocity-dependent cross-section of 0.12 cm\u00b2/g at 198 km/s will produce a core-cusp transition in dwarf galaxy velocity dispersion profiles at 0.5-1.5 kpc radii, detectable via SDSS data.",
+   "needs": [
+    "Velocity dispersion profiles in dwarf galaxies with precise radial resolution",
+    "Cross-section constraints from SIDM simulations matching observed core radii",
+    "Gamma-ray emission maps from dwarf galaxies"
+   ],
+   "arxiv": [
+    [
+     "2404.01383v1",
+     "Dianoga SIDM: galaxy cluster self-interacting dark matter simulations"
+    ],
+    [
+     "1911.04497v2",
+     "Testing self-interacting dark matter with galaxy warps"
+    ],
+    [
+     "2409.19493v2",
+     "The GD-1 stellar stream perturber as a core-collapsed self-interacting dark matter halo"
+    ],
+    [
+     "2510.11006v2",
+     "Three Birds with One Stone: Core-Collapsed SIDM Halos as the Common Origin of Dense Perturbers in Lenses, Streams, and Satellites"
+    ],
+    [
+     "2506.06269v5",
+     "Accurately simulating core-collapse self-interacting dark matter halos"
+    ]
+   ],
+   "wikipedia": "Dark matter halo structure",
+   "takeaways": [
+    "SIDM models with velocity-dependent cross sections may explain galaxy cluster properties by affecting dark matter distribution and baryon interactions.",
+    "SIDM can cause galaxy warps due to dark matter self-interactions, allowing constraints on long-range dark matter interactions through observed warping patterns.",
+    "Core-collapsed SIDM halos may explain high-density perturbers in stellar streams like GD-1, offering an alternative to standard CDM predictions.",
+    "Core-collapsed SIDM halos can explain dense perturbers in lenses, streams, and satellites, suggesting a common origin for these structures."
+   ],
+   "next_test": "Analyze the kinematics of GD-1 stellar stream gaps to determine if they align with predictions from core-collapsed SIDM halos.",
+   "dataset_queries": [
+    "SDSS DR18 velocity dispersion data for dwarf galaxies",
+    "Gaia DR5 stellar stream density maps",
+    "LZ dark matter detection limits in high-mass dwarfs"
+   ],
+   "model": "Qwen3-8B",
+   "corrected": [
+    "The hypothesis repeats an earlier idea (87% the same words): \"SIDM with a velocity-dependent cross-section of 0.12 cm\u00b2/g at 198 km/s will produce a core-cusp transition radius of 1.5-2.5 kpc in dwarf galaxy velocity disper\". Give a different one."
+   ],
+   "still_wrong": [
+    "The hypothesis repeats an earlier idea (87% the same words): \"SIDM with a velocity-dependent cross-section of 0.12 cm\u00b2/g at 198 km/s will produce a core-cusp transition radius of 1.5-2.5 kpc in dwarf galaxy velocity disper\". Give a different one."
+   ]
   }
  ],
  "feeds_done_queries": [
@@ -154088,6 +154103,9 @@
   "X-COP cluster velocity dispersion data",
   "Hubble Ultra Deep Field dark matter halo density maps",
   "SDSS DR18 velocity dispersion profiles for Sculptor dwarf galaxy",
-  "LZ detector null results for dark matter annihilation"
+  "LZ detector null results for dark matter annihilation",
+  "SDSS DR18 velocity dispersion data for dwarf galaxies",
+  "Gaia DR5 stellar stream density maps",
+  "LZ dark matter detection limits in high-mass dwarfs"
  ]
 }

@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-31 17:32 UTC
+
+**Thinking:** The results suggest dark matter halos are cored rather than cuspy, favoring self-interacting dark matter (SIDM) with velocity-dependent cross-sections. However, MOND's poor median fit and the failure of fuzzy dark matter complicate conclusions. The recurring core structure in halo shapes and Gaia-Sausage debris data hint at SIDM's viability, but the ambiguity remains in individual galaxy fits and the lack of definitive gamma-ray signals.
+
+**Hypothesis:** SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a core-cusp transition in dwarf galaxy velocity dispersion profiles at 0.5-1.5 kpc radii, detectable via SDSS data.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (87% the same words): "SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a core-cusp transition radius of 1.5-2.5 kpc in dwarf galaxy velocity disper". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (87% the same words): "SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a core-cusp transition radius of 1.5-2.5 kpc in dwarf galaxy velocity disper". Give a different one.
+
+**What it needs:** Velocity dispersion profiles in dwarf galaxies with precise radial resolution; Cross-section constraints from SIDM simulations matching observed core radii; Gamma-ray emission maps from dwarf galaxies
+
+**Papers it read:** [Dianoga SIDM: galaxy cluster self-interacting dark matter simulations](https://arxiv.org/abs/2404.01383v1); [Testing self-interacting dark matter with galaxy warps](https://arxiv.org/abs/1911.04497v2); [The GD-1 stellar stream perturber as a core-collapsed self-interacting dark matter halo](https://arxiv.org/abs/2409.19493v2); [Three Birds with One Stone: Core-Collapsed SIDM Halos as the Common Origin of Dense Perturbers in Lenses, Streams, and Satellites](https://arxiv.org/abs/2510.11006v2); [Accurately simulating core-collapse self-interacting dark matter halos](https://arxiv.org/abs/2506.06269v5)
+
+**Its takeaways:**
+
+- SIDM models with velocity-dependent cross sections may explain galaxy cluster properties by affecting dark matter distribution and baryon interactions.
+- SIDM can cause galaxy warps due to dark matter self-interactions, allowing constraints on long-range dark matter interactions through observed warping patterns.
+- Core-collapsed SIDM halos may explain high-density perturbers in stellar streams like GD-1, offering an alternative to standard CDM predictions.
+- Core-collapsed SIDM halos can explain dense perturbers in lenses, streams, and satellites, suggesting a common origin for these structures.
+
+**Next test it wants:** Analyze the kinematics of GD-1 stellar stream gaps to determine if they align with predictions from core-collapsed SIDM halos.
+
+**Datasets it went looking for:** SDSS DR18 velocity dispersion data for dwarf galaxies; Gaia DR5 stellar stream density maps; LZ dark matter detection limits in high-mass dwarfs
+
 ## 2026-12-31 17:05 UTC
 
 **Thinking:** The results suggest a preference for dark matter halos with cores (not cusps) in galaxies, consistent with self-interacting dark matter (SIDM) but conflicting with standard cold dark matter (CDM). However, MOND/RAR outperforms dark matter models on aggregate data, while individual galaxies often favor dark matter. The recurring core structure in halo shapes and SIDM cross-section constraints hint at a hybrid picture, but the failure of MOND in wide binary tests and gamma-ray searches weakens its case.
@@ -1381,27 +1406,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **What it needs:** Velocity dispersion profiles of galaxy clusters above 150 kpc; Detailed dark matter halo structure in dwarf galaxies; Gaia-Enceladus debris impact on dark matter detection limits
 
 **Datasets it went looking for:** Velocity dispersion profiles of galaxy clusters; Dark matter halo mass distribution in dwarf galaxies
-
-## 2026-12-30 12:53 UTC
-
-**Thinking:** The data suggest dark matter halos exhibit a core-cusp transition with a near-flat central density, aligning with self-interacting dark matter (SIDM) but conflicting with CDM cusps. However, the mixed model preferences and MOND's poor median fit indicate ambiguity. The recurring halo shape with a sharp r^-2 transition hints at non-thermal support or SIDM, but gamma-ray and binary data favor Newtonian gravity.
-
-**Hypothesis:** The core-cusp transition radius in dwarf galaxy cores occurs at 0.5-1.5 kpc, detectable via velocity dispersion profiles showing a sharp density discontinuity inconsistent with SIDM's gradual core formation.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters at radii >150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with". Give a different one.
-
-**Not fixed:** The hypothesis repeats an earlier idea (85% the same words): "The core-cusp transition radius in galaxy clusters occurs at 50-150 kpc, detectable via velocity dispersion profiles showing a sharp density change at 100 kpc f". Give a different one.
-
-**What it needs:** Velocity dispersion data for dwarf galaxy cores (PAndAS, RAdOnS); SIDM cross-section constraints at velocities <198 km/s; Core-cusp transition radii in galaxy clusters (SDSS, DESI)
-
-**Papers it read:** [Self-interacting dark matter in the center of a Local Group dwarf galaxy and its satellites](https://arxiv.org/abs/2510.05258v1); [TangoSIDM: Tantalizing models of Self-Interacting Dark Matter](https://arxiv.org/abs/2206.11298v1)
-
-**Its takeaways:**
-
-- SIDM models produce a central dark matter core in dwarf galaxies, which aligns with some observed halo structures but does not fully explain baryonic differences.
-- TangoSIDM explores the impact of dark matter scattering cross sections, showing that velocity-dependent interactions can model core formation and gravothermal core collapse.
-
-**Next test it wants:** Analyze the kinematics of dwarf galaxy stellar streams to test for dark matter subhalo interactions and core properties.
-
-**Datasets it went looking for:** velocity dispersion data for dwarf galaxy cores; core-cusp transition radii in galaxy clusters
 
