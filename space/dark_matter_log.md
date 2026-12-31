@@ -1092,3 +1092,4 @@
 - 2026-12-31 12:41 segment end: 24599 halo shapes tried, 225 beat the standard models on half A (1791 s)
 - 2026-12-31 12:42 segment start (budget 23 min; 24599 halo shapes tried so far)
 - 2026-12-31 12:51 THINKING: The core-cusp transition radius in dwarf galaxy velocity dispersion profiles occurs at 1.2-1.8 kpc, detectable via Gaia DR3 data, which would refute SIDM's gradual core formation and confirm supernova — needs: Velocity dispersion profiles of dwarf galaxies with precise radial resolution; SIDM cross-section measurements in high-velocity environments; Dark matter halo simulations with supernova feedback included — read 6 new arXiv papers (562 s)
+- 2026-12-31 12:51 dark-matter data feeds: 2770 datasets read so far, 0 confirmed relations this slice
