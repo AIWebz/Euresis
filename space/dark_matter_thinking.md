@@ -2,6 +2,29 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-31 07:07 UTC
+
+**Thinking:** The results suggest a preference for core-dominated halos (SIDM or supernova feedback) over cuspy NFW halos, but MOND/RAR outperforms dark matter models on aggregate data. The core-cusp ambiguity remains unresolved, with no clear consensus on whether dark matter dynamics or baryonic processes dominate halo structure.
+
+**Hypothesis:** Velocity dispersion profiles in dwarf galaxy cores will show a core-cusp transition at 0.5-1.5 kpc radii, refutable by data showing no such discontinuity in the Sloan Digital Sky Survey's dwarf galaxy samples.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (94% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a sharp core-cusp transition at 0.5-1.5 kpc radii, refutable by data showing no such discontinuity ". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (94% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a sharp core-cusp transition at 0.5-1.5 kpc radii, refutable by data showing no such discontinuity ". Give a different one.
+
+**What it needs:** Velocity dispersion measurements of dwarf galaxy cores from Gaia DR3; High-resolution simulations of SIDM in low-mass galaxies; Gamma-ray flux limits from dwarf galaxies with varying dark matter densities
+
+**Papers it read:** [MARVELously Dark: the density profile evolution of dwarf halos in velocity-dependent SIDM](https://arxiv.org/abs/2601.23264v3); [Galactic satellite systems in CDM, WDM and SIDM](https://arxiv.org/abs/2208.07376v3)
+
+**Its takeaways:**
+
+- The study suggests that velocity-dependent self-interacting dark matter (SIDM) can produce dark matter cores in dwarf halos, which may help resolve discrepancies with observations, supporting the idea that SIDM could be a viable alternative to cold dark matter (CDM) in explaining core formation.
+- The research highlights structural differences in halo properties across CDM, WDM, and SIDM models, indicating that SIDM can alter central regions of halos, which may have implications for understanding galaxy formation and dark matter distribution.
+
+**Next test it wants:** Conduct a detailed analysis of the gamma-ray emissions from dwarf galaxies to further constrain dark matter annihilation cross-sections and test SIDM predictions against observational data.
+
+**Datasets it went looking for:** Gaia DR3 velocity dispersion maps for dwarf galaxies; SDSS-IV dark matter halo profiles; Fermi-LAT gamma-ray data for ultrafaint dwarfs
+
 ## 2026-12-31 06:36 UTC
 
 **Thinking:** The results suggest a preference for cored dark matter halos (flat density at centers) over cuspy NFW profiles, with self-interacting dark matter (SIDM) and supernova feedback as potential explanations. However, MOND's poor median fit and gamma-ray null results complicate this. The core-cusp transition remains ambiguous without resolving velocity dispersion profiles in dwarf galaxies.
@@ -1371,30 +1394,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Measure the impact of dark matter on the kinematics of dwarf galaxies using high-resolution simulations and compare with observational data to test the viability of SIDM and other dark matter models.
 
 **Datasets it went looking for:** SDSS-DR18 galaxy cluster velocity dispersion data; Gaia DR3 stellar stream density maps; LZ dark matter detection limits
-
-## 2026-12-30 02:29 UTC
-
-**Thinking:** The recurring core with a sharp transition to r^-2 in halo shapes and SIDM's cross-section consistency suggest dark matter may have cores, but the split results and MOND's poor fit leave ambiguity. The velocity dispersion profiles in galaxy clusters could resolve this, but current data is inconclusive.
-
-**Hypothesis:** The velocity dispersion profiles of galaxy clusters will show a core-cusp transition at 100-200 kpc, inconsistent with SIDM's 0.12 cm²/g cross-section at 198 km/s, refuting self-interacting dark matter as the primary mechanism.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (67% the same words): "Dark matter halos exhibit a core with a sharp density transition at ~10^11 solar masses, detectable via velocity dispersion profiles in galaxy clusters, with SI". Give a different one.
-
-**Not fixed:** The hypothesis repeats an earlier idea (67% the same words): "Dark matter halos exhibit a core with a sharp density transition at ~10^11 solar masses, detectable via velocity dispersion profiles in galaxy clusters, with SI". Give a different one.
-
-**What it needs:** Velocity dispersion profiles of galaxy clusters at 100-200 kpc; SIDM cross-section measurements at varying velocities; Core-cusp transition radii in different halo environments
-
-**Papers it read:** [Velocity dispersion profiles of dwarf spheroidal galaxies with self-interacting ultralight dark matter](https://arxiv.org/abs/2510.15815v2); [Gravothermal collapse of self-interacting dark-matter halos with anisotropic velocity distributions](https://arxiv.org/abs/2510.23705v1); [Constraining Dissipative Dark Matter Self-Interactions](https://arxiv.org/abs/1809.01144v2); [Large scale galactic turbulence: can self-gravity drive the observed HI velocity dispersions?](https://arxiv.org/abs/0810.1741v2); [A general explanation on the correlation of dark matter halo spin with the large scale environment](https://arxiv.org/abs/1703.04726v1); [The abundance and environment of dark matter haloes](https://arxiv.org/abs/1606.01514v1); [Dark Matter Annihilation in the light of EGRET, HEAT, WMAP, INTEGRAL and ROSAT](https://arxiv.org/abs/0811.2767v1); [Statistics of Substructures in Dark Matter Haloes](https://arxiv.org/abs/1111.1911v1)
-
-**Its takeaways:**
-
-- Self-interacting ultralight dark matter models can explain the observed velocity dispersion profiles of dwarf spheroidal galaxies with a negligible repulsive self-interaction, aligning with non-interacting models.
-- Self-interacting dark matter halos can form dense cores at galactic centers due to gravothermal collapse, with the timescale depending on velocity distribution anisotropy.
-- Dissipative dark matter self-interactions can accelerate gravothermal collapse, even when the interaction timescale is longer than the free-fall time of the halo.
-- Turbulent velocity dispersions in galactic disks may be driven by self-gravity, with cooling and star formation playing significant roles in shaping the gaseous medium.
-- Self-interacting dark matter (SIDM) is a viable alternative to CDM, offering solutions to issues like the core-cusp problem, with a Yukawa-type potential mediating interactions.
-
-**Next test it wants:** Investigate the impact of self-interacting dark matter on the velocity dispersion profiles of dwarf spheroidal galaxies using updated observational data and simulations.
-
-**Datasets it went looking for:** SDSS-DR18 galaxy cluster velocity dispersion data; HST/weak lensing halo mass profiles; Euclid mock catalogs for core-cusp analysis
 
