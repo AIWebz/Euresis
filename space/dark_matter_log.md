@@ -1188,3 +1188,5 @@
 - 2026-12-31 23:34 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.03)*(1+x**4.56)**((0.03-2.04)/4.56)*exp(-x/27.6) [Zhao (α,β,γ)=(4.56,2.04,0.03) with cut-off at 27.6 r_s] — half A: 1.543 vs pseudo-isothermal (cored) 1.874; replication half B: 1.604 vs pseudo-isothermal (cored) 1.881 (wins 0.449) [dar-ae1f8bf51956] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
 - 2026-12-31 23:38 segment end: 25856 halo shapes tried, 230 beat the standard models on half A (1772 s)
 - 2026-12-31 23:38 segment start (budget 30 min; 25856 halo shapes tried so far)
+- 2026-12-31 23:47 THINKING: Velocity dispersion profiles in dwarf galaxy cores will show a discontinuity at 1.5-2.0 kpc radii due to SIDM, refutable by no such feature in Gaia DR3 data. — needs: Precise velocity dispersion measurements of dwarf galaxy cores; SIDM cross-section constraints from galaxy clusters; Supernova feedback models linking core radii to halo mass — read 10 new arXiv papers (559 s)
+- 2026-12-31 23:48 dark-matter data feeds: 2783 datasets read so far, 0 confirmed relations this slice
