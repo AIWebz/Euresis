@@ -1089,3 +1089,4 @@
 - 2026-12-31 12:12 segment start (budget 30 min; 24551 halo shapes tried so far)
 - 2026-12-31 12:22 THINKING: Galaxy cluster velocity dispersion profiles above 150 kpc will show a cusp (rho ~ 1/r) if SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s is correct, but no such cusp will be ob — needs: Velocity dispersion measurements in galaxy clusters above 150 kpc; Dark matter self-interaction cross-section in high-velocity regimes; Supernova feedback efficiency in low-mass galaxies — read 12 new arXiv papers (621 s)
 - 2026-12-31 12:22 dark-matter data feeds: 2770 datasets read so far, 0 confirmed relations this slice
+- 2026-12-31 12:41 segment end: 24599 halo shapes tried, 225 beat the standard models on half A (1791 s)
