@@ -1028,3 +1028,4 @@
 - 2026-12-31 05:13 THINKING: Velocity dispersion profiles in dwarf galaxy cores will show a transition radius of 1.5-2.5 kpc where SIDM's 0.12 cm²/g cross-section predicts a sharp core-cusp transition, refutable by data showing g — needs: Velocity dispersion profiles in dwarf galaxy cores at 1-3 kpc radii; SIDM cross-section constraints from galaxy cluster simulations; Dark matter particle mass estimates from fuzzy DM failure in dwarfs — read 7 new arXiv papers (634 s)
 - 2026-12-31 05:16 dark-matter data feeds: 2730 datasets read so far, 0 confirmed relations this slice
 - 2026-12-31 05:26 segment end: 23976 halo shapes tried, 223 beat the standard models on half A (1443 s)
+- 2026-12-31 05:27 segment start (budget 30 min; 23976 halo shapes tried so far)
