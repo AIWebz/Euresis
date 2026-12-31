@@ -1016,3 +1016,5 @@
 - 2026-12-31 03:57 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.26)*(1+x**4.07)**((0.26-2.12)/4.07) [Zhao (α,β,γ)=(4.07,2.12,0.26)] — half A: 1.556 vs pseudo-isothermal (cored) 1.874; replication half B: 1.384 vs pseudo-isothermal (cored) 1.881 (wins 0.493) [dar-7add0e258992] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
 - 2026-12-31 04:02 segment end: 23844 halo shapes tried, 222 beat the standard models on half A (1834 s)
 - 2026-12-31 04:02 segment start (budget 30 min; 23844 halo shapes tried so far)
+- 2026-12-31 04:09 THINKING: SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a core-cusp transition radius of 1.5-2.5 kpc in dwarf galaxy velocity dispersion profiles, detectable in the Gaia DR — needs: Velocity dispersion profiles of dwarf galaxies at 1-3 kpc radii; Precise SIDM cross-section measurements across velocity ranges; Dark subhalo mass distribution in GD-1 streams — read 4 new arXiv papers (438 s)
+- 2026-12-31 04:09 dark-matter data feeds: 2707 datasets read so far, 0 confirmed relations this slice
