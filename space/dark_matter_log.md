@@ -994,3 +994,5 @@
 - 2026-12-31 01:36 segment start (budget 30 min; 23534 halo shapes tried so far)
 - 2026-12-31 01:44 THINKING: Velocity dispersion profiles in dwarf galaxy cores will show a sharp transition from core (flat) to cusp (r^-2) at 0.5-1.5 kpc, refutable by data showing no such discontinuity. — needs: Velocity dispersion measurements in dwarf galaxy cores; SIDM cross-section constraints from galaxy clusters; Supernova feedback models for low-mass galaxies — read 5 new arXiv papers (459 s)
 - 2026-12-31 01:44 dark-matter data feeds: 2704 datasets read so far, 0 confirmed relations this slice
+- 2026-12-31 01:57 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.03)*(1+x**4.06)**((0.03-2.16)/4.06) [Zhao (α,β,γ)=(4.06,2.16,0.03)] — half A: 1.451 vs pseudo-isothermal (cored) 1.874; replication half B: 1.666 vs pseudo-isothermal (cored) 1.881 (wins 0.478) [dar-9875a31ad3cb] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
+- 2026-12-31 02:06 segment end: 23617 halo shapes tried, 219 beat the standard models on half A (1806 s)
