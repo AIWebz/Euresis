@@ -1022,3 +1022,5 @@
 - 2026-12-31 04:32 segment end: 23914 halo shapes tried, 223 beat the standard models on half A (1776 s)
 - 2026-12-31 04:32 segment start (budget 30 min; 23914 halo shapes tried so far)
 - 2026-12-31 04:42 THINKING: Velocity dispersion profiles in dwarf galaxy cores will show a discontinuity at ~1 kpc radii, inconsistent with SIDM's gradual core formation and confirming supernova feedback as the core-cusp transit — needs: Velocity dispersion profiles in dwarf galaxy cores; Dark subhalo mass ranges from GD-1 stream simulations; SIDM cross-section constraints from galaxy cluster data — read 1 new arXiv papers (581 s)
+- 2026-12-31 04:45 dark-matter data feeds: 2720 datasets read so far, 4 confirmed relations this slice
+- 2026-12-31 05:02 segment end: 23946 halo shapes tried, 223 beat the standard models on half A (1801 s)
