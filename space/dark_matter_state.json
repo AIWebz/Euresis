@@ -144323,6 +144323,36 @@
    "median": 2.574,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Fuzzy Wave with Exponential Decay #24668": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x/11.5))**(-0.5)*(1 + exp(-x/13.0))**(-0.5))",
+   "median": 2.48,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm Dark Matter with Polynomial Decay #24669": {
+   "expr": "1/(x*(1+x)**2*(1 + (x/12.0)**2/145.0)**(-0.6)*(1 + (x/13.0)**2/150.0)**(-0.5))",
+   "median": 2.574,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2.28,3.39,0.51)": {
+   "expr": "x**(-0.51)*(1+x**2.28)**((0.51-3.39)/2.28)",
+   "median": 3.314,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Baryonic Feedback-Modified Halo #24671": {
+   "expr": "1/(x*(1+x)**2*(1 + (x/12.5)**2/140.0)**(-0.7)*(1 + exp(-x/11.0))**(-0.5))",
+   "median": 2.519,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1.84,2.04,0.21)": {
+   "expr": "x**(-0.21)*(1+x**1.84)**((0.21-2.04)/1.84)",
+   "median": 2.236,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
@@ -147918,50 +147948,14 @@
   "10.5281/zenodo.23675360G29_38_diffvalues5000yr.csv",
   "10.5281/zenodo.10684613complete.csv",
   "10.5281/zenodo.17313701SV_H_85.csv",
-  "10.5281/zenodo.17313701SV_H_80.csv"
+  "10.5281/zenodo.17313701SV_H_80.csv",
+  "10.5281/zenodo.17632982Expanded Globular Cluster Database - Sheet1 (1).csv",
+  "10.5281/zenodo.24774191beas_rv_members.csv",
+  "10.5281/zenodo.24774191beas_track_polyfits.csv",
+  "10.5281/zenodo.24774191beas_hb_members.csv"
  ],
  "feeds_query": 170,
  "papers": [
-  {
-   "id": "1810.10024v2",
-   "title": "The nature of core formation in dark matter haloes: adiabatic or impulsive?",
-   "query": "SIDM velocity dispersion profiles in dwarf galaxies"
-  },
-  {
-   "id": "0110561v2",
-   "title": "Self-Interacting Dark Matter Halos and the Gravothermal Catastrophe",
-   "query": "SIDM velocity dispersion profiles in dwarf galaxies"
-  },
-  {
-   "id": "2002.11652v1",
-   "title": "Exploring the Self Interacting Dark Matter Properties From Low Redshift Observations",
-   "query": "Self-interaction cross-section constraints at low velocities"
-  },
-  {
-   "id": "1312.3325v3",
-   "title": "Composite strongly interacting dark matter",
-   "query": "Self-interaction cross-section constraints at low velocities"
-  },
-  {
-   "id": "2303.12155v2",
-   "title": "Weakly interacting massive particle cross section limits from LOFAR observations of dwarf spheroidal galaxies",
-   "query": "Self-interaction cross-section constraints at low velocities"
-  },
-  {
-   "id": "0506345v1",
-   "title": "The Dark Halo of NGC 5963 as a Constraint on Dark Matter Self-Interaction at the Low Velocity Regime",
-   "query": "Self-interaction cross-section constraints at low velocities"
-  },
-  {
-   "id": "1812.06891v2",
-   "title": "Evolution of dark matter velocity dispersion",
-   "query": "self-interacting dark matter velocity dispersion profiles"
-  },
-  {
-   "id": "2102.06215v2",
-   "title": "The Cosmological Evolution of Self-interacting Dark Matter",
-   "query": "self-interacting dark matter velocity dispersion profiles"
-  },
   {
    "id": "2011.07718v2",
    "title": "Super Interacting Dark Sector: An Improvement on Self-Interacting Dark Matter via Scaling Relations of Galaxy Clusters",
@@ -148921,68 +148915,50 @@
    "id": "2202.00012v2",
    "title": "A Critical Assessment of Solutions to the Galaxy Diversity Problem",
    "query": "SIDM core formation feedback mechanisms"
+  },
+  {
+   "id": "2407.03614v2",
+   "title": "A universal scaling relation incorporating the cusp-to-core transition of dark matter haloes",
+   "query": "core-cusp transition in galaxy clusters with velocity-dependent cross-sections"
+  },
+  {
+   "id": "2611.15335v1",
+   "title": "Discrete Supernovae and the Limits of Continuous Models in Low-Mass Dark Matter Halos",
+   "query": "supernova feedback effects on dark matter halo formation"
+  },
+  {
+   "id": "0807.2548v1",
+   "title": "Effects of SN Feedback on the Dark Matter Distribution",
+   "query": "supernova feedback effects on dark matter halo formation"
+  },
+  {
+   "id": "1106.2864v1",
+   "title": "The core-cusp problem in cold dark matter halos and supernova feedback: Effects of Mass Loss",
+   "query": "supernova feedback effects on dark matter halo formation"
+  },
+  {
+   "id": "2510.23705v1",
+   "title": "Gravothermal collapse of self-interacting dark-matter halos with anisotropic velocity distributions",
+   "query": "velocity anisotropy in SIDM halos"
+  },
+  {
+   "id": "1705.00623v2",
+   "title": "The structure and assembly history of cluster-size haloes in Self-Interacting Dark Matter",
+   "query": "velocity anisotropy in SIDM halos"
+  },
+  {
+   "id": "2407.05899v2",
+   "title": "The accreted stellar haloes of Milky Way-mass galaxies as a probe of the nature of the dark matter",
+   "query": "velocity anisotropy in SIDM halos"
+  },
+  {
+   "id": "2010.08562v1",
+   "title": "The impact of inelastic self-interacting dark matter on the dark matter structure of a Milky Way halo",
+   "query": "velocity anisotropy in SIDM halos"
   }
  ],
  "pending_queries": [],
  "thoughts": [
-  {
-   "time": "2026-12-30 09:03",
-   "thinking": "The results suggest dark matter halos may have cores with sharp transitions to cusps, consistent with self-interacting dark matter (SIDM) but conflicting with cold dark matter (CDM) cusps. However, MOND/modified gravity still shows some traction in rotation curves, and SIDM's cross-section remains unproven. The ambiguity lies in reconciling core formation with galaxy-scale dynamics and ruling out non-thermal support mechanisms.",
-   "hypothesis": "Velocity dispersion profiles in galaxy clusters at radii >150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with a 0.12 cm\u00b2/g cross-section at 198 km/s.",
-   "needs": [
-    "Velocity dispersion data for galaxy clusters beyond 150 kpc",
-    "Core-cusp transition radii in dwarf galaxies with stellar mass scaling",
-    "Dark matter subhalo mass distributions from GD-1 stream analysis"
-   ],
-   "arxiv": [
-    [
-     "2612.33782v1",
-     "Self-Interacting Dark Matter in the First Billion Years"
-    ],
-    [
-     "2601.17118v2",
-     "An Enhanced Isothermal Jeans Approach to Constraining Dark Matter Self-Interactions from Galactic Kinematics"
-    ],
-    [
-     "2008.08464v2",
-     "Galactic Center constraints on self-interacting sterile neutrinos from fermionic dark matter (\"ino\") models"
-    ],
-    [
-     "2307.05880v1",
-     "Constraints on Self-Interacting dark matter from relaxed galaxy groups"
-    ],
-    [
-     "2602.01543v2",
-     "Partial Relief of the Hubble Tension and a Natural Self-Interacting Dark Matter Candidate From Staged Symmetry Breaking"
-    ],
-    [
-     "2407.04004v1",
-     "Constraints on self-interaction cross-sections of dark matter in universal bound states from direct detection"
-    ]
-   ],
-   "wikipedia": "Dark matter substructure",
-   "takeaways": [
-    "SIDM simulations show that self-interactions affect halo structure and substructure early in the universe, which aligns with findings on halo shape and density profiles.",
-    "Improved models for SIDM halos using galaxy rotation curves suggest that velocity-dependent cross sections can be constrained, supporting the possibility of self-interacting dark matter.",
-    "Constraints on sterile neutrino dark matter from galactic centers indicate interactions via a massive mediator, which could modify existing bounds on dark matter production mechanisms.",
-    "X-ray observations of galaxy groups provide constraints on SIDM cross-sections, suggesting a non-zero central value for the cross-section per unit mass."
-   ],
-   "next_test": "Conduct a detailed analysis of the X-ray data from relaxed galaxy groups to refine the constraints on SIDM cross-sections and compare with the predicted values from the simulations.",
-   "dataset_queries": [
-    "velocity dispersion profiles of galaxy clusters from SDSS or eROSITA",
-    "stellar stream density gap measurements from Gaia DR3",
-    "dark matter halo mass functions from N-body simulations"
-   ],
-   "model": "Qwen3-8B",
-   "corrected": [
-    "The hypothesis repeats an earlier idea (100% the same words): \"Velocity dispersion profiles in galaxy clusters at radii >150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with\". Give a different one.",
-    "'Cusp' is used for the outer fall-off; a cusp is at the centre."
-   ],
-   "still_wrong": [
-    "The hypothesis repeats an earlier idea (100% the same words): \"Velocity dispersion profiles in galaxy clusters at radii >150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with\". Give a different one.",
-    "'Cusp' is used for the outer fall-off; a cusp is at the centre."
-   ]
-  },
   {
    "time": "2026-12-30 09:38",
    "thinking": "The recurring core structure with a sharp r^-2 transition suggests SIDM's self-interactions might explain galaxy halos, but MOND's poor fit and Newtonian gravity in wide binaries complicate conclusions. The mixed cusp/core preferences and failed fuzzy dark matter predictions highlight the need for clearer tests.",
@@ -151897,6 +151873,70 @@
    "still_wrong": [
     "The hypothesis repeats an earlier idea (88% the same words): \"Velocity dispersion profiles in galaxy clusters above 150 kpc will show a core-cusp transition at 100-200 kpc, detectable via SDSS data, contradicting NFW's cus\". Give a different one."
    ]
+  },
+  {
+   "time": "2026-12-31 13:44",
+   "thinking": "The data suggests a preference for dark matter halos with cores over cusps, but MOND/RAR's total likelihood is higher. The recurring core structure in halo shapes and SIDM's velocity-dependent cross-section align with core formation, but individual galaxy fits remain ambiguous. Supernova feedback might explain some core-cusp transitions, but its role is unclear.",
+   "hypothesis": "The velocity dispersion profiles in galaxy clusters will show a core-cusp transition at 150-200 kpc radii, inconsistent with SIDM's 0.12 cm\u00b2/g cross-section at 198 km/s, refuting its ability to produce such transitions in massive halos.",
+   "needs": [
+    "Detailed velocity dispersion profiles of galaxy clusters",
+    "Supernova feedback models for dark matter halo structure",
+    "High-resolution density maps of dwarf galaxy cores"
+   ],
+   "arxiv": [
+    [
+     "2407.03614v2",
+     "A universal scaling relation incorporating the cusp-to-core transition of dark matter haloes"
+    ],
+    [
+     "2611.15335v1",
+     "Discrete Supernovae and the Limits of Continuous Models in Low-Mass Dark Matter Halos"
+    ],
+    [
+     "0807.2548v1",
+     "Effects of SN Feedback on the Dark Matter Distribution"
+    ],
+    [
+     "1106.2864v1",
+     "The core-cusp problem in cold dark matter halos and supernova feedback: Effects of Mass Loss"
+    ],
+    [
+     "2510.23705v1",
+     "Gravothermal collapse of self-interacting dark-matter halos with anisotropic velocity distributions"
+    ],
+    [
+     "1705.00623v2",
+     "The structure and assembly history of cluster-size haloes in Self-Interacting Dark Matter"
+    ],
+    [
+     "2407.05899v2",
+     "The accreted stellar haloes of Milky Way-mass galaxies as a probe of the nature of the dark matter"
+    ],
+    [
+     "2010.08562v1",
+     "The impact of inelastic self-interacting dark matter on the dark matter structure of a Milky Way halo"
+    ]
+   ],
+   "wikipedia": "Core-Cusp Problem",
+   "takeaways": [
+    "The scaling relations of dark matter haloes suggest a need for more comprehensive exploration to understand their physical properties and correlations.",
+    "Discrete supernovae in low-mass dark matter halos may significantly affect gas dynamics, challenging continuous feedback models.",
+    "Supernova feedback influences the dark matter distribution, particularly in the inner regions of halos, affecting density profiles.",
+    "Supernova feedback and mass loss can resolve the core-cusp problem in cold dark matter halos by altering the gravitational potential."
+   ],
+   "next_test": "Investigate the impact of varying supernova feedback models on dark matter halo density profiles using high-resolution cosmological simulations.",
+   "dataset_queries": [
+    "SDSS velocity dispersion profiles for galaxy clusters",
+    "Gaia DR3 data on dwarf galaxy velocity dispersions",
+    "HST density maps of dwarf galaxy cores"
+   ],
+   "model": "Qwen3-8B",
+   "corrected": [
+    "The hypothesis repeats an earlier idea (94% the same words): \"Velocity dispersion profiles in galaxy clusters will show a core-cusp transition at 150-200 kpc radii, inconsistent with SIDM's 0.12 cm\u00b2/g cross-section at 198 \". Give a different one."
+   ],
+   "still_wrong": [
+    "The hypothesis repeats an earlier idea (94% the same words): \"Velocity dispersion profiles in galaxy clusters will show a core-cusp transition at 150-200 kpc radii, inconsistent with SIDM's 0.12 cm\u00b2/g cross-section at 198 \". Give a different one."
+   ]
   }
  ],
  "feeds_done_queries": [
@@ -152234,6 +152274,8 @@
   "IllustrisTNG dark matter halo profiles with feedback",
   "Sloan Digital Sky Survey velocity profiles for low-mass galaxies",
   "Gaia DR3 cluster kinematics",
-  "Fermi LAT dwarf galaxy gamma-ray data"
+  "Fermi LAT dwarf galaxy gamma-ray data",
+  "Gaia DR3 data on dwarf galaxy velocity dispersions",
+  "HST density maps of dwarf galaxy cores"
  ]
 }
