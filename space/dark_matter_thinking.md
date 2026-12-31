@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2026-12-31 10:59 UTC
+
+**Thinking:** The recurring winner in halo structure (near-flat core with sharp r^-2 transition) suggests dark matter may not strictly follow NFW or SIDM predictions. MOND's poor median fit and Newtonian gravity in wide binaries favor real dark matter, but its annihilation signals are absent. The cusp-core ambiguity remains unresolved, with SIDM and supernova feedback as possible mediators.
+
+**Hypothesis:** Velocity dispersion profiles in dwarf galaxy cores will show a core-cusp transition at 1.2-2.0 kpc radii, refutable by data showing no such discontinuity in the Sculptor dwarf galaxy.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a core-cusp transition at 1.2-2.0 kpc radii, refutable by data showing no such discontinuity in the". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a core-cusp transition at 1.2-2.0 kpc radii, refutable by data showing no such discontinuity in the". Give a different one.
+
+**What it needs:** Velocity dispersion data for Sculptor dwarf galaxy cores; Cross-section constraints for SIDM in low-mass galaxies; Annihilation line spectra from dwarf galaxies
+
+**Papers it read:** [Dark Matter Halos as Particle Colliders: A Unified Solution to Small-Scale Structure Puzzles from Dwarfs to Clusters](https://arxiv.org/abs/1508.03339v1); [Realization of Sneutrino Self-interacting Dark Matter in the Focus Point Supersymmetry](https://arxiv.org/abs/1804.00277v2); [Production of dark-matter bound states in the early universe by three-body recombination](https://arxiv.org/abs/1806.00609v2); [Mass-Dependent Dark Matter Deficit from Inelastic Scattering](https://arxiv.org/abs/2609.29114v1); [On Dark Matter Self-interaction via Single Neutrino Exchange Potential](https://arxiv.org/abs/2310.10743v1); [Bounds on velocity-dependent dark matter-proton scattering from Milky Way satellite abundance](https://arxiv.org/abs/2010.02936v3); [Organization of spatially localized structures near a codimension-three cusp-Turing bifurcation](https://arxiv.org/abs/2208.04009v1); [Morphogenesis of defects and tactoids during isotropic-nematic phase transition in self-assembled lyotropic chromonic liquid crystals](https://arxiv.org/abs/1303.6239v1); [Dynamical $\mathbb{Z}_{2}$ Skin Channels and Effective Loschmidt Cusps](https://arxiv.org/abs/2604.12450v3); [Ideal glass-glass transitions and logarithmic decay of correlations in a simple system](https://arxiv.org/abs/9805392v1)
+
+**Its takeaways:**
+
+- Self-interacting dark matter (SIDM) may explain small-scale structure puzzles across scales, aligning with observed dark matter halo properties and providing a model for particle physics parameters.
+- Sneutrino self-interacting dark matter in focus point supersymmetry offers a framework for dark matter interactions but faces challenges in direct detection due to spin-independent cross sections.
+- Resonant short-range interactions in dark matter can explain the observed self-interaction cross sections, with specific predictions for dark matter mass and scattering length.
+- Inelastic scattering of dark matter can account for mass-dependent dark matter deficits in galaxies, with specific mediator interactions and velocity-dependent scattering dynamics.
+
+**Next test it wants:** Analyze the kinematics of dwarf galaxy satellites to test for dark matter substructure interactions and compare with SIDM predictions.
+
+**Datasets it went looking for:** SDSS velocity dispersion profiles; Gaia DR3 stellar stream data; Fermi-LAT dwarf galaxy gamma-ray maps
+
 ## 2026-12-31 10:28 UTC
 
 **Thinking:** The results suggest dark matter halos may have cores (not cusps) due to self-interactions or supernova feedback, but this is ambiguous. MOND's poor median fit contrasts with its better total likelihood, yet wide binaries and gamma rays favor dark matter over modified gravity. The recurring halo shape winner hints at a core-cusp transition, but replication failures complicate conclusions.
@@ -1382,29 +1407,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Analyze the kinematics of stellar streams and subhalos for signs of dark matter self-interactions using Gaia and lensing data.
 
 **Datasets it went looking for:** Gaia DR3 velocity dispersion profiles; SDSS galaxy cluster velocity data; Dark matter halo density profiles in dwarfs
-
-## 2026-12-30 06:15 UTC
-
-**Thinking:** The results suggest dark matter halos may have cores with sharp transitions to r^-2, favoring self-interacting dark matter (SIDM) over collisionless CDM. However, MOND's mixed performance and SIDM's unresolved cross-sections leave ambiguity. The recurring core structure in halo shapes and Gaia debris data hint at SIDM, but velocity dispersion profiles in galaxy clusters remain critical to confirm.
-
-**Hypothesis:** Velocity dispersion profiles in galaxy clusters will show a core-cusp transition at 150-200 kpc radii, inconsistent with SIDM's 0.12 cm²/g cross-section at 198 km/s, refuting its viability in large-scale structures.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters will show a core-cusp transition at 150-200 kpc radii, inconsistent with SIDM's 0.12 cm²/g cross-section at 198 ". Give a different one.
-
-**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters will show a core-cusp transition at 150-200 kpc radii, inconsistent with SIDM's 0.12 cm²/g cross-section at 198 ". Give a different one.
-
-**What it needs:** Velocity dispersion data for galaxy clusters at 100-300 kpc radii; Subhalo mass distribution in GD-1 streams; SIDM cross-section measurements at varying velocities
-
-**Papers it read:** [Observable tests of self-interacting dark matter in galaxy clusters: cosmological simulations with SIDM and baryons](https://arxiv.org/abs/1810.05649v2); [Cosmic Structures in CDM and SIDM](https://arxiv.org/abs/2608.13070v1); [Constraining the cross-section of dark matter with giant radial arcs in galaxy clusters](https://arxiv.org/abs/2006.08596v2); [Gravothermal collapse and the diversity of galactic rotation curves](https://arxiv.org/abs/2407.15005v2); [Axionic extension of the Einstein-aether theory: How does dynamic aether regulate the state of axionic dark matter?](https://arxiv.org/abs/1804.10054v2); [Astrophysical uncertainties on the local dark matter distribution and direct detection experiments](https://arxiv.org/abs/1703.10102v2); [Velocity Dependent Dark Matter Interactions in Single-Electron Resolution Semiconductor Detectors with Directional Sensitivity](https://arxiv.org/abs/1903.08654v1); [Production of dark-matter bound states in the early universe by three-body recombination](https://arxiv.org/abs/1806.00609v2)
-
-**Its takeaways:**
-
-- SIDM simulations show that changes in dark matter distribution do not significantly affect gas or star distribution in galaxy clusters, suggesting limitations in using these observables to constrain SIDM properties.
-- SIDM is proposed as a solution to small-scale discrepancies in the standard ΛCDM model, offering alternative structure formation mechanisms that could address observed anomalies.
-- Giant radial arcs in galaxy clusters can be used to constrain the cross-section of dark matter, with SIDM models showing potential for explaining observed lensing features.
-- Strong SIDM self-interactions can enhance the diversity of galactic rotation curves, aligning with observations of varying halo densities in dwarf galaxies.
-
-**Next test it wants:** Conduct a detailed analysis of the gravitational lensing effects in galaxy clusters to further constrain the cross-section of dark matter using public datasets.
-
-**Datasets it went looking for:** SDSS-IV velocity dispersion maps; HST GD-1 stream subhalo simulations; Euclid dark matter halo catalogs
 
