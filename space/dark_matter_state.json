@@ -145757,6 +145757,24 @@
    "median": 9.374,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Fuzzy Wave with Exponential Decay #24907": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x/13.0))**(-0.5)*(1 + (x/15.0)**2/170.0)**(-0.7))",
+   "median": 2.519,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm Dark Matter with Polynomial Decay #24908": {
+   "expr": "1/(x*(1+x)**2*(1 + (x/14.0)**2/160.0)**(-0.8)*(1 + exp(-x/12.0))**(-0.5))",
+   "median": 2.519,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Baryonic Feedback with Log Decay #24909": {
+   "expr": "1/(x*(1+x)**2*(1 + log(1 + x/13.0)**2/160.0)**(-0.7)*(1 + exp(-x/14.0))**(-0.5))",
+   "median": 2.519,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
