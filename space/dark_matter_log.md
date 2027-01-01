@@ -1361,3 +1361,4 @@
 - 2027-01-01 17:20 segment start (budget 30 min; 28943 halo shapes tried so far)
 - 2027-01-01 17:29 THINKING: Supernova feedback-induced core formation in dark matter halos will produce a 15% lower velocity dispersion in dwarf galaxy outskirts at 1.5-2.0 kpc radii compared to NFW models, detectable via Gaia D — needs: Gaia DR3 kinematic data for dwarf galaxy outskirts; SIDM cross-section measurements at 198 km/s; Velocity dispersion profiles of dwarf galaxies at 1.5-2.0 kpc — read 6 new arXiv papers (536 s)
 - 2027-01-01 17:29 dark-matter data feeds: 2814 datasets read so far, 0 confirmed relations this slice
+- 2027-01-01 17:50 segment end: 29022 halo shapes tried, 251 beat the standard models on half A (1813 s)
