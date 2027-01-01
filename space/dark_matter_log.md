@@ -1296,3 +1296,5 @@
 - 2027-01-01 10:47 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.17)*(1+x**5.13)**((0.17-1.92)/5.13) [Zhao (α,β,γ)=(5.13,1.92,0.17)] — half A: 1.412 vs pseudo-isothermal (cored) 1.874; replication half B: 1.145 vs pseudo-isothermal (cored) 1.881 (wins 0.609) [dar-7e6597d12b55] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
 - 2027-01-01 10:54 segment end: 27673 halo shapes tried, 243 beat the standard models on half A (1794 s)
 - 2027-01-01 10:55 segment start (budget 23 min; 27673 halo shapes tried so far)
+- 2027-01-01 11:01 THINKING: Galaxy cluster outskirts will show a 12% excess of substructure density at radii >2.0 Mpc, detectable via X-COP data, refutable by no such feature. — needs: Subhalo mass function in galaxy clusters; Cross-section constraints at low velocities; Supernova feedback efficiency in massive halos — read 7 new arXiv papers (392 s)
+- 2027-01-01 11:01 dark-matter data feeds: 2810 datasets read so far, 0 confirmed relations this slice

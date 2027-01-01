@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2027-01-01 11:01 UTC
+
+**Thinking:** The data strongly favor cored halos over cuspy NFW profiles, with SIDM and supernova feedback as potential mechanisms. However, MOND's poor fit and mixed model comparisons highlight unresolved tensions. The recurring core-cusp transition suggests environmental or non-cold dark matter effects, but replication remains elusive.
+
+**Hypothesis:** Galaxy cluster outskirts will show a 12% excess of substructure density at radii >2.0 Mpc, detectable via X-COP data, refutable by no such feature.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (83% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a discontinuity at 1.5-2.0 kpc radii due to SIDM, refutable by no such feature in Gaia DR3 data.". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (60% the same words): "The velocity dispersion profiles of galaxy cluster outskirts will show a 10% radial velocity anisotropy discrepancy at radii >150 kpc, detectable via SDSS data,". Give a different one.
+
+**What it needs:** Subhalo mass function in galaxy clusters; Cross-section constraints at low velocities; Supernova feedback efficiency in massive halos
+
+**Papers it read:** [The Signatures of Self-Interacting Dark Matter and Subhalo Disruption on Cluster Substructure](https://arxiv.org/abs/2106.08292v1); [New Cold Dark Matter Crisis Revealed by Multiscale Cluster Lensing](https://arxiv.org/abs/2601.07909v3); [The BUFFALO Survey : The Subhalo Mass Function for Abell 2744 with Strong+Weak Gravitational Lensing](https://arxiv.org/abs/2610.08919v1); [Effects of Supernova Feedback on the Formation of Galaxies](https://arxiv.org/abs/0808.2718v2); [Predicting the frequencies of young and of tiny galaxies](https://arxiv.org/abs/1103.5349v1); [Feedback from Massive YSOs and Massive Stars](https://arxiv.org/abs/1012.1373v1); [Star formation in high redshift galaxies including Supernova feedback: effect on stellar mass and luminosity functions](https://arxiv.org/abs/1401.7675v1)
+
+**Its takeaways:**
+
+- Subhalo disruption in SIDM models can reconcile satellite galaxy populations with CDM, but inner structures remain distinct.
+- Subhalo mass functions and truncation radii align with CDM predictions, but density profiles and radial distributions show discrepancies.
+- The subhalo mass function in Abell 2744 supports CDM-like properties, but further analysis is needed to confirm.
+- SN feedback significantly influences galaxy formation, regulating star formation and allowing disk formation at late times.
+
+**Next test it wants:** Conduct a detailed analysis of the gravitational lensing data from Abell 2744 to further constrain the subhalo mass function and density profiles, comparing with both CDM and SIDM models.
+
+**Datasets it went looking for:** X-COP cluster subhalo catalogs; SDSS luminous red galaxy velocities; Planck cosmic microwave background lensing
+
 ## 2027-01-01 10:32 UTC
 
 **Thinking:** The results imply dark matter halos may have cores from supernova feedback, but SIDM's velocity-dependent cross-section fails to match observed galaxy cores. MOND's failure in gamma-ray and binary star tests weakens it, but the recurring halo shape with a sharp core-cusp transition remains unexplained. The ambiguity lies in whether feedback or SIDM dominates core formation.
@@ -1441,29 +1466,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Conduct a detailed analysis of the gamma-ray emissions from dwarf galaxies to further constrain dark matter annihilation cross-sections and test SIDM predictions against observational data.
 
 **Datasets it went looking for:** Gaia DR3 velocity dispersion maps for dwarf galaxies; SDSS-IV dark matter halo profiles; Fermi-LAT gamma-ray data for ultrafaint dwarfs
-
-## 2026-12-31 06:36 UTC
-
-**Thinking:** The results suggest a preference for cored dark matter halos (flat density at centers) over cuspy NFW profiles, with self-interacting dark matter (SIDM) and supernova feedback as potential explanations. However, MOND's poor median fit and gamma-ray null results complicate this. The core-cusp transition remains ambiguous without resolving velocity dispersion profiles in dwarf galaxies.
-
-**Hypothesis:** Velocity dispersion profiles in dwarf galaxy cores will show a sharp core-cusp transition at 0.5-1.5 kpc radii, refutable by data showing no such discontinuity in the Sloan Digital Sky Survey.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (93% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a sharp transition from core (flat) to cusp (r^-2) at 0.5-1.5 kpc, refutable by data showing no suc". Give a different one.
-
-**Not fixed:** The hypothesis repeats an earlier idea (93% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a sharp transition from core (flat) to cusp (r^-2) at 0.5-1.5 kpc, refutable by data showing no suc". Give a different one.
-
-**What it needs:** Velocity dispersion profiles in dwarf galaxy cores; Core-cusp transition constraints in galaxy clusters; SIDM cross-section velocity dependencies at 198 km/s
-
-**Papers it read:** [Constraint on the velocity dependent dark matter annihilation cross section from Fermi-LAT observations of dwarf galaxies](https://arxiv.org/abs/1601.02181v2); [Constraint on the velocity dependent dark matter annihilation cross section from gamma-ray and kinematic observations of ultrafaint dwarf galaxies](https://arxiv.org/abs/1711.04696v2); [Thermal conduction by dark matter with velocity and momentum-dependent cross-sections](https://arxiv.org/abs/1311.2074v2); [Limits on Collisional Dark Matter from Elliptical Galaxies in Clusters](https://arxiv.org/abs/0010436v2); [Cosmological simulations of the same spiral galaxy: satellite properties, the role of baryonic physics and star formation history in shaping dark matter cores/cusps](https://arxiv.org/abs/2509.07470v1); [Hydrodynamic methods and sub-resolution models for cosmological simulations](https://arxiv.org/abs/2502.06954v1); [Fuzzy Gasoline: Cosmological hydrodynamical simulations of dwarf galaxy formation with Fuzzy Dark Matter](https://arxiv.org/abs/2411.09733v1); [Lyman-$α$ forest power spectrum and its cross-correlation with dark matter halos in different astrophysical models](https://arxiv.org/abs/2410.16740v1)
-
-**Its takeaways:**
-
-- The velocity-dependent dark matter annihilation cross section constraints from dwarf galaxies suggest that the observed gamma-ray data may not support dark matter annihilation scenarios, aligning with the lack of gamma-ray excess in dwarf galaxies.
-- The velocity-dependent dark matter annihilation cross section constraints from ultrafaint dwarf galaxies indicate that the kinematic data combined with gamma-ray observations can refine the constraints on dark matter models, which is consistent with the lack of gamma-ray excess in dwarf galaxies.
-- The thermal conduction by dark matter with velocity and momentum-dependent cross-sections implies that dark matter interactions could influence galactic dynamics, but this is not directly supported by the observed galaxy structures and rotation curves.
-- The constraints on collisional dark matter from elliptical galaxies in clusters suggest that self-interacting dark matter may be excluded if it leads to inconsistencies with observed galaxy dynamics, which aligns with the findings of cored halos in some galaxies.
-
-**Next test it wants:** Analyze the impact of self-interacting dark matter on the observed stellar streams and density gaps, such as GD-1, to test the consistency of dark matter models with galactic structure formation.
-
-**Datasets it went looking for:** SDSS velocity dispersion profiles for dwarf galaxies; Gaia DR3 halo velocity dispersion data; Chandra/XMM-Newton galaxy cluster core density maps
 
