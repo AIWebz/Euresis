@@ -1406,3 +1406,5 @@
 - 2027-01-01 21:52 dark-matter data feeds: 2821 datasets read so far, 0 confirmed relations this slice
 - 2027-01-01 22:14 segment end: 29696 halo shapes tried, 257 beat the standard models on half A (1781 s)
 - 2027-01-01 22:15 segment start (budget 30 min; 29696 halo shapes tried so far)
+- 2027-01-01 22:23 THINKING: SIDM with velocity-dependent cross-sections will produce a 15% reduction in substructure density in galaxy cluster outskirts at radii >2.0 Mpc, detectable via X-ray gas distribution in SDSS data. — needs: Velocity-dependent SIDM cross-section parameters for cluster outskirts; Substructure density measurements in galaxy clusters; X-ray gas distribution maps for cluster outskirts — read 5 new arXiv papers (514 s)
+- 2027-01-01 22:23 dark-matter data feeds: 2821 datasets read so far, 0 confirmed relations this slice
