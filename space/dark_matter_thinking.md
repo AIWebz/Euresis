@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2027-01-01 21:23 UTC
+
+**Thinking:** The data consistently favor cored halos over cusps, suggesting either SIDM or supernova feedback mechanisms. However, the recurring Zhao profile and substructure hints imply dark matter dynamics, while MOND's poor fit suggests unresolved tensions. The inconsistency between model comparisons and individual galaxy preferences remains a key ambiguity.
+
+**Hypothesis:** Supernova feedback efficiency in Milky Way satellites will correlate with core radius, showing a 15% smaller core radius in galaxies with higher star formation rates, detectable via HST dark matter density maps of Fornax dwarf.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (79% the same words): "SIDM with velocity-dependent cross-sections will show a 12% excess substructure density in galaxy cluster outskirts at radii >2.0 Mpc, detectable via X-ray gas ". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (82% the same words): "The core radius in dwarf galaxies will correlate with supernova feedback efficiency, showing a 15% smaller core radius in galaxies with higher star formation ra". Give a different one.
+
+**What it needs:** Star formation rate metrics for Milky Way satellites; HST dark matter density maps of Fornax dwarf; Supernova feedback efficiency in low-mass halos
+
+**Papers it read:** [Stellar streams and dark substructure: the diffusion regime](https://arxiv.org/abs/2108.13420v2); [Dark Matter in the Galaxy: Insights from the Dynamics of Stellar Streams](https://arxiv.org/abs/2610.22202v2); [Clumps and streams in the local dark matter distribution](https://arxiv.org/abs/0805.1244v2); [Tidal Debris as a Dark Matter Probe](https://arxiv.org/abs/1603.06602v1); [Central densities of dark matter halos in FIRE-2 simulations of low-mass galaxies with cold dark matter and self-interacting dark matter](https://arxiv.org/abs/2501.16602v2)
+
+**Its takeaways:**
+
+- Stellar streams provide indirect evidence of dark substructure in the Galactic halo, which aligns with cold dark matter predictions but requires further analysis to confirm.
+- Stellar streams are valuable tools for constraining the dark matter halo's structure and substructure, offering insights into the Milky Way's gravitational potential.
+- Simulations show that dark matter clumps and streams exist in the Galactic halo, supporting the cold dark matter model's predictions of substructure.
+- Tidal debris streams can reveal dark matter distribution in halos, as they trace distinct regions of the matter distribution and provide unique dynamical information.
+
+**Next test it wants:** Analyze the kinematics of GD-1 stellar stream stars to detect perturbations caused by dark subhalos, which could provide direct evidence for dark matter substructure.
+
+**Datasets it went looking for:** HST dark matter density maps of Fornax dwarf; Gaia DR3 star formation rates in Milky Way satellites; SDSS velocity dispersion in low-mass halos
+
 ## 2027-01-01 20:56 UTC
 
 **Thinking:** The results suggest a preference for cored dark matter halos (via SIDM or supernova feedback) over cuspy NFW profiles, but the cusp-core transition remains unresolved. MOND/modified gravity is disfavored by fit metrics and gamma-ray constraints, though it still explains rotation curves. The recurring halo shape with a sharp core-to-slope transition hints at SIDM or feedback mechanisms, but the lack of replication in most cases indicates uncertainty. The key ambiguity is whether cores arise from dark matter interactions or baryonic processes.
@@ -1434,20 +1459,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Analyze the kinematics of GD-1 stellar stream gaps to determine if they align with predictions from core-collapsed SIDM halos.
 
 **Datasets it went looking for:** SDSS DR18 velocity dispersion data for dwarf galaxies; Gaia DR5 stellar stream density maps; LZ dark matter detection limits in high-mass dwarfs
-
-## 2026-12-31 17:05 UTC
-
-**Thinking:** The results suggest a preference for dark matter halos with cores (not cusps) in galaxies, consistent with self-interacting dark matter (SIDM) but conflicting with standard cold dark matter (CDM). However, MOND/RAR outperforms dark matter models on aggregate data, while individual galaxies often favor dark matter. The recurring core structure in halo shapes and SIDM cross-section constraints hint at a hybrid picture, but the failure of MOND in wide binary tests and gamma-ray searches weakens its case.
-
-**Hypothesis:** Velocity dispersion profiles in dwarf galaxy cores will show a sharp transition from core to cusp at ~1.5 kpc radii, refutable by SDSS data showing no such discontinuity in the Sculptor dwarf galaxy.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a core-cusp transition at 1.2-2.0 kpc radii, refutable by data showing no such discontinuity in the". Give a different one.
-
-**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a core-cusp transition at 1.2-2.0 kpc radii, refutable by data showing no such discontinuity in the". Give a different one.
-
-**What it needs:** Precise velocity dispersion measurements of Sculptor dwarf galaxy cores; SIDM cross-section constraints from dwarf galaxy simulations; Dark subhalo mass estimates from GD-1 stream density gaps
-
-**Papers it read:** [Novel constraints on the particle nature of dark matter from stellar streams](https://arxiv.org/abs/1911.02663v2); [Forecasting Dark Matter Subhalo Constraints from Stellar Streams using Implicit Likelihood Inference](https://arxiv.org/abs/2512.07960v1); [Evidence of a population of dark subhalos from Gaia and Pan-STARRS observations of the GD-1 stream](https://arxiv.org/abs/1911.02662v2); [Towards characterizing dark matter subhalo perturbations in stellar streams with graph neural networks](https://arxiv.org/abs/2502.03522v2)
-
-**Datasets it went looking for:** SDSS DR18 velocity dispersion profiles for Sculptor dwarf galaxy; Gaia DR3 stellar stream density maps; LZ detector null results for dark matter annihilation
 

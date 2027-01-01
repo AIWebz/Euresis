@@ -1396,3 +1396,5 @@
 - 2027-01-01 21:12 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.22)*(1+x**4.39)**((0.22-1.95)/4.39) [Zhao (α,β,γ)=(4.39,1.95,0.22)] — half A: 1.469 vs pseudo-isothermal (cored) 1.874; replication half B: 1.387 vs pseudo-isothermal (cored) 1.881 (wins 0.594) [dar-b158704056eb] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
 - 2027-01-01 21:13 segment end: 29556 halo shapes tried, 255 beat the standard models on half A (1398 s)
 - 2027-01-01 21:14 segment start (budget 30 min; 29556 halo shapes tried so far)
+- 2027-01-01 21:23 THINKING: Supernova feedback efficiency in Milky Way satellites will correlate with core radius, showing a 15% smaller core radius in galaxies with higher star formation rates, detectable via HST dark matter de — needs: Star formation rate metrics for Milky Way satellites; HST dark matter density maps of Fornax dwarf; Supernova feedback efficiency in low-mass halos — read 5 new arXiv papers (563 s)
+- 2027-01-01 21:23 dark-matter data feeds: 2821 datasets read so far, 0 confirmed relations this slice

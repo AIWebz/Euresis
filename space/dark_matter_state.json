@@ -175403,35 +175403,12 @@
   "10.5281/zenodo.7275822WISE_age.csv",
   "10.5281/zenodo.7275822ST_age.csv",
   "10.5281/zenodo.24354241lightcurve_masked.csv",
-  "10.5281/zenodo.24354241lightcurve.csv"
+  "10.5281/zenodo.24354241lightcurve.csv",
+  "10.5281/zenodo.24733373lightcurve_masked.csv",
+  "10.5281/zenodo.24733373lightcurve.csv"
  ],
  "feeds_query": 172,
  "papers": [
-  {
-   "id": "0506345v1",
-   "title": "The Dark Halo of NGC 5963 as a Constraint on Dark Matter Self-Interaction at the Low Velocity Regime",
-   "query": "Velocity-dependent cross-sections in low-mass galaxy clusters"
-  },
-  {
-   "id": "1103.0482v2",
-   "title": "Determining Ratios of WIMP-Nucleon Cross Sections from Direct Dark Matter Detection Data",
-   "query": "Velocity-dependent cross-sections in low-mass galaxy clusters"
-  },
-  {
-   "id": "1511.01471v2",
-   "title": "Explaining the most energetic supernovae with an inefficient jet-feedback mechanism",
-   "query": "Supernova feedback core formation mechanisms"
-  },
-  {
-   "id": "0909.5276v2",
-   "title": "Applying the Jet Feedback Mechanism to Core-Collapse Supernova Explosions",
-   "query": "Supernova feedback core formation mechanisms"
-  },
-  {
-   "id": "0001276v1",
-   "title": "Implementing Feedback in Simulations of Galaxy Formation: A Survey of Methods",
-   "query": "Supernova feedback core formation mechanisms"
-  },
   {
    "id": "0705.3048v5",
    "title": "The First Supernova Explosions: Energetics, Feedback, and Chemical Enrichment",
@@ -176406,53 +176383,35 @@
    "id": "1909.07395v3",
    "title": "Cusp-to-core transition in low-mass dwarf galaxies induced by dynamical heating of cold dark matter by primordial black holes",
    "query": "cusp-core transition in dark matter halos"
+  },
+  {
+   "id": "2108.13420v2",
+   "title": "Stellar streams and dark substructure: the diffusion regime",
+   "query": "dark matter substructure in dwarf galaxy streams"
+  },
+  {
+   "id": "2610.22202v2",
+   "title": "Dark Matter in the Galaxy: Insights from the Dynamics of Stellar Streams",
+   "query": "dark matter substructure in dwarf galaxy streams"
+  },
+  {
+   "id": "0805.1244v2",
+   "title": "Clumps and streams in the local dark matter distribution",
+   "query": "dark matter substructure in dwarf galaxy streams"
+  },
+  {
+   "id": "1603.06602v1",
+   "title": "Tidal Debris as a Dark Matter Probe",
+   "query": "dark matter substructure in dwarf galaxy streams"
+  },
+  {
+   "id": "2501.16602v2",
+   "title": "Central densities of dark matter halos in FIRE-2 simulations of low-mass galaxies with cold dark matter and self-interacting dark matter",
+   "query": "cusp-to-core transition in low-mass dwarf galaxies"
   }
  ],
  "pending_queries": [],
  "thoughts": [
-  {
-   "time": "2026-12-31 17:05",
-   "thinking": "The results suggest a preference for dark matter halos with cores (not cusps) in galaxies, consistent with self-interacting dark matter (SIDM) but conflicting with standard cold dark matter (CDM). However, MOND/RAR outperforms dark matter models on aggregate data, while individual galaxies often favor dark matter. The recurring core structure in halo shapes and SIDM cross-section constraints hint at a hybrid picture, but the failure of MOND in wide binary tests and gamma-ray searches weakens its case.",
-   "hypothesis": "Velocity dispersion profiles in dwarf galaxy cores will show a sharp transition from core to cusp at ~1.5 kpc radii, refutable by SDSS data showing no such discontinuity in the Sculptor dwarf galaxy.",
-   "needs": [
-    "Precise velocity dispersion measurements of Sculptor dwarf galaxy cores",
-    "SIDM cross-section constraints from dwarf galaxy simulations",
-    "Dark subhalo mass estimates from GD-1 stream density gaps"
-   ],
-   "arxiv": [
-    [
-     "1911.02663v2",
-     "Novel constraints on the particle nature of dark matter from stellar streams"
-    ],
-    [
-     "2512.07960v1",
-     "Forecasting Dark Matter Subhalo Constraints from Stellar Streams using Implicit Likelihood Inference"
-    ],
-    [
-     "1911.02662v2",
-     "Evidence of a population of dark subhalos from Gaia and Pan-STARRS observations of the GD-1 stream"
-    ],
-    [
-     "2502.03522v2",
-     "Towards characterizing dark matter subhalo perturbations in stellar streams with graph neural networks"
-    ]
-   ],
-   "wikipedia": "Modified Newtonian Dynamics",
-   "takeaways": null,
-   "next_test": null,
-   "dataset_queries": [
-    "SDSS DR18 velocity dispersion profiles for Sculptor dwarf galaxy",
-    "Gaia DR3 stellar stream density maps",
-    "LZ detector null results for dark matter annihilation"
-   ],
-   "model": "Qwen3-8B",
-   "corrected": [
-    "The hypothesis repeats an earlier idea (100% the same words): \"Velocity dispersion profiles in dwarf galaxy cores will show a core-cusp transition at 1.2-2.0 kpc radii, refutable by data showing no such discontinuity in the\". Give a different one."
-   ],
-   "still_wrong": [
-    "The hypothesis repeats an earlier idea (100% the same words): \"Velocity dispersion profiles in dwarf galaxy cores will show a core-cusp transition at 1.2-2.0 kpc radii, refutable by data showing no such discontinuity in the\". Give a different one."
-   ]
-  },
   {
    "time": "2026-12-31 17:32",
    "thinking": "The results suggest dark matter halos are cored rather than cuspy, favoring self-interacting dark matter (SIDM) with velocity-dependent cross-sections. However, MOND's poor median fit and the failure of fuzzy dark matter complicate conclusions. The recurring core structure in halo shapes and Gaia-Sausage debris data hint at SIDM's viability, but the ambiguity remains in individual galaxy fits and the lack of definitive gamma-ray signals.",
@@ -179909,6 +179868,58 @@
    "still_wrong": [
     "The hypothesis repeats an earlier idea (69% the same words): \"Supernova feedback-induced core formation in dark matter halos will produce a velocity dispersion profile discontinuity at 1.5-2.0 kpc in dwarf galaxies, detect\". Give a different one."
    ]
+  },
+  {
+   "time": "2027-01-01 21:23",
+   "thinking": "The data consistently favor cored halos over cusps, suggesting either SIDM or supernova feedback mechanisms. However, the recurring Zhao profile and substructure hints imply dark matter dynamics, while MOND's poor fit suggests unresolved tensions. The inconsistency between model comparisons and individual galaxy preferences remains a key ambiguity.",
+   "hypothesis": "Supernova feedback efficiency in Milky Way satellites will correlate with core radius, showing a 15% smaller core radius in galaxies with higher star formation rates, detectable via HST dark matter density maps of Fornax dwarf.",
+   "needs": [
+    "Star formation rate metrics for Milky Way satellites",
+    "HST dark matter density maps of Fornax dwarf",
+    "Supernova feedback efficiency in low-mass halos"
+   ],
+   "arxiv": [
+    [
+     "2108.13420v2",
+     "Stellar streams and dark substructure: the diffusion regime"
+    ],
+    [
+     "2610.22202v2",
+     "Dark Matter in the Galaxy: Insights from the Dynamics of Stellar Streams"
+    ],
+    [
+     "0805.1244v2",
+     "Clumps and streams in the local dark matter distribution"
+    ],
+    [
+     "1603.06602v1",
+     "Tidal Debris as a Dark Matter Probe"
+    ],
+    [
+     "2501.16602v2",
+     "Central densities of dark matter halos in FIRE-2 simulations of low-mass galaxies with cold dark matter and self-interacting dark matter"
+    ]
+   ],
+   "wikipedia": "Dark matter substructure",
+   "takeaways": [
+    "Stellar streams provide indirect evidence of dark substructure in the Galactic halo, which aligns with cold dark matter predictions but requires further analysis to confirm.",
+    "Stellar streams are valuable tools for constraining the dark matter halo's structure and substructure, offering insights into the Milky Way's gravitational potential.",
+    "Simulations show that dark matter clumps and streams exist in the Galactic halo, supporting the cold dark matter model's predictions of substructure.",
+    "Tidal debris streams can reveal dark matter distribution in halos, as they trace distinct regions of the matter distribution and provide unique dynamical information."
+   ],
+   "next_test": "Analyze the kinematics of GD-1 stellar stream stars to detect perturbations caused by dark subhalos, which could provide direct evidence for dark matter substructure.",
+   "dataset_queries": [
+    "HST dark matter density maps of Fornax dwarf",
+    "Gaia DR3 star formation rates in Milky Way satellites",
+    "SDSS velocity dispersion in low-mass halos"
+   ],
+   "model": "Qwen3-8B",
+   "corrected": [
+    "The hypothesis repeats an earlier idea (79% the same words): \"SIDM with velocity-dependent cross-sections will show a 12% excess substructure density in galaxy cluster outskirts at radii >2.0 Mpc, detectable via X-ray gas \". Give a different one."
+   ],
+   "still_wrong": [
+    "The hypothesis repeats an earlier idea (82% the same words): \"The core radius in dwarf galaxies will correlate with supernova feedback efficiency, showing a 15% smaller core radius in galaxies with higher star formation ra\". Give a different one."
+   ]
   }
  ],
  "feeds_done_queries": [
@@ -180381,6 +180392,9 @@
   "Chandra/XMM-Newton cluster X-ray gas distribution",
   "SDSS galaxy cluster velocity dispersion catalogs",
   "HI rotation data for faint dwarf galaxies",
-  "X-ray gas distribution in galaxy clusters with SIDM models"
+  "X-ray gas distribution in galaxy clusters with SIDM models",
+  "HST dark matter density maps of Fornax dwarf",
+  "Gaia DR3 star formation rates in Milky Way satellites",
+  "SDSS velocity dispersion in low-mass halos"
  ]
 }
