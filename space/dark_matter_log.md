@@ -1402,3 +1402,5 @@
 - 2027-01-01 21:42 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.08)*(1+x**3.92)**((0.08-2.19)/3.92) [Zhao (α,β,γ)=(3.92,2.19,0.08)] — half A: 1.532 vs pseudo-isothermal (cored) 1.874; replication half B: 1.713 vs pseudo-isothermal (cored) 1.881 (wins 0.478) [dar-eec4b49aab52] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
 - 2027-01-01 21:44 segment end: 29621 halo shapes tried, 257 beat the standard models on half A (1837 s)
 - 2027-01-01 21:45 segment start (budget 30 min; 29621 halo shapes tried so far)
+- 2027-01-01 21:52 THINKING: The velocity dispersion profile of dwarf galaxy outskirts will show a 12% lower radial velocity dispersion than NFW models, detectable via Gaia DR3 data, contradicting SIDM predictions. — needs: Velocity dispersion measurements in dwarf galaxy outskirts; Cross-section data for SIDM in low-mass halos; Subhalo density estimates from stellar streams — read 12 new arXiv papers (417 s)
+- 2027-01-01 21:52 dark-matter data feeds: 2821 datasets read so far, 0 confirmed relations this slice
