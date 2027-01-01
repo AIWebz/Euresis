@@ -1319,3 +1319,5 @@
 - 2027-01-01 12:50 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.12)*(1+x**4.62)**((0.12-1.99)/4.62) [Zhao (α,β,γ)=(4.62,1.99,0.12)] — half A: 1.38 vs pseudo-isothermal (cored) 1.874; replication half B: 1.2 vs pseudo-isothermal (cored) 1.881 (wins 0.58) [dar-af169bf7e097] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
 - 2027-01-01 13:00 segment end: 28138 halo shapes tried, 247 beat the standard models on half A (1304 s)
 - 2027-01-01 13:00 segment start (budget 30 min; 28138 halo shapes tried so far)
+- 2027-01-01 13:08 THINKING: The density profiles of galaxy clusters at 10-20 Mpc radii will show a 15% excess core density compared to NFW predictions, detectable via X-ray gas distribution in SZ effect maps. — needs: X-ray gas temperature maps of galaxy clusters; SIDM core radius measurements in cluster outskirts; Dark matter halo mass distribution in massive clusters — read 11 new arXiv papers (423 s)
+- 2027-01-01 13:08 dark-matter data feeds: 2810 datasets read so far, 0 confirmed relations this slice

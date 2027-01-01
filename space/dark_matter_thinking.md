@@ -2,6 +2,29 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2027-01-01 13:08 UTC
+
+**Thinking:** The data consistently points to core-dominated halos with sharp transitions, challenging NFW cusps. While supernova feedback may explain cores in specific mass ranges, SIDM's viability hinges on untested cross-sections. MOND's failure in velocity dispersion and gamma-ray tests suggests dark matter is real, but its nature remains unresolved. The recurring halo shape pattern implies a universal core transition, possibly tied to fundamental physics or galaxy formation mechanisms.
+
+**Hypothesis:** The density profiles of galaxy clusters at 10-20 Mpc radii will show a 15% excess core density compared to NFW predictions, detectable via X-ray gas distribution in SZ effect maps.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Supernova feedback-induced core formation in dark matter halos will produce a velocity dispersion profile discontinuity at 1.5-2.0 kpc in dwarf galaxies, detect". Give a different one.
+
+**What it needs:** X-ray gas temperature maps of galaxy clusters; SIDM core radius measurements in cluster outskirts; Dark matter halo mass distribution in massive clusters
+
+**Papers it read:** [Observable tests of self-interacting dark matter in galaxy clusters: BCG wobbles in a constant density core](https://arxiv.org/abs/1812.06981v2); [The abundance of core--collapsed subhalos in SIDM: insights from structure formation in $Λ$CDM](https://arxiv.org/abs/2308.16342v1); [Self-Interacting Dark Matter with Mass Segregation: A Unified Explanation of Dwarf Cores and Small-Scale Lenses](https://arxiv.org/abs/2506.14898v3); [DARKSKIES: A suite of super-sampled zoom-in simulations of galaxy clusters with self-interacting dark matter](https://arxiv.org/abs/2509.19842v2); [A parametric physical model for the intracluster medium and its use in joint SZ/X-ray analyses of galaxy clusters](https://arxiv.org/abs/1007.5046v2); [On the nature of dark matter in the Coma Cluster](https://arxiv.org/abs/1307.3705v1); [The prospects for constraining dark energy with future X-ray cluster gas mass fraction measurements](https://arxiv.org/abs/0710.0440v2); [The distribution of two-dimensional eccentricity of Sunyaev-Zeldovich Effect and X-ray surface brightness profiles](https://arxiv.org/abs/0409145v2); [Determining the Baryon Impact on the Matter Power Spectrum with Galaxy Clusters](https://arxiv.org/abs/2309.02920v2); [Detection of Far Infrared Emission from Galaxies and Quasars in the Galactic Extinction Map by Stacking Analysis](https://arxiv.org/abs/1212.0307v1); [Gravitational properties of Bose-Einstein condensate dark matter halos](https://arxiv.org/abs/2509.17033v1)
+
+**Its takeaways:**
+
+- SIDM models predict BCG oscillations that align with observations, suggesting potential beyond-CDM physics but requiring more detailed simulations for validation.
+- SIDM can lead to core-collapse in dark matter halos, especially in tidal environments, offering insights into subhalo abundance and distribution.
+- Two-component SIDM models with inter-species interactions can explain dwarf halo cores and small-scale lensing, aligning with observations while respecting cluster-scale constraints.
+- DARKSKIES simulations provide high-resolution insights into SIDM in galaxy clusters, enabling better predictions for future telescopic observations.
+
+**Next test it wants:** Analyze the kinematics of dwarf galaxy cores to test predictions of SIDM models against observed density profiles and lensing signatures.
+
+**Datasets it went looking for:** Chandra X-ray cluster data; Planck SZ effect maps; SDSS cluster halo mass catalogs
+
 ## 2027-01-01 12:45 UTC
 
 **Thinking:** The results indicate a tension between cored halos (from SIDM or feedback) and cuspy NFW profiles, with MOND's overall likelihood higher but individual galaxy fits still favoring dark matter. Supernova feedback could explain core formation in specific mass ranges, but this remains unproven. The ambiguity lies in whether SIDM or feedback is the primary mechanism, or if modified gravity (MOND) provides a better fit without dark matter particles.
@@ -1433,29 +1456,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Investigate the impact of self-interacting dark matter on the observed galaxy velocity function and dwarf galaxy abundance using updated simulations.
 
 **Datasets it went looking for:** SDSS velocity dispersion profiles for dwarf galaxies; Gaia DR3 velocity data for Sculptor dwarf; LZ detector constraints for SIDM cross-sections
-
-## 2026-12-31 09:03 UTC
-
-**Thinking:** The recurring core structure in halos (Zhao parameters) and SIDM consistency suggest dark matter may form cores via self-interaction or feedback, but MOND's success in rotation curves and Newtonian gravity in binaries complicates this. The lack of dark matter annihilation signals and the cusp-core tension remain unresolved.
-
-**Hypothesis:** Velocity dispersion profiles in dwarf galaxy cores will show a sharp core-cusp transition at 0.5-1.5 kpc radii, refutable by data showing no such discontinuity in the Sloan Digital Sky Survey.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a sharp core-cusp transition at 0.5-1.5 kpc radii, refutable by data showing no such discontinuity ". Give a different one.
-
-**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a sharp core-cusp transition at 0.5-1.5 kpc radii, refutable by data showing no such discontinuity ". Give a different one.
-
-**What it needs:** Velocity dispersion profiles of dwarf galaxy cores; Dark matter microphysics constraints from galaxy cluster collisions; Gaia stellar stream density maps for subhalo encounters
-
-**Papers it read:** [Halo Formation in Warm Dark Matter Models](https://arxiv.org/abs/0010389v3); [Dark matter cores in the Fornax and Sculptor dwarf galaxies: joining halo assembly and detailed star formation histories](https://arxiv.org/abs/1309.5958v2); [New Dark Matter Physics: Clues from Halo Structure](https://arxiv.org/abs/0002330v2); [Soliton Formation and the Core-Halo Mass Relation: An Eigenstate Perspective](https://arxiv.org/abs/2212.09349v2); [The accretion history of dark matter halos I: The physical origin of the universal function](https://arxiv.org/abs/1409.5228v3); [A dark matter disc in the Milky Way](https://arxiv.org/abs/0901.2938v1); [Small-scale Substructure in Dark Matter Haloes: Where Does Galaxy Formation Come to an End?](https://arxiv.org/abs/0312086v1); [Dark Matter in the Light of COBE](https://arxiv.org/abs/9408002v1)
-
-**Its takeaways:**
-
-- Warm dark matter models predict different halo structures compared to cold dark matter, which could explain discrepancies in sub-galactic scale observations.
-- Supernova energy injection can create dark matter cores in dwarf galaxies, supporting the possibility of core formation in cold dark matter halos.
-- Primordial velocity dispersion and self-interactions in dark matter affect halo structure, reducing substructure and eliminating central cusps.
-- UltraLight dark matter models predict solitonic cores and specific core-halo mass relations, which may be tested through halo merger simulations.
-
-**Next test it wants:** Investigate the correlation between halo mass and core radius in dwarf galaxies using high-resolution simulations and observational data to test predictions of ultra-light dark matter models.
-
-**Datasets it went looking for:** SDSS velocity dispersion data for dwarf galaxy cores; Gaia DR3 stellar stream density maps; LZ dark matter detection limits in halo debris
 
