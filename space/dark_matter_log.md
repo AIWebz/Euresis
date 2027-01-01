@@ -1386,3 +1386,5 @@
 - 2027-01-01 19:57 dark-matter data feeds: 2819 datasets read so far, 0 confirmed relations this slice
 - 2027-01-01 20:19 segment end: 29418 halo shapes tried, 253 beat the standard models on half A (1791 s)
 - 2027-01-01 20:20 segment start (budget 30 min; 29418 halo shapes tried so far)
+- 2027-01-01 20:27 THINKING: Velocity dispersion profiles in dwarf galaxy outskirts will show a 15% lower radial velocity dispersion than NFW models, detectable via Gaia DR3 data, contradicting SIDM predictions of core formation. — needs: Velocity dispersion measurements of dwarf galaxy outskirts; X-ray gas distribution in galaxy cluster outskirts; Supernova feedback mechanisms in halos — read 8 new arXiv papers (474 s)
+- 2027-01-01 20:28 dark-matter data feeds: 2819 datasets read so far, 0 confirmed relations this slice
