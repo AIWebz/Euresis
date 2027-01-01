@@ -1275,3 +1275,4 @@
 - 2027-01-01 08:39 THINKING: Velocity anisotropy profiles in galaxy clusters above 150 kpc will exhibit a 12% radial discrepancy compared to NFW models, detectable via SDSS data, contradicting collisionless cold dark matter predi — needs: velocity dispersion profiles of galaxy clusters >150 kpc; SIDM cross-section constraints from dwarf galaxy dynamics; supernova feedback simulation outputs for halo core radii — read 7 new arXiv papers (474 s)
 - 2027-01-01 08:39 dark-matter data feeds: 2805 datasets read so far, 0 confirmed relations this slice
 - 2027-01-01 09:02 segment end: 27303 halo shapes tried, 239 beat the standard models on half A (1826 s)
+- 2027-01-01 09:02 segment start (budget 22 min; 27303 halo shapes tried so far)
