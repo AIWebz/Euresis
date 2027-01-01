@@ -1357,3 +1357,4 @@
 - 2027-01-01 16:49 segment start (budget 30 min; 28850 halo shapes tried so far)
 - 2027-01-01 16:58 THINKING: Supernova feedback in 1e11 solar mass halos will reduce dark matter core radii by 20% compared to NFW predictions, detectable via a 15% lower velocity dispersion in dwarf galaxy outskirts at 1-3 kpc r — needs: Gaia DR4 velocity dispersion data for dwarf galaxy outskirts; Simulations of supernova feedback effects on SIDM core radii; Velocity dispersion profiles of ultra-faint dwarfs in SIMBA — read 8 new arXiv papers (528 s)
 - 2027-01-01 16:58 dark-matter data feeds: 2814 datasets read so far, 0 confirmed relations this slice
+- 2027-01-01 17:19 segment end: 28943 halo shapes tried, 251 beat the standard models on half A (1795 s)
