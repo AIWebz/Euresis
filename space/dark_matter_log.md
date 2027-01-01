@@ -1243,3 +1243,4 @@
 - 2027-01-01 05:11 segment start (budget 24 min; 26576 halo shapes tried so far)
 - 2027-01-01 05:23 THINKING: The velocity dispersion profiles of galaxy cluster outskirts will show a 10% radial velocity anisotropy discrepancy at radii >150 kpc, detectable via SDSS data, inconsistent with collisionless NFW mod — needs: SDSS velocity anisotropy measurements for galaxy clusters; Cross-section constraints from dwarf galaxy cores; Supernova feedback efficiency in SIDM halos — read 5 new arXiv papers (694 s)
 - 2027-01-01 05:23 dark-matter data feeds: 2803 datasets read so far, 0 confirmed relations this slice
+- 2027-01-01 05:35 segment end: 26641 halo shapes tried, 236 beat the standard models on half A (1427 s)
