@@ -1385,3 +1385,4 @@
 - 2027-01-01 19:56 THINKING: SIDM with velocity-dependent cross-sections will show a 12% excess substructure density in galaxy cluster outskirts at radii >2.0 Mpc, detectable via X-ray gas distribution in the Perseus or Virgo clu — needs: Precise velocity dispersion measurements in dwarf galaxy outskirts; X-ray gas distribution maps of galaxy clusters; Cross-section velocity dependence data from SIDM simulations — read 5 new arXiv papers (420 s)
 - 2027-01-01 19:57 dark-matter data feeds: 2819 datasets read so far, 0 confirmed relations this slice
 - 2027-01-01 20:19 segment end: 29418 halo shapes tried, 253 beat the standard models on half A (1791 s)
+- 2027-01-01 20:20 segment start (budget 30 min; 29418 halo shapes tried so far)
