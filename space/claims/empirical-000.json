@@ -432230,7 +432230,7 @@
   },
   "id": "emp-ab5a5b43474c",
   "kind": "empirical",
-  "novelty": "not checked",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
   "payload": {
    "dataset": "28a216f89f88b1e4.csv",
    "doi": "10.5281/zenodo.24026425",
@@ -432245,6 +432245,33 @@
   },
   "source": "datafeeds.py",
   "statement": "In 'Getting Active: An X-ray census of red giant stars \u2014 catalogs' (Zenodo, doi 10.5281/zenodo.24026425): 'Teff' follows a power law in 'bp_rp0' (R\u00b2 = 0.979 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24026425",
+   "held_out_r2": 0.959,
+   "held_out_rows": 2053,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-68da850c6d95",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "28a216f89f88b1e4.csv",
+   "doi": "10.5281/zenodo.24026425",
+   "form": "exponential",
+   "params": [
+    2.64084499451751,
+    -0.5191364812976529
+   ],
+   "seed": 3039884577,
+   "x": "Mg0",
+   "y": "radius"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Getting Active: An X-ray census of red giant stars \u2014 catalogs' (Zenodo, doi 10.5281/zenodo.24026425): 'radius' grows exponentially in 'Mg0' (R\u00b2 = 0.960 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
  }
