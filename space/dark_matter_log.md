@@ -1240,3 +1240,4 @@
 - 2027-01-01 04:49 THINKING: The velocity dispersion profiles of Milky Way dwarf galaxies will exhibit a 15% radial velocity anisotropy discrepancy at radii >1.5 kpc, detectable via Gaia DR3 data, confirming SIDM's velocity-depen — needs: Radial velocity anisotropy measurements in dwarf galaxy outskirts; Cross-section constraints from galaxy cluster velocity dispersion; Supernova feedback models linking core formation to halo mass — read 6 new arXiv papers (491 s)
 - 2027-01-01 04:50 dark-matter data feeds: 2803 datasets read so far, 0 confirmed relations this slice
 - 2027-01-01 05:11 segment end: 26576 halo shapes tried, 236 beat the standard models on half A (1775 s)
+- 2027-01-01 05:11 segment start (budget 24 min; 26576 halo shapes tried so far)
