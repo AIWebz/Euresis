@@ -1259,3 +1259,4 @@
 - 2027-01-01 07:06 segment end: 26936 halo shapes tried, 237 beat the standard models on half A (1809 s)
 - 2027-01-01 07:06 segment start (budget 23 min; 26936 halo shapes tried so far)
 - 2027-01-01 07:14 THINKING: SIDM halos with velocity-dependent cross-sections will exhibit a 15% radial velocity dispersion discontinuity at 1.2-1.8 kpc in dwarf galaxy cores, detectable via Gaia DR3, refutable by no such featur — needs: Velocity dispersion profiles in dwarf galaxy cores at 1.2-1.8 kpc; SIDM cross-section constraints from low-mass galaxy clusters; Gamma-ray emission maps of dwarf galaxies — read 8 new arXiv papers (431 s)
+- 2027-01-01 07:14 dark-matter data feeds: 2805 datasets read so far, 5 confirmed relations this slice
