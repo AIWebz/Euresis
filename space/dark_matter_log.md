@@ -1284,3 +1284,5 @@
 - 2027-01-01 09:32 dark-matter data feeds: 2806 datasets read so far, 0 confirmed relations this slice
 - 2027-01-01 09:54 segment end: 27474 halo shapes tried, 239 beat the standard models on half A (1827 s)
 - 2027-01-01 09:55 segment start (budget 30 min; 27474 halo shapes tried so far)
+- 2027-01-01 10:02 THINKING: SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a 10% velocity dispersion deficit in galaxy cluster outskirts beyond 2.0 Mpc radii, detectable via SDSS data, refuta — needs: velocity dispersion measurements in galaxy clusters beyond 2.0 Mpc; cross-section constraints from dwarf galaxy subhalos; supernova feedback efficiency in massive galaxies — read 10 new arXiv papers (473 s)
+- 2027-01-01 10:02 dark-matter data feeds: 2806 datasets read so far, 0 confirmed relations this slice
