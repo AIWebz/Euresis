@@ -1365,3 +1365,4 @@
 - 2027-01-01 17:50 segment start (budget 30 min; 29022 halo shapes tried so far)
 - 2027-01-01 17:59 THINKING: SIDM with a velocity-dependent cross-section of 0.12 cm²/g will produce a 12% excess substructure density in galaxy cluster outskirts at radii >2.0 Mpc, detectable via X-ray gas distribution in the ou — needs: X-ray gas distribution maps of galaxy clusters; SIDM cross-section constraints from dwarf galaxy halos; Velocity dispersion profiles of cluster outskirts — read 7 new arXiv papers (546 s)
 - 2027-01-01 18:00 dark-matter data feeds: 2814 datasets read so far, 0 confirmed relations this slice
+- 2027-01-01 18:20 segment end: 29089 halo shapes tried, 251 beat the standard models on half A (1776 s)
