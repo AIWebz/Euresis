@@ -1253,3 +1253,5 @@
 - 2027-01-01 06:13 dark-matter data feeds: 2803 datasets read so far, 0 confirmed relations this slice
 - 2027-01-01 06:36 segment end: 26834 halo shapes tried, 236 beat the standard models on half A (1771 s)
 - 2027-01-01 06:36 segment start (budget 30 min; 26834 halo shapes tried so far)
+- 2027-01-01 06:43 THINKING: The velocity dispersion profiles of dwarf galaxy cores will exhibit a 10% radial velocity anisotropy discontinuity at 1.2-1.8 kpc radii, detectable via Gaia DR3, which would refute SIDM's smooth core  — needs: Velocity anisotropy measurements in dwarf galaxy cores; SIDM cross-section constraints from cluster velocity dispersion; Stellar stream density gap mapping in GD-1 — read 11 new arXiv papers (423 s)
+- 2027-01-01 06:43 dark-matter data feeds: 2803 datasets read so far, 0 confirmed relations this slice
