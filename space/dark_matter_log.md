@@ -1298,3 +1298,4 @@
 - 2027-01-01 10:55 segment start (budget 23 min; 27673 halo shapes tried so far)
 - 2027-01-01 11:01 THINKING: Galaxy cluster outskirts will show a 12% excess of substructure density at radii >2.0 Mpc, detectable via X-COP data, refutable by no such feature. — needs: Subhalo mass function in galaxy clusters; Cross-section constraints at low velocities; Supernova feedback efficiency in massive halos — read 7 new arXiv papers (392 s)
 - 2027-01-01 11:01 dark-matter data feeds: 2810 datasets read so far, 0 confirmed relations this slice
+- 2027-01-01 11:06 segment start (budget 30 min; 27691 halo shapes tried so far)
