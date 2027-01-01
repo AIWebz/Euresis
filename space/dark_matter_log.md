@@ -1276,3 +1276,5 @@
 - 2027-01-01 08:39 dark-matter data feeds: 2805 datasets read so far, 0 confirmed relations this slice
 - 2027-01-01 09:02 segment end: 27303 halo shapes tried, 239 beat the standard models on half A (1826 s)
 - 2027-01-01 09:02 segment start (budget 22 min; 27303 halo shapes tried so far)
+- 2027-01-01 09:11 THINKING: SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a 12% excess in galaxy cluster subhalo velocities beyond 1.5 Mpc radii, detectable via SDSS data, refutable by no su — needs: Cluster subhalo velocity data beyond 1.5 Mpc; Velocity-dependent SIDM simulations for 198 km/s cross-section; SDSS redshift surveys of galaxy clusters — read 2 new arXiv papers (538 s)
+- 2027-01-01 09:11 dark-matter data feeds: 2805 datasets read so far, 0 confirmed relations this slice
