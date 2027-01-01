@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2027-01-01 04:49 UTC
+
+**Thinking:** The data consistently points to dark matter halos with central cores (flat density) and sharp outer slopes, aligning with SIDM or supernova feedback. However, MOND's poor fit and the failure of fuzzy dark matter leave uncertainties. The recurring halo shape suggests SIDM with velocity-dependent cross-sections, but replication remains ambiguous. A key unresolved question is whether these cores arise from SIDM interactions or feedback mechanisms.
+
+**Hypothesis:** The velocity dispersion profiles of Milky Way dwarf galaxies will exhibit a 15% radial velocity anisotropy discrepancy at radii >1.5 kpc, detectable via Gaia DR3 data, confirming SIDM's velocity-dependent cross-sections over collisionless CDM.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (93% the same words): "SIDM with velocity-dependent cross-sections will produce a core-cusp transition in dwarf galaxy velocity dispersion profiles at 0.5-1.5 kpc radii, detectable vi". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (73% the same words): "SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a core-cusp transition in dwarf galaxy velocity dispersion profiles at 1.5-2". Give a different one.
+
+**What it needs:** Radial velocity anisotropy measurements in dwarf galaxy outskirts; Cross-section constraints from galaxy cluster velocity dispersion; Supernova feedback models linking core formation to halo mass
+
+**Papers it read:** [The Core-Cusp Problem in Cold Dark Matter Halos and Supernova Feedback: Effects of Oscillation](https://arxiv.org/abs/1206.5412v3); [The Characteristic Mass and Energy Conversion Efficiency in the Cusp-Core Transition of Dark Matter Haloes: Implications for Scaling Relations and Supernova feedbacks](https://arxiv.org/abs/2601.13868v3); [Dwarf Galaxies in Voids: Dark Matter Halos and Gas Cooling](https://arxiv.org/abs/1001.4721v1); [Dwarf Galaxies as Cosmological Probes](https://arxiv.org/abs/1809.07431v2); [On the structure and nature of dark matter halos](https://arxiv.org/abs/9904159v1); [The structure of dark matter halos. Observation versus theory](https://arxiv.org/abs/9703057v1)
+
+**Its takeaways:**
+
+- The study suggests that oscillating potentials from supernova feedback can influence dark matter halo structures, which may help explain the core-cusp problem in dwarf galaxies.
+- The energy conversion efficiency from supernova feedback to dark matter potential is approximately 0.01, indicating a significant role of baryonic processes in shaping dark matter halos.
+- Dark matter halos in voids may host dwarf galaxies, but observational challenges suggest that environmental factors or feedback mechanisms may suppress galaxy formation in these regions.
+- Dwarf galaxies are critical for testing cosmological models like LCDM, and while challenges exist, they do not conclusively refute the LCDM framework.
+
+**Next test it wants:** Analyze the kinematics of dwarf galaxy satellites in voids to determine if dark matter halos there exhibit core-like structures consistent with baryonic feedback models.
+
+**Datasets it went looking for:** Gaia DR3 radial velocity data for dwarf galaxy outskirts; SDSS galaxy cluster velocity anisotropy measurements; IllustrisTNG supernova feedback simulations
+
 ## 2027-01-01 04:18 UTC
 
 **Thinking:** The data consistently favor core-dominated halos over cusps, with SIDM and supernova feedback as leading explanations. However, the lack of definitive cross-section parameters for SIDM and mixed results from MOND leave uncertainty. The recurring halo shape patterns suggest a hybrid model, but replication challenges persist. The key ambiguity lies in distinguishing between SIDM, feedback mechanisms, and modified gravity.
@@ -1450,18 +1475,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **What it needs:** Velocity dispersion measurements in dwarf galaxy cores; SIDM cross-section constraints from galaxy cluster dynamics; Gaia data on stellar stream density gaps
 
 **Datasets it went looking for:** Gaia DR3 stellar stream density maps; SDSS velocity dispersion profiles for dwarf galaxies; LZ dark matter detection limits
-
-## 2026-12-31 00:17 UTC
-
-**Thinking:** The results favor a cored dark matter halo structure (flat density at the center) with a sharp transition to a cuspy outer slope, aligning with self-interacting dark matter (SIDM) models. However, MOND/RAR's total likelihood and Newtonian gravity in wide binaries suggest modified gravity or real dark matter cannot be dismissed. The ambiguity lies in reconciling SIDM's core formation with the failure of fuzzy dark matter and the unresolved core-cusp tension in galaxy clusters.
-
-**Hypothesis:** Velocity dispersion profiles in dwarf galaxy cores will show a sharp density discontinuity at ~1 kpc radii, inconsistent with SIDM's gradual core formation and confirming a non-thermal mechanism like supernova feedback.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (94% the same words): "The velocity dispersion profile of dwarf galaxy cores will show a sharp density discontinuity at ~1 kpc radii, inconsistent with SIDM's gradual core formation a". Give a different one. 'Cusp' is used for the outer fall-off; a cusp is at the centre.
-
-**Not fixed:** The hypothesis repeats an earlier idea (94% the same words): "The velocity dispersion profile of dwarf galaxy cores will show a sharp density discontinuity at ~1 kpc radii, inconsistent with SIDM's gradual core formation a". Give a different one. 'Cusp' is used for the outer fall-off; a cusp is at the centre.
-
-**What it needs:** High-resolution velocity dispersion data for dwarf galaxy cores; Galaxy cluster velocity profiles above 150 kpc; Cross-section measurements for SIDM at varying velocities
-
-**Datasets it went looking for:** SDSS galaxy cluster velocity dispersion data; Gaia DR3 dwarf galaxy kinematics; HST stellar stream density maps
 

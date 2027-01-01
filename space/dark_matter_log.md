@@ -1237,3 +1237,5 @@
 - 2027-01-01 04:23 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.18)*(1+x**5.48)**((0.18-1.92)/5.48) [Zhao (α,β,γ)=(5.48,1.92,0.18)] — half A: 1.421 vs pseudo-isothermal (cored) 1.874; replication half B: 1.184 vs pseudo-isothermal (cored) 1.881 (wins 0.594) [dar-5d89482a32c7] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
 - 2027-01-01 04:41 segment end: 26462 halo shapes tried, 236 beat the standard models on half A (1792 s)
 - 2027-01-01 04:41 segment start (budget 30 min; 26462 halo shapes tried so far)
+- 2027-01-01 04:49 THINKING: The velocity dispersion profiles of Milky Way dwarf galaxies will exhibit a 15% radial velocity anisotropy discrepancy at radii >1.5 kpc, detectable via Gaia DR3 data, confirming SIDM's velocity-depen — needs: Radial velocity anisotropy measurements in dwarf galaxy outskirts; Cross-section constraints from galaxy cluster velocity dispersion; Supernova feedback models linking core formation to halo mass — read 6 new arXiv papers (491 s)
+- 2027-01-01 04:50 dark-matter data feeds: 2803 datasets read so far, 0 confirmed relations this slice
