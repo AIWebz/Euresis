@@ -1377,3 +1377,4 @@
 - 2027-01-01 18:59 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.11)*(1+x**4.41)**((0.11-2.06)/4.41) [Zhao (α,β,γ)=(4.41,2.06,0.11)] — half A: 1.44 vs pseudo-isothermal (cored) 1.874; replication half B: 1.378 vs pseudo-isothermal (cored) 1.881 (wins 0.536) [dar-294aa4155536] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
 - 2027-01-01 19:14 segment end: 29244 halo shapes tried, 253 beat the standard models on half A (1800 s)
 - 2027-01-01 19:15 segment start (budget 30 min; 29244 halo shapes tried so far)
+- 2027-01-01 19:19 segment start (budget 30 min; 29244 halo shapes tried so far)
