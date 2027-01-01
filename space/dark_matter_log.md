@@ -1218,3 +1218,4 @@
 - 2027-01-01 02:39 THINKING: Supernova feedback-induced dark matter core formation in dwarf galaxies will produce a velocity dispersion discontinuity at 1.5-2.0 kpc radii, detectable in Gaia DR3 data, refutable by its absence. — needs: Velocity dispersion profiles of dwarf galaxy cores from Gaia DR3; Cross-section measurements of SIDM in galaxy clusters; Dark matter particle mass constraints from fuzzy dark matter simulations — read 7 new arXiv papers (661 s)
 - 2027-01-01 02:39 dark-matter data feeds: 2801 datasets read so far, 0 confirmed relations this slice
 - 2027-01-01 02:58 segment end: 26203 halo shapes tried, 233 beat the standard models on half A (1821 s)
+- 2027-01-01 02:58 segment start (budget 30 min; 26203 halo shapes tried so far)
