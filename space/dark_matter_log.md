@@ -1192,3 +1192,5 @@
 - 2026-12-31 23:48 dark-matter data feeds: 2783 datasets read so far, 0 confirmed relations this slice
 - 2027-01-01 00:09 segment end: 25923 halo shapes tried, 230 beat the standard models on half A (1836 s)
 - 2027-01-01 00:09 segment start (budget 23 min; 25923 halo shapes tried so far)
+- 2027-01-01 00:18 THINKING: SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a 150-200 kpc radius core in galaxy clusters, detectable via velocity dispersion profiles in SDSS data, refutable by — needs: Velocity dispersion profiles in galaxy clusters >150 kpc; Precise cross-section constraints from dwarf galaxy simulations; Tidal disruption event rates in SIDM halos — read 7 new arXiv papers (510 s)
+- 2027-01-01 00:18 dark-matter data feeds: 2783 datasets read so far, 0 confirmed relations this slice

@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2027-01-01 00:18 UTC
+
+**Thinking:** The results suggest self-interacting dark matter (SIDM) with velocity-dependent cross-sections may explain cored halos, but MOND's poor median fit and gamma-ray null results challenge alternative gravity theories. The recurring core structure in simulations hints at SIDM, yet the cusp-core debate remains unresolved due to mixed model preferences in held-out data.
+
+**Hypothesis:** SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a 150-200 kpc radius core in galaxy clusters, detectable via velocity dispersion profiles in SDSS data, refutable by no such feature.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (80% the same words): "SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a core-cusp transition radius of 150-200 kpc in galaxy clusters, detectable ". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (80% the same words): "SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a core-cusp transition radius of 150-200 kpc in galaxy clusters, detectable ". Give a different one.
+
+**What it needs:** Velocity dispersion profiles in galaxy clusters >150 kpc; Precise cross-section constraints from dwarf galaxy simulations; Tidal disruption event rates in SIDM halos
+
+**Papers it read:** [Gravothermal solutions of SIDM halos: mapping from constant to velocity-dependent cross section](https://arxiv.org/abs/2205.02957v3); [CROCODILE-SIDM: Tidal Formation of Dark Matter-Deficient Galaxies as a Test Case](https://arxiv.org/abs/2609.09729v1); [MARVELously Dark: the density profile evolution of dwarf halos in velocity-dependent SIDM](https://arxiv.org/abs/2601.23264v3); [Kinematic signatures of impulsive supernova feedback in dwarf galaxies](https://arxiv.org/abs/2211.03795v1); [A model for core formation in dark matter haloes and ultra diffuse galaxies by outflow episodes](https://arxiv.org/abs/1907.11726v2); [Fuzzy Gasoline: Cosmological hydrodynamical simulations of dwarf galaxy formation with Fuzzy Dark Matter](https://arxiv.org/abs/2411.09733v1); [Dark matter halo cores and the tidal survival of Milky Way satellites](https://arxiv.org/abs/2210.01131v2)
+
+**Its takeaways:**
+
+- The mapping method for velocity-dependent cross-sections in SIDM halos aligns with simulations, supporting the use of SIDM models in cosmological contexts.
+- CROCODILE-SIDM demonstrates the tidal formation of DMDGs with velocity-dependent cross-sections, highlighting SIDM's role in galaxy evolution.
+- MARVELously Dark simulations show velocity-dependent SIDM can produce core formation in dwarf halos, potentially resolving tensions with observations.
+- Impulsive supernova feedback and SIDM both can explain core formation in dwarf galaxies, with observational evidence favoring SIDM in some cases.
+
+**Next test it wants:** Investigate the correlation between halo core structure and galaxy stellar mass using the recurring winner profile in halo shape analysis.
+
+**Datasets it went looking for:** SDSS velocity dispersion profiles galaxy clusters; Gaia DR3 tidal disruption event catalog; Halo mass profiles dwarf galaxies
+
 ## 2026-12-31 23:47 UTC
 
 **Thinking:** The results suggest a preference for cored dark matter halos with sharp transitions, aligning with SIDM or supernova feedback, but MOND's poor fit and gamma-ray null results weaken its case. The ambiguity lies in whether cores arise from SIDM, feedback, or modified gravity.
@@ -1421,20 +1446,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Conduct a detailed analysis of the GD-1 stellar stream to determine if the density gap at phi1 ~ -20 deg is indeed caused by a dark subhalo encounter, which could provide evidence for dark matter substructure.
 
 **Datasets it went looking for:** Gaia DR6 velocity dispersion data for dwarf galaxies; SDSS velocity profiles of galaxy clusters; Dark matter halo mass distribution from N-body simulations
-
-## 2026-12-30 19:41 UTC
-
-**Thinking:** The data suggests dark matter halos have cores with sharp transitions to cusps, favoring self-interacting dark matter (SIDM) over collisionless CDM. However, MOND's total likelihood and velocity dispersion in wide binaries contradict modified gravity. The key ambiguity is whether SIDM's velocity-dependent cross-sections can explain both dwarf galaxies and clusters without conflicting with observations.
-
-**Hypothesis:** Velocity dispersion profiles in galaxy clusters above 150 kpc will show a cusp (rho ~ 1/r), refuting SIDM's predicted core formation with a 0.12 cm²/g cross-section at 198 km/s.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters above 150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with a 0". Give a different one.
-
-**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters above 150 kpc will show a cusp (rho ~ 1/r) rather than a core, refuting SIDM's predicted core formation with a 0". Give a different one.
-
-**What it needs:** Velocity dispersion profiles in dwarf galaxy cores to confirm sharp core-cusp transitions; Measurements of SIDM cross-sections at velocities <198 km/s in cluster environments; Core-cusp transition radii in galaxy clusters using Gaia DR6 data
-
-**Papers it read:** [Evolution of dark matter velocity dispersion](https://arxiv.org/abs/1812.06891v2); [The Cosmological Evolution of Self-interacting Dark Matter](https://arxiv.org/abs/2102.06215v2); [Super Interacting Dark Sector: An Improvement on Self-Interacting Dark Matter via Scaling Relations of Galaxy Clusters](https://arxiv.org/abs/2011.07718v2); [Self-Interacting Dark Matter from Gravitational Scattering](https://arxiv.org/abs/2203.11962v2)
-
-**Datasets it went looking for:** Gaia DR6 velocity dispersion data for dwarf galaxy cores; Chandra/XMM-Newton cluster velocity dispersion catalogs
 
