@@ -1370,3 +1370,4 @@
 - 2027-01-01 18:27 THINKING: Velocity dispersion profiles of dwarf galaxy outskirts will show a 10% radial discontinuity at 1.5-2.5 kpc radii, detectable via Gaia DR3 data, contradicting SIDM predictions of smooth core transition — needs: Precise velocity dispersion measurements of dwarf galaxy outskirts; Cross-section velocity dependence in SIDM cluster outskirts; Gamma-ray flux maps of Milky Way dwarf galaxies — read 6 new arXiv papers (391 s)
 - 2027-01-01 18:27 dark-matter data feeds: 2814 datasets read so far, 0 confirmed relations this slice
 - 2027-01-01 18:44 segment end: 29143 halo shapes tried, 251 beat the standard models on half A (1414 s)
+- 2027-01-01 18:44 segment start (budget 30 min; 29143 halo shapes tried so far)
