@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2027-01-01 02:39 UTC
+
+**Thinking:** The data suggests a preference for cored dark matter halos (via SIDM or supernova feedback) over cuspy NFW profiles, but MOND's overall likelihood is higher. The recurring halo shape with a sharp core-cusp transition aligns with SIDM or baryonic feedback, but individual galaxy fits remain ambiguous. The absence of gamma-ray signals and velocity dispersion discontinuities in dwarfs complicates confirmation.
+
+**Hypothesis:** Supernova feedback-induced dark matter core formation in dwarf galaxies will produce a velocity dispersion discontinuity at 1.5-2.0 kpc radii, detectable in Gaia DR3 data, refutable by its absence.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (92% the same words): "Supernova feedback-induced core formation in dwarf galaxies will produce velocity dispersion profiles with a discontinuity at 1.5-2.0 kpc, refutable by SDSS dat". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (92% the same words): "Supernova feedback-induced core formation in dwarf galaxies will produce velocity dispersion profiles with a discontinuity at 1.5-2.0 kpc, refutable by SDSS dat". Give a different one.
+
+**What it needs:** Velocity dispersion profiles of dwarf galaxy cores from Gaia DR3; Cross-section measurements of SIDM in galaxy clusters; Dark matter particle mass constraints from fuzzy dark matter simulations
+
+**Papers it read:** [Constraining the Sommerfeld enhancement with Cherenkov telescope observations of dwarf galaxies](https://arxiv.org/abs/0902.4330v1); [Motivations for a Large Self-Interacting Dark Matter Cross Section from Milky Way Satellites](https://arxiv.org/abs/2203.10104v2); [Globular cluster orbital decay in dwarf galaxies with MOND and CDM: Impact of supernova feedback](https://arxiv.org/abs/2407.11139v1); [Role of prompt cusps in driving the core collapse of SIDM halos](https://arxiv.org/abs/2512.00145v3); [Novel density profile for isothermal cores of dark matter halos](https://arxiv.org/abs/2411.11945v4); [From dwarf galaxies to galaxy clusters: Self-Interacting Dark Matter over 7 orders of magnitude in halo mass](https://arxiv.org/abs/2006.06623v2); [Self-Interacting Dark Matter Halos and the Gravothermal Catastrophe](https://arxiv.org/abs/0110561v2)
+
+**Its takeaways:**
+
+- The study suggests that dark matter annihilation could explain observed positron and electron flux excesses, but the lack of gamma-ray excess from dwarf galaxies challenges this interpretation.
+- Self-interacting dark matter models with moderate cross sections may align with observations of Milky Way satellites, but distinctive signatures are not found in subhalo pericenter distributions.
+- MOND and CDM predict different dynamical friction effects on globular clusters in dwarf galaxies, with MOND showing reduced friction for small perturbations.
+- Prompt cusps in SIDM halos may influence core collapse, but the study highlights the need for more detailed simulations to understand their impact.
+
+**Next test it wants:** Analyze the kinematics of globular clusters in dwarf galaxies using high-resolution simulations to determine whether MOND or CDM better explains their orbital decay.
+
+**Datasets it went looking for:** Gaia DR3 velocity dispersion profiles for dwarf galaxies; LZ dark matter detection limits with velocity-dependent cross-sections; SDSS galaxy cluster velocity anisotropy data
+
 ## 2027-01-01 02:14 UTC
 
 **Thinking:** The results suggest that self-interacting dark matter (SIDM) with velocity-dependent cross-sections could explain core formation in halos, but supernova feedback remains a plausible alternative. However, MOND's failure in gamma-ray and wide binary tests weakens its case. The ambiguity lies in distinguishing between SIDM, feedback, and modified gravity, as no single model dominates all datasets.
@@ -1418,29 +1443,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **What it needs:** Velocity dispersion profiles of dwarf galaxy cores; Cross-section measurements at varying velocities; Gaia DR6 data for core transition radii
 
 **Datasets it went looking for:** Gaia DR6 velocity dispersion data; SDSS galaxy cluster velocity profiles; LZ dark matter detection limits
-
-## 2026-12-30 21:58 UTC
-
-**Thinking:** The data suggests dark matter halos exhibit a core with a sharp density transition (rho ~ r^-2) at ~10^11 solar masses, consistent with self-interacting dark matter (SIDM) but not fuzzy DM. However, the velocity-dependent cross-section required for SIDM remains unresolved, and MOND's failure in individual galaxy fits complicates the interpretation. The recurring pattern in halo shapes points to a near-flat core, but confirming this requires testing in new environments.
-
-**Hypothesis:** Velocity dispersion profiles in galaxy clusters above 150 kpc will show a core with a transition radius of 100-200 kpc, detectable via SDSS data, contradicting NFW's cusp prediction.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a transition radius of 0.3-0.7 kpc for SIDM with 0.12 cm²/g cross-section, detectable in Gaia DR6 d". Give a different one.
-
-**Not fixed:** The hypothesis repeats an earlier idea (64% the same words): "Velocity dispersion profiles in galaxy clusters above 150 kpc will show a core (flat density) with a sharp transition to r^-2 at ~100-200 kpc, refutable by data". Give a different one.
-
-**What it needs:** SDSS velocity dispersion data for galaxy clusters; Cross-section constraints from dwarf galaxy core dynamics; High-resolution SIDM simulations with velocity-dependent interactions
-
-**Papers it read:** [Improved Bounds on the Dark Matter-Neutrino Cross Section using LSBGs](https://arxiv.org/abs/2611.17922v1); [Baryon-Enhanced Strong Lensing Signatures of Self-Interacting Dark Matter Subhalos](https://arxiv.org/abs/2611.27249v1); [Heavy Dark Baryons as Self-Interacting Dark Matter: A GeV-Scale Coincidence](https://arxiv.org/abs/2609.39193v1); [The extreme Disturbed Galaxy Cluster Sample (eDGeS): Spectroscopy and Dynamical Analysis of the eROSITA-Selected Merging Galaxy Cluster Candidate 1eRASS J025859.4-193727](https://arxiv.org/abs/2609.19509v1); [KineticXGPU: A Tensorized Collision Operator for Dark-Sector Self-Scattering](https://arxiv.org/abs/2607.00755v2)
-
-**Its takeaways:**
-
-- This study improves bounds on dark matter-neutrino cross sections using LSBGs, suggesting that dark matter interactions may be weaker than previously thought, which aligns with the observed cored dark matter halos in some galaxies.
-- The research on self-interacting dark matter (SIDM) shows that SIDM subhalos can produce stronger lensing effects than CDM counterparts, which could explain some observed lensing phenomena and supports the possibility of SIDM in galaxy clusters.
-- The study of heavy dark baryons as SIDM suggests that the self-interaction properties depend on the number of colors, which could help refine models of dark matter interactions and their implications for galaxy formation.
-- The eDGeS project provides insights into galaxy cluster mergers and dark matter self-interaction cross-sections, which are crucial for understanding the dynamics of dark matter in extreme environments.
-
-**Next test it wants:** Conduct a detailed analysis of the gamma-ray excess from dwarf galaxies using updated datasets to further constrain dark matter annihilation models and compare with the observed lack of excess.
-
-**Datasets it went looking for:** SDSS DR18 velocity dispersion data; Gaia DR6 stellar stream density maps; HST/James Webb cluster mass profiles
 
