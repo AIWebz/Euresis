@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2027-01-01 09:32 UTC
+
+**Thinking:** The data consistently points to cored dark matter halos with a sharp transition, favoring SIDM or supernova feedback. While SIDM with velocity-dependent cross-sections aligns with simulations, the lack of conclusive evidence for self-interaction or feedback mechanisms remains. The recurring core shape in halos suggests a universal mechanism, but distinguishing between SIDM and supernova-driven cores requires distinct observational signatures.
+
+**Hypothesis:** Supernova feedback-induced cores in dwarf galaxies will show a 15% radial velocity dispersion discontinuity at 2.5-3.0 kpc radii, detectable via Gaia DR3, refutable by no such discontinuity.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (92% the same words): "The velocity dispersion profiles of dwarf galaxy cores will exhibit a 10% radial velocity anisotropy discontinuity at 1.2-1.8 kpc radii, detectable via Gaia DR3". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (79% the same words): "Supernova feedback-induced dark matter core formation in dwarf galaxies will produce a velocity dispersion discontinuity at 1.5-2.0 kpc radii, detectable in Gai". Give a different one.
+
+**What it needs:** radial velocity dispersion measurements in dwarf galaxy cores beyond 2.5 kpc; SIDM simulations with supernova-driven core formation; cross-section constraints from Milky Way satellite density profiles
+
+**Papers it read:** [Bursting with Feedback: The Relationship between Feedback Model and Bursty Star Formation Histories in Dwarf Galaxies](https://arxiv.org/abs/2401.06041v2); [Novel constraints on the particle nature of dark matter from stellar streams](https://arxiv.org/abs/1911.02663v2); [The GD-1 stellar stream perturber as a core-collapsed self-interacting dark matter halo](https://arxiv.org/abs/2409.19493v2); [Evidence of a population of dark subhalos from Gaia and Pan-STARRS observations of the GD-1 stream](https://arxiv.org/abs/1911.02662v2); [Towards characterizing dark matter subhalo perturbations in stellar streams with graph neural networks](https://arxiv.org/abs/2502.03522v2); [Velocity Dispersions and X-Ray Temperatures of Galaxy Clusters](https://arxiv.org/abs/9507031v2); [Clues on the Evolution of Cluster Galaxies From The Analysis of Their Orbital Anisotropies](https://arxiv.org/abs/0301343v1); [Gas Turbulent Motions in Galaxy Clusters](https://arxiv.org/abs/1101.4648v1); [Measurement of the dark matter velocity anisotropy profile in galaxy clusters](https://arxiv.org/abs/0810.3676v1)
+
+**Its takeaways:**
+
+- The feedback models affect star formation histories and dark matter core sustainability in dwarf galaxies.
+- Stellar streams provide constraints on dark matter subhalo populations and their properties.
+- Self-interacting dark matter can explain the high density of the GD-1 perturber through gravothermal collapse.
+- GD-1 stream observations suggest a population of dark subhalos with specific mass ranges.
+
+**Next test it wants:** Analyze the kinematics of GD-1 stream stars to determine the mass and velocity distribution of the perturbing dark subhalo.
+
+**Datasets it went looking for:** Gaia DR3 radial velocity profiles for dwarf galaxy outskirts; HST observations of Milky Way satellite density gradients; SDSS galaxy cluster velocity dispersion beyond 1.5 Mpc
+
 ## 2027-01-01 09:11 UTC
 
 **Thinking:** The recurring near-flat core with a sharp rho ~ r^-2 transition suggests a modified dark matter interaction, possibly with a velocity-dependent cross-section. While SIDM matches some constraints, its failure in dwarf galaxy cores and gamma-ray non-detections hint at incomplete models. Supernova feedback's role in core formation remains untested, but velocity dispersion anomalies in clusters and streams could reveal new insights.
@@ -1442,29 +1467,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Conduct a detailed analysis of the gamma-ray emissions from dwarf galaxies to further test the hypothesis of dark matter annihilation and refine constraints on dark matter properties.
 
 **Datasets it went looking for:** velocity dispersion in galaxy clusters; dark matter halo profiles from simulations; sidm cross-section constraints from large-scale surveys
-
-## 2026-12-31 05:13 UTC
-
-**Thinking:** The data favors cored dark matter halos (via SIDM or feedback) over cusps, but MOND's failure in velocity dispersion tests and gamma-ray constraints suggest dark matter remains necessary. The recurring core structure in halo shapes and supernova feedback's role in core formation hint at non-cold DM or environmental effects, though SIDM's velocity-dependent cross-sections remain unproven.
-
-**Hypothesis:** Velocity dispersion profiles in dwarf galaxy cores will show a transition radius of 1.5-2.5 kpc where SIDM's 0.12 cm²/g cross-section predicts a sharp core-cusp transition, refutable by data showing gradual core formation.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (86% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a sharp transition radius of 0.5-1.5 kpc for SIDM with 0.12 cm²/g cross-section, detectable in Gaia". Give a different one.
-
-**Not fixed:** The hypothesis repeats an earlier idea (86% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a sharp transition radius of 0.5-1.5 kpc for SIDM with 0.12 cm²/g cross-section, detectable in Gaia". Give a different one.
-
-**What it needs:** Velocity dispersion profiles in dwarf galaxy cores at 1-3 kpc radii; SIDM cross-section constraints from galaxy cluster simulations; Dark matter particle mass estimates from fuzzy DM failure in dwarfs
-
-**Papers it read:** [Gravothermal solutions of SIDM halos: mapping from constant to velocity-dependent cross section](https://arxiv.org/abs/2205.02957v3); [CROCODILE-SIDM: Tidal Formation of Dark Matter-Deficient Galaxies as a Test Case](https://arxiv.org/abs/2609.09729v1); [Constraints on self-interacting Bose-Einstein condensate dark matter using large-scale observables](https://arxiv.org/abs/doi:10.1088/1475-7516/2022/02/005); [Central densities of dark matter haloes in fire-2 simulations of low-mass galaxies with cold dark matter and self-interacting dark matter](https://arxiv.org/abs/doi:10.1093/mnras/staf1539); [Scalar-mediated inelastic dark matter as a solution to small-scale structure anomalies](https://arxiv.org/abs/doi:10.1103/lcbj-grg8); [Decaying Dark Matter and the Deficit of Dwarf Haloes](https://arxiv.org/abs/0806.0602v1); [Hydrodynamical simulations of galaxy formation: effects of supernova feedback](https://arxiv.org/abs/9605182v2)
-
-**Its takeaways:**
-
-- The mapping method for velocity-dependent cross-sections in SIDM halos aligns with simulations, supporting the viability of SIDM models.
-- CROCODILE-SIDM demonstrates the impact of velocity-dependent cross-sections on tidal formation of DMDGs, showing SIDM's potential to influence galaxy evolution.
-- Constraints on SIBEC-DM using large-scale observables suggest that self-interactions can address the cusp-core problem, but require further validation.
-- Simulations show that both baryonic feedback and SIDM can convert central cusps into cores, with implications for understanding dark matter halo structures.
-
-**Next test it wants:** Testing the velocity-dependent cross-section predictions of SIDM against high-resolution simulations of galaxy mergers and tidal disruption events.
-
-**Datasets it went looking for:** Gaia DR3 velocity dispersion data for dwarf galaxy cores; SDSS velocity profiles of galaxy clusters above 150 kpc; LZ detector limits for dark matter annihilation in dwarfs
 
