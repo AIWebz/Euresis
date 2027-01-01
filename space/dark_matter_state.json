@@ -159132,31 +159132,6 @@
  "feeds_query": 170,
  "papers": [
   {
-   "id": "0807.2548v1",
-   "title": "Effects of SN Feedback on the Dark Matter Distribution",
-   "query": "supernova feedback effects on dark matter halo formation"
-  },
-  {
-   "id": "1106.2864v1",
-   "title": "The core-cusp problem in cold dark matter halos and supernova feedback: Effects of Mass Loss",
-   "query": "supernova feedback effects on dark matter halo formation"
-  },
-  {
-   "id": "2510.23705v1",
-   "title": "Gravothermal collapse of self-interacting dark-matter halos with anisotropic velocity distributions",
-   "query": "velocity anisotropy in SIDM halos"
-  },
-  {
-   "id": "1705.00623v2",
-   "title": "The structure and assembly history of cluster-size haloes in Self-Interacting Dark Matter",
-   "query": "velocity anisotropy in SIDM halos"
-  },
-  {
-   "id": "2407.05899v2",
-   "title": "The accreted stellar haloes of Milky Way-mass galaxies as a probe of the nature of the dark matter",
-   "query": "velocity anisotropy in SIDM halos"
-  },
-  {
    "id": "2010.08562v1",
    "title": "The impact of inelastic self-interacting dark matter on the dark matter structure of a Milky Way halo",
    "query": "velocity anisotropy in SIDM halos"
@@ -160130,36 +160105,35 @@
    "id": "9703057v1",
    "title": "The structure of dark matter halos. Observation versus theory",
    "query": "Dark matter halo structure in dwarf galaxies: feedback vs SIDM"
+  },
+  {
+   "id": "doi:10.1088/1475-7516/2021/01/024",
+   "title": "Velocity-dependent self-interacting dark matter from groups and clusters of galaxies",
+   "query": "velocity-anisotropy sidm galaxy clusters"
+  },
+  {
+   "id": "0812.2913v2",
+   "title": "Photo-heating and supernova feedback amplify each other's effect on the cosmic star formation rate",
+   "query": "supernova feedback core formation"
+  },
+  {
+   "id": "2504.17903v1",
+   "title": "Delayed and Displaced: The Impact of Binary Interactions on Core-collapse SN Feedback",
+   "query": "supernova feedback core formation"
+  },
+  {
+   "id": "2503.08286v1",
+   "title": "A census of OB stars within 1 kpc and the star formation and core collapse supernova rates of the Milky Way",
+   "query": "supernova feedback core formation"
+  },
+  {
+   "id": "0111434v1",
+   "title": "Regulation of the X-ray luminosity of clusters of galaxies by cooling and supernova feedback",
+   "query": "supernova feedback core formation"
   }
  ],
  "pending_queries": [],
  "thoughts": [
-  {
-   "time": "2026-12-31 00:49",
-   "thinking": "The results suggest that dark matter halos may have cores rather than cusps, favoring self-interacting dark matter (SIDM) with velocity-dependent cross-sections. However, the core-cusp problem remains unresolved, with conflicting evidence between galaxy samples. MOND/modified gravity is not ruled out but has worse median fits. The key ambiguity is whether SIDM\u2019s core formation can be distinguished from collisionless CDM in low-mass galaxies.",
-   "hypothesis": "Velocity dispersion profiles in dwarf galaxy cores will show a sharp density discontinuity at ~1 kpc radii, inconsistent with SIDM\u2019s gradual core formation and confirming collisionless CDM\u2019s cusp.",
-   "needs": [
-    "Velocity dispersion measurements in dwarf galaxy cores",
-    "SIDM cross-section constraints from galaxy cluster dynamics",
-    "Gaia data on stellar stream density gaps"
-   ],
-   "arxiv": [],
-   "wikipedia": "Core-cusp problem",
-   "takeaways": null,
-   "next_test": null,
-   "dataset_queries": [
-    "Gaia DR3 stellar stream density maps",
-    "SDSS velocity dispersion profiles for dwarf galaxies",
-    "LZ dark matter detection limits"
-   ],
-   "model": "Qwen3-8B",
-   "corrected": [
-    "The hypothesis repeats an earlier idea (88% the same words): \"Velocity dispersion profiles in dwarf galaxy cores will show a sharp density discontinuity at ~1 kpc radii, inconsistent with SIDM's gradual core formation and \". Give a different one."
-   ],
-   "still_wrong": [
-    "The hypothesis repeats an earlier idea (88% the same words): \"Velocity dispersion profiles in dwarf galaxy cores will show a sharp density discontinuity at ~1 kpc radii, inconsistent with SIDM's gradual core formation and \". Give a different one."
-   ]
-  },
   {
    "time": "2026-12-31 01:22",
    "thinking": "The results suggest dark matter halos may have cores (flat density at the center) with a sharp transition to a steeper outer slope, favoring self-interacting dark matter (SIDM) or supernova feedback mechanisms. However, MOND's overall likelihood is better, but it fails in low-acceleration tests. The ambiguity lies in whether SIDM's core-cusp transition is observable in velocity dispersion profiles or if feedback is the dominant factor.",
@@ -163515,6 +163489,58 @@
    "still_wrong": [
     "The hypothesis repeats an earlier idea (73% the same words): \"SIDM with a velocity-dependent cross-section of 0.12 cm\u00b2/g at 198 km/s will produce a core-cusp transition in dwarf galaxy velocity dispersion profiles at 1.5-2\". Give a different one."
    ]
+  },
+  {
+   "time": "2027-01-01 05:23",
+   "thinking": "The data suggest a hybrid scenario where self-interacting dark matter (SIDM) with velocity-dependent cross-sections explains core formation in galaxy clusters and dwarfs, while MOND's success in rotation curves and Newtonian gravity in wide binaries indicates modified gravity may complement dark matter. The core-cusp problem remains unresolved, with supernova feedback likely playing a role in shaping halos. However, the recurring halo shape winner hints at a universal core structure not fully explained by SIDM or MOND alone.",
+   "hypothesis": "The velocity dispersion profiles of galaxy cluster outskirts will show a 10% radial velocity anisotropy discrepancy at radii >150 kpc, detectable via SDSS data, inconsistent with collisionless NFW models but consistent with SIDM's velocity-dependent cross-sections.",
+   "needs": [
+    "SDSS velocity anisotropy measurements for galaxy clusters",
+    "Cross-section constraints from dwarf galaxy cores",
+    "Supernova feedback efficiency in SIDM halos"
+   ],
+   "arxiv": [
+    [
+     "doi:10.1088/1475-7516/2021/01/024",
+     "Velocity-dependent self-interacting dark matter from groups and clusters of galaxies"
+    ],
+    [
+     "0812.2913v2",
+     "Photo-heating and supernova feedback amplify each other's effect on the cosmic star formation rate"
+    ],
+    [
+     "2504.17903v1",
+     "Delayed and Displaced: The Impact of Binary Interactions on Core-collapse SN Feedback"
+    ],
+    [
+     "2503.08286v1",
+     "A census of OB stars within 1 kpc and the star formation and core collapse supernova rates of the Milky Way"
+    ],
+    [
+     "0111434v1",
+     "Regulation of the X-ray luminosity of clusters of galaxies by cooling and supernova feedback"
+    ]
+   ],
+   "wikipedia": "Dark matter halo",
+   "takeaways": [
+    "The study suggests a mild preference for non-zero self-interaction cross sections in dark matter at intermediate scales, which could refine our understanding of dark matter properties.",
+    "The interplay between photo-heating and supernova feedback significantly suppresses the cosmic star formation rate, highlighting the need for combined modeling in galaxy formation studies.",
+    "Binary interactions influence the timing and spatial distribution of core-collapse supernovae, indicating that binary systems play a crucial role in stellar evolution and feedback mechanisms.",
+    "A detailed census of OB stars provides insights into the star formation and supernova rates in the Milky Way, aiding in the study of stellar populations and feedback processes."
+   ],
+   "next_test": "Conduct a detailed analysis of the gamma-ray emissions from dwarf galaxies to further test for dark matter annihilation signals.",
+   "dataset_queries": [
+    "SDSS velocity dispersion profiles for galaxy clusters",
+    "Gaia DR3 dwarf galaxy velocity data",
+    "LZ dark matter detection limits"
+   ],
+   "model": "Qwen3-8B",
+   "corrected": [
+    "The hypothesis repeats an earlier idea (100% the same words): \"SIDM with a velocity-dependent cross-section of 0.12 cm\u00b2/g at 198 km/s will produce a core-cusp transition in dwarf galaxy velocity dispersion profiles at 1.5-2\". Give a different one."
+   ],
+   "still_wrong": [
+    "The hypothesis repeats an earlier idea (78% the same words): \"SIDM with a velocity-dependent cross-section will produce a 10% radial velocity anisotropy discrepancy in galaxy cluster outskirts (>150 kpc) compared to NFW mo\". Give a different one."
+   ]
   }
  ],
  "feeds_done_queries": [
@@ -163913,6 +163939,7 @@
   "HST lensing data for high-mass halos",
   "Gaia DR3 radial velocity data for dwarf galaxy outskirts",
   "SDSS galaxy cluster velocity anisotropy measurements",
-  "IllustrisTNG supernova feedback simulations"
+  "IllustrisTNG supernova feedback simulations",
+  "Gaia DR3 dwarf galaxy velocity data"
  ]
 }
