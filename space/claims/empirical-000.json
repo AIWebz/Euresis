@@ -432139,5 +432139,54 @@
   "statement": "In 'PHANTOM Candidate TIC 13560760: A 5.15996-Day Transiting Sub-Neptune Candidate Around an M' (Zenodo, doi 10.5281/zenodo.24546097): 'filefracday' grows logarithmically in 'mjd' (R\u00b2 = 0.978 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24546097",
+   "held_out_r2": 0.4139,
+   "held_out_rows": 353,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-1bdfdf06de26",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "362b9a8532447fcd.csv",
+   "doi": "10.5281/zenodo.24546097",
+   "form": "linear",
+   "params": [
+    1.481487631369677,
+    -0.09371914643400711
+   ],
+   "seed": 1653028547,
+   "x": "mag",
+   "y": "clrcoeff"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'PHANTOM Candidate TIC 13560760: A 5.15996-Day Transiting Sub-Neptune Candidate Around an M' (Zenodo, doi 10.5281/zenodo.24546097): 'clrcoeff' is linear in 'mag' (R\u00b2 = 0.947 on the discovery half)",
+  "status": "refuted",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": null,
+  "id": "emp-7589ffb7bbc6",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "362b9a8532447fcd.csv",
+   "doi": "10.5281/zenodo.24546097",
+   "form": "logarithmic",
+   "params": [
+    1.835553874666292e+17,
+    -3.754701465191116e+16
+   ],
+   "seed": 1653028547,
+   "x": "ra",
+   "y": "filefracday"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'PHANTOM Candidate TIC 13560760: A 5.15996-Day Transiting Sub-Neptune Candidate Around an M' (Zenodo, doi 10.5281/zenodo.24546097): 'filefracday' grows logarithmically in 'ra' (R\u00b2 = 0.924 on the discovery half)",
+  "status": "candidate",
+  "verifier": null
  }
 ]
