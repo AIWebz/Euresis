@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2027-01-01 17:59 UTC
+
+**Thinking:** Results consistently favor cored halos (flat density at center) over cusps, with SIDM or supernova feedback as plausible mechanisms. However, MOND's mixed performance and null gamma-ray results suggest dark matter remains necessary. The Gaia-Sausage debris and halo shape studies point to cores, but NFW halos still fit some systems. More data is needed to resolve mass-dependent core formation.
+
+**Hypothesis:** SIDM with a velocity-dependent cross-section of 0.12 cm²/g will produce a 12% excess substructure density in galaxy cluster outskirts at radii >2.0 Mpc, detectable via X-ray gas distribution in the outskirts.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (88% the same words): "Supernova feedback-induced cores in dwarf galaxies will result in a 15% lower velocity dispersion in their outskirts compared to NFW models, detectable via Gaia". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "SIDM with a velocity-dependent cross-section of 0.12 cm²/g will produce a 12% excess substructure density in galaxy cluster outskirts at radii >2.0 Mpc, detecta". Give a different one.
+
+**What it needs:** X-ray gas distribution maps of galaxy clusters; SIDM cross-section constraints from dwarf galaxy halos; Velocity dispersion profiles of cluster outskirts
+
+**Papers it read:** [Dark Matter Annihilation Rates with Velocity-Dependent Annihilation Cross Sections](https://arxiv.org/abs/0902.0362v3); [Limits on Collisional Dark Matter from Elliptical Galaxies in Clusters](https://arxiv.org/abs/0010436v2); [Effective $J$-factors for Milky Way dwarf spheroidal galaxies with velocity-dependent annihilation](https://arxiv.org/abs/1909.13197v4); [Constraining the Sommerfeld enhancement with Cherenkov telescope observations of dwarf galaxies](https://arxiv.org/abs/0902.4330v1); [X-ray morphology of cluster-mass haloes in self-interacting dark matter](https://arxiv.org/abs/2202.00038v2); [Observable tests of self-interacting dark matter in galaxy clusters: cosmological simulations with SIDM and baryons](https://arxiv.org/abs/1810.05649v2); [Chandra Observations of Abell 2029: The Dark Matter Profile Down to <0.01 R_vir in an Unusually Relaxed Cluster](https://arxiv.org/abs/0209205v2)
+
+**Its takeaways:**
+
+- Abstract 1 suggests that velocity-dependent annihilation cross sections could explain observed positron excesses, but this is not supported by current gamma-ray data from dwarf galaxies.
+- Abstract 2 indicates that self-interacting dark matter could affect galaxy dynamics in clusters, but the observed data do not support this model.
+- Abstract 3 shows that velocity-dependent annihilation models can be tested with J-factors, but no significant excess was found in gamma-ray data.
+- Abstract 4 implies that Sommerfeld enhancement could boost annihilation signals, but no such excess was detected in dwarf galaxy observations.
+
+**Next test it wants:** Analyze the kinematics of dark matter subhalos in the GD-1 stellar stream to test for dark matter interactions.
+
+**Datasets it went looking for:** Chandra X-ray Observatory cluster outskirts data; SDSS galaxy cluster substructure catalogs; Euclid dark matter halo mass profiles
+
 ## 2027-01-01 17:29 UTC
 
 **Thinking:** The data strongly favor dark matter halos with cores over cusps, suggesting self-interacting dark matter (SIDM) or supernova feedback mechanisms. However, MOND's success in total likelihood and Newtonian gravity in low-acceleration regimes challenge this. The recurring core profile and SIDM consistency with cross-sections support SIDM, but gamma-ray and fuzzy dark matter failures remain contradictions. The key ambiguity is whether SIDM or feedback-driven cores are the dominant mechanism.
@@ -1425,29 +1450,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Conduct a detailed analysis of the GD-1 stellar stream to determine if the density gap is indeed caused by a dark subhalo encounter, providing further evidence for dark matter's gravitational influence.
 
 **Datasets it went looking for:** SDSS DR18 galaxy cluster velocity dispersion; Gaia DR3 stellar stream density catalog; HST dwarf galaxy rotation curve data
-
-## 2026-12-31 13:44 UTC
-
-**Thinking:** The data suggests a preference for dark matter halos with cores over cusps, but MOND/RAR's total likelihood is higher. The recurring core structure in halo shapes and SIDM's velocity-dependent cross-section align with core formation, but individual galaxy fits remain ambiguous. Supernova feedback might explain some core-cusp transitions, but its role is unclear.
-
-**Hypothesis:** The velocity dispersion profiles in galaxy clusters will show a core-cusp transition at 150-200 kpc radii, inconsistent with SIDM's 0.12 cm²/g cross-section at 198 km/s, refuting its ability to produce such transitions in massive halos.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (94% the same words): "Velocity dispersion profiles in galaxy clusters will show a core-cusp transition at 150-200 kpc radii, inconsistent with SIDM's 0.12 cm²/g cross-section at 198 ". Give a different one.
-
-**Not fixed:** The hypothesis repeats an earlier idea (94% the same words): "Velocity dispersion profiles in galaxy clusters will show a core-cusp transition at 150-200 kpc radii, inconsistent with SIDM's 0.12 cm²/g cross-section at 198 ". Give a different one.
-
-**What it needs:** Detailed velocity dispersion profiles of galaxy clusters; Supernova feedback models for dark matter halo structure; High-resolution density maps of dwarf galaxy cores
-
-**Papers it read:** [A universal scaling relation incorporating the cusp-to-core transition of dark matter haloes](https://arxiv.org/abs/2407.03614v2); [Discrete Supernovae and the Limits of Continuous Models in Low-Mass Dark Matter Halos](https://arxiv.org/abs/2611.15335v1); [Effects of SN Feedback on the Dark Matter Distribution](https://arxiv.org/abs/0807.2548v1); [The core-cusp problem in cold dark matter halos and supernova feedback: Effects of Mass Loss](https://arxiv.org/abs/1106.2864v1); [Gravothermal collapse of self-interacting dark-matter halos with anisotropic velocity distributions](https://arxiv.org/abs/2510.23705v1); [The structure and assembly history of cluster-size haloes in Self-Interacting Dark Matter](https://arxiv.org/abs/1705.00623v2); [The accreted stellar haloes of Milky Way-mass galaxies as a probe of the nature of the dark matter](https://arxiv.org/abs/2407.05899v2); [The impact of inelastic self-interacting dark matter on the dark matter structure of a Milky Way halo](https://arxiv.org/abs/2010.08562v1)
-
-**Its takeaways:**
-
-- The scaling relations of dark matter haloes suggest a need for more comprehensive exploration to understand their physical properties and correlations.
-- Discrete supernovae in low-mass dark matter halos may significantly affect gas dynamics, challenging continuous feedback models.
-- Supernova feedback influences the dark matter distribution, particularly in the inner regions of halos, affecting density profiles.
-- Supernova feedback and mass loss can resolve the core-cusp problem in cold dark matter halos by altering the gravitational potential.
-
-**Next test it wants:** Investigate the impact of varying supernova feedback models on dark matter halo density profiles using high-resolution cosmological simulations.
-
-**Datasets it went looking for:** SDSS velocity dispersion profiles for galaxy clusters; Gaia DR3 data on dwarf galaxy velocity dispersions; HST density maps of dwarf galaxy cores
 
