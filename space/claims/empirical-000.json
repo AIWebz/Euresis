@@ -432168,10 +432168,15 @@
   "verifier": "held-out-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "doi": "10.5281/zenodo.24546097",
+   "held_out_r2": 0.9099,
+   "held_out_rows": 353,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
   "id": "emp-7589ffb7bbc6",
   "kind": "empirical",
-  "novelty": "not checked",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
   "payload": {
    "dataset": "362b9a8532447fcd.csv",
    "doi": "10.5281/zenodo.24546097",
@@ -432186,7 +432191,34 @@
   },
   "source": "datafeeds.py",
   "statement": "In 'PHANTOM Candidate TIC 13560760: A 5.15996-Day Transiting Sub-Neptune Candidate Around an M' (Zenodo, doi 10.5281/zenodo.24546097): 'filefracday' grows logarithmically in 'ra' (R\u00b2 = 0.924 on the discovery half)",
-  "status": "candidate",
-  "verifier": null
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.24549451",
+   "held_out_r2": 0.9491,
+   "held_out_rows": 1995,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-c79b89ba6d01",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "d0f4623a01c444a2.csv",
+   "doi": "10.5281/zenodo.24549451",
+   "form": "linear",
+   "params": [
+    1.9204032517423872,
+    -0.11576057829950526
+   ],
+   "seed": 1136946775,
+   "x": "mag",
+   "y": "clrcoeff"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'PHANTOM Candidate TIC 230238401: A 5.17718-Day Transiting Sub-Saturn Candidate Around an M' (Zenodo, doi 10.5281/zenodo.24549451): 'clrcoeff' is linear in 'mag' (R\u00b2 = 0.966 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
