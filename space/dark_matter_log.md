@@ -1282,3 +1282,4 @@
 - 2027-01-01 09:24 segment start (budget 30 min; 27362 halo shapes tried so far)
 - 2027-01-01 09:32 THINKING: Supernova feedback-induced cores in dwarf galaxies will show a 15% radial velocity dispersion discontinuity at 2.5-3.0 kpc radii, detectable via Gaia DR3, refutable by no such discontinuity. — needs: radial velocity dispersion measurements in dwarf galaxy cores beyond 2.5 kpc; SIDM simulations with supernova-driven core formation; cross-section constraints from Milky Way satellite density profiles — read 9 new arXiv papers (489 s)
 - 2027-01-01 09:32 dark-matter data feeds: 2806 datasets read so far, 0 confirmed relations this slice
+- 2027-01-01 09:54 segment end: 27474 halo shapes tried, 239 beat the standard models on half A (1827 s)
