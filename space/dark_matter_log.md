@@ -1321,3 +1321,4 @@
 - 2027-01-01 13:00 segment start (budget 30 min; 28138 halo shapes tried so far)
 - 2027-01-01 13:08 THINKING: The density profiles of galaxy clusters at 10-20 Mpc radii will show a 15% excess core density compared to NFW predictions, detectable via X-ray gas distribution in SZ effect maps. — needs: X-ray gas temperature maps of galaxy clusters; SIDM core radius measurements in cluster outskirts; Dark matter halo mass distribution in massive clusters — read 11 new arXiv papers (423 s)
 - 2027-01-01 13:08 dark-matter data feeds: 2810 datasets read so far, 0 confirmed relations this slice
+- 2027-01-01 13:31 segment end: 28247 halo shapes tried, 247 beat the standard models on half A (1822 s)
