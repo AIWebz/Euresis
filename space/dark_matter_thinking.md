@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2027-01-01 23:46 UTC
+
+**Thinking:** The results suggest a preference for cored halos (Zhao profiles) over cuspy NFW, with SIDM and supernova feedback as plausible mechanisms. However, MOND's poor median fit and gamma-ray null results complicate a unified explanation. The ambiguity lies in whether dark matter's core formation is due to self-interaction, feedback, or intrinsic properties.
+
+**Hypothesis:** Supernova feedback in Milky Way satellites will reduce dark matter core radii by 20% compared to NFW predictions, detectable via velocity dispersion profiles in the outskirts of dwarf galaxies at 1.5-2.0 kpc radii.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (86% the same words): "Supernova feedback in 1e11 solar mass halos will reduce dark matter core radii by 20% compared to NFW predictions, detectable via a 15% lower velocity dispersio". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (86% the same words): "Supernova feedback in 1e11 solar mass halos will reduce dark matter core radii by 20% compared to NFW predictions, detectable via a 15% lower velocity dispersio". Give a different one.
+
+**What it needs:** Velocity dispersion profiles of dwarf galaxy outskirts at 1.5-2.0 kpc radii; Cross-section measurements of SIDM in galaxy cluster outskirts; Gaia DR3 data on stellar stream density gaps in dark matter subhalo encounters
+
+**Papers it read:** [Core collapse in resonant self-interacting dark matter across two decades in halo mass](https://arxiv.org/abs/2504.02928v4); [COZMIC. III. Cosmological Zoom-in Simulations of Self-interacting Dark Matter with Suppressed Initial Conditions](https://arxiv.org/abs/2412.13065v2); [Strong Dark Matter Self-interactions Diversify Halo Populations within and surrounding the Milky Way](https://arxiv.org/abs/2211.13768v2); [The dependence of dark matter profiles on the stellar to halo mass ratio: a prediction for cusps vs cores](https://arxiv.org/abs/1306.0898v2); [Dark matter haloes from dwarf to massive galaxies: no systematic inner-density tension with ΛCDM hydrodynamical simulations](https://arxiv.org/abs/2609.25220v3); [The formation of the brightest cluster galaxies in cosmological simulations: the case for AGN feedback](https://arxiv.org/abs/1106.5371v4); [Public data release of the FIRE-2 cosmological zoom-in simulations of galaxy formation](https://arxiv.org/abs/2202.06969v4); [Forecasting Dark Matter Subhalo Constraints from Stellar Streams using Implicit Likelihood Inference](https://arxiv.org/abs/2512.07960v1); [Formation of Parallel Stellar Streams through Encounters with Dark Matter Subhalos and Intermediate-Mass Black Holes](https://arxiv.org/abs/2606.10859v1); [Inferring dark matter subhalo properties from simulated subhalo-stream encounters](https://arxiv.org/abs/2404.02953v1); [Semi-Analytic Modeling of Dark Matter Subhalo Encounters with Thin Stellar Streams: Statistical Predictions for GD-1-like Streams in CDM](https://arxiv.org/abs/2412.13144v2)
+
+**Its takeaways:**
+
+- Resonant self-interacting dark matter can enhance central densities in halos, affecting dwarf galaxy properties and lensing, which aligns with findings on dark matter's role in halo structures.
+- Suppressed initial conditions and velocity-dependent self-interactions in dark matter models impact dwarf galaxy scales, supporting the need for self-interacting dark matter in explaining observed halo properties.
+- Strong dark matter self-interactions diversify halo populations, supporting the idea that dark matter interactions influence the structure and dynamics of halos around the Milky Way.
+- The stellar-to-halo mass ratio affects dark matter density profiles, indicating that baryonic processes play a significant role in shaping dark matter halos.
+
+**Next test it wants:** Conduct a detailed analysis of the velocity-dependent self-interaction cross-section in dwarf galaxies using the latest cosmological simulations and observational data to validate the resonance effects.
+
+**Datasets it went looking for:** Gaia DR3 stellar stream density maps; Chandra X-ray velocity dispersion profiles of galaxy clusters; Velocity dispersion catalogs of dwarf galaxy outskirts
+
 ## 2027-01-01 23:17 UTC
 
 **Thinking:** The results strongly favor cored halos over cuspy NFW profiles, suggesting self-interacting dark matter (SIDM) or supernova feedback mechanisms. However, the inconsistent individual galaxy fits and MOND's poor fit leave ambiguity. The recurring core structure in halo shapes aligns with SIDM, but velocity-dependent cross-sections need tighter constraints.
@@ -1425,29 +1450,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Conduct a detailed analysis of the kinematics of dwarf galaxy satellite systems to assess the consistency of dark matter halo predictions against observed velocity dispersion profiles.
 
 **Datasets it went looking for:** DES Y3 galaxy cluster velocity data; Gaia DR3 stellar stream density maps; SDSS DR18 halo mass profiles
-
-## 2026-12-31 19:28 UTC
-
-**Thinking:** The results suggest dark matter halos with cores (not cusps) are favored by some data, but MOND/RAR have better total likelihoods. The recurring halo shape with a sharp core-cusp transition aligns with SIDM, yet supernova feedback could explain cores without SIDM. However, gamma-ray and wide binary data favor Newtonian gravity over MOND, making dark matter more plausible than modified gravity.
-
-**Hypothesis:** SIDM halos with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a core-cusp transition in dwarf galaxy velocity dispersion profiles at 1.5-2.0 kpc radii, detectable via Gaia DR3 data.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (93% the same words): "SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a core-cusp transition radius of 1.5-2.5 kpc in dwarf galaxy velocity disper". Give a different one.
-
-**Not fixed:** The hypothesis repeats an earlier idea (93% the same words): "SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a core-cusp transition radius of 1.5-2.5 kpc in dwarf galaxy velocity disper". Give a different one.
-
-**What it needs:** Precise velocity dispersion profiles of dwarf galaxies at 1.5-2.0 kpc radii; Cross-section measurements in galaxy clusters at varying velocities; Dark matter annihilation gamma-ray flux from dwarf galaxies
-
-**Papers it read:** [Dark matter haloes from dwarf to massive galaxies: No systematic inner-density tension with ΛCDM hydrodynamical simulations](https://arxiv.org/abs/doi:10.1051/0004-6361/202662621); [The seven dwarfs illuminated: The impact of radiation on dwarf galaxies and their circumgalactic medium](https://arxiv.org/abs/doi:10.1051/0004-6361/202556989); [A hydrodynamical CLONE of the Virgo cluster: II. Confronting observed and synthetic galaxy population twins in a dense environment](https://arxiv.org/abs/doi:10.1051/0004-6361/202556990); [Cosmological simulations of the same spiral galaxy: satellite properties, the role of baryonic physics and star formation history in shaping dark matter cores/cusps](https://arxiv.org/abs/doi:10.1088/1475-7516/2026/05/025)
-
-**Its takeaways:**
-
-- The study suggests that the inner density profiles of dark matter halos in dwarf to massive galaxies do not show a systematic tension with ΛCDM hydrodynamical simulations, supporting the standard model.
-- Radiation effects significantly influence the evolution of dwarf galaxies and their circumgalactic medium, highlighting the importance of including radiative transfer in simulations.
-- The CLONE simulation of the Virgo cluster demonstrates a high level of agreement with observed galaxy properties, providing a valuable tool for studying galaxy evolution in dense environments.
-- Baryonic physics plays a crucial role in shaping the structure and dynamics of galactic subhalos, with varying feedback mechanisms affecting dark matter core/cusp characteristics.
-
-**Next test it wants:** Conduct a detailed analysis of the kinematics of stellar streams in dwarf galaxies to test for dark subhalo encounters and assess the role of dark matter in their dynamics.
-
-**Datasets it went looking for:** Gaia DR3 velocity dispersion data for dwarf galaxies; SDSS velocity profiles of galaxy clusters; LZ detector gamma-ray limits for dwarf galaxies
 
