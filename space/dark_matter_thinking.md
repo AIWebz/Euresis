@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2027-01-01 13:39 UTC
+
+**Thinking:** The consistent core-cusp transition in halo shapes and velocity data points toward dark matter halos with cores, aligning with SIDM or supernova feedback. However, MOND’s failure in gamma-ray and binary tests weakens modified gravity. The ambiguity remains between SIDM, feedback, or a combination, as neither mechanism is conclusively proven by current data.
+
+**Hypothesis:** Supernova feedback-induced cores in dark matter halos will result in a 15% lower velocity dispersion in dwarf galaxy outskirts compared to NFW models, detectable via Gaia DR3 data at radii >2.0 kpc.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (92% the same words): "SIDM with velocity-dependent cross-sections will produce a 12% excess of substructure density in galaxy cluster outskirts at radii >2.0 Mpc, detectable via X-CO". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (71% the same words): "Supernova feedback-induced cores in dwarf galaxies will show a 15% radial velocity dispersion discontinuity at 2.5-3.0 kpc radii, detectable via Gaia DR3, refut". Give a different one.
+
+**What it needs:** Gaia DR3 velocity dispersion in dwarf galaxy outskirts; SIDM feedback simulation outputs; NFW velocity dispersion benchmarks
+
+**Papers it read:** [How supernova feedback turns dark matter cusps into cores](https://arxiv.org/abs/1106.0499v2); [Baryon-induced dark matter cores in the EAGLE simulations](https://arxiv.org/abs/1810.04186v2); [The core-cusp problem in cold dark matter halos and supernova feedback: Effects of Mass Loss](https://arxiv.org/abs/1106.2864v1); [The central slope of dark matter cores in dwarf galaxies: Simulations vs. THINGS](https://arxiv.org/abs/1011.2777v2); [All about baryons: revisiting SIDM predictions at small halo masses](https://arxiv.org/abs/1501.00497v2); [Diversity and universality: evolution of dwarf galaxies with self-interacting dark matter](https://arxiv.org/abs/2412.14621v3); [Accurate mass estimates from the proper motions of dispersion-supported galaxies](https://arxiv.org/abs/1907.08841v3); [HSTPROMO Internal Proper Motion Kinematics of Dwarf Spheroidal Galaxies: II. Velocity Anisotropy and Dark Matter Cusp Slope of Sculptor](https://arxiv.org/abs/2508.20711v2); [Bursty Star Formation in Dwarfs is Sensitive to Numerical Choices in Supernova Feedback Models](https://arxiv.org/abs/2406.10338v2)
+
+**Its takeaways:**
+
+- Supernova feedback can transform dark matter cusps into cores by generating underdense gas bubbles and transferring energy to collisionless particles.
+- Baryonic processes like star formation and feedback influence the formation of dark matter cores in dwarf galaxies, with lower thresholds leading to less impact on the inner DM profile.
+- Gas removal from galaxy centers, linked to stellar activities, plays a critical role in shaping dark matter halos, with the timescale of gas ejection determining the density profile.
+- Hydrodynamical simulations with baryonic feedback processes, such as supernova-driven gas outflows, produce dark matter cores in dwarf galaxies, aligning with observational data from the THINGS survey.
+
+**Next test it wants:** Analyze the correlation between dark matter core formation and the presence of specific baryonic feedback mechanisms in a larger sample of simulated galaxies.
+
+**Datasets it went looking for:** Gaia DR3 dwarf galaxy kinematics; dark matter halo profiles from SIMBA simulations; velocity dispersion catalogs for Local Group dwarfs
+
 ## 2027-01-01 13:08 UTC
 
 **Thinking:** The data consistently points to core-dominated halos with sharp transitions, challenging NFW cusps. While supernova feedback may explain cores in specific mass ranges, SIDM's viability hinges on untested cross-sections. MOND's failure in velocity dispersion and gamma-ray tests suggests dark matter is real, but its nature remains unresolved. The recurring halo shape pattern implies a universal core transition, possibly tied to fundamental physics or galaxy formation mechanisms.
@@ -1431,29 +1456,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Conduct a detailed analysis of the kinematics of dwarf galaxies to further test the predictions of self-interacting dark matter models against observational data.
 
 **Datasets it went looking for:** SDSS velocity dispersion profiles for galaxy clusters; Gaia DR3 dwarf galaxy kinematics; HST halo density maps for low-mass galaxies
-
-## 2026-12-31 09:26 UTC
-
-**Thinking:** The data suggests a cored dark matter halo structure (sharp transition to r^-2) dominates, favoring SIDM or supernova feedback. However, MOND's failure in velocity dispersion and gamma-ray constraints weakens modified gravity. The core-cusp ambiguity remains, but SIDM's velocity-dependent cross-section aligns with some data.
-
-**Hypothesis:** Velocity dispersion profiles in dwarf galaxy cores will show a core-cusp transition at 1.2-2.0 kpc radii, refutable by data showing no such discontinuity in the Sculptor dwarf galaxy.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (93% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a sharp core-cusp transition at 0.5-1.5 kpc radii, refutable by data showing no such discontinuity ". Give a different one.
-
-**Not fixed:** The hypothesis repeats an earlier idea (93% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a sharp core-cusp transition at 0.5-1.5 kpc radii, refutable by data showing no such discontinuity ". Give a different one.
-
-**What it needs:** Velocity dispersion data in Sculptor dwarf galaxy cores; SIDM cross-section measurements at 150-300 km/s; Dark subhalo mass estimates from GD-1 stream simulations
-
-**Papers it read:** [Constraints on dark matter physics from dwarf galaxies through galaxy cluster haloes](https://arxiv.org/abs/0005001v2); [Hints against the cold and collisionless nature of dark matter from the galaxy velocity function](https://arxiv.org/abs/1611.09362v3); [Dark matter haloes from dwarf to massive galaxies: no systematic inner-density tension with ΛCDM hydrodynamical simulations](https://arxiv.org/abs/2609.25220v3); [A hydrodynamical CLONE of the Virgo cluster: II. Confronting observed and synthetic galaxy population twins in a dense environment](https://arxiv.org/abs/2603.23606v2); [The first stars](https://arxiv.org/abs/2509.14799v1); [Globular cluster orbital decay in dwarf galaxies with MOND and CDM: Impact of supernova feedback](https://arxiv.org/abs/2407.11139v1)
-
-**Its takeaways:**
-
-- The observed soft cores in dark haloes challenge the standard CDM prediction of divergent density profiles, suggesting possible physical processes that may need to be considered.
-- The discrepancy in the number of dwarf galaxies hints at non-cold or non-collisionless dark matter, which could affect the abundance and properties of galaxies.
-- Hydrodynamical simulations do not systematically contradict the observed inner density profiles of galaxies, suggesting that the CDM paradigm may still hold with proper modeling.
-- The CLONE project's synthetic galaxy population aligns with observations, providing insights into galaxy evolution in dense environments.
-
-**Next test it wants:** Investigate the impact of self-interacting dark matter on the observed galaxy velocity function and dwarf galaxy abundance using updated simulations.
-
-**Datasets it went looking for:** SDSS velocity dispersion profiles for dwarf galaxies; Gaia DR3 velocity data for Sculptor dwarf; LZ detector constraints for SIDM cross-sections
 

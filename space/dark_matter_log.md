@@ -1323,3 +1323,4 @@
 - 2027-01-01 13:08 dark-matter data feeds: 2810 datasets read so far, 0 confirmed relations this slice
 - 2027-01-01 13:31 segment end: 28247 halo shapes tried, 247 beat the standard models on half A (1822 s)
 - 2027-01-01 13:31 segment start (budget 30 min; 28247 halo shapes tried so far)
+- 2027-01-01 13:39 THINKING: Supernova feedback-induced cores in dark matter halos will result in a 15% lower velocity dispersion in dwarf galaxy outskirts compared to NFW models, detectable via Gaia DR3 data at radii >2.0 kpc. — needs: Gaia DR3 velocity dispersion in dwarf galaxy outskirts; SIDM feedback simulation outputs; NFW velocity dispersion benchmarks — read 9 new arXiv papers (443 s)
