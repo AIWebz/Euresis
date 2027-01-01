@@ -1340,3 +1340,4 @@
 - 2027-01-01 15:03 THINKING: Galaxy cluster velocity dispersion profiles at 10-20 Mpc radii will show a 15% excess core density compared to NFW predictions, detectable via X-ray gas distribution in SZ effect data, refuting cold d — needs: X-ray SZ effect data for galaxy clusters at 10-20 Mpc; Velocity dispersion measurements in cluster outskirts; Cross-section parameters for SIDM in high-velocity regimes — read 6 new arXiv papers (525 s)
 - 2027-01-01 15:04 dark-matter data feeds: 2814 datasets read so far, 0 confirmed relations this slice
 - 2027-01-01 15:25 segment end: 28584 halo shapes tried, 249 beat the standard models on half A (1792 s)
+- 2027-01-01 15:25 segment start (budget 30 min; 28584 halo shapes tried so far)
