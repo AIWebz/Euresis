@@ -2,6 +2,20 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2027-01-01 12:45 UTC
+
+**Thinking:** The results indicate a tension between cored halos (from SIDM or feedback) and cuspy NFW profiles, with MOND's overall likelihood higher but individual galaxy fits still favoring dark matter. Supernova feedback could explain core formation in specific mass ranges, but this remains unproven. The ambiguity lies in whether SIDM or feedback is the primary mechanism, or if modified gravity (MOND) provides a better fit without dark matter particles.
+
+**Hypothesis:** SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a 12% excess substructure density in galaxy cluster outskirts at radii >2.0 Mpc, detectable via X-ray observations of the hot gas halo.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (92% the same words): "Supernova feedback creates cores in dark matter halos of 1e10-1e11 solar masses, producing velocity dispersion profiles with a discontinuity at 1.5-2.0 kpc in d". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (92% the same words): "SIDM with velocity-dependent cross-sections will produce a 12% excess of substructure density in galaxy cluster outskirts at radii >2.0 Mpc, detectable via X-CO". Give a different one.
+
+**What it needs:** X-ray observations of cluster outskirts for substructure density anomalies; SIMBA simulation data on SIDM subhalo retention in clusters; Gaia DR3 cross-correlation of subhalo candidates with velocity dispersion profiles
+
+**Datasets it went looking for:** Chandra X-ray observations of galaxy clusters; SIMBA simulation outputs for SIDM subhalos; Gaia DR3 subhalo candidate catalogs
+
 ## 2027-01-01 12:14 UTC
 
 **Thinking:** The data strongly favors cored dark matter halos over cusps, with supernova feedback and SIDM both plausible mechanisms. However, the recurring core-cusp transition in halo shapes remains unexplained by standard models, and MOND's failure in binary and gamma-ray tests points toward dark matter. The key ambiguity is whether SIDM or feedback dominates core formation.
@@ -1444,29 +1458,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Investigate the correlation between halo mass and core radius in dwarf galaxies using high-resolution simulations and observational data to test predictions of ultra-light dark matter models.
 
 **Datasets it went looking for:** SDSS velocity dispersion data for dwarf galaxy cores; Gaia DR3 stellar stream density maps; LZ dark matter detection limits in halo debris
-
-## 2026-12-31 08:32 UTC
-
-**Thinking:** The results suggest dark matter halos may have cores (flat density at centers) with sharp transitions to outer cusps, aligning with self-interacting dark matter (SIDM) or supernova feedback. However, MOND's poor median fit and mixed model preferences leave ambiguity. The recurring halo shape (core + r^-2 outer slope) hints at non-thermal support or SIDM, but replication of velocity dispersion profiles in galaxy clusters could resolve this.
-
-**Hypothesis:** SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a core-cusp transition radius of 1.5-2.5 kpc in dwarf galaxies, detectable via velocity dispersion profiles in the Sloan Digital Sky Survey (SDSS) for dwarf galaxy cores.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (88% the same words): "SIDM cross-sections of 0.12 cm²/g at 198 km/s will produce a core-cusp transition radius of 0.5-1.0 kpc in dwarf galaxy velocity dispersion profiles, detectable". Give a different one. 'Cusp' is used for the outer fall-off; a cusp is at the centre.
-
-**Not fixed:** The hypothesis repeats an earlier idea (88% the same words): "SIDM cross-sections of 0.12 cm²/g at 198 km/s will produce a core-cusp transition radius of 0.5-1.0 kpc in dwarf galaxy velocity dispersion profiles, detectable". Give a different one. 'Cusp' is used for the outer fall-off; a cusp is at the centre.
-
-**What it needs:** Velocity dispersion profiles in dwarf galaxy cores beyond 1.5 kpc; SDSS data for galaxy clusters above 150 kpc; Precise measurements of dark matter halo structure in low-mass galaxies
-
-**Papers it read:** [Angular momentum transfer in cosmological simulations of Milky Way-mass discs](https://arxiv.org/abs/2405.01632v2); [Hungry or Not: How Stellar-Mass Black Holes Grow (or Don't) in Dark Matter Mini-Haloes at High-Resolution](https://arxiv.org/abs/2401.04183v2); [Interpretation of the gamma-ray excess and AMS-02 antiprotons: Velocity dependent dark matter annihilations](https://arxiv.org/abs/1703.06938v4); [Prospects for measuring dark matter microphysics with observations of dwarf spheroidal galaxies](https://arxiv.org/abs/2103.11646v2); [H.E.S.S. constraints on Dark Matter annihilations towards the Sculptor and Carina Dwarf Galaxies](https://arxiv.org/abs/1012.5602v1); [A dark matter model that reconciles tensions between the cosmic-ray $e^\pm$ excess and the gamma-ray and CMB constraints](https://arxiv.org/abs/1707.09313v1)
-
-**Its takeaways:**
-
-- This study shows that angular momentum transfer in the inner circumgalactic medium (iCGM) plays a crucial role in fueling star formation in Milky Way-mass galaxies, which aligns with the observed need for gas accretion in our simulations.
-- The growth of stellar-mass black holes in dark matter mini-haloes is influenced by high-resolution simulations, suggesting that dark matter dynamics significantly impact the formation and evolution of black holes.
-- The gamma-ray and antiproton anomalies may be explained by dark matter annihilations, but this interpretation conflicts with observations of dwarf spheroidal galaxies, indicating a need for more complex models.
-- Observations of dwarf spheroidal galaxies can help determine the velocity dependence of dark matter annihilation cross sections, which is critical for understanding dark matter properties.
-
-**Next test it wants:** Conduct a detailed analysis of gamma-ray emissions from dwarf galaxies using the latest data to test for dark matter annihilation signals, focusing on velocity-dependent cross-sections.
-
-**Datasets it went looking for:** SDSS velocity dispersion profiles for dwarf galaxies; Gaia DR3 stellar stream density maps; LZ dark matter detection limits for sub-GeV particles
 
