@@ -1204,3 +1204,4 @@
 - 2027-01-01 01:04 segment start (budget 30 min; 26018 halo shapes tried so far)
 - 2027-01-01 01:12 THINKING: SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a core-cusp transition in galaxy clusters at radii >150 kpc, detectable via velocity dispersion profiles in SDSS dat — needs: Velocity dispersion profiles of galaxy clusters at >150 kpc radii; Cross-section constraints from SIDM simulations in clusters; Supernova feedback mechanisms in high-mass galaxies — read 7 new arXiv papers (498 s)
 - 2027-01-01 01:14 dark-matter data feeds: 2801 datasets read so far, 8 confirmed relations this slice
+- 2027-01-01 01:33 segment end: 26076 halo shapes tried, 232 beat the standard models on half A (1773 s)
