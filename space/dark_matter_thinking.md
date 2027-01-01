@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2027-01-01 02:14 UTC
+
+**Thinking:** The results suggest that self-interacting dark matter (SIDM) with velocity-dependent cross-sections could explain core formation in halos, but supernova feedback remains a plausible alternative. However, MOND's failure in gamma-ray and wide binary tests weakens its case. The ambiguity lies in distinguishing between SIDM, feedback, and modified gravity, as no single model dominates all datasets.
+
+**Hypothesis:** Velocity dispersion profiles in dwarf galaxy cores will show a discontinuity at 1.5-2.0 kpc radii due to SIDM, refutable by Gaia DR3 data lacking such features.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a discontinuity at 1.5-2.0 kpc radii due to SIDM, refutable by no such feature in Gaia DR3 data.". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a discontinuity at 1.5-2.0 kpc radii due to SIDM, refutable by no such feature in Gaia DR3 data.". Give a different one.
+
+**What it needs:** Velocity dispersion profiles of dwarf galaxy cores; Velocity anisotropy measurements in galaxy clusters; Cross-section constraints for SIDM in different environments
+
+**Papers it read:** [Effective $J$-factors for Milky Way dwarf spheroidal galaxies with velocity-dependent annihilation](https://arxiv.org/abs/1909.13197v4); [Dark Matter Annihilation Rates with Velocity-Dependent Annihilation Cross Sections](https://arxiv.org/abs/0902.0362v3); [Limits on Collisional Dark Matter from Elliptical Galaxies in Clusters](https://arxiv.org/abs/0010436v2); [Cores in Dwarf Galaxies from Dark Matter with a Yukawa Potential](https://arxiv.org/abs/1011.6374v1)
+
+**Its takeaways:**
+
+- The study provides updated J-factors for velocity-dependent dark matter annihilation models, which could help constrain dark matter properties using gamma-ray data from dwarf galaxies.
+- Velocity-dependent annihilation cross sections, such as Sommerfeld enhancement, may explain observed high-energy positron excesses, suggesting potential dark matter interactions in the solar neighborhood.
+- Self-interacting dark matter is excluded for certain mass ranges due to the inability of elliptical galaxies in clusters to maintain their structure over cosmic time.
+- Dark matter with a Yukawa potential can explain galaxy cores without affecting larger structures, supporting the possibility of weakly interacting dark matter.
+
+**Next test it wants:** Analyze the gamma-ray data from dwarf galaxies for any excess that could indicate dark matter annihilation, considering velocity-dependent cross-section models.
+
+**Datasets it went looking for:** Gaia DR3 velocity dispersion data; SDSS galaxy cluster velocity profiles; Dark Energy Survey halo structure maps
+
 ## 2027-01-01 01:42 UTC
 
 **Thinking:** The data suggest dark matter halos may have cores (not cusps) in some systems, aligning with SIDM or supernova feedback, but MOND is disfavored by gamma-ray and binary star data. However, the lack of consensus on cusp-core transitions and the recurring halo shape pattern remain ambiguous.
@@ -1418,29 +1443,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Conduct a detailed analysis of the gamma-ray excess from dwarf galaxies using updated datasets to further constrain dark matter annihilation models and compare with the observed lack of excess.
 
 **Datasets it went looking for:** SDSS DR18 velocity dispersion data; Gaia DR6 stellar stream density maps; HST/James Webb cluster mass profiles
-
-## 2026-12-30 21:36 UTC
-
-**Thinking:** The data suggests dark matter halos may have cores (flat density at center) with sharp transitions to r^-2 outer slopes, conflicting with NFW cusps. SIDM's velocity-dependent cross-section aligns with some observations, but fails in others. MOND's total likelihood is strong but median fits are poor, leaving uncertainty between modified gravity and dark matter. The key ambiguity is whether the core-cusp transition is due to SIDM, supernova feedback, or intrinsic dark matter properties.
-
-**Hypothesis:** Velocity dispersion profiles in galaxy clusters above 150 kpc will show a core (flat density) with a sharp transition to r^-2 at ~100-200 kpc, refutable by data showing continuous cusp formation.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (73% the same words): "Velocity dispersion profiles in galaxy clusters above 150 kpc will show a cusp (rho ~ 1/r) if SIDM with a 0.12 cm²/g cross-section at 198 km/s is correct, refut". Give a different one.
-
-**Not fixed:** The hypothesis repeats an earlier idea (73% the same words): "Velocity dispersion profiles in galaxy clusters above 150 kpc will show a cusp (rho ~ 1/r) if SIDM with a 0.12 cm²/g cross-section at 198 km/s is correct, refut". Give a different one.
-
-**What it needs:** Velocity dispersion profiles of galaxy clusters at 150-200 kpc; SIDM cross-section measurements at 198 km/s; Supernova feedback models in low-mass galaxies
-
-**Papers it read:** [Self-interacting Dark Matter signatures from stars extremely magnified by galaxy clusters](https://arxiv.org/abs/2611.14800v1); [Core-Cusp revisited and Dark Matter Phase Transition Constrained at O(0.1) eV with LSB Rotation Curve](https://arxiv.org/abs/1107.5560v2); [Self-interacting dark matter interpretation of Crater II](https://arxiv.org/abs/2401.04985v2); [Universal gravothermal evolution of isolated self-interacting dark matter halos for velocity-dependent cross sections](https://arxiv.org/abs/2204.06568v2)
-
-**Its takeaways:**
-
-- Abstract 1 suggests that wave-like dark matter models better explain lensed star distributions, supporting alternative dark matter theories over standard CDM.
-- Abstract 2 introduces the Bound Dark Matter model, which transitions between hot and cold dark matter, offering a new framework for understanding galactic structures.
-- Abstract 3 indicates that self-interacting dark matter can explain the diffuse and cold nature of Crater II, providing support for SIDM models.
-- Abstract 4 explores the universal evolution of SIDM halos, showing that velocity-dependent cross sections can be mapped onto simpler models, enhancing SIDM viability.
-
-**Next test it wants:** Conduct a detailed analysis of the gravitational lensing data from the Dragon lensed galaxy to test the wave-like dark matter hypothesis against the observed spatial distribution of lensed stars.
-
-**Datasets it went looking for:** Gaia DR6 velocity dispersion data; SDSS galaxy cluster velocity profiles; HST dwarf galaxy core density measurements
 

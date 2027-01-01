@@ -1210,3 +1210,5 @@
 - 2027-01-01 01:42 dark-matter data feeds: 2801 datasets read so far, 0 confirmed relations this slice
 - 2027-01-01 02:04 segment end: 26122 halo shapes tried, 232 beat the standard models on half A (1812 s)
 - 2027-01-01 02:04 segment start (budget 23 min; 26122 halo shapes tried so far)
+- 2027-01-01 02:14 THINKING: Velocity dispersion profiles in dwarf galaxy cores will show a discontinuity at 1.5-2.0 kpc radii due to SIDM, refutable by Gaia DR3 data lacking such features. — needs: Velocity dispersion profiles of dwarf galaxy cores; Velocity anisotropy measurements in galaxy clusters; Cross-section constraints for SIDM in different environments — read 4 new arXiv papers (587 s)
+- 2027-01-01 02:14 dark-matter data feeds: 2801 datasets read so far, 0 confirmed relations this slice
