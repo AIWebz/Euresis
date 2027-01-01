@@ -1336,3 +1336,4 @@
 - 2027-01-01 14:42 THINKING: The velocity dispersion profiles of high-redshift dwarf galaxies will show a 12% radial velocity dispersion discontinuity at 2-3 kpc radii, detectable via JWST data, contradicting collisionless dark m — needs: JWST velocity dispersion measurements for high-redshift dwarfs; SIDM core radius scaling with halo mass; Cross-section velocity dependence in high-velocity environments — read 9 new arXiv papers (575 s)
 - 2027-01-01 14:42 dark-matter data feeds: 2814 datasets read so far, 0 confirmed relations this slice
 - 2027-01-01 14:54 segment end: 28499 halo shapes tried, 249 beat the standard models on half A (1293 s)
+- 2027-01-01 14:55 segment start (budget 30 min; 28499 halo shapes tried so far)
