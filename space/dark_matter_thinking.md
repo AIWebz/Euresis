@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2027-01-01 15:03 UTC
+
+**Thinking:** The data consistently favors cored halos over cuspy NFW profiles, suggesting SIDM or supernova feedback mechanisms, but MOND's inconsistent results and failed replication challenge modified gravity. The recurring core-slope transition in halos points to SIDM or feedback-driven cores, but definitive proof requires new tests. The lack of clear dark matter signals in gamma rays or annihilation limits particle physics models.
+
+**Hypothesis:** Galaxy cluster velocity dispersion profiles at 10-20 Mpc radii will show a 15% excess core density compared to NFW predictions, detectable via X-ray gas distribution in SZ effect data, refuting cold dark matter cusps.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (75% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a discontinuity at 1.5-2.0 kpc radii due to SIDM, refutable by no such feature in Gaia DR3 data.". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (91% the same words): "The density profiles of galaxy clusters at 10-20 Mpc radii will show a 15% excess core density compared to NFW predictions, detectable via X-ray gas distributio". Give a different one.
+
+**What it needs:** X-ray SZ effect data for galaxy clusters at 10-20 Mpc; Velocity dispersion measurements in cluster outskirts; Cross-section parameters for SIDM in high-velocity regimes
+
+**Papers it read:** [Simulations of galaxy cluster mergers with velocity-dependent, rare and frequent self-interactions](https://arxiv.org/abs/2310.07769v2); [Thermal Instability & the Feedback Regulation of Hot Halos in Clusters, Groups, and Galaxies](https://arxiv.org/abs/1106.4816v1); [Type Ia supernovae from dark matter core collapse](https://arxiv.org/abs/1905.00395v1); [Core-collapse Supernova Constraint on the Origin of Sterile Neutrino Dark Matter via Neutrino Self-interactions](https://arxiv.org/abs/2207.14300v1); [Time-delayed neutrino emission from supernovae as a probe of dark matter-neutrino interactions](https://arxiv.org/abs/2204.09650v2); [Supernova cooling from neutrinophilic dark matter](https://arxiv.org/abs/2609.12821v1)
+
+**Its takeaways:**
+
+- Velocity-dependent self-interactions in dark matter can influence galaxy cluster mergers, suggesting that SIDM models with anisotropic scattering may better explain observed phenomena than velocity-independent models.
+- Local thermal instability in hot halos can produce cold filaments when the TI timescale is short relative to the free-fall timescale, which may explain the presence of cold gas and star formation in clusters.
+- Dark matter can trigger type Ia supernovae through core collapse, providing a mechanism for high-energy events and constraining dark matter properties such as mass and interaction strength.
+- Neutrino self-interactions can influence the relic abundance of sterile neutrino dark matter, with supernova cooling rates offering a new way to constrain these interactions.
+
+**Next test it wants:** Measure the impact of velocity-dependent self-interactions on the distribution of dark matter in galaxy clusters using high-resolution simulations and observational data from upcoming surveys.
+
+**Datasets it went looking for:** Chandra X-ray SZ effect cluster data; Planck galaxy cluster velocity dispersion; SDSS cluster outskirts kinematics
+
 ## 2027-01-01 14:42 UTC
 
 **Thinking:** The data strongly favors core-like dark matter halos over cuspy NFW profiles, with SIDM and supernova feedback as plausible mechanisms. However, MOND's failure in median fits and gamma-ray nulls suggest dark matter is still needed. The recurring Zhao profile with sharp core transitions hints at a hybrid model, but the exact mechanism remains unresolved.
@@ -1427,29 +1452,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Analyze the impact of velocity-dependent cross sections on the observed gamma-ray emissions from dwarf galaxies using updated datasets and models.
 
 **Datasets it went looking for:** Gaia DR3 velocity dispersion data for Sculptor; SDSS velocity profiles of dwarf galaxy cores; LZ detector limits in Gaia-Enceladus debris
-
-## 2026-12-31 10:59 UTC
-
-**Thinking:** The recurring winner in halo structure (near-flat core with sharp r^-2 transition) suggests dark matter may not strictly follow NFW or SIDM predictions. MOND's poor median fit and Newtonian gravity in wide binaries favor real dark matter, but its annihilation signals are absent. The cusp-core ambiguity remains unresolved, with SIDM and supernova feedback as possible mediators.
-
-**Hypothesis:** Velocity dispersion profiles in dwarf galaxy cores will show a core-cusp transition at 1.2-2.0 kpc radii, refutable by data showing no such discontinuity in the Sculptor dwarf galaxy.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a core-cusp transition at 1.2-2.0 kpc radii, refutable by data showing no such discontinuity in the". Give a different one.
-
-**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a core-cusp transition at 1.2-2.0 kpc radii, refutable by data showing no such discontinuity in the". Give a different one.
-
-**What it needs:** Velocity dispersion data for Sculptor dwarf galaxy cores; Cross-section constraints for SIDM in low-mass galaxies; Annihilation line spectra from dwarf galaxies
-
-**Papers it read:** [Dark Matter Halos as Particle Colliders: A Unified Solution to Small-Scale Structure Puzzles from Dwarfs to Clusters](https://arxiv.org/abs/1508.03339v1); [Realization of Sneutrino Self-interacting Dark Matter in the Focus Point Supersymmetry](https://arxiv.org/abs/1804.00277v2); [Production of dark-matter bound states in the early universe by three-body recombination](https://arxiv.org/abs/1806.00609v2); [Mass-Dependent Dark Matter Deficit from Inelastic Scattering](https://arxiv.org/abs/2609.29114v1); [On Dark Matter Self-interaction via Single Neutrino Exchange Potential](https://arxiv.org/abs/2310.10743v1); [Bounds on velocity-dependent dark matter-proton scattering from Milky Way satellite abundance](https://arxiv.org/abs/2010.02936v3); [Organization of spatially localized structures near a codimension-three cusp-Turing bifurcation](https://arxiv.org/abs/2208.04009v1); [Morphogenesis of defects and tactoids during isotropic-nematic phase transition in self-assembled lyotropic chromonic liquid crystals](https://arxiv.org/abs/1303.6239v1); [Dynamical $\mathbb{Z}_{2}$ Skin Channels and Effective Loschmidt Cusps](https://arxiv.org/abs/2604.12450v3); [Ideal glass-glass transitions and logarithmic decay of correlations in a simple system](https://arxiv.org/abs/9805392v1)
-
-**Its takeaways:**
-
-- Self-interacting dark matter (SIDM) may explain small-scale structure puzzles across scales, aligning with observed dark matter halo properties and providing a model for particle physics parameters.
-- Sneutrino self-interacting dark matter in focus point supersymmetry offers a framework for dark matter interactions but faces challenges in direct detection due to spin-independent cross sections.
-- Resonant short-range interactions in dark matter can explain the observed self-interaction cross sections, with specific predictions for dark matter mass and scattering length.
-- Inelastic scattering of dark matter can account for mass-dependent dark matter deficits in galaxies, with specific mediator interactions and velocity-dependent scattering dynamics.
-
-**Next test it wants:** Analyze the kinematics of dwarf galaxy satellites to test for dark matter substructure interactions and compare with SIDM predictions.
-
-**Datasets it went looking for:** SDSS velocity dispersion profiles; Gaia DR3 stellar stream data; Fermi-LAT dwarf galaxy gamma-ray maps
 
