@@ -1371,3 +1371,4 @@
 - 2027-01-01 18:27 dark-matter data feeds: 2814 datasets read so far, 0 confirmed relations this slice
 - 2027-01-01 18:44 segment end: 29143 halo shapes tried, 251 beat the standard models on half A (1414 s)
 - 2027-01-01 18:44 segment start (budget 30 min; 29143 halo shapes tried so far)
+- 2027-01-01 18:52 THINKING: Supernova feedback in massive halos (1e11 solar masses) reduces dark matter core radii by 20% compared to NFW predictions, detectable via velocity dispersion profiles in galaxy cluster outskirts at >2 — needs: Velocity dispersion measurements in galaxy cluster outskirts at >2.0 Mpc; Core radius measurements in massive halos via X-ray gas distribution; Cross-section constraints from SIDM simulations in high-mass systems — read 11 new arXiv papers (476 s)
