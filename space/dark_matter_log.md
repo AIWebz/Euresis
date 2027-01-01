@@ -1271,3 +1271,4 @@
 - 2027-01-01 08:08 THINKING: SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a 12% radial velocity anisotropy discrepancy in galaxy cluster velocity dispersion profiles above 150 kpc, detectabl — needs: Velocity dispersion profiles of galaxy clusters with varying dark matter velocit; Cross-section measurements of SIDM at 198 km/s; Simulations of SIDM in clusters with and without velocity-dependent interactions — read 8 new arXiv papers (449 s)
 - 2027-01-01 08:08 dark-matter data feeds: 2805 datasets read so far, 0 confirmed relations this slice
 - 2027-01-01 08:31 segment end: 27205 halo shapes tried, 239 beat the standard models on half A (1833 s)
+- 2027-01-01 08:31 segment start (budget 30 min; 27205 halo shapes tried so far)
