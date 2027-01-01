@@ -2,6 +2,30 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2027-01-01 14:13 UTC
+
+**Thinking:** The data strongly suggest that dark matter halos may have cores, favoring self-interacting dark matter (SIDM) or supernova feedback mechanisms. While MOND's poor fit and mixed model comparisons leave uncertainty, the recurring cored profiles in simulations and data point to SIDM or feedback-induced cores. The core-cusp problem remains unresolved without definitive evidence.
+
+**Hypothesis:** Supernova feedback-induced cores in dwarf galaxies will result in a 15% lower velocity dispersion in their outskirts compared to NFW models, detectable via Gaia DR3 velocity dispersion data at radii >2.0 kpc.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (92% the same words): "SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a 12% excess substructure density in galaxy cluster outskirts at radii >2.0 ". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Supernova feedback-induced cores in dark matter halos will result in a 15% lower velocity dispersion in dwarf galaxy outskirts compared to NFW models, detectabl". Give a different one.
+
+**What it needs:** Gaia DR3 velocity dispersion data for dwarf galaxies; SIDM cross-section measurements in dwarf galaxy halos; X-ray gas distribution maps of galaxy clusters
+
+**Papers it read:** [Kinematic signatures of impulsive supernova feedback in dwarf galaxies](https://arxiv.org/abs/2211.03795v1); [The Case Against Warm or Self-Interacting Dark Matter as Explanations for Cores in Low Surface Brightness Galaxies](https://arxiv.org/abs/0912.3518v2); [Accurately simulating core-collapse self-interacting dark matter halos](https://arxiv.org/abs/2506.06269v5)
+
+**Its takeaways:**
+
+- Impulsive supernova feedback may leave detectable signatures in dwarf galaxies, which could help distinguish between dark matter models like SIDM and other core formation mechanisms.
+- Warm dark matter and SIDM models fail to explain the observed core radii in LSB galaxies, suggesting alternative mechanisms for core formation.
+- Simulating self-interacting dark matter halos is challenging, but satellite halo properties offer a promising probe for dark matter physics.
+
+**Next test it wants:** Analyze the kinematics of stellar streams in dwarf galaxies to test for dark matter subhalo interactions, which could provide evidence for SIDM or other non-collisionless dark matter models.
+
+**Datasets it went looking for:** Gaia DR3 velocity dispersion profiles; Chandra X-ray cluster outskirts data; HSTPROMO dwarf galaxy kinematics
+
 ## 2027-01-01 13:39 UTC
 
 **Thinking:** The consistent core-cusp transition in halo shapes and velocity data points toward dark matter halos with cores, aligning with SIDM or supernova feedback. However, MOND’s failure in gamma-ray and binary tests weakens modified gravity. The ambiguity remains between SIDM, feedback, or a combination, as neither mechanism is conclusively proven by current data.
@@ -1431,29 +1455,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Analyze the kinematic properties of dark matter subhalos in the GD-1 stellar stream to detect potential dark matter subhalo encounters using Gaia data.
 
 **Datasets it went looking for:** SDSS velocity dispersion profiles for dwarf galaxies; Gaia DR3 stellar stream density maps; HST/James Webb halo mass profiles for low-mass galaxies
-
-## 2026-12-31 09:57 UTC
-
-**Thinking:** The data suggests a tension between cold dark matter (CDM) cusps and observed core-like structures in galaxy halos, with SIDM and supernova feedback as plausible mediators. MOND's empirical success at low accelerations conflicts with its poor median fit, while dark matter halos remain preferred for individual galaxies. The recurring 'near-flat core with sharp r^-2 outer slope' hints at non-standard halo structures, but replication challenges persist.
-
-**Hypothesis:** Velocity dispersion profiles in dwarf galaxy cores will show a core-cusp transition at 1.2-2.0 kpc radii, refutable by data showing no such discontinuity in the Sculptor dwarf galaxy.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a core-cusp transition at 1.2-2.0 kpc radii, refutable by data showing no such discontinuity in the". Give a different one.
-
-**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a core-cusp transition at 1.2-2.0 kpc radii, refutable by data showing no such discontinuity in the". Give a different one.
-
-**What it needs:** Velocity dispersion data for Sculptor dwarf galaxy cores; SIDM cross-section constraints from galaxy cluster simulations; Supernova feedback models for low-mass galaxy halos
-
-**Papers it read:** [EDGE -- Dark matter or astrophysics? Breaking dark matter heating degeneracies with HI rotation in faint dwarf galaxies](https://arxiv.org/abs/2309.00041v2); [Lambda-Cold Dark Matter, Stellar Feedback, and the Galactic Halo Abundance Pattern](https://arxiv.org/abs/0501398v2); [Simulations of galaxy cluster mergers with velocity-dependent, rare and frequent self-interactions](https://arxiv.org/abs/2310.07769v2); [Constraining Velocity-dependent Self-Interacting Dark Matter with the Milky Way's dwarf spheroidal galaxies](https://arxiv.org/abs/2007.02958v1)
-
-**Its takeaways:**
-
-- The study suggests that dark matter halos in low-mass dwarf galaxies remain cuspy and are minimally affected by galaxy formation processes, supporting the standard dark matter model but not ruling out alternative explanations.
-- The research demonstrates that the Lambda-Cold Dark Matter (LCDM) model can explain the abundance patterns of the stellar halo and dwarf galaxies, aligning with the chemical evolution and mass accretion histories of the Milky Way.
-- The simulations reveal that velocity-dependent self-interacting dark matter (SIDM) can influence the dynamics of merging galaxy clusters, particularly when considering anisotropic and frequent scattering events, which may help address small-scale issues in the LCDM model.
-- The analysis of dwarf spheroidal galaxies suggests that the anti-correlation between their central dark matter densities and orbital pericenter distances could be explained by self-interacting dark matter, offering a potential signature for SIDM.
-
-**Next test it wants:** Conduct a detailed analysis of the kinematics of dwarf galaxies to further test the predictions of self-interacting dark matter models against observational data.
-
-**Datasets it went looking for:** SDSS velocity dispersion profiles for galaxy clusters; Gaia DR3 dwarf galaxy kinematics; HST halo density maps for low-mass galaxies
 

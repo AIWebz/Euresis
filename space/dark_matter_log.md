@@ -1328,3 +1328,5 @@
 - 2027-01-01 13:47 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.66)*(1+x**5.06)**((0.66-2.03)/5.06) [Zhao (α,β,γ)=(5.06,2.03,0.66)] — half A: 1.659 vs pseudo-isothermal (cored) 1.874; replication half B: 1.179 vs pseudo-isothermal (cored) 1.881 (wins 0.551) [dar-4ea87f2a3ad7] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
 - 2027-01-01 14:02 segment end: 28363 halo shapes tried, 248 beat the standard models on half A (1837 s)
 - 2027-01-01 14:02 segment start (budget 30 min; 28363 halo shapes tried so far)
+- 2027-01-01 14:13 THINKING: Supernova feedback-induced cores in dwarf galaxies will result in a 15% lower velocity dispersion in their outskirts compared to NFW models, detectable via Gaia DR3 velocity dispersion data at radii > — needs: Gaia DR3 velocity dispersion data for dwarf galaxies; SIDM cross-section measurements in dwarf galaxy halos; X-ray gas distribution maps of galaxy clusters — read 3 new arXiv papers (632 s)
+- 2027-01-01 14:13 dark-matter data feeds: 2814 datasets read so far, 0 confirmed relations this slice
