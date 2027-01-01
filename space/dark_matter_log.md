@@ -1305,3 +1305,5 @@
 - 2027-01-01 11:31 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.25)*(1+x**4.46)**((0.25-1.9)/4.46) [Zhao (α,β,γ)=(4.46,1.9,0.25)] — half A: 1.636 vs pseudo-isothermal (cored) 1.874; replication half B: 1.519 vs pseudo-isothermal (cored) 1.881 (wins 0.667) [dar-20e5aa38a0d5] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
 - 2027-01-01 11:37 segment end: 27813 halo shapes tried, 245 beat the standard models on half A (1813 s)
 - 2027-01-01 11:37 segment start (budget 30 min; 27813 halo shapes tried so far)
+- 2027-01-01 11:45 THINKING: SIDM with velocity-dependent cross-sections will produce a 12% excess of substructure density in galaxy cluster outskirts at radii >2.0 Mpc, detectable via X-COP data, refutable by no such feature. — needs: X-COP substructure density maps at >2.0 Mpc radii; SIDM simulation constraints on cross-sections for cluster-scale halos; Gaia DR3 stellar stream density gaps in Milky Way satellites — read 10 new arXiv papers (470 s)
+- 2027-01-01 11:45 dark-matter data feeds: 2810 datasets read so far, 0 confirmed relations this slice
