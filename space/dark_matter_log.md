@@ -1196,3 +1196,5 @@
 - 2027-01-01 00:18 dark-matter data feeds: 2783 datasets read so far, 0 confirmed relations this slice
 - 2027-01-01 00:33 segment end: 25961 halo shapes tried, 230 beat the standard models on half A (1434 s)
 - 2027-01-01 00:33 segment start (budget 30 min; 25961 halo shapes tried so far)
+- 2027-01-01 00:43 THINKING: Dark matter halos in dwarf galaxies will exhibit a core radius of 1.0 ± 0.2 kpc, detectable via velocity dispersion profiles in Gaia DR3 data, refutable by no such feature in observed dwarf galaxy kin — needs: Velocity dispersion profiles of dwarf galaxies with precise stellar mass estimat; Cross-section constraints for SIDM in low-mass halos; Subhalo mass distribution in GD-1 stellar stream — read 11 new arXiv papers (593 s)
+- 2027-01-01 00:43 dark-matter data feeds: 2783 datasets read so far, 0 confirmed relations this slice
