@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2027-01-01 01:12 UTC
+
+**Thinking:** The results suggest a preference for cored dark matter halos (via SIDM or supernova feedback) over cuspy NFW halos, but MOND's poor median fit and Newtonian gravity in wide binaries favor dark matter. The recurring core structure and SIDM consistency hint at self-interaction, but supernova feedback could also explain cores in specific mass ranges. The ambiguity lies in whether SIDM or feedback dominates.
+
+**Hypothesis:** SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a core-cusp transition in galaxy clusters at radii >150 kpc, detectable via velocity dispersion profiles in SDSS data, refutable by no such feature.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (93% the same words): "SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a core-cusp transition in dwarf galaxy velocity dispersion profiles at 0.5-1". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (93% the same words): "SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a core-cusp transition in dwarf galaxy velocity dispersion profiles at 0.5-1". Give a different one.
+
+**What it needs:** Velocity dispersion profiles of galaxy clusters at >150 kpc radii; Cross-section constraints from SIDM simulations in clusters; Supernova feedback mechanisms in high-mass galaxies
+
+**Papers it read:** [Simulations of galaxy cluster mergers with velocity-dependent, rare and frequent self-interactions](https://arxiv.org/abs/2310.07769v2); [Constraining Velocity-dependent Self-Interacting Dark Matter with the Milky Way's dwarf spheroidal galaxies](https://arxiv.org/abs/2007.02958v1); [Degeneracies Between Self-interacting Dark Matter and Supernova Feedback as cusp-core transformation mechanisms](https://arxiv.org/abs/2108.07358v2); [Dark matter haloes and subhaloes](https://arxiv.org/abs/1907.11775v1); [Direct dark matter detection: the next decade](https://arxiv.org/abs/1211.7222v1); [Properties of subhalos in the interacting dark matter scenario](https://arxiv.org/abs/1907.12531v2); [The phase-space structure of a dark-matter halo: Implications for dark-matter direct detection experiments](https://arxiv.org/abs/0201289v2)
+
+**Its takeaways:**
+
+- Velocity-dependent self-interacting dark matter (SIDM) in galaxy cluster mergers suggests that SIDM models with anisotropic, small-angle scatterings could explain observed phenomena, supporting the need for velocity-dependent cross-sections in dark matter theories.
+- The anti-correlation between dark matter densities and orbital pericenter distances in dwarf spheroidal galaxies may be explained by SIDM, indicating that velocity-dependent cross-sections could be a viable mechanism for dark matter interactions.
+- The interplay between self-interacting dark matter and supernova feedback can lead to cusp-core transformations in dark matter halos, highlighting the complexity of dark matter dynamics in galaxy formation.
+- The standard models of dark matter halos and subhalos are well described by N-body simulations, but the recurring winner in halo shape analysis suggests a near-flat core with a sharp transition to a power-law density profile, challenging traditional models.
+
+**Next test it wants:** Conduct a detailed analysis of the kinematics of the GD-1 stellar stream to determine if the density gap at phi1 ~ -20 deg is consistent with dark matter subhalo encounters or alternative explanations.
+
+**Datasets it went looking for:** SDSS velocity dispersion profiles for galaxy clusters; Gaia DR3 data on cluster substructure; Fermi-LAT dwarf galaxy gamma-ray observations
+
 ## 2027-01-01 00:43 UTC
 
 **Thinking:** The data suggests dark matter halos are cored (flat density at centers) rather than cuspy (steep density at centers), with SIDM or supernova feedback as possible explanations. However, MOND/RAR perform better in model comparisons but have worse median fits. The recurring core structure hints at a universal profile, but the lack of consensus on cored vs cuspy halos leaves ambiguity.
@@ -1424,20 +1449,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Conduct a detailed analysis of the GD-1 stellar stream to determine if the density gap is indeed caused by a dark subhalo encounter, which would provide direct evidence for dark matter structures.
 
 **Datasets it went looking for:** Gaia DR6 velocity dispersion data for dwarf galaxies; Simulations of SIDM in galaxy clusters; Velocity profiles of GD-1 stellar stream
-
-## 2026-12-30 20:35 UTC
-
-**Thinking:** The results suggest dark matter halos have a core-cusp transition with a near-flat central density (core) and a steep outer slope (r^-2), favoring self-interacting dark matter (SIDM) over collisionless CDM. However, MOND's poor median fit and the mixed preference for cores/cusps in galaxy samples remain ambiguous. The recurring winner in halo shape fits and SIDM consistency with a velocity-dependent cross-section hint at SIDM's viability, but gamma-ray and dwarf galaxy data do not confirm dark matter annihilation.
-
-**Hypothesis:** Velocity dispersion profiles in galaxy clusters above 150 kpc will show a cusp (rho ~ 1/r) if SIDM with a 0.12 cm²/g cross-section at 198 km/s is correct, refutable by data showing a flat core.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters above 150 kpc will show a cusp (rho ~ 1/r) if SIDM with a 0.12 cm²/g cross-section at 198 km/s is correct, refut". Give a different one.
-
-**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in galaxy clusters above 150 kpc will show a cusp (rho ~ 1/r) if SIDM with a 0.12 cm²/g cross-section at 198 km/s is correct, refut". Give a different one.
-
-**What it needs:** Velocity dispersion profiles in galaxy clusters at >150 kpc; Cross-section velocity dependence measurements for SIDM; Gaia DR6 data on dwarf galaxy core radii
-
-**Papers it read:** [Measuring the mass and concentration of dark matter halos from the velocity dispersion profile of their stars](https://arxiv.org/abs/2010.15123v2); [Velocity dispersion profile in dark matter halos](https://arxiv.org/abs/0311083v1); [Modeling Pairwise Peculiar Velocity Distribution Function of Dark Matter from Halo Density Profiles](https://arxiv.org/abs/0205016v1); [Velocity dispersions of dwarf spheroidal galaxies: dark matter versus MOND](https://arxiv.org/abs/0107479v2)
-
-**Datasets it went looking for:** Gaia DR6 velocity dispersion data; SDSS galaxy cluster velocity profiles; FIRE-2 simulation SIDM core radii
 
