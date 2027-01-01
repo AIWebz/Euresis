@@ -1388,3 +1388,5 @@
 - 2027-01-01 20:20 segment start (budget 30 min; 29418 halo shapes tried so far)
 - 2027-01-01 20:27 THINKING: Velocity dispersion profiles in dwarf galaxy outskirts will show a 15% lower radial velocity dispersion than NFW models, detectable via Gaia DR3 data, contradicting SIDM predictions of core formation. — needs: Velocity dispersion measurements of dwarf galaxy outskirts; X-ray gas distribution in galaxy cluster outskirts; Supernova feedback mechanisms in halos — read 8 new arXiv papers (474 s)
 - 2027-01-01 20:28 dark-matter data feeds: 2819 datasets read so far, 0 confirmed relations this slice
+- 2027-01-01 20:41 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.01)*(1+x**3.11)**((0.01-2.2)/3.11) [Zhao (α,β,γ)=(3.11,2.2,0.01)] — half A: 1.405 vs pseudo-isothermal (cored) 1.874; replication half B: 1.8 vs pseudo-isothermal (cored) 1.881 (wins 0.493) [dar-a26301af3982] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
+- 2027-01-01 20:50 segment end: 29497 halo shapes tried, 254 beat the standard models on half A (1804 s)
