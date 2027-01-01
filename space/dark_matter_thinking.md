@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2027-01-01 03:07 UTC
+
+**Thinking:** The data suggests a preference for core-like dark matter halos (not cuspy NFW) in some contexts, with SIDM and supernova feedback as plausible mechanisms. However, MOND/RAR outperforms dark matter models on aggregate data, while individual galaxies still favor dark matter. The recurring core-cusp transition in halo shapes and GD-1 stream density gaps hint at substructure, but no single explanation unifies all results.
+
+**Hypothesis:** The core-cusp transition in dwarf galaxy velocity dispersion profiles occurs at 1.2-1.8 kpc radii due to supernova feedback, detectable in Gaia DR3 data and refutable by showing no such discontinuity in SDSS datasets.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (86% the same words): "The velocity dispersion profiles of dwarf galaxies will show a core-cusp transition at 1.5-2.0 kpc radii due to SIDM, detectable via Gaia DR3 data, refutable by". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (86% the same words): "The velocity dispersion profiles of dwarf galaxies will show a core-cusp transition at 1.5-2.0 kpc radii due to SIDM, detectable via Gaia DR3 data, refutable by". Give a different one.
+
+**What it needs:** Velocity dispersion profiles of dwarf galaxies at 1.2-1.8 kpc radii; Cross-section measurements of SIDM in galaxy clusters at 150 kpc radii; Stellar stream perturbation data from Gaia DR3 for dark subhalo encounters
+
+**Papers it read:** [Mass classification of dark matter perturbers of stellar tidal streams](https://arxiv.org/abs/2012.11482v2); [Measurement of Substructure from the Kinematics of the GD-1 Stellar Stream](https://arxiv.org/abs/2510.02247v2); [$\texttt{StreamSculptor}$: Hamiltonian Perturbation Theory for Stellar Streams in Flexible Potentials with Differentiable Simulations](https://arxiv.org/abs/2410.21174v1); [Towards a general parametrization of the warm dark matter halo mass function](https://arxiv.org/abs/2003.01125v2)
+
+**Its takeaways:**
+
+- Stellar streams can be used to infer properties of dark matter subhalos, which is relevant to our findings on substructure and velocity dispersion in GD-1.
+- The intrinsic velocity dispersion of GD-1 provides constraints on dark matter subhalo number density and structure, aligning with our measurements of substructure in stellar streams.
+- Hamiltonian perturbation theory combined with differentiable simulations can model the effects of dark matter subhalos on stellar streams, supporting our methods for analyzing stream perturbations.
+- Warm dark matter models can be constrained using stellar stream perturbations, which relates to our exploration of dark matter alternatives like WDM.
+
+**Next test it wants:** Analyze the kinematic data of additional stellar streams to test the impact of dark matter subhalos on velocity dispersion and density profiles.
+
+**Datasets it went looking for:** Gaia DR3 velocity dispersion profiles for dwarf galaxies; SDSS galaxy cluster velocity anisotropy data; LZ dark matter detection limits for 9-20 GeV particles
+
 ## 2027-01-01 02:39 UTC
 
 **Thinking:** The data suggests a preference for cored dark matter halos (via SIDM or supernova feedback) over cuspy NFW profiles, but MOND's overall likelihood is higher. The recurring halo shape with a sharp core-cusp transition aligns with SIDM or baryonic feedback, but individual galaxy fits remain ambiguous. The absence of gamma-ray signals and velocity dispersion discontinuities in dwarfs complicates confirmation.
@@ -1429,18 +1454,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **What it needs:** Velocity dispersion data for dwarf galaxy cores; High-resolution lensing measurements of galaxy clusters; Cross-section constraints from SIDM simulations
 
 **Datasets it went looking for:** SDSS velocity dispersion profiles for dwarf galaxies; Gaia DR3 halo kinematics; LZ dark matter detection limits
-
-## 2026-12-30 22:24 UTC
-
-**Thinking:** The recurring halo structure with a core and sharp transition to r^-2 suggests self-interacting dark matter (SIDM) with velocity-dependent cross-sections, but MOND's failure in wide binary tests and gamma-ray constraints favor real dark matter. The core-cusp ambiguity remains unresolved without clearer velocity dispersion data.
-
-**Hypothesis:** SIDM cross-sections of 0.12 cm²/g at 198 km/s will produce velocity dispersion profiles in dwarf galaxy cores with a sharp transition radius of 0.5-1.0 kpc, detectable in Gaia DR6 data.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (93% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a sharp transition radius of 0.5-1.5 kpc for SIDM with 0.12 cm²/g cross-section, detectable in Gaia". Give a different one.
-
-**Not fixed:** The hypothesis repeats an earlier idea (93% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a sharp transition radius of 0.5-1.5 kpc for SIDM with 0.12 cm²/g cross-section, detectable in Gaia". Give a different one.
-
-**What it needs:** Velocity dispersion profiles of dwarf galaxy cores; Cross-section measurements at varying velocities; Gaia DR6 data for core transition radii
-
-**Datasets it went looking for:** Gaia DR6 velocity dispersion data; SDSS galaxy cluster velocity profiles; LZ dark matter detection limits
 
