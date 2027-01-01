@@ -173315,6 +173315,380 @@
    "median": 4.156,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Modified Self-Interacting Halo #29822": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x/10.0)/120.0 + exp(-x/14.0)/130.0))",
+   "median": 2.571,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Fuzzy Dark Matter with Exponential Modul #29823": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x/12.0)/135.0 + exp(-x/16.0)/145.0))",
+   "median": 2.578,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm Dark Matter with Power Law Tail #29824": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x**2/200.0)/130.0 + exp(-x**2/300.0)/140.0))",
+   "median": 2.574,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3.58,2.51,0.43)": {
+   "expr": "x**(-0.43)*(1+x**3.58)**((0.43-2.51)/3.58)",
+   "median": 2.634,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(4.32,2.63,1.06)": {
+   "expr": "x**(-1.06)*(1+x**4.32)**((1.06-2.63)/4.32)",
+   "median": 2.631,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.52,4.4,0.3) with cut-off at 8.5 r_s": {
+   "expr": "x**(-0.3)*(1+x**5.52)**((0.3-4.4)/5.52)*exp(-x/8.5)",
+   "median": 10.927,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Baryonic Feedback with Oscillatory Tail #29828": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x/16.0)/135.0 + sin(x/12.0)/150.0))",
+   "why": "not a valid halo density"
+  },
+  "model: Warm Dark Matter with Exponential Decay #29829": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x**2/250.0)/130.0 + exp(-x/15.0)/145.0))",
+   "median": 2.575,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Self-Interacting Halo with Sinusoidal Os": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x/17.0)/135.0 + sin(x/14.0)/150.0))",
+   "why": "not a valid halo density"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.29,4.46,0.91)": {
+   "expr": "x**(-0.91)*(1+x**5.29)**((0.91-4.46)/5.29)",
+   "median": 5.592,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(4.66,2.2,0.07)": {
+   "expr": "x**(-0.07)*(1+x**4.66)**((0.07-2.2)/4.66)",
+   "median": 1.79,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Exponential Cutoff NFW": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x/15.0)))",
+   "median": 2.524,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Sine-Modulated NFW": {
+   "expr": "1/(x*(1+x)**2*(1 + sin(x/10.0)/10.0))",
+   "why": "not a valid halo density"
+  },
+  "model: Quadratic Decay NFW": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x**2/200.0)))",
+   "median": 2.486,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2.92,2.42,1.13) with cut-off at 13.2 r_s": {
+   "expr": "x**(-1.13)*(1+x**2.92)**((1.13-2.42)/2.92)*exp(-x/13.2)",
+   "median": 2.357,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.18,2.16,0.27) with cut-off at 20.1 r_s": {
+   "expr": "x**(-0.27)*(1+x**5.18)**((0.27-2.16)/5.18)*exp(-x/20.1)",
+   "median": 1.714,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(4.03,2.84,0.23) with cut-off at 2.2 r_s": {
+   "expr": "x**(-0.23)*(1+x**4.03)**((0.23-2.84)/4.03)*exp(-x/2.2)",
+   "median": 5.027,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Wave-Modulated NFW #29839": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x**2/300.0)/130.0 + exp(-x**2/400.0)/140.0))",
+   "median": 2.574,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Sinusoidal Burkert": {
+   "expr": "1/((1+x)*(1+x**2)*(1 + sin(x/12.0)/150.0 + exp(-x/16.0)/140.0))",
+   "why": "not a valid halo density"
+  },
+  "model: Self-Interacting with Exponential Decay #29841": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x/15.0)/130.0 + exp(-x/18.0)/140.0))",
+   "median": 2.577,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(0.78,3.53,0.26)": {
+   "expr": "x**(-0.26)*(1+x**0.78)**((0.26-3.53)/0.78)",
+   "median": 2.636,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(0.52,2.47,0.66)": {
+   "expr": "x**(-0.66)*(1+x**0.52)**((0.66-2.47)/0.52)",
+   "median": 2.886,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Sinusoidal NFW": {
+   "expr": "1/(x*(1+x)**2*(1 + sin(x/12.0)/150.0))",
+   "why": "not a valid halo density"
+  },
+  "model: Wave-Modulated NFW #29845": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x/15.0) + sin(x/14.0)/150.0))",
+   "why": "not a valid halo density"
+  },
+  "model: Self-Interacting NFW": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x/16.0)/140.0))",
+   "median": 2.569,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.48,3.73,0.9)": {
+   "expr": "x**(-0.9)*(1+x**5.48)**((0.9-3.73)/5.48)",
+   "median": 4.849,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(4.95,1.69,0.31)": {
+   "expr": "x**(-0.31)*(1+x**4.95)**((0.31-1.69)/4.95)",
+   "median": 2.661,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Fuzzy Dark Matter with Gaussian Decay #29849": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x**2/200.0)/130.0))",
+   "median": 2.574,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Baryonic Feedback Model #29850": {
+   "expr": "1/(x*(1+x)**2*(1 + x**(-2.0)/150.0))",
+   "why": "not a valid halo density"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1.69,3.86,0.88)": {
+   "expr": "x**(-0.88)*(1+x**1.69)**((0.88-3.86)/1.69)",
+   "median": 2.93,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(4.78,2.15,0.96)": {
+   "expr": "x**(-0.96)*(1+x**4.78)**((0.96-2.15)/4.78)",
+   "median": 2.518,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3.0,3.56,1.04)": {
+   "expr": "x**(-1.04)*(1+x**3.0)**((1.04-3.56)/3.0)",
+   "median": 2.862,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Self-Interacting Halo with Exponential D #29854": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x/12.0)/130.0))",
+   "median": 2.563,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Fuzzy Dark Matter with Sinusoidal Decay #29855": {
+   "expr": "1/(x*(1+x)**2*(1 + sin(x/14.0)/150.0 + exp(-x/16.0)/140.0))",
+   "why": "not a valid halo density"
+  },
+  "model: Warm Dark Matter with Power Law #29856": {
+   "expr": "1/(x*(1+x)**2*(1 + x**(-2.0)/150.0 + exp(-x**2/300.0)/130.0))",
+   "why": "not a valid halo density"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(4.22,2.1,0.31) with cut-off at 22.6 r_s": {
+   "expr": "x**(-0.31)*(1+x**4.22)**((0.31-2.1)/4.22)*exp(-x/22.6)",
+   "median": 2.177,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.82,3.09,0.48)": {
+   "expr": "x**(-0.48)*(1+x**5.82)**((0.48-3.09)/5.82)",
+   "median": 3.024,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Wave-Modulated Zhao": {
+   "expr": "1/(x*(1+x)**2*(1 + sin(x/10.0)/150.0 + exp(-x/12.0)/140.0))",
+   "why": "not a valid halo density"
+  },
+  "model: Fuzzy with Power Decay": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x**2/250.0)/130.0 + exp(-x**2/350.0)/140.0))",
+   "median": 2.574,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.57,3.22,0.52)": {
+   "expr": "x**(-0.52)*(1+x**5.57)**((0.52-3.22)/5.57)",
+   "median": 3.222,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(4.84,2.41,0.67)": {
+   "expr": "x**(-0.67)*(1+x**4.84)**((0.67-2.41)/4.84)",
+   "median": 2.16,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Wave-Modulated NFW #29863": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x/12.0)/130.0 + sin(x/14.0)/150.0))",
+   "why": "not a valid halo density"
+  },
+  "model: Self-Interacting with Exponential Decay #29864": {
+   "expr": "1/((1+x)*(1+x**2)*(1 + exp(-x/16.0)/140.0))",
+   "median": 2.389,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.41,2.68,0.87) with cut-off at 3.7 r_s": {
+   "expr": "x**(-0.87)*(1+x**5.41)**((0.87-2.68)/5.41)*exp(-x/3.7)",
+   "median": 3.228,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3.54,1.6,0.72) with cut-off at 6.6 r_s": {
+   "expr": "x**(-0.72)*(1+x**3.54)**((0.72-1.6)/3.54)*exp(-x/6.6)",
+   "median": 2.223,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(4.26,4.09,0.86) with cut-off at 10.1 r_s": {
+   "expr": "x**(-0.86)*(1+x**4.26)**((0.86-4.09)/4.26)*exp(-x/10.1)",
+   "median": 3.864,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Wave-Modulated NFW #29868": {
+   "expr": "1/(x*(1+x)**2*(1 + sin(x/12.0)/140.0))",
+   "why": "not a valid halo density"
+  },
+  "model: Warm Dark Matter with Logarithmic Decay #29869": {
+   "expr": "1/(x*(1+x)**2*(1 + log(1 + x/15.0)/130.0))",
+   "median": 2.573,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2.96,1.81,0.93) with cut-off at 24.7 r_s": {
+   "expr": "x**(-0.93)*(1+x**2.96)**((0.93-1.81)/2.96)*exp(-x/24.7)",
+   "median": 1.79,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.78,1.87,0.28) with cut-off at 20.3 r_s": {
+   "expr": "x**(-0.28)*(1+x**5.78)**((0.28-1.87)/5.78)*exp(-x/20.3)",
+   "median": 1.841,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(4.06,3.18,1.25) with cut-off at 11.4 r_s": {
+   "expr": "x**(-1.25)*(1+x**4.06)**((1.25-3.18)/4.06)*exp(-x/11.4)",
+   "median": 2.337,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Modified Zhao with Logarithmic Decay #29873": {
+   "expr": "1/(x*(1+x)**2*(1 + log(1 + x/10.0)/150.0))",
+   "median": 2.572,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Wave-Modulated NFW with Logarithmic Corr": {
+   "expr": "1/(x*(1+x)**2*(1 + log(1 + x/14.0)/150.0))",
+   "median": 2.573,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(0.83,3.63,0.85) with cut-off at 3.7 r_s": {
+   "expr": "x**(-0.85)*(1+x**0.83)**((0.85-3.63)/0.83)*exp(-x/3.7)",
+   "median": 2.067,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3.06,4.02,0.92) with cut-off at 29.1 r_s": {
+   "expr": "x**(-0.92)*(1+x**3.06)**((0.92-4.02)/3.06)*exp(-x/29.1)",
+   "median": 4.136,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Wave-Modulated Burkert #29877": {
+   "expr": "1/((1+x)*(1+x**2)*(1 + sin(x/12.0)/130.0))",
+   "why": "not a valid halo density"
+  },
+  "model: Fuzzy Dark Matter with Log Decay #29878": {
+   "expr": "1/(x*(1+x)**2*(1 + log(1 + x/15.0)/140.0))",
+   "median": 2.573,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm Dark Matter with Exponential #29879": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x**2/300.0)/130.0))",
+   "median": 2.574,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.47,1.95,0.0)": {
+   "expr": "x**(-0.0)*(1+x**5.47)**((0.0-1.95)/5.47)",
+   "median": 1.432,
+   "ok_A": true,
+   "why": "beats standard models on half A"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.44,1.84,0.24)": {
+   "expr": "x**(-0.24)*(1+x**5.44)**((0.24-1.84)/5.44)",
+   "median": 1.843,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1.97,3.72,0.69)": {
+   "expr": "x**(-0.69)*(1+x**1.97)**((0.69-3.72)/1.97)",
+   "median": 4.08,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm Dark Matter with Exponential Decay #29883": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x**2/200.0)/120.0))",
+   "median": 2.574,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Self-Interacting with Logarithmic Correc #29884": {
+   "expr": "1/(x*(1+x)**2*(1 + log(1 + x/12.0)/130.0))",
+   "median": 2.572,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Fuzzy Dark Matter with Sinusoidal Modula #29885": {
+   "expr": "1/(x*(1+x)**2*(1 + sin(x/14.0)/150.0))",
+   "why": "not a valid halo density"
+  },
+  "model: Wave-Modulated Burkert with Exponential ": {
+   "expr": "1/((1+x)*(1+x**2)*(1 + exp(-x**2/300.0)/130.0))",
+   "median": 2.395,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.96,4.45,1.04)": {
+   "expr": "x**(-1.04)*(1+x**5.96)**((1.04-4.45)/5.96)",
+   "median": 7.315,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(4.44,4.45,0.4)": {
+   "expr": "x**(-0.4)*(1+x**4.44)**((0.4-4.45)/4.44)",
+   "median": 5.463,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
