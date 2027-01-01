@@ -1378,3 +1378,5 @@
 - 2027-01-01 19:14 segment end: 29244 halo shapes tried, 253 beat the standard models on half A (1800 s)
 - 2027-01-01 19:15 segment start (budget 30 min; 29244 halo shapes tried so far)
 - 2027-01-01 19:19 segment start (budget 30 min; 29244 halo shapes tried so far)
+- 2027-01-01 19:27 THINKING: SIDM with a velocity-dependent cross-section of 0.12 cm²/g will show a 12% excess substructure density in galaxy cluster outskirts at radii >2.0 Mpc, detectable via X-ray gas distribution in the Perse — needs: Precise velocity dispersion measurements in dwarf galaxy outskirts from Gaia DR3; X-ray gas distribution maps of galaxy clusters at >2.0 Mpc radii; Dark matter particle mass constraints from LZ detector updates — read 9 new arXiv papers (486 s)
+- 2027-01-01 19:27 dark-matter data feeds: 2819 datasets read so far, 0 confirmed relations this slice
