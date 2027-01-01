@@ -159295,6 +159295,30 @@
    "median": 2.751,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Self-Interacting Hybrid Halo #27303": {
+   "expr": "1/(x*(1+x)**2*(1 + x**(-2.8)/125.0 + exp(-x/4.0)/130.0))",
+   "why": "not a valid halo density"
+  },
+  "model: Warm Dark Matter with Exponential Decay #27304": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x/4.5)**2/125.0 + x**(-2.6)/130.0))",
+   "why": "not a valid halo density"
+  },
+  "model: Feedback-Modulated Halo with Polynomial ": {
+   "expr": "1/(x*(1+x)**2*(1 + x**(-2.7)/125.0 + log(1 + x/2.8)**2/130.0))",
+   "why": "not a valid halo density"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.32,3.4,1.3)": {
+   "expr": "x**(-1.3)*(1+x**5.32)**((1.3-3.4)/5.32)",
+   "median": 3.348,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3.99,3.85,0.08)": {
+   "expr": "x**(-0.08)*(1+x**3.99)**((0.08-3.85)/3.99)",
+   "median": 6.869,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
