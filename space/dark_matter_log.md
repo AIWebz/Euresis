@@ -1308,3 +1308,6 @@
 - 2027-01-01 11:45 THINKING: SIDM with velocity-dependent cross-sections will produce a 12% excess of substructure density in galaxy cluster outskirts at radii >2.0 Mpc, detectable via X-COP data, refutable by no such feature. — needs: X-COP substructure density maps at >2.0 Mpc radii; SIDM simulation constraints on cross-sections for cluster-scale halos; Gaia DR3 stellar stream density gaps in Milky Way satellites — read 10 new arXiv papers (470 s)
 - 2027-01-01 11:45 dark-matter data feeds: 2810 datasets read so far, 0 confirmed relations this slice
 - 2027-01-01 12:07 segment end: 27929 halo shapes tried, 245 beat the standard models on half A (1823 s)
+- 2027-01-01 12:08 segment start (budget 30 min; 27929 halo shapes tried so far)
+- 2027-01-01 12:14 THINKING: SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a 12% excess substructure density in galaxy cluster outskirts at radii >2.0 Mpc, detectable via X-COP data, contradi — needs: X-COP cluster outskirts density maps; SIDM cross-section measurements at 198 km/s in dwarf galaxy cores; Supernova feedback simulation results for cluster-scale halos — read 5 new arXiv papers (376 s)
+- 2027-01-01 12:14 dark-matter data feeds: 2810 datasets read so far, 0 confirmed relations this slice
