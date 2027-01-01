@@ -1209,3 +1209,4 @@
 - 2027-01-01 01:42 THINKING: Velocity dispersion profiles in dwarf galaxy cores will show a 1.5-2.0 kpc discontinuity due to SIDM, refutable by no such feature in Gaia DR3 data. — needs: Detailed velocity dispersion measurements of dwarf galaxy cores; Simulations of SIDM with velocity-dependent cross-sections in clusters; Quantified supernova feedback parameters in galaxy formation models — read 8 new arXiv papers (516 s)
 - 2027-01-01 01:42 dark-matter data feeds: 2801 datasets read so far, 0 confirmed relations this slice
 - 2027-01-01 02:04 segment end: 26122 halo shapes tried, 232 beat the standard models on half A (1812 s)
+- 2027-01-01 02:04 segment start (budget 23 min; 26122 halo shapes tried so far)
