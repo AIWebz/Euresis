@@ -1251,3 +1251,4 @@
 - 2027-01-01 06:06 segment start (budget 30 min; 26732 halo shapes tried so far)
 - 2027-01-01 06:13 THINKING: Supernova feedback-induced core formation in dwarf galaxies will produce a 10% velocity dispersion discontinuity at 1.5-2.0 kpc radii, detectable via Gaia DR3 stellar stream perturbations, refutable b — needs: Gaia DR3 stellar stream velocity data; cross-section constraints from dwarf galaxy kinematics; SIDM simulations with supernova feedback — read 8 new arXiv papers (423 s)
 - 2027-01-01 06:13 dark-matter data feeds: 2803 datasets read so far, 0 confirmed relations this slice
+- 2027-01-01 06:36 segment end: 26834 halo shapes tried, 236 beat the standard models on half A (1771 s)
