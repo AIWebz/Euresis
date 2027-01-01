@@ -1232,3 +1232,5 @@
 - 2027-01-01 04:07 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.07)*(1+x**3.65)**((0.07-1.9)/3.65) [Zhao (α,β,γ)=(3.65,1.9,0.07)] — half A: 1.444 vs pseudo-isothermal (cored) 1.874; replication half B: 1.634 vs pseudo-isothermal (cored) 1.881 (wins 0.609) [dar-798eb4123d31] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
 - 2027-01-01 04:11 segment end: 26355 halo shapes tried, 235 beat the standard models on half A (1781 s)
 - 2027-01-01 04:11 segment start (budget 30 min; 26355 halo shapes tried so far)
+- 2027-01-01 04:18 THINKING: SIDM with a velocity-dependent cross-section will produce a 10% radial velocity anisotropy discrepancy in galaxy cluster outskirts (>150 kpc) compared to NFW models, detectable via SDSS data if no suc — needs: Velocity anisotropy measurements in galaxy clusters >150 kpc; SIDM cross-section constraints from high-mass halos; Supernova feedback simulations in Milky Way dwarf galaxies — read 5 new arXiv papers (445 s)
+- 2027-01-01 04:19 dark-matter data feeds: 2803 datasets read so far, 0 confirmed relations this slice
