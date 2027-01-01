@@ -1405,3 +1405,4 @@
 - 2027-01-01 21:52 THINKING: The velocity dispersion profile of dwarf galaxy outskirts will show a 12% lower radial velocity dispersion than NFW models, detectable via Gaia DR3 data, contradicting SIDM predictions. — needs: Velocity dispersion measurements in dwarf galaxy outskirts; Cross-section data for SIDM in low-mass halos; Subhalo density estimates from stellar streams — read 12 new arXiv papers (417 s)
 - 2027-01-01 21:52 dark-matter data feeds: 2821 datasets read so far, 0 confirmed relations this slice
 - 2027-01-01 22:14 segment end: 29696 halo shapes tried, 257 beat the standard models on half A (1781 s)
+- 2027-01-01 22:15 segment start (budget 30 min; 29696 halo shapes tried so far)
