@@ -1412,3 +1412,5 @@
 - 2027-01-01 22:38 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.08)*(1+x**5.37)**((0.08-1.66)/5.37)*exp(-x/11.5) [Zhao (α,β,γ)=(5.37,1.66,0.08) with cut-off at 11.5 r_s] — half A: 1.274 vs pseudo-isothermal (cored) 1.874; replication half B: 1.761 vs pseudo-isothermal (cored) 1.881 (wins 0.522) [dar-f07633e44687] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
 - 2027-01-01 22:45 segment end: 29776 halo shapes tried, 259 beat the standard models on half A (1822 s)
 - 2027-01-01 22:45 segment start (budget 22 min; 29776 halo shapes tried so far)
+- 2027-01-01 22:54 THINKING: SIDM with velocity-dependent cross-sections will predict a 15% higher central density in Milky Way dwarf galaxies compared to NFW models, detectable via Gaia DR3 stellar stream density maps. — needs: Gaia DR3 stellar stream density maps; Velocity dispersion profiles of dwarf galaxy centers; Cross-section measurements for SIDM in dwarf galaxy halos — read 8 new arXiv papers (535 s)
+- 2027-01-01 22:54 dark-matter data feeds: 2821 datasets read so far, 0 confirmed relations this slice
