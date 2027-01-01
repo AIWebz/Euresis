@@ -173263,6 +173263,58 @@
    "median": 2.681,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm Dark Matter Tail #29813": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x**2/200.0)/125.0))",
+   "median": 2.574,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2.08,2.83,0.43)": {
+   "expr": "x**(-0.43)*(1+x**2.08)**((0.43-2.83)/2.08)",
+   "median": 3.277,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2.23,4.39,0.43) with cut-off at 10.2 r_s": {
+   "expr": "x**(-0.43)*(1+x**2.23)**((0.43-4.39)/2.23)*exp(-x/10.2)",
+   "median": 3.714,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Self-Interacting Exponential Decay #29816": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x/10.0)/120.0 + exp(-x/12.0)/135.0))",
+   "median": 2.564,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Fuzzy Dark Matter with Oscillatory Decay #29817": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x/14.0)/130.0 + exp(-x/16.0)/140.0 + sin(x/12.0)/150.0))",
+   "why": "not a valid halo density"
+  },
+  "model: Warm Dark Matter with Tail #29818": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x/15.0)/135.0 + exp(-x/18.0)/140.0 + exp(-x**2/200.0)/125.0))",
+   "median": 2.577,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Baryonic Feedback with Logarithmic Decay #29819": {
+   "expr": "1/(x*(1+x)**2*(1 + log(1+x)/120.0 + exp(-x/14.0)/130.0 + exp(-x/16.0)/145.0))",
+   "median": 2.565,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2.67,2.97,0.59)": {
+   "expr": "x**(-0.59)*(1+x**2.67)**((0.59-2.97)/2.67)",
+   "median": 3.154,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2.88,3.09,0.69)": {
+   "expr": "x**(-0.69)*(1+x**2.88)**((0.69-3.09)/2.88)",
+   "median": 4.156,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
