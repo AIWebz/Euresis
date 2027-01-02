@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2027-01-02 08:47 UTC
+
+**Thinking:** The data strongly indicate dark matter halos exhibit cores rather than cusps, with SIDM or supernova feedback as possible explanations. However, MOND's failure in binary star tests and gamma-ray null results favor real dark matter. The recurring Zhao core structure suggests a sharp transition in density profiles, but individual galaxy fits remain ambiguous.
+
+**Hypothesis:** SIDM with velocity-dependent cross-sections will produce a 10% lower velocity dispersion in the outskirts of massive galaxy clusters (>10^14 solar masses) compared to NFW predictions, detectable via X-ray gas distribution in the cluster periphery.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (86% the same words): "Supernova feedback in Milky Way satellites will reduce dark matter core radii by 20% compared to NFW predictions, detectable via velocity dispersion profiles in". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (89% the same words): "SIDM with velocity-dependent cross-sections will produce a 10% lower velocity dispersion in the outskirts of massive galaxy clusters (>10^14 solar masses) compa". Give a different one.
+
+**What it needs:** X-ray gas velocity dispersion measurements in cluster outskirts; SIDM simulation cross-section velocity dependencies; Cluster outskirts dark matter density profiles
+
+**Papers it read:** [Self-interacting dark matter in the center of a Local Group dwarf galaxy and its satellites](https://arxiv.org/abs/2510.05258v1); [Derivation of the core mass -- halo mass relation of fermionic and bosonic dark matter halos from an effective thermodynamical model](https://arxiv.org/abs/1905.08137v2); [Core mass -- halo mass relation of bosonic and fermionic dark matter halos harbouring a supermassive black hole](https://arxiv.org/abs/1911.01937v1); [Axion core - halo mass and the black hole - halo mass relation: constraints on a few parsec scales](https://arxiv.org/abs/1905.03450v2); [Core-Halo Mass Relation in Scalar Field Dark Matter Models and its Consequences for the Formation of Supermassive Black Holes](https://arxiv.org/abs/2010.12716v3); [X-ray Spectroscopy of Galaxy Clusters](https://arxiv.org/abs/0907.4277v1); [Multiplicity Functions and X-ray emission of Clusters and Groups versus Galaxies and Quasars](https://arxiv.org/abs/9909370v2); [Baryons in the outskirts of the X-ray brightest galaxy cluster](https://arxiv.org/abs/1111.0099v1); [Distribution of baryonic and non-baryonic matter in clusters of galaxies](https://arxiv.org/abs/0106201v1)
+
+**Its takeaways:**
+
+- SIDM models produce a central dark matter core in dwarf galaxies, which could help explain discrepancies in dark matter halo structures observed in simulations.
+- Quantum particles like fermions or bosons in dark matter halos can form core-halo structures, which may provide insights into the nature of dark matter particles.
+- The presence of a supermassive black hole can influence the core mass-halo mass relation in bosonic dark matter halos, suggesting a connection between dark matter and black holes.
+- Ultra-light axions can form solitonic cores that mimic supermassive black holes, offering constraints on axion mass from galactic observations.
+
+**Next test it wants:** Analyze the kinematics of stars in the cores of dwarf galaxies to determine if they exhibit signs of a central dark matter core consistent with SIDM models.
+
+**Datasets it went looking for:** Chandra X-ray Observatory cluster data; SIDM simulation outputs for cluster outskirts; Gaia DR3 velocity dispersion profiles for cluster regions
+
 ## 2027-01-02 08:22 UTC
 
 **Thinking:** The data points to a cored dark matter halo structure (SIDM with velocity-dependent cross-sections) matching observed halo shapes, but MOND's failure in low-acceleration tests and gamma-ray data weakens its case. The key ambiguity lies in galaxy-scale cusp-core tensions and whether SIDM can explain both dwarf and cluster cores without requiring fine-tuned parameters.
@@ -1442,29 +1467,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Analyze the kinematics of dwarf galaxy satellites in voids to determine if dark matter halos there exhibit core-like structures consistent with baryonic feedback models.
 
 **Datasets it went looking for:** Gaia DR3 radial velocity data for dwarf galaxy outskirts; SDSS galaxy cluster velocity anisotropy measurements; IllustrisTNG supernova feedback simulations
-
-## 2027-01-01 04:18 UTC
-
-**Thinking:** The data consistently favor core-dominated halos over cusps, with SIDM and supernova feedback as leading explanations. However, the lack of definitive cross-section parameters for SIDM and mixed results from MOND leave uncertainty. The recurring halo shape patterns suggest a hybrid model, but replication challenges persist. The key ambiguity lies in distinguishing between SIDM, feedback mechanisms, and modified gravity.
-
-**Hypothesis:** SIDM with a velocity-dependent cross-section will produce a 10% radial velocity anisotropy discrepancy in galaxy cluster outskirts (>150 kpc) compared to NFW models, detectable via SDSS data if no such deviation is observed.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (93% the same words): "SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a core-cusp transition in dwarf galaxy velocity dispersion profiles at 1.5-2". Give a different one.
-
-**Not fixed:** The hypothesis repeats an earlier idea (67% the same words): "SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a 150-200 kpc radius core in galaxy clusters, detectable via velocity disper". Give a different one.
-
-**What it needs:** Velocity anisotropy measurements in galaxy clusters >150 kpc; SIDM cross-section constraints from high-mass halos; Supernova feedback simulations in Milky Way dwarf galaxies
-
-**Papers it read:** [Cusp-core transformations in dwarf galaxies: observational predictions](https://arxiv.org/abs/1206.4895v3); [Towards the Chalonge Meudon Workshop 2013. Highlights and Conclusions of the Chalonge Meudon workshop 2012: warm dark matter galaxy formation in agreement with observations](https://arxiv.org/abs/1305.7452v2); [Why the dark matter of galaxies is clumps of micro-brown-dwarfs and not Cold Dark Matter](https://arxiv.org/abs/1102.1183v2); [Fermionic Dark Matter: Physics, Astrophysics, and Cosmology](https://arxiv.org/abs/2304.06329v2); [Gas distribution from clusters to filaments in IllustrisTNG](https://arxiv.org/abs/2201.00593v2)
-
-**Its takeaways:**
-
-- These simulations suggest that baryonic processes can form dark matter cores in dwarf galaxies, which could explain the observed cusp-core problem in the context of the cold dark matter paradigm.
-- Warm dark matter provides a framework that aligns with observational data across various scales, challenging the standard cold dark matter model's ability to reproduce galaxy formation phenomena.
-- Observations indicate that baryonic dark matter, such as micro-brown-dwarfs, may be the source of dark matter in galaxies, offering an alternative to the cold dark matter hypothesis.
-- Fermionic dark matter models, particularly the RAR model, provide insights into the structure of galactic halos and suggest that dark matter could be a fermionic quantum entity.
-
-**Next test it wants:** Analyze the distribution of dark matter subhalos in the GD-1 stellar stream to determine if the density gaps are consistent with dark matter subhalo encounters or other astrophysical phenomena.
-
-**Datasets it went looking for:** SDSS cluster velocity anisotropy profiles; Gaia DR3 velocity dispersion maps for Milky Way dwarfs; HST lensing data for high-mass halos
 

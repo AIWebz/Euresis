@@ -1525,3 +1525,5 @@
 - 2027-01-02 08:38 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.11)*(1+x**2.59)**((0.11-1.94)/2.59) [Zhao (α,β,γ)=(2.59,1.94,0.11)] — half A: 1.592 vs pseudo-isothermal (cored) 1.874; replication half B: 1.951 vs pseudo-isothermal (cored) 1.881 (wins 0.623) [dar-9e15b7eb8cff] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
 - 2027-01-02 08:39 segment end: 32163 halo shapes tried, 288 beat the standard models on half A (1418 s)
 - 2027-01-02 08:39 segment start (budget 30 min; 32163 halo shapes tried so far)
+- 2027-01-02 08:47 THINKING: SIDM with velocity-dependent cross-sections will produce a 10% lower velocity dispersion in the outskirts of massive galaxy clusters (>10^14 solar masses) compared to NFW predictions, detectable via X — needs: X-ray gas velocity dispersion measurements in cluster outskirts; SIDM simulation cross-section velocity dependencies; Cluster outskirts dark matter density profiles — read 9 new arXiv papers (460 s)
+- 2027-01-02 08:47 dark-matter data feeds: 2837 datasets read so far, 0 confirmed relations this slice
