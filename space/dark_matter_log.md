@@ -1457,3 +1457,5 @@
 - 2027-01-02 02:53 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.14)*(1+x**4.55)**((0.14-2.13)/4.55) [Zhao (α,β,γ)=(4.55,2.13,0.14)] — half A: 1.51 vs pseudo-isothermal (cored) 1.874; replication half B: 1.686 vs pseudo-isothermal (cored) 1.881 (wins 0.507) [dar-4b2815f08e8a] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
 - 2027-01-02 02:56 segment end: 30539 halo shapes tried, 268 beat the standard models on half A (1353 s)
 - 2027-01-02 02:56 segment start (budget 30 min; 30539 halo shapes tried so far)
+- 2027-01-02 03:04 THINKING: The central density of dark matter halos in massive galaxy clusters (>10^14 solar masses) will show a 15% higher density than NFW models, detectable via X-ray gas distribution in the outskirts, contra — needs: X-ray gas density profiles of massive clusters; High-resolution velocity dispersion data for cluster outskirts; Cross-section constraints from SIDM simulations — read 9 new arXiv papers (477 s)
+- 2027-01-02 03:04 dark-matter data feeds: 2822 datasets read so far, 0 confirmed relations this slice
