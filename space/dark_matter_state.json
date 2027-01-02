@@ -174951,6 +174951,22 @@
    "median": 2.42,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Self-Interacting Halo with Decay #30103": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x/15.0)/15.0))",
+   "median": 2.577,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm Dark Matter with Power Law #30104": {
+   "expr": "1/(x*(1+x)**2*(1 + x**(-1.5)/10.0))",
+   "why": "not a valid halo density"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3.69,2.74,0.38)": {
+   "expr": "x**(-0.38)*(1+x**3.69)**((0.38-2.74)/3.69)",
+   "median": 2.307,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
