@@ -2,6 +2,37 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2027-01-02 16:55 UTC
+
+**Thinking:** The data strongly favors core-like halos (flat density centers) over cuspy NFW profiles, with SIDM and feedback as possible explanations. However, MOND/modified gravity still matches some data better, but its median fit is worse. The key ambiguity is whether dark matter with cores (SIDM/feedback) or modified gravity (MOND) is correct, with no conclusive resolution. The recurring halo shape (Zhao profile) suggests a hybrid model, but no theory yet explains all data.
+
+**Hypothesis:** The velocity dispersion in the inner 1 kpc of dwarf galaxy halos under SIDM (σ~0.12 cm²/g at 198 km/s) will show a 12% lower radial anisotropy than NFW predictions, detectable via Gaia DR3 velocity dispersion profiles.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (92% the same words): "The velocity dispersion in the outer 2 kpc of Milky Way dwarf galaxy halos will show a 10% lower radial anisotropy than NFW predictions if SIDM dominates, detec". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (92% the same words): "The velocity dispersion in the outer 2 kpc of Milky Way dwarf galaxy halos will show a 10% lower radial anisotropy than NFW predictions if SIDM dominates, detec". Give a different one.
+
+**What it needs:** Precise velocity anisotropy measurements in dwarf galaxy cores; Subhalo mass distribution in GD-1 streams under SIDM; Gamma-ray emission constraints from dwarf galaxies
+
+**Papers it read:** [COZMIC. III. Cosmological Zoom-in Simulations of Self-interacting Dark Matter with Suppressed Initial Conditions](https://arxiv.org/abs/2412.13065v2); [Strong Dark Matter Self-interactions Diversify Halo Populations within and surrounding the Milky Way](https://arxiv.org/abs/2211.13768v2); [Simulating the Formation of Galaxy Clusters](https://arxiv.org/abs/0404350v1); [Interplay among Cooling, AGN Feedback and Anisotropic Conduction in the Cool Cores of Galaxy Clusters](https://arxiv.org/abs/1512.05796v2); [Cosmological Simulations of Isotropic Conduction in Galaxy Clusters](https://arxiv.org/abs/1306.5748v1); [SDSS-C4 3028: The Nearest Blue Galaxy Cluster Devoid of an Intracluster Medium](https://arxiv.org/abs/2509.22523v1); [Wide Binaries and Modified Gravity (MOG)](https://arxiv.org/abs/2311.17130v3); [Testing Modified Gravity Theories via Wide Binaries and GAIA](https://arxiv.org/abs/1711.10867v2); [Wide Binaries as a Modified Gravity test: prospects for detecting triple-system contamination](https://arxiv.org/abs/2210.07781v3); [Wide binaries as a critical test for Gravity theories](https://arxiv.org/abs/1205.5767v1)
+
+**Its takeaways:**
+
+- Dark matter self-interactions with a massive dark photon can suppress linear matter perturbations and affect dwarf galaxy scales, which may explain some observed structures but needs further validation against current data.
+- Strong dark matter self-interactions can lead to diverse halo populations, influencing satellite, splashback, and isolated halos, which aligns with some observed variations in dwarf galaxy densities but requires more detailed comparison.
+- Radiative cooling and stellar feedback significantly affect galaxy cluster properties, including dark matter profiles, but simulations may overestimate these effects, indicating a need for more accurate models.
+- AGN feedback and anisotropic conduction play critical roles in the cool cores of galaxy clusters, with unclear interactions that require further study to understand the interplay between heating and cooling mechanisms.
+- MOND provides a better fit for galaxy rotation curves than dark matter models, but it fails in some tests like wide binary stars and gamma-ray observations, suggesting limitations in its applicability.
+- Self-interacting dark matter with a cross-section of ~0.12 cm²/g at ~198 km/s is consistent with some observations, but it is not a definitive proof of dark matter properties.
+- Fuzzy dark matter fails to explain galaxy core growth and mass-dependent structures, indicating it may not be the correct dark matter candidate.
+- Newtonian gravity at low accelerations, as observed in wide binary stars, supports the existence of dark matter over modified gravity theories.
+- No gamma-ray excess from dwarf galaxies suggests no dark matter annihilation, challenging some dark matter models.
+- Dark matter dominates the mass of Milky Way dwarf galaxies, reinforcing the necessity of dark matter in galaxy formation.
+
+**Next test it wants:** Measurements of dark matter self-interaction cross-sections in high-resolution simulations of dwarf galaxy formation to compare with observational constraints from Gaia and other surveys.
+
+**Datasets it went looking for:** Gaia DR3 velocity dispersion profiles for dwarf galaxy cores; X-ray gas distribution in massive clusters; gamma-ray photon data from dwarf galaxies
+
 ## 2027-01-02 16:24 UTC
 
 **Thinking:** The data consistently favors core-like dark matter halos over cusps, with SIDM or feedback mechanisms as plausible explanations. However, MOND's poor fit and the recurring core profiles suggest a hybrid model where both dark matter and modified gravity play roles. The ambiguity remains in distinguishing between SIDM's velocity-dependent cross-sections and feedback-driven cusp-core transitions, as neither fully explains all observations.
@@ -1449,29 +1480,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **What it needs:** X-ray observations of cluster outskirts for substructure density anomalies; SIMBA simulation data on SIDM subhalo retention in clusters; Gaia DR3 cross-correlation of subhalo candidates with velocity dispersion profiles
 
 **Datasets it went looking for:** Chandra X-ray observations of galaxy clusters; SIMBA simulation outputs for SIDM subhalos; Gaia DR3 subhalo candidate catalogs
-
-## 2027-01-01 12:14 UTC
-
-**Thinking:** The data strongly favors cored dark matter halos over cusps, with supernova feedback and SIDM both plausible mechanisms. However, the recurring core-cusp transition in halo shapes remains unexplained by standard models, and MOND's failure in binary and gamma-ray tests points toward dark matter. The key ambiguity is whether SIDM or feedback dominates core formation.
-
-**Hypothesis:** SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a 12% excess substructure density in galaxy cluster outskirts at radii >2.0 Mpc, detectable via X-COP data, contradicting collisionless CDM predictions.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Supernova feedback-induced core formation in dark matter halos will produce a velocity dispersion profile discontinuity at 1.5-2.0 kpc in dwarf galaxies, detect". Give a different one.
-
-**Not fixed:** The hypothesis repeats an earlier idea (87% the same words): "SIDM with velocity-dependent cross-sections will produce a 12% excess of substructure density in galaxy cluster outskirts at radii >2.0 Mpc, detectable via X-CO". Give a different one.
-
-**What it needs:** X-COP cluster outskirts density maps; SIDM cross-section measurements at 198 km/s in dwarf galaxy cores; Supernova feedback simulation results for cluster-scale halos
-
-**Papers it read:** [SIDM Concerto: Compilation and Data Release of Self-interacting Dark Matter Zoom-in Simulations](https://arxiv.org/abs/2503.10748v2); [Star Clusters, Self-Interacting Dark Matter Halos and Black Hole Cusps: The Fluid Conduction Model and its Extension to General Relativity](https://arxiv.org/abs/1809.02618v1); [A deep learning measurement of self-interacting dark matter in the massive galaxy cluster A2744](https://arxiv.org/abs/2612.00145v1); [Spatial distribution of the Milky Way hot gaseous halo constrained by Suzaku X-ray observations](https://arxiv.org/abs/1806.04832v1); [Towards a new modelling of gas flows in a semi-analytical model of galaxy formation and evolution](https://arxiv.org/abs/1410.4938v3)
-
-**Its takeaways:**
-
-- SIDM Concerto simulations suggest that self-interacting dark matter models may alter subhalo populations significantly, which could help refine our understanding of dark matter's interaction properties and their implications for galaxy formation.
-- The fluid conduction model provides insights into the dynamics of star clusters and SIDM halos, particularly in the presence of central black holes, which could inform the behavior of dark matter in dense environments.
-- Deep learning methods offer a powerful tool to detect self-interacting dark matter in galaxy clusters, enhancing our ability to test dark matter models against observational data beyond simulations.
-- The spatial distribution of the Milky Way's hot gaseous halo provides constraints on the interplay between dark matter and baryonic matter, which is important for understanding galaxy formation mechanisms.
-
-**Next test it wants:** Analyze the kinematics of dwarf galaxy satellites to test the self-interacting dark matter cross-section predictions against observed velocity dispersion profiles.
-
-**Datasets it went looking for:** X-COP cluster outskirts density maps; Gaia DR3 dwarf galaxy velocity dispersion profiles
 
