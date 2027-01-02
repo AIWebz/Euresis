@@ -1491,3 +1491,5 @@
 - 2027-01-02 05:51 segment start (budget 30 min; 31364 halo shapes tried so far)
 - 2027-01-02 05:58 THINKING: The velocity anisotropy in the outer 5 kpc of Milky Way dwarf galaxy halos will show a 12% lower radial anisotropy than NFW predictions if SIDM with velocity-dependent cross-sections dominates, detect — needs: Radial anisotropy measurements in dwarf galaxy outskirts; Cross-section velocity dependence for SIDM in low-acceleration environments; Comparison of core radii in high-mass vs low-mass halos — read 9 new arXiv papers (421 s)
 - 2027-01-02 05:58 dark-matter data feeds: 2837 datasets read so far, 0 confirmed relations this slice
+- 2027-01-02 06:08 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.08)*(1+x**2.8)**((0.08-2.04)/2.8) [Zhao (α,β,γ)=(2.8,2.04,0.08)] — half A: 1.46 vs pseudo-isothermal (cored) 1.874; replication half B: 1.52 vs pseudo-isothermal (cored) 1.881 (wins 0.565) [dar-992aef91966e] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
+- 2027-01-02 06:20 segment end: 31511 halo shapes tried, 277 beat the standard models on half A (1785 s)
