@@ -432708,10 +432708,15 @@
   "verifier": "held-out-replication"
  },
  {
-  "evidence": null,
+  "evidence": {
+   "doi": "10.5281/zenodo.25819800",
+   "held_out_r2": 0.9848,
+   "held_out_rows": 604,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
   "id": "emp-c5dcc0721e90",
   "kind": "empirical",
-  "novelty": "not checked",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
   "payload": {
    "dataset": "d83dc03e49ac6201.csv",
    "doi": "10.5281/zenodo.25819800",
@@ -432726,6 +432731,28 @@
   },
   "source": "datafeeds.py",
   "statement": "In 'JJS-WD-KSJ-K-3 J153955.75-592903.0: an unseen companion of white-dwarf-like mass (about 0.' (Zenodo, doi 10.5281/zenodo.25819800): 'dchi2_s' is linear in 'chi2_5' (R\u00b2 = 0.983 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
+ },
+ {
+  "evidence": null,
+  "id": "emp-042a12705da6",
+  "kind": "empirical",
+  "novelty": "not checked",
+  "payload": {
+   "dataset": "d83dc03e49ac6201.csv",
+   "doi": "10.5281/zenodo.25819800",
+   "form": "power law",
+   "params": [
+    2.901248003072244,
+    1.3147871443652224
+   ],
+   "seed": 2408282611,
+   "x": "chi2_red",
+   "y": "dchi2_s"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'JJS-WD-KSJ-K-3 J153955.75-592903.0: an unseen companion of white-dwarf-like mass (about 0.' (Zenodo, doi 10.5281/zenodo.25819800): 'dchi2_s' follows a power law in 'chi2_red' (R\u00b2 = 0.934 on the discovery half)",
   "status": "candidate",
   "verifier": null
  }
