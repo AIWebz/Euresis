@@ -1537,3 +1537,5 @@
 - 2027-01-02 09:32 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.15)*(1+x**5.41)**((0.15-1.85)/5.41) [Zhao (α,β,γ)=(5.41,1.85,0.15)] — half A: 1.601 vs pseudo-isothermal (cored) 1.874; replication half B: 1.137 vs pseudo-isothermal (cored) 1.881 (wins 0.594) [dar-d5b9fd478d96] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
 - 2027-01-02 09:40 segment end: 32416 halo shapes tried, 292 beat the standard models on half A (1802 s)
 - 2027-01-02 09:40 segment start (budget 30 min; 32416 halo shapes tried so far)
+- 2027-01-02 09:47 THINKING: The central dark matter core radius in Milky Way dwarf galaxies will be 18% larger than NFW predictions if supernova feedback is the dominant mechanism, detectable via velocity dispersion profiles in  — needs: Velocity dispersion profiles of dwarf galaxy centers; Supernova feedback efficiency in low-mass galaxies; Dark matter core radius scaling with halo mass — read 12 new arXiv papers (434 s)
+- 2027-01-02 09:47 dark-matter data feeds: 2837 datasets read so far, 0 confirmed relations this slice
