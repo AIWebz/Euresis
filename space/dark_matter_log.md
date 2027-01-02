@@ -1610,3 +1610,4 @@
 - 2027-01-02 16:24 THINKING: The velocity dispersion in the outer 2 kpc of Milky Way dwarf galaxy halos will show a 10% lower radial anisotropy than NFW predictions if SIDM dominates, detectable via Gaia DR3 kinematic data. — needs: Gaia DR3 kinematic data for dwarf galaxy outskirts; SIDM simulation outputs for low-acceleration environments; Dark matter density profiles of Milky Way satellites with and without feedback — read 0 new arXiv papers (433 s)
 - 2027-01-02 16:24 dark-matter data feeds: 2863 datasets read so far, 0 confirmed relations this slice
 - 2027-01-02 16:47 segment end: 33458 halo shapes tried, 306 beat the standard models on half A (1785 s)
+- 2027-01-02 16:47 segment start (budget 30 min; 33458 halo shapes tried so far)
