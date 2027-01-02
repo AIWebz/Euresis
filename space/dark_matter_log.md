@@ -1464,3 +1464,4 @@
 - 2027-01-02 03:27 segment start (budget 30 min; 30663 halo shapes tried so far)
 - 2027-01-02 03:33 THINKING: The phase-space density in the inner 1 kpc of dwarf galaxy halos will show a 12% higher density than NFW models, detectable via Gaia DR3 velocity dispersion profiles, contradicting SIDM predictions. — needs: Velocity dispersion profiles of dwarf galaxy inner 1 kpc regions; Substructure density measurements in cluster outskirts; Dark matter particle mass constraints from direct detection experiments — read 9 new arXiv papers (382 s)
 - 2027-01-02 03:33 dark-matter data feeds: 2822 datasets read so far, 0 confirmed relations this slice
+- 2027-01-02 03:57 segment end: 30819 halo shapes tried, 269 beat the standard models on half A (1801 s)
