@@ -1598,3 +1598,5 @@
 - 2027-01-02 15:13 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.77)*(1+x**5.98)**((0.77-2.0)/5.98) [Zhao (α,β,γ)=(5.98,2.0,0.77)] — half A: 1.719 vs pseudo-isothermal (cored) 1.874; replication half B: 1.846 vs pseudo-isothermal (cored) 1.881 (wins 0.522) [dar-2dd1e5f75195] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
 - 2027-01-02 15:24 segment end: 33257 halo shapes tried, 305 beat the standard models on half A (1795 s)
 - 2027-01-02 15:24 segment start (budget 30 min; 33257 halo shapes tried so far)
+- 2027-01-02 15:31 THINKING: The central dark matter core radius in Milky Way satellites will be 18% smaller than NFW predictions if supernova feedback is dominant, detectable via velocity dispersion in the inner 1 kpc. — needs: velocity dispersion in dwarf galaxy outskirts; subhalo mass distribution in GD-1 streams; central density in massive clusters — read 12 new arXiv papers (408 s)
+- 2027-01-02 15:31 dark-matter data feeds: 2863 datasets read so far, 0 confirmed relations this slice

@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2027-01-02 15:31 UTC
+
+**Thinking:** The results suggest dark matter halos may have cores rather than cusps, favoring self-interacting dark matter (SIDM) or baryonic feedback, but MOND's poor fit and lack of gamma-ray signals complicate conclusions. The recurring halo shape with a sharp core-cusp transition hints at SIDM or modified gravity, but no single model dominates all data.
+
+**Hypothesis:** The central dark matter core radius in Milky Way satellites will be 18% smaller than NFW predictions if supernova feedback is dominant, detectable via velocity dispersion in the inner 1 kpc.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (93% the same words): "The central dark matter core radius in Milky Way satellites will be 18% smaller than NFW predictions if supernova feedback is dominant, detectable via velocity ". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (93% the same words): "The central dark matter core radius in Milky Way satellites will be 18% smaller than NFW predictions if supernova feedback is dominant, detectable via velocity ". Give a different one.
+
+**What it needs:** velocity dispersion in dwarf galaxy outskirts; subhalo mass distribution in GD-1 streams; central density in massive clusters
+
+**Papers it read:** [SIDM on FIRE: Hydrodynamical Self-Interacting Dark Matter simulations of low-mass dwarf galaxies](https://arxiv.org/abs/1706.07514v1); [Mass Modeling of MaNGA-Selected Dwarf Galaxies](https://arxiv.org/abs/2612.34172v2); [Probing Dark Matter Self-interaction with Ultra-faint Dwarf Galaxies](https://arxiv.org/abs/2008.02529v1); [Shapes of Milky-Way-Mass Galaxies with Self-Interacting Dark Matter](https://arxiv.org/abs/2104.14069v2); [The effect of feedback and reionization on star formation in low-mass dwarf galaxy haloes](https://arxiv.org/abs/1211.1071v2); [Formation of first star clusters under the supersonic gas flow -- II. Critical halo mass and core mass function](https://arxiv.org/abs/2501.17491v2); [Formation and Evolution of Self-Interacting Dark Matter Halos](https://arxiv.org/abs/0212575v1); [The formation and evolution of young low-mass stars within halos with high concentration of dark matter particles](https://arxiv.org/abs/0909.1971v2); [Limits on Collisional Dark Matter from Elliptical Galaxies in Clusters](https://arxiv.org/abs/0010436v2); [Dynamical formation & scattering of hierarchical triples: Cross sections, Kozai-Lidov oscillations, and collisions](https://arxiv.org/abs/1507.03593v2); [Measurement of the dark matter velocity anisotropy in galaxy clusters](https://arxiv.org/abs/0808.2049v1); [Velocity Dependence from Resonant Self-Interacting Dark Matter](https://arxiv.org/abs/1810.04709v2)
+
+**Its takeaways:**
+
+- SIDM simulations show similar stellar masses to CDM in dwarf galaxies, suggesting possible compatibility with observed galaxy formation.
+- Circular velocity curves of dwarf galaxies can test dark matter models, with SIDM and contracted CDM being among the tested models.
+- Ultra-faint dwarf galaxies do not show strong evidence for dark matter self-interaction, challenging simple SIDM models.
+- SIDM models can alter the shape of dark matter halos in MW-mass galaxies, with varying cross-sections affecting halo structures.
+
+**Next test it wants:** Analyze the kinematics of ultra-faint dwarf galaxies using high-resolution stellar velocity data to further constrain SIDM parameters.
+
+**Datasets it went looking for:** Gaia DR3 velocity dispersion profiles; X-ray gas distribution in massive clusters; GD-1 stellar stream kinematics
+
 ## 2027-01-02 15:01 UTC
 
 **Thinking:** The recurring core profiles (Zhao alpha 3-5, beta ~2) and SIDM cross-sections suggest dark matter may self-interact, but MOND's better held-out likelihood and Newtonian gravity in wide binaries create tension. The cored vs cuspy ambiguity remains unresolved by current data.
@@ -1460,29 +1485,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Analyze the kinematics of stellar streams to detect dark matter subhalos and test the predictions of different dark matter models.
 
 **Datasets it went looking for:** Gaia DR3 velocity dispersion profiles for dwarf galaxies; SDSS cluster substructure data for SIDM testing; HST lensing data for halo density profiles
-
-## 2027-01-01 11:01 UTC
-
-**Thinking:** The data strongly favor cored halos over cuspy NFW profiles, with SIDM and supernova feedback as potential mechanisms. However, MOND's poor fit and mixed model comparisons highlight unresolved tensions. The recurring core-cusp transition suggests environmental or non-cold dark matter effects, but replication remains elusive.
-
-**Hypothesis:** Galaxy cluster outskirts will show a 12% excess of substructure density at radii >2.0 Mpc, detectable via X-COP data, refutable by no such feature.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (83% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a discontinuity at 1.5-2.0 kpc radii due to SIDM, refutable by no such feature in Gaia DR3 data.". Give a different one.
-
-**Not fixed:** The hypothesis repeats an earlier idea (60% the same words): "The velocity dispersion profiles of galaxy cluster outskirts will show a 10% radial velocity anisotropy discrepancy at radii >150 kpc, detectable via SDSS data,". Give a different one.
-
-**What it needs:** Subhalo mass function in galaxy clusters; Cross-section constraints at low velocities; Supernova feedback efficiency in massive halos
-
-**Papers it read:** [The Signatures of Self-Interacting Dark Matter and Subhalo Disruption on Cluster Substructure](https://arxiv.org/abs/2106.08292v1); [New Cold Dark Matter Crisis Revealed by Multiscale Cluster Lensing](https://arxiv.org/abs/2601.07909v3); [The BUFFALO Survey : The Subhalo Mass Function for Abell 2744 with Strong+Weak Gravitational Lensing](https://arxiv.org/abs/2610.08919v1); [Effects of Supernova Feedback on the Formation of Galaxies](https://arxiv.org/abs/0808.2718v2); [Predicting the frequencies of young and of tiny galaxies](https://arxiv.org/abs/1103.5349v1); [Feedback from Massive YSOs and Massive Stars](https://arxiv.org/abs/1012.1373v1); [Star formation in high redshift galaxies including Supernova feedback: effect on stellar mass and luminosity functions](https://arxiv.org/abs/1401.7675v1)
-
-**Its takeaways:**
-
-- Subhalo disruption in SIDM models can reconcile satellite galaxy populations with CDM, but inner structures remain distinct.
-- Subhalo mass functions and truncation radii align with CDM predictions, but density profiles and radial distributions show discrepancies.
-- The subhalo mass function in Abell 2744 supports CDM-like properties, but further analysis is needed to confirm.
-- SN feedback significantly influences galaxy formation, regulating star formation and allowing disk formation at late times.
-
-**Next test it wants:** Conduct a detailed analysis of the gravitational lensing data from Abell 2744 to further constrain the subhalo mass function and density profiles, comparing with both CDM and SIDM models.
-
-**Datasets it went looking for:** X-COP cluster subhalo catalogs; SDSS luminous red galaxy velocities; Planck cosmic microwave background lensing
 
