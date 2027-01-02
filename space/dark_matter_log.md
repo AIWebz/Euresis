@@ -1566,3 +1566,5 @@
 - 2027-01-02 12:16 dark-matter data feeds: 2851 datasets read so far, 3 confirmed relations this slice
 - 2027-01-02 12:28 segment end: 32847 halo shapes tried, 297 beat the standard models on half A (1340 s)
 - 2027-01-02 12:28 segment start (budget 30 min; 32847 halo shapes tried so far)
+- 2027-01-02 12:36 THINKING: The subhalo mass distribution in GD-1 stellar streams will show a 15% higher frequency of subhalos >10^6 solar masses than NFW simulations, detectable via kinematic analysis of the stream's density ga — needs: Velocity dispersion profiles of dwarf galaxy outskirts at radii >2.5 kpc to test; X-ray gas distribution in galaxy clusters to measure core density anomalies; Cross-section measurements of SIDM at low velocities in dwarf galaxy halos — read 11 new arXiv papers (451 s)
+- 2027-01-02 12:36 dark-matter data feeds: 2856 datasets read so far, 0 confirmed relations this slice
