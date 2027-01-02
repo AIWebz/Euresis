@@ -432679,5 +432679,32 @@
   "statement": "In 'Ninety-eight Gaia DR3 spectroscopic binaries tied to their TESS light curves by orbital ph' (Zenodo, doi 10.5281/zenodo.24985622): 'Tmag' is linear in 'G' (R\u00b2 = 0.991 on the discovery half)",
   "status": "verified-numeric",
   "verifier": "held-out-replication"
+ },
+ {
+  "evidence": {
+   "doi": "10.5281/zenodo.25821482",
+   "held_out_r2": 0.9284,
+   "held_out_rows": 1117,
+   "note": "empirical confirmation on held-out rows \u2014 evidence, not proof"
+  },
+  "id": "emp-540ac32949e7",
+  "kind": "empirical",
+  "novelty": "empirical regularity in a published dataset; probably known to its authors \u2014 check the linked paper; units unknown, so not a law until interpreted",
+  "payload": {
+   "dataset": "3657f4c73cd62a72.csv",
+   "doi": "10.5281/zenodo.25821482",
+   "form": "linear",
+   "params": [
+    0.02677708357056706,
+    -87.7640131090078
+   ],
+   "seed": 3420344020,
+   "x": "raw_magnitude",
+   "y": "change_percent"
+  },
+  "source": "datafeeds.py",
+  "statement": "In 'Light curves of five possible new variable stars near the Wizard Nebula (NGC 7380)' (Zenodo, doi 10.5281/zenodo.25821482): 'change_percent' is linear in 'raw_magnitude' (R\u00b2 = 0.933 on the discovery half)",
+  "status": "verified-numeric",
+  "verifier": "held-out-replication"
  }
 ]
