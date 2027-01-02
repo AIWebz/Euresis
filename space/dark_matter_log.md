@@ -1507,3 +1507,5 @@
 - 2027-01-02 07:15 segment start (budget 30 min; 31727 halo shapes tried so far)
 - 2027-01-02 07:21 THINKING: Supernova feedback in Milky Way satellites will reduce dark matter core radii by 20% compared to NFW predictions, detectable via velocity dispersion profiles in the outskirts of dwarf galaxy halos. — needs: Velocity dispersion data from dwarf galaxy outskirts; Core radius measurements in satellite galaxies; Feedback efficiency metrics from star formation rates — read 12 new arXiv papers (340 s)
 - 2027-01-02 07:21 dark-matter data feeds: 2837 datasets read so far, 0 confirmed relations this slice
+- 2027-01-02 07:33 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.05)*(1+x**5.73)**((0.05-1.73)/5.73)*exp(-x/23.7) [Zhao (α,β,γ)=(5.73,1.73,0.05) with cut-off at 23.7 r_s] — half A: 1.304 vs pseudo-isothermal (cored) 1.874; replication half B: 1.448 vs pseudo-isothermal (cored) 1.881 (wins 0.551) [dar-67729c4d4848] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
+- 2027-01-02 07:45 segment end: 31892 halo shapes tried, 281 beat the standard models on half A (1783 s)
