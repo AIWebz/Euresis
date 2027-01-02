@@ -1622,3 +1622,5 @@
 - 2027-01-02 17:41 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.13)*(1+x**4.13)**((0.13-2.02)/4.13) [Zhao (α,β,γ)=(4.13,2.02,0.13)] — half A: 1.455 vs pseudo-isothermal (cored) 1.874; replication half B: 1.219 vs pseudo-isothermal (cored) 1.881 (wins 0.551) [dar-c05ac81f2493] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
 - 2027-01-02 17:47 segment end: 33593 halo shapes tried, 309 beat the standard models on half A (1803 s)
 - 2027-01-02 17:48 segment start (budget 23 min; 33593 halo shapes tried so far)
+- 2027-01-02 17:54 THINKING: The velocity dispersion in the inner 1 kpc of dwarf galaxy halos under SIDM (σ~0.12 cm²/g at 198 km/s) will show a 12% lower radial anisotropy than NFW predictions, detectable via Gaia DR3 kinematics. — needs: Velocity dispersion measurements in dwarf galaxy halos' inner regions; Cross-section constraints from cluster outskirts vs. cores; Gaia DR3 kinematics of GD-1 streams — read 8 new arXiv papers (390 s)
+- 2027-01-02 17:54 dark-matter data feeds: 2937 datasets read so far, 0 confirmed relations this slice
