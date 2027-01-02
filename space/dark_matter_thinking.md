@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2027-01-02 10:18 UTC
+
+**Thinking:** The data consistently favor core-like dark matter halos over cusps, with SIDM and supernova feedback as possible mechanisms. However, the mixed model preferences and MOND's poor fit suggest unresolved tensions. The recurring 'near-flat core with sharp rho ~ r^-2' shape hints at non-cold dark matter, but the cusp-core debate remains unresolved due to conflicting held-out data.
+
+**Hypothesis:** SIDM with velocity-dependent cross-sections will produce a 12% lower velocity dispersion in the inner 1 kpc of galaxy clusters compared to NFW predictions, detectable via X-ray gas distribution in massive clusters.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (87% the same words): "The central dark matter core radius in Milky Way dwarf galaxies will be 18% larger than NFW predictions if supernova feedback is the dominant mechanism, detecta". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (93% the same words): "SIDM with velocity-dependent cross-sections will produce a 10% lower velocity dispersion in the outskirts of massive galaxy clusters (>10^14 solar masses) compa". Give a different one.
+
+**What it needs:** X-ray gas velocity dispersion data for cluster cores; SIDM cross-section measurements at low accelerations; Velocity anisotropy in cluster outskirts from weak lensing
+
+**Papers it read:** [Dianoga SIDM: galaxy cluster self-interacting dark matter simulations](https://arxiv.org/abs/2404.01383v1); [Shapes of dark matter halos](https://arxiv.org/abs/0106380v1); [Galaxy Galaxy Lensing as a Probe of Galaxy Dark Matter Halos](https://arxiv.org/abs/0606447v1); [The Shape of Galaxy Cluster Dark Matter Haloes: Systematics of Its Imprint on Cluster Gas, and Comparison to Observations](https://arxiv.org/abs/0508226v2); [Are stellar over-densities in dwarf galaxies the "smoking gun" of triaxial dark matter haloes?](https://arxiv.org/abs/1001.4500v1); [Pre-supernova feedback sets the star cluster mass function to a power law and reduces the cluster formation efficiency](https://arxiv.org/abs/2308.12363v1); [Numerical approaches to star formation and SuperNovae energy feedback in simulations of galaxy clusters](https://arxiv.org/abs/0904.1399v1); [Resolving Star Cluster Formation in Galaxy Simulations with Cosmic Ray Feedback](https://arxiv.org/abs/2510.06134v2); [Efficient early stellar feedback can suppress galactic outflows by reducing supernova clustering](https://arxiv.org/abs/2009.11309v2)
+
+**Its takeaways:**
+
+- This work suggests that self-interacting dark matter (SIDM) models with velocity-dependent cross sections can significantly affect galaxy cluster properties, which may help refine our understanding of dark matter interactions in simulations.
+- The study indicates that dark matter halos in LCDM cosmology have specific shape trends with mass and redshift, which could influence the interpretation of dark matter halo structures in galaxy clusters.
+- Galaxy-galaxy lensing provides a method to map dark matter halos around galaxies, offering insights into their mass distribution and potential for testing dark matter models.
+- The analysis of dark matter halo shapes in galaxy clusters shows that simple models can predict X-ray ellipticities effectively, which is useful for comparing with observational data.
+
+**Next test it wants:** Measure the impact of SIDM models on the X-ray ellipticity distribution of galaxy clusters using high-resolution simulations and compare with observational data.
+
+**Datasets it went looking for:** Chandra X-ray velocity data for Abell 2142; Planck cluster velocity dispersion maps; weak lensing shear profiles for A1689
+
 ## 2027-01-02 09:47 UTC
 
 **Thinking:** The data strongly suggest cored dark matter halos (Zhao profile) with SIDM or supernova feedback as mechanisms, but MOND's total likelihood and Newtonian gravity in wide binaries create tension. The key ambiguity is whether cores arise from dark matter interactions or baryonic processes, and whether dark matter's cusp-core transition can be isolated from modified gravity. The recurring Zhao profile implies a universal core radius scaling, yet individual galaxy preferences remain unresolved.
@@ -1449,20 +1474,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Conduct a detailed analysis of the gamma-ray excess from dwarf galaxies using updated data to further constrain dark matter annihilation models.
 
 **Datasets it went looking for:** Gaia DR3 stellar stream velocity profiles; Fermi-LAT dwarf galaxy gamma-ray data; SDSS velocity dispersion for dwarf galaxies
-
-## 2027-01-01 05:46 UTC
-
-**Thinking:** The recurring halo core structure and SIDM consistency suggest dark matter with self-interactions, but supernova feedback could also explain cores. MOND's poor median fit and wide binary results favor Newtonian gravity, yet its total likelihood remains competitive. The ambiguity lies in distinguishing between SIDM, feedback, or modified gravity mechanisms.
-
-**Hypothesis:** Supernova feedback-induced core formation in dark matter halos will produce a velocity dispersion profile discontinuity at 1.5-2.0 kpc in dwarf galaxies, detectable via Gaia DR3 data.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Supernova feedback-induced dark matter core formation in dwarf galaxies will produce a velocity dispersion discontinuity at 1.5-2.0 kpc radii, detectable in Gai". Give a different one.
-
-**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Supernova feedback-induced dark matter core formation in dwarf galaxies will produce a velocity dispersion discontinuity at 1.5-2.0 kpc radii, detectable in Gai". Give a different one.
-
-**What it needs:** Velocity dispersion profiles of dwarf galaxies at 1.5-2.0 kpc radii; Cross-section constraints for SIDM in dwarf galaxies; Supernova feedback models for core formation in 1e10-1e11 solar mass galaxies
-
-**Papers it read:** [THE CORE-CUSP PROBLEM IN COLD DARK MATTER HALOS AND SUPERNOVA FEEDBACK: EFFECTS OF OSCILLATION](https://arxiv.org/abs/doi:10.1088/0004-637x/793/1/46); [Kinematic Signatures of Impulsive Supernova Feedback in Dwarf Galaxies](https://arxiv.org/abs/doi:10.1103/physrevlett.129.191103); [Cusp-core transformations in dwarf galaxies: observational predictions](https://arxiv.org/abs/doi:10.1093/mnras/sts563); [Fuzzy Gasoline: Cosmological hydrodynamical simulations of dwarf galaxy formation with Fuzzy Dark Matter](https://arxiv.org/abs/doi:10.48550/arxiv.2411.09733); [Constraint on the velocity dependent dark matter annihilation cross section from gamma-ray and kinematic observations of ultrafaint dwarf galaxies](https://arxiv.org/abs/doi:10.1103/physrevd.97.063013); [Constraint on the velocity dependent dark matter annihilation cross section from Fermi-LAT observations of dwarf galaxies](https://arxiv.org/abs/doi:10.1103/physrevd.93.083513); [Dark Matter Halos as Particle Colliders: Unified Solution to Small-Scale Structure Puzzles from Dwarfs to Clusters](https://arxiv.org/abs/doi:10.1103/physrevlett.116.041302); [Self-interacting hidden sector dark matter, small scale galaxy structure anomalies, and a dark force](https://arxiv.org/abs/doi:10.1103/physrevd.103.075014); [Velocity-dependent Self-interacting Dark Matter from Groups and Clusters of Galaxies](https://arxiv.org/abs/2006.12515v1)
-
-**Datasets it went looking for:** Gaia DR3 velocity dispersion profiles for dwarf galaxies; SDSS velocity dispersion data for galaxy clusters; LZ detector limits for dark matter annihilation
 
