@@ -1544,3 +1544,4 @@
 - 2027-01-02 10:10 segment start (budget 23 min; 32529 halo shapes tried so far)
 - 2027-01-02 10:18 THINKING: SIDM with velocity-dependent cross-sections will produce a 12% lower velocity dispersion in the inner 1 kpc of galaxy clusters compared to NFW predictions, detectable via X-ray gas distribution in mas — needs: X-ray gas velocity dispersion data for cluster cores; SIDM cross-section measurements at low accelerations; Velocity anisotropy in cluster outskirts from weak lensing — read 9 new arXiv papers (498 s)
 - 2027-01-02 10:19 dark-matter data feeds: 2837 datasets read so far, 0 confirmed relations this slice
+- 2027-01-02 10:33 segment end: 32579 halo shapes tried, 293 beat the standard models on half A (1385 s)
