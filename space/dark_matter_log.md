@@ -1600,3 +1600,4 @@
 - 2027-01-02 15:24 segment start (budget 30 min; 33257 halo shapes tried so far)
 - 2027-01-02 15:31 THINKING: The central dark matter core radius in Milky Way satellites will be 18% smaller than NFW predictions if supernova feedback is dominant, detectable via velocity dispersion in the inner 1 kpc. — needs: velocity dispersion in dwarf galaxy outskirts; subhalo mass distribution in GD-1 streams; central density in massive clusters — read 12 new arXiv papers (408 s)
 - 2027-01-02 15:31 dark-matter data feeds: 2863 datasets read so far, 0 confirmed relations this slice
+- 2027-01-02 15:54 segment end: 33336 halo shapes tried, 305 beat the standard models on half A (1796 s)
