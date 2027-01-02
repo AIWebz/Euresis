@@ -1607,3 +1607,5 @@
 - 2027-01-02 16:10 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.03)*(1+x**3.51)**((0.03-2.13)/3.51) [Zhao (α,β,γ)=(3.51,2.13,0.03)] — half A: 1.387 vs pseudo-isothermal (cored) 1.874; replication half B: 1.604 vs pseudo-isothermal (cored) 1.881 (wins 0.507) [dar-afe03d5dbb2a] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
 - 2027-01-02 16:17 segment end: 33381 halo shapes tried, 306 beat the standard models on half A (1331 s)
 - 2027-01-02 16:17 segment start (budget 30 min; 33381 halo shapes tried so far)
+- 2027-01-02 16:24 THINKING: The velocity dispersion in the outer 2 kpc of Milky Way dwarf galaxy halos will show a 10% lower radial anisotropy than NFW predictions if SIDM dominates, detectable via Gaia DR3 kinematic data. — needs: Gaia DR3 kinematic data for dwarf galaxy outskirts; SIDM simulation outputs for low-acceleration environments; Dark matter density profiles of Milky Way satellites with and without feedback — read 0 new arXiv papers (433 s)
+- 2027-01-02 16:24 dark-matter data feeds: 2863 datasets read so far, 0 confirmed relations this slice

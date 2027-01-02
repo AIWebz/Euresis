@@ -2,6 +2,20 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2027-01-02 16:24 UTC
+
+**Thinking:** The data consistently favors core-like dark matter halos over cusps, with SIDM or feedback mechanisms as plausible explanations. However, MOND's poor fit and the recurring core profiles suggest a hybrid model where both dark matter and modified gravity play roles. The ambiguity remains in distinguishing between SIDM's velocity-dependent cross-sections and feedback-driven cusp-core transitions, as neither fully explains all observations.
+
+**Hypothesis:** The velocity dispersion in the outer 2 kpc of Milky Way dwarf galaxy halos will show a 10% lower radial anisotropy than NFW predictions if SIDM dominates, detectable via Gaia DR3 kinematic data.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (73% the same words): "The velocity anisotropy in the outer 5 kpc of Milky Way dwarf galaxy halos will show a 12% lower radial anisotropy than NFW predictions if SIDM with velocity-de". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (88% the same words): "The velocity anisotropy in the outer 5 kpc of Milky Way dwarf galaxy halos will show a 12% lower radial anisotropy than NFW predictions if SIDM with velocity-de". Give a different one.
+
+**What it needs:** Gaia DR3 kinematic data for dwarf galaxy outskirts; SIDM simulation outputs for low-acceleration environments; Dark matter density profiles of Milky Way satellites with and without feedback
+
+**Datasets it went looking for:** Gaia DR3 velocity dispersion maps for dwarf galaxies; SIDM simulation datasets for core-radius predictions; X-ray gas distribution in galaxy clusters
+
 ## 2027-01-02 16:04 UTC
 
 **Thinking:** The data suggests dark matter halos may have cores due to SIDM or feedback, but MOND/RAR models outperform overall. However, individual galaxy fits still prefer dark matter. The recurring core+sharp transition hints at SIDM or feedback, but conflicting velocity dispersion and subhalo mass data remain unresolved. The best-fit halo shapes imply a hybrid of core and cusp features, challenging simple models.
@@ -1460,29 +1474,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Analyze the kinematics of dwarf galaxy satellites to test the self-interacting dark matter cross-section predictions against observed velocity dispersion profiles.
 
 **Datasets it went looking for:** X-COP cluster outskirts density maps; Gaia DR3 dwarf galaxy velocity dispersion profiles
-
-## 2027-01-01 11:45 UTC
-
-**Thinking:** The data consistently favor cored dark matter halos over cusps, with supernova feedback likely mediating this in galaxies 1e10-1e11 Msun. While SIDM and MOND remain inconclusive, the recurring core profile suggests non-cold DM or baryonic mechanisms. The mixed model performance highlights the need for direct detection or novel observational signatures.
-
-**Hypothesis:** SIDM with velocity-dependent cross-sections will produce a 12% excess of substructure density in galaxy cluster outskirts at radii >2.0 Mpc, detectable via X-COP data, refutable by no such feature.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (94% the same words): "Supernova feedback-induced core formation in dwarf galaxies will produce a 10% velocity dispersion discontinuity at 1.5-2.0 kpc radii, detectable via Gaia DR3 s". Give a different one.
-
-**Not fixed:** The hypothesis repeats an earlier idea (90% the same words): "Galaxy cluster outskirts will show a 12% excess of substructure density at radii >2.0 Mpc, detectable via X-COP data, refutable by no such feature.". Give a different one.
-
-**What it needs:** X-COP substructure density maps at >2.0 Mpc radii; SIDM simulation constraints on cross-sections for cluster-scale halos; Gaia DR3 stellar stream density gaps in Milky Way satellites
-
-**Papers it read:** [Self-Interacting Dark Matter and Small-Scale Gravitational Lenses in Galaxy Clusters](https://arxiv.org/abs/2102.02375v2); [Cosmological Simulations with Self-Interacting Dark Matter I: Constant Density Cores and Substructure](https://arxiv.org/abs/1208.3025v1); [Collisional versus Collisionless Dark Matter](https://arxiv.org/abs/0002308v2); [Dark Matter Self-interactions and Small Scale Structure](https://arxiv.org/abs/1705.02358v2); [A quantitative comparison between velocity dependent SIDM cross sections constrained by the gravothermal and isothermal models](https://arxiv.org/abs/2305.05067v3); [Probing Velocity-Dependent WIMP Dark Matter Annihilation in Large-Scale Structure](https://arxiv.org/abs/2611.22387v1); [Measurement of the dark matter velocity anisotropy in galaxy clusters](https://arxiv.org/abs/0808.2049v1); [Bounds on Velocity-Dependent Dark Matter-Baryon Scattering from Large-Scale Structure](https://arxiv.org/abs/2502.02636v2); [The Impact of Star Formation on Cool Core Galaxy Clusters](https://arxiv.org/abs/0309828v1); [I- A hydrodynamical CLONE of the Virgo cluster of galaxies to confirm observationally-driven formation scenarios](https://arxiv.org/abs/2104.13389v1)
-
-**Its takeaways:**
-
-- SIDM can explain small-scale gravitational lensing in galaxy clusters, suggesting a need for higher baryon concentration in substructures, which aligns with some of our findings on halo structures.
-- SIDM simulations show constant-density cores and reduced substructure counts, which matches our observed preference for cored halos in some galaxies.
-- SIDM halos are more spherical and can be rotationally flattened, which may explain some substructure dynamics but does not fully align with our lensing and subhalo data.
-- SIDM offers a framework to address small-scale structure issues in CDM, supporting our findings on the potential of SIDM to explain observed halo properties.
-
-**Next test it wants:** Conduct a detailed analysis of the GD-1 stellar stream to determine if the density gap is consistent with a dark subhalo encounter, which could provide direct evidence for SIDM's gravitational effects.
-
-**Datasets it went looking for:** X-COP cluster outskirts substructure data; Gaia DR3 stellar stream density profiles; SDSS cluster velocity dispersion catalogs
 
