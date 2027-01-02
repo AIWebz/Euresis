@@ -1629,3 +1629,4 @@
 - 2027-01-02 18:20 THINKING: SIDM with velocity-dependent cross-sections will reduce the mass of subhalos >10^6 solar masses in GD-1 streams by 15% compared to NFW predictions, detectable via kinematic gaps in stellar streams. — needs: subhalo mass distribution in GD-1 streams; velocity anisotropy in dwarf galaxy outskirts; X-ray gas temperatures in clusters with SIDM simulations — read 8 new arXiv papers (542 s)
 - 2027-01-02 18:20 dark-matter data feeds: 2939 datasets read so far, 0 confirmed relations this slice
 - 2027-01-02 18:41 segment end: 33739 halo shapes tried, 309 beat the standard models on half A (1786 s)
+- 2027-01-02 18:41 segment start (budget 30 min; 33739 halo shapes tried so far)
