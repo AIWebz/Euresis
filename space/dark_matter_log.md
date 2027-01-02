@@ -1587,3 +1587,5 @@
 - 2027-01-02 14:10 dark-matter data feeds: 2857 datasets read so far, 0 confirmed relations this slice
 - 2027-01-02 14:23 segment end: 33106 halo shapes tried, 302 beat the standard models on half A (1320 s)
 - 2027-01-02 14:23 segment start (budget 30 min; 33106 halo shapes tried so far)
+- 2027-01-02 14:30 THINKING: The velocity dispersion in the inner 1 kpc of galaxy clusters will show a 12% lower value under SIDM (velocity-dependent cross-sections) compared to NFW predictions, detectable via X-ray gas dynamics. — needs: Velocity dispersion profiles of galaxy cluster cores; SIDM cross-section measurements at low velocities; Triaxial halo simulations with core formation — read 9 new arXiv papers (432 s)
+- 2027-01-02 14:30 dark-matter data feeds: 2857 datasets read so far, 0 confirmed relations this slice
