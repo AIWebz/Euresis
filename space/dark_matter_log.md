@@ -1466,3 +1466,5 @@
 - 2027-01-02 03:33 dark-matter data feeds: 2822 datasets read so far, 0 confirmed relations this slice
 - 2027-01-02 03:57 segment end: 30819 halo shapes tried, 269 beat the standard models on half A (1801 s)
 - 2027-01-02 03:57 segment start (budget 30 min; 30819 halo shapes tried so far)
+- 2027-01-02 04:04 THINKING: The phase-space density in the outer 5 kpc of Milky Way dwarf galaxy halos will show a 12% lower anisotropy than NFW models if SIDM with velocity-dependent cross-sections is correct, detectable via Ga — needs: Velocity dispersion anisotropy measurements in dwarf galaxy outer regions; SIDM cross-section constraints at 198 km/s; Stellar stream substructure analysis in high-redshift galaxies — read 8 new arXiv papers (449 s)
+- 2027-01-02 04:04 dark-matter data feeds: 2822 datasets read so far, 0 confirmed relations this slice
