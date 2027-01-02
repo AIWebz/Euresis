@@ -1479,3 +1479,5 @@
 - 2027-01-02 04:51 segment start (budget 30 min; 31065 halo shapes tried so far)
 - 2027-01-02 04:56 THINKING: The central density of dark matter halos in Milky Way satellites will show a 15% lower core density than NFW predictions if supernova feedback is the primary mechanism, detectable via velocity dispers — needs: Velocity dispersion measurements of Milky Way satellite outskirts; Core density estimates from galaxy cluster X-ray gas distributions; Supernova feedback rate metrics in dwarf galaxies — read 7 new arXiv papers (346 s)
 - 2027-01-02 04:58 dark-matter data feeds: 2837 datasets read so far, 10 confirmed relations this slice
+- 2027-01-02 05:15 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.09)*(1+x**2.72)**((0.09-2.23)/2.72) [Zhao (α,β,γ)=(2.72,2.23,0.09)] — half A: 1.559 vs pseudo-isothermal (cored) 1.874; replication half B: 1.783 vs pseudo-isothermal (cored) 1.881 (wins 0.493) [dar-bbf16e053d2a] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
+- 2027-01-02 05:20 segment end: 31201 halo shapes tried, 273 beat the standard models on half A (1785 s)
