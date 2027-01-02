@@ -1577,3 +1577,5 @@
 - 2027-01-02 13:18 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.02)*(1+x**4.55)**((0.02-1.88)/4.55)*exp(-x/17.4) [Zhao (α,β,γ)=(4.55,1.88,0.02) with cut-off at 17.4 r_s] — half A: 1.364 vs pseudo-isothermal (cored) 1.874; replication half B: 1.615 vs pseudo-isothermal (cored) 1.881 (wins 0.478) [dar-3e23c730ab27] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
 - 2027-01-02 13:29 segment end: 32988 halo shapes tried, 300 beat the standard models on half A (1793 s)
 - 2027-01-02 13:30 segment start (budget 30 min; 32988 halo shapes tried so far)
+- 2027-01-02 13:39 THINKING: The velocity dispersion in the outer 10 kpc of Milky Way dwarf galaxy halos will differ by 15% between SIDM (velocity-dependent cross-section) and NFW models, detectable via Gaia DR3 data. — needs: SIDM cross-section constraints from cluster outskirts; Gaia DR3 stellar stream kinematics; X-ray gas distribution in galaxy clusters — read 9 new arXiv papers (578 s)
+- 2027-01-02 13:39 dark-matter data feeds: 2857 datasets read so far, 0 confirmed relations this slice
