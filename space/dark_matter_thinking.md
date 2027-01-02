@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2027-01-02 03:33 UTC
+
+**Thinking:** The recurring core-like halo structures and SIDM consistency suggest self-interacting dark matter may explain cores, but MOND's failure in velocity dispersion tests supports real dark matter. However, SIDM's velocity-dependent cross-sections struggle to reconcile cluster data and dwarf galaxy halos without contradictions. The key ambiguity remains whether SIDM can simultaneously explain cores and avoid overpredicted substructure in clusters.
+
+**Hypothesis:** The phase-space density in the inner 1 kpc of dwarf galaxy halos will show a 12% higher density than NFW models, detectable via Gaia DR3 velocity dispersion profiles, contradicting SIDM predictions.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (85% the same words): "Velocity dispersion profiles in dwarf galaxy outskirts will show a 15% lower radial velocity dispersion than NFW models, detectable via Gaia DR3 data, contradic". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (86% the same words): "The velocity dispersion in the inner 1 kpc of dwarf galaxy halos will show a 10% higher radial velocity dispersion than NFW models, detectable via Gaia DR3, con". Give a different one.
+
+**What it needs:** Velocity dispersion profiles of dwarf galaxy inner 1 kpc regions; Substructure density measurements in cluster outskirts; Dark matter particle mass constraints from direct detection experiments
+
+**Papers it read:** [All about baryons: revisiting SIDM predictions at small halo masses](https://arxiv.org/abs/1501.00497v2); [Direct dark matter detection: the next decade](https://arxiv.org/abs/1211.7222v1); [A simple analytical model for dark matter halo structure and adiabatic contraction](https://arxiv.org/abs/0601669v3); [The Phase Space Structure of Dark Matter Halos](https://arxiv.org/abs/2003.11557v2); [Evolution of the Dark Matter Phase-Space Density Distributions of LCDM Halos](https://arxiv.org/abs/0810.0277v2); [Dark Matter Substructure: A Lensing Perspective](https://arxiv.org/abs/2501.17362v2); ['Dark Matter' as a Quantum Foam In-Flow Effect](https://arxiv.org/abs/0405147v2); [On the cross-section of Dark Matter using substructure infall into galaxy clusters](https://arxiv.org/abs/1310.1731v2); [Dark Matter Self-interactions and Small Scale Structure](https://arxiv.org/abs/1705.02358v2)
+
+**Its takeaways:**
+
+- SIDM simulations with stellar feedback do not significantly lower dark matter densities in low-mass halos, suggesting limitations in SIDM models for such systems, which aligns with findings that dark matter halos may not prefer cores.
+- Future direct dark matter detection experiments could probe extremely low cross sections, which is relevant for understanding dark matter properties, but current results do not confirm a discovery, keeping the dark matter question open.
+- An analytical model for dark matter halo structure shows how adiabatic contraction affects the central density, supporting the idea that dark matter distribution can be modified by baryonic processes, which is consistent with some observations of cored halos.
+- The phase space structure of dark matter halos reveals complex dynamics involving infalling, splashback, and virialized components, which could help distinguish between different dark matter models and modified gravity theories.
+
+**Next test it wants:** Conduct a detailed analysis of the phase space structure of dark matter halos using the Gaia DR3 data to determine if the edge radius and kinematic populations align with predictions from self-interacting dark matter or modified gravity models.
+
+**Datasets it went looking for:** Gaia DR3 velocity dispersion profiles for dwarf galaxy cores; X-ray gas distribution in cluster outskirts; LZ direct detection limits for sub-GeV dark matter
+
 ## 2027-01-02 03:04 UTC
 
 **Thinking:** The data consistently favor dark matter halos with cores over cusps, aligning with self-interacting dark matter (SIDM) or feedback mechanisms. However, MOND/RAR outperforms dark matter in total likelihood, while individual galaxies often prefer dark matter. The recurring core + r^-2 outer slope challenges both CDM and MOND, but SIDM remains a partial fit. The wide binaries and gamma-ray results favor Newtonian gravity over MOND, but dark matter's core prediction is not yet conclusively tested.
@@ -1431,29 +1456,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Papers it read:** [sidmkit: A Reproducible Toolkit for SIDM Phenomenology and Galaxy Rotation-Curve Modeling](https://arxiv.org/abs/2601.04735v1); [TangoSIDM Project: Is the Stellar Mass Tully-Fisher relation consistent with SIDM?](https://arxiv.org/abs/2403.09186v1); [How supernova feedback turns dark matter cusps into cores](https://arxiv.org/abs/1106.0499v2); [Dark Matter Heating and Early Core Formation in Dwarf Galaxies](https://arxiv.org/abs/1405.2577v2); [Bursty Star Formation in Dwarfs is Sensitive to Numerical Choices in Supernova Feedback Models](https://arxiv.org/abs/2406.10338v2); [Effect of dark matter annihilation on gas cooling and star formation](https://arxiv.org/abs/0612130v1); [A tight correlation between the enclosed gravitational mass and hot gas mass in galaxy clusters at intermediate radii](https://arxiv.org/abs/2001.08863v1); [Constraining the Nature of Dark Matter from Tidal Radii of Cluster Galaxy Subhalos](https://arxiv.org/abs/2511.14726v1); [Halo Radius (Splashback Radius) of Groups and Clusters of Galaxies on small scales](https://arxiv.org/abs/2406.09806v1); [On the age-radius relation and orbital history of cluster galaxies](https://arxiv.org/abs/0406615v1)
 
 **Datasets it went looking for:** Gaia DR3 velocity dispersion profiles for dwarf galaxies; SDSS galaxy cluster velocity anisotropy data; LZ dark matter detection limits for sub-GeV particles
-
-## 2026-12-31 23:19 UTC
-
-**Thinking:** The data indicates dark matter halos exhibit a sharp core-cusp transition, favoring SIDM or supernova feedback. However, MOND's failure in binary star tests and gamma-ray non-detections weaken its viability. The recurring halo shape suggests a novel mechanism, but the exact cause remains unresolved.
-
-**Hypothesis:** Dark matter halos in dwarf galaxies will show a core radius of 1.2 ± 0.3 kpc, detectable via velocity dispersion profiles in the Gaia DR3 dataset, refutable by no such core radius observed.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (92% the same words): "Velocity anisotropy profiles in galaxy clusters will differ from collisionless NFW models at radii >150 kpc, refutable by SDSS data showing no such deviation.". Give a different one.
-
-**Not fixed:** The hypothesis repeats an earlier idea (73% the same words): "The velocity dispersion profiles of dwarf galaxies will show a core-cusp transition at 1.5-2.0 kpc radii due to SIDM, detectable via Gaia DR3 data, refutable by". Give a different one.
-
-**What it needs:** Gaia DR3 velocity dispersion data for dwarf galaxies; SIDM simulation results for core radius dependence; Supernova feedback models for halo core formation
-
-**Papers it read:** [A giant dark matter core extending far beyond the stars of a dwarf galaxy](https://arxiv.org/abs/2611.15528v1); [Joint Gas and Stellar Dynamical Models of WLM: An isolated dwarf galaxy within a cored, prolate DM halo](https://arxiv.org/abs/2104.04273v1); [Core Formation in Dwarf Halos with Self Interacting Dark Matter: No Fine-Tuning Necessary](https://arxiv.org/abs/1412.1477v1); [Thermodynamic Origin of the Tully-Fisher Relation in Dark Matter Dominated Galaxies: A Theoretical-Empirical Derivation](https://arxiv.org/abs/2511.13929v1); [On the early evolution of Local Group dwarf galaxy types: star formation and supernova feedback](https://arxiv.org/abs/1806.07679v1); [Thermal Instability & the Feedback Regulation of Hot Halos in Clusters, Groups, and Galaxies](https://arxiv.org/abs/1106.4816v1); [Entropy plateaus can emerge from gas replacement at a characteristic halo mass in simulated groups and clusters of galaxies](https://arxiv.org/abs/2505.05675v2); [Dark Matter In Disk Galaxies II: Density Profiles as Constraints on Feedback Scenarios](https://arxiv.org/abs/1404.7382v1); [Does Fornax have a cored halo? Implications for the nature of dark matter](https://arxiv.org/abs/1806.09591v3); [Neutrinos in IceCube/KM3NeT as probes of Dark Matter Substructures in Galaxy Clusters](https://arxiv.org/abs/1206.1322v2); [Detecting Dark Matter Cores in Galaxy Clusters with Strong Lensing](https://arxiv.org/abs/1901.00507v1); [The large cores of dark matter and globular clusters in AS1063. Possible evidence of self-interacting dark matter. Or not](https://arxiv.org/abs/2602.15940v1)
-
-**Its takeaways:**
-
-- The discovery of an exceptionally extended dark matter core in UGCA 320 suggests that dark matter distribution may not be limited to the scale of visible stellar bodies, challenging standard CDM predictions.
-- The joint gas and stellar dynamical models of WLM provide a more precise constraint on the inner slope and flattening of the dark matter halo, reducing uncertainties and offering insights into the structure of dark matter.
-- Self-interacting dark matter (SIDM) can produce constant density cores in dwarf halos, alleviating the 'too big to fail' problem and aligning with observed core sizes in dwarf galaxies.
-- A scale-dependent equation of state for self-interacting dark matter can fit rotation curves of dark matter-dominated galaxies, addressing the cusp-core issue and supporting the dark matter hypothesis.
-
-**Next test it wants:** Conduct a detailed analysis of the gamma-ray emission from dwarf galaxies to further test the dark matter annihilation hypothesis against the observed lack of excess signals.
-
-**Datasets it went looking for:** Gaia DR3 velocity dispersion profiles; SDSS dark matter halo density maps; HSTPROMO dwarf galaxy kinematics
 
