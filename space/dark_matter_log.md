@@ -1595,3 +1595,5 @@
 - 2027-01-02 14:54 segment start (budget 30 min; 33181 halo shapes tried so far)
 - 2027-01-02 15:01 THINKING: SIDM with velocity-dependent cross-sections (σ~0.12 cm²/g at 198 km/s) will reduce subhalo mass >10^6 solar masses in GD-1 streams by 15% compared to NFW predictions, detectable via kinematic analysis — needs: velocity dispersion profiles of dwarf galaxy outskirts at radii >2.5 kpc; subhalo mass distribution in GD-1 streams from new simulations; cross-section measurements of SIDM at low velocities — read 5 new arXiv papers (405 s)
 - 2027-01-02 15:01 dark-matter data feeds: 2863 datasets read so far, 0 confirmed relations this slice
+- 2027-01-02 15:13 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.77)*(1+x**5.98)**((0.77-2.0)/5.98) [Zhao (α,β,γ)=(5.98,2.0,0.77)] — half A: 1.719 vs pseudo-isothermal (cored) 1.874; replication half B: 1.846 vs pseudo-isothermal (cored) 1.881 (wins 0.522) [dar-2dd1e5f75195] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
+- 2027-01-02 15:24 segment end: 33257 halo shapes tried, 305 beat the standard models on half A (1795 s)
