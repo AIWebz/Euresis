@@ -1440,3 +1440,4 @@
 - 2027-01-02 01:09 THINKING: The velocity dispersion profile of dwarf galaxy halos will show a 15% lower central density than NFW predictions if SIDM dominates, detectable via Gaia DR3 stellar kinematics. — needs: Velocity dispersion measurements in dwarf galaxy halos at 1-3 kpc radii; Cross-section parameters for SIDM in 198 km/s range; Supernova feedback efficiency in Milky Way satellites — read 6 new arXiv papers (415 s)
 - 2027-01-02 01:09 dark-matter data feeds: 2821 datasets read so far, 0 confirmed relations this slice
 - 2027-01-02 01:32 segment end: 30257 halo shapes tried, 264 beat the standard models on half A (1810 s)
+- 2027-01-02 01:33 segment start (budget 30 min; 30257 halo shapes tried so far)
