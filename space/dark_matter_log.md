@@ -1624,3 +1624,4 @@
 - 2027-01-02 17:48 segment start (budget 23 min; 33593 halo shapes tried so far)
 - 2027-01-02 17:54 THINKING: The velocity dispersion in the inner 1 kpc of dwarf galaxy halos under SIDM (σ~0.12 cm²/g at 198 km/s) will show a 12% lower radial anisotropy than NFW predictions, detectable via Gaia DR3 kinematics. — needs: Velocity dispersion measurements in dwarf galaxy halos' inner regions; Cross-section constraints from cluster outskirts vs. cores; Gaia DR3 kinematics of GD-1 streams — read 8 new arXiv papers (390 s)
 - 2027-01-02 17:54 dark-matter data feeds: 2937 datasets read so far, 0 confirmed relations this slice
+- 2027-01-02 18:11 segment end: 33665 halo shapes tried, 309 beat the standard models on half A (1385 s)
