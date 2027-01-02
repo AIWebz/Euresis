@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2027-01-02 00:15 UTC
+
+**Thinking:** The results suggest a preference for cored halos (Zhao profile with alpha 3-5, beta ~2) over cuspy NFW profiles, consistent with self-interacting dark matter (SIDM) or supernova feedback. However, MOND's poor median fit and the absence of gamma-ray excess contradict modified gravity. The recurring winner in open search hints at a hybrid model, but the lack of replication in most cases leaves ambiguity. The key tension is whether cores arise from SIDM, feedback, or a new dark-matter property.
+
+**Hypothesis:** The velocity dispersion profile of dwarf galaxy outskirts will show a 12% lower radial velocity dispersion than NFW models, detectable via Gaia DR3 data, contradicting SIDM predictions.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in dwarf galaxy outskirts will show a 15% lower radial velocity dispersion than NFW models, detectable via Gaia DR3 data, contradic". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in dwarf galaxy outskirts will show a 15% lower radial velocity dispersion than NFW models, detectable via Gaia DR3 data, contradic". Give a different one.
+
+**What it needs:** Precise velocity dispersion measurements in dwarf galaxy outskirts; Cross-section data for SIDM at 198 km/s; Zhao profile parameters in high-mass galaxies
+
+**Papers it read:** [Dark matter halo cores and the tidal survival of Milky Way satellites](https://arxiv.org/abs/2210.01131v2); [Gravothermal collapse of Self-Interacting Dark Matter halos as the Origin of Intermediate Mass Black Holes in Milky Way satellites](https://arxiv.org/abs/2210.01817v2); [The diverse dark matter density at sub-kiloparsec scales in Milky Way satellites:implications for the nature of dark matter](https://arxiv.org/abs/1904.09998v2); [Self-interacting dark matter interpretation of Crater II](https://arxiv.org/abs/2401.04985v2); [The Cores of Dwarf Galaxy Halos](https://arxiv.org/abs/9610187v1); [A dark matter scaling relation from mirror dark matter](https://arxiv.org/abs/1303.1727v3); [Supernova explosions in magnetized, primordial dark matter halos](https://arxiv.org/abs/1311.4991v2); [Galactic structure explained with dissipative mirror dark matter](https://arxiv.org/abs/1304.4717v3)
+
+**Its takeaways:**
+
+- The survival of Milky Way satellites implies constraints on the sizes of dark matter cores, suggesting that cored halos may be more susceptible to tidal disruption.
+- The diversity of subhalo density profiles in MW satellites could be explained by self-interacting dark matter (SIDM), which may drive gravothermal collapse and form a range of density profiles.
+- The diversity in dark matter density profiles of MW satellites poses a challenge for dark matter models, potentially indicating the combined effects of tidal disruption and feedback mechanisms.
+- Self-interacting dark matter can explain the formation of cored halos and tidal mass loss, supporting the unusual properties of Crater II.
+
+**Next test it wants:** Measure the kinematics of dwarf galaxy stellar streams to test for dark matter subhalo interactions and constrain dark matter properties.
+
+**Datasets it went looking for:** Gaia DR3 velocity dispersion data for dwarf galaxies; FIRE-2 simulation halo profiles; LZ dark matter detection limits
+
 ## 2027-01-01 23:46 UTC
 
 **Thinking:** The results suggest a preference for cored halos (Zhao profiles) over cuspy NFW, with SIDM and supernova feedback as plausible mechanisms. However, MOND's poor median fit and gamma-ray null results complicate a unified explanation. The ambiguity lies in whether dark matter's core formation is due to self-interaction, feedback, or intrinsic properties.
@@ -1425,29 +1450,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Measure the velocity dispersion of dark matter subhalos in dwarf galaxy streams to test self-interacting dark matter models against observed tidal disruption patterns.
 
 **Datasets it went looking for:** SDSS-IV velocity anisotropy catalogs; HST strong lensing maps; Planck cosmic microwave background data
-
-## 2026-12-31 20:01 UTC
-
-**Thinking:** The data consistently favor core-dominated halos over cusps, with baryonic feedback and SIDM as potential mechanisms. While MOND's poor fit and Newtonian gravity in low-acceleration regimes support dark matter, the core-cusp tension challenges ΛCDM. The recurring halo shape suggests a universal density profile, but the exact mechanism remains unresolved.
-
-**Hypothesis:** Galaxy cluster velocity dispersion profiles above 150 kpc will show a cusp (rho ~ 1/r) if SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s is correct, detectable via DES Y3 data showing no such cusp.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (89% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a core-cusp transition at 0.5-1.5 kpc radii, inconsistent with SIDM's gradual core formation and co". Give a different one. 'Cusp' is used for the outer fall-off; a cusp is at the centre.
-
-**Not fixed:** The hypothesis repeats an earlier idea (93% the same words): "The velocity dispersion profiles of galaxy clusters above 150 kpc will show a cusp (rho ~ 1/r) if SIDM with a velocity-dependent cross-section of 0.12 cm²/g at ". Give a different one.
-
-**What it needs:** DES Y3 velocity dispersion data for galaxy clusters; Constraints on SIDM cross-sections from velocity anisotropy in dwarf galaxies; High-resolution simulations of baryonic feedback in massive halos
-
-**Papers it read:** [The impact of baryons on dark matter haloes](https://arxiv.org/abs/0902.2100v1); [The Baryonic Assembly of Dark Matter Halos](https://arxiv.org/abs/1103.0001v2); [The contribution of massive haloes to the matter power spectrum in the presence of AGN feedback](https://arxiv.org/abs/2309.06479v1); [Impact of baryon physics on dark matter structures: a detailed simulation study of halo density profiles](https://arxiv.org/abs/1001.3447v2); [Dark matter density profiles of the Milky Way satellite population: reconciling simulations and observations](https://arxiv.org/abs/2607.08818v2); [Dark Matter Self-interactions and Small Scale Structure](https://arxiv.org/abs/1705.02358v2)
-
-**Its takeaways:**
-
-- Baryon physics influences dark matter halo profiles, with baryonic processes affecting the concentration and distribution of dark matter even beyond central regions, which may explain some discrepancies in dark matter halo modeling.
-- Baryonic accretion rates into dark matter halos depend on galactic outflows and baryon types, indicating that the relationship between baryonic and dark matter dynamics is complex and not universally predictable.
-- AGN feedback suppresses the matter power spectrum across all scales for haloes of various masses, highlighting the significant impact of baryonic processes on the large-scale structure of the universe.
-- Baryonic physics significantly alters dark matter halo density profiles, with efficient radiative cooling and weak feedback leading to more concentrated profiles, which has implications for dark matter detection and galaxy formation models.
-
-**Next test it wants:** Conduct a detailed analysis of the kinematics of dwarf galaxy satellite systems to assess the consistency of dark matter halo predictions against observed velocity dispersion profiles.
-
-**Datasets it went looking for:** DES Y3 galaxy cluster velocity data; Gaia DR3 stellar stream density maps; SDSS DR18 halo mass profiles
 
