@@ -2,6 +2,22 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2027-01-02 17:25 UTC
+
+**Thinking:** The recurring core-like halo shapes and SIDM consistency suggest self-interacting dark matter with velocity-dependent cross-sections. However, MOND's failure in wide binaries and the lack of gamma-ray signals complicate conclusions. The cored vs cuspy debate remains unresolved without more data on subhalo dynamics.
+
+**Hypothesis:** SIDM with velocity-dependent cross-sections (σ ∼ 0.12 cm²/g at 198 km/s) will reduce subhalo mass >10^6 solar masses in GD-1 streams by 15% compared to NFW predictions, detectable via kinematic analysis of stellar streams.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "SIDM with velocity-dependent cross-sections (σ~0.12 cm²/g at 198 km/s) will reduce subhalo mass >10^6 solar masses in GD-1 streams by 15% compared to NFW predic". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "SIDM with velocity-dependent cross-sections (σ~0.12 cm²/g at 198 km/s) will reduce subhalo mass >10^6 solar masses in GD-1 streams by 15% compared to NFW predic". Give a different one.
+
+**What it needs:** velocity dispersion measurements in dwarf galaxy halos under SIDM; subhalo mass distribution in GD-1 streams; X-ray gas distribution in massive clusters
+
+**Papers it read:** [The Effects of Dark Matter and Baryonic Physics on the Milky Way Subhalo Population in the Presence of the Large Magellanic Cloud](https://arxiv.org/abs/2109.12120v2); [A dark matter profile to model diverse feedback-induced core sizes of $Λ$CDM haloes](https://arxiv.org/abs/2004.10817v3); [Halo heating from fluctuating gas in a model dwarf](https://arxiv.org/abs/2209.08631v2); [Orbits and adiabatic contraction in scalar field dark matter halos: revisiting the cusp-core problem in dwarf galaxies](https://arxiv.org/abs/2202.12779v2); [Real and counterfeit cores: how feedback expands halos and disrupts tracers of inner gravitational potential in dwarf galaxies](https://arxiv.org/abs/2110.00142v1)
+
+**Datasets it went looking for:** Gaia DR3 stellar stream kinematics; SDSS galaxy cluster velocity dispersion data; LZ dark matter detection limits
+
 ## 2027-01-02 16:55 UTC
 
 **Thinking:** The data strongly favors core-like halos (flat density centers) over cuspy NFW profiles, with SIDM and feedback as possible explanations. However, MOND/modified gravity still matches some data better, but its median fit is worse. The key ambiguity is whether dark matter with cores (SIDM/feedback) or modified gravity (MOND) is correct, with no conclusive resolution. The recurring halo shape (Zhao profile) suggests a hybrid model, but no theory yet explains all data.
@@ -1466,18 +1482,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Analyze the kinematics of dwarf galaxy cores to test predictions of SIDM models against observed density profiles and lensing signatures.
 
 **Datasets it went looking for:** Chandra X-ray cluster data; Planck SZ effect maps; SDSS cluster halo mass catalogs
-
-## 2027-01-01 12:45 UTC
-
-**Thinking:** The results indicate a tension between cored halos (from SIDM or feedback) and cuspy NFW profiles, with MOND's overall likelihood higher but individual galaxy fits still favoring dark matter. Supernova feedback could explain core formation in specific mass ranges, but this remains unproven. The ambiguity lies in whether SIDM or feedback is the primary mechanism, or if modified gravity (MOND) provides a better fit without dark matter particles.
-
-**Hypothesis:** SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a 12% excess substructure density in galaxy cluster outskirts at radii >2.0 Mpc, detectable via X-ray observations of the hot gas halo.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (92% the same words): "Supernova feedback creates cores in dark matter halos of 1e10-1e11 solar masses, producing velocity dispersion profiles with a discontinuity at 1.5-2.0 kpc in d". Give a different one.
-
-**Not fixed:** The hypothesis repeats an earlier idea (92% the same words): "SIDM with velocity-dependent cross-sections will produce a 12% excess of substructure density in galaxy cluster outskirts at radii >2.0 Mpc, detectable via X-CO". Give a different one.
-
-**What it needs:** X-ray observations of cluster outskirts for substructure density anomalies; SIMBA simulation data on SIDM subhalo retention in clusters; Gaia DR3 cross-correlation of subhalo candidates with velocity dispersion profiles
-
-**Datasets it went looking for:** Chandra X-ray observations of galaxy clusters; SIMBA simulation outputs for SIDM subhalos; Gaia DR3 subhalo candidate catalogs
 
