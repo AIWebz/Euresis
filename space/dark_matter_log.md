@@ -1555,3 +1555,4 @@
 - 2027-01-02 11:14 dark-matter data feeds: 2837 datasets read so far, 0 confirmed relations this slice
 - 2027-01-02 11:27 CANDIDATE (refuted): halo shape ρ(x) = 1/(1+x**2*(1 + log(1 + x/15.0)/2.0 + log(1 + x/30.0)/3.0)) [model: Modified Isothermal with Logarithmic Cor] — half A: 1.567 vs pseudo-isothermal (cored) 1.874; replication half B: 2.114 vs pseudo-isothermal (cored) 1.881 (wins 0.522) [dar-a8b338bfe48c] — new functional form proposed by the model; check the literature (Zhao, Einasto, DC14, coreNFW, SIDM and soliton profiles) before claiming novelty — a better fit is evidence about the halo shape, not about what dark matter is
 - 2027-01-02 11:34 segment end: 32739 halo shapes tried, 295 beat the standard models on half A (1820 s)
+- 2027-01-02 11:35 segment start (budget 30 min; 32739 halo shapes tried so far)
