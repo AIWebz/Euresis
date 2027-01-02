@@ -1435,3 +1435,4 @@
 - 2027-01-02 00:38 segment start (budget 23 min; 30093 halo shapes tried so far)
 - 2027-01-02 00:48 THINKING: SIDM with velocity-dependent cross-sections will predict a 10% higher central density in Milky Way dwarf galaxies compared to NFW models, detectable via Gaia DR3 stellar stream kinematics. — needs: Velocity-dependent SIDM cross-sections in dwarf galaxy halos; Gaia DR3 stellar stream density profiles; SIDM core radius measurements in Milky Way satellites — read 4 new arXiv papers (571 s)
 - 2027-01-02 00:48 dark-matter data feeds: 2821 datasets read so far, 0 confirmed relations this slice
+- 2027-01-02 01:02 segment end: 30154 halo shapes tried, 264 beat the standard models on half A (1411 s)
