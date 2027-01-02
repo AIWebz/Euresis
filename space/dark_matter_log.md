@@ -1500,3 +1500,5 @@
 - 2027-01-02 06:40 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.12)*(1+x**3.56)**((0.12-2.14)/3.56) [Zhao (α,β,γ)=(3.56,2.14,0.12)] — half A: 1.508 vs pseudo-isothermal (cored) 1.874; replication half B: 1.369 vs pseudo-isothermal (cored) 1.881 (wins 0.522) [dar-20f2804b9914] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
 - 2027-01-02 06:45 segment end: 31587 halo shapes tried, 279 beat the standard models on half A (1441 s)
 - 2027-01-02 06:45 segment start (budget 30 min; 31587 halo shapes tried so far)
+- 2027-01-02 06:53 THINKING: The central density of dark matter halos in Milky Way satellites will show a 12% lower core density than NFW predictions if SIDM with velocity-dependent cross-sections is the dominant mechanism, detec — needs: Central density measurements of Milky Way satellites; SIDM cross-section velocity dependencies in clusters; Supernova feedback efficiency in dwarf galaxy cores — read 12 new arXiv papers (458 s)
+- 2027-01-02 06:53 dark-matter data feeds: 2837 datasets read so far, 0 confirmed relations this slice
