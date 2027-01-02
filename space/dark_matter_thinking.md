@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2027-01-02 06:29 UTC
+
+**Thinking:** The data suggests dark matter halos may have cores due to self-interaction or feedback, but MOND's poor fit and mixed model preferences leave ambiguity. The recurring core shape hints at SIDM or feedback, but replication failures and inconsistent model comparisons require more direct tests. The best evidence for cores comes from halo shape consistency, not individual galaxy fits.
+
+**Hypothesis:** The central density of dark matter halos in massive galaxy clusters (>10^14 solar masses) will show a 15% higher density than NFW models, detectable via X-ray gas distribution anomalies in the cluster cores.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (86% the same words): "The velocity dispersion profile of dwarf galaxy outskirts will show a 12% lower radial velocity dispersion than NFW models, detectable via Gaia DR3 data, contra". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (83% the same words): "The central density of dark matter halos in massive galaxy clusters (>10^14 solar masses) will show a 15% higher density than NFW models, detectable via X-ray g". Give a different one.
+
+**What it needs:** X-ray gas temperature profiles of cluster cores; High-resolution SIDM simulations for massive clusters; Comparison of halo shapes in cluster vs. dwarf galaxies
+
+**Papers it read:** [Gravitational, lensing, and stability properties of Bose-Einstein condensate dark matter halos](https://arxiv.org/abs/1505.00944v3); [Halo structure and lensing signatures of a polytropic dark matter fluid](https://arxiv.org/abs/2607.09679v1); [Spherical Collapse and Halo Formation in a Cosmology with Decaying Dark Matter and a Semi-Cosmographic Dark Energy](https://arxiv.org/abs/2606.27076v1); [Constraining the Milky Way dark matter halo with LMC-induced reflex motion](https://arxiv.org/abs/2508.04781v1); [Self-Interacting Dark Matter in the First Billion Years](https://arxiv.org/abs/2612.33782v1); [The AIDA-TNG project: Galactic bar pattern speeds in self-interacting dark matter](https://arxiv.org/abs/2611.09852v2); [Survival of the most compact: the life and death of satellite halos in self-interacting dark matter](https://arxiv.org/abs/2603.19362v1); [Degeneracies Between Self-interacting Dark Matter and Supernova Feedback as cusp-core transformation mechanisms](https://arxiv.org/abs/2108.07358v2); [Bursty Star Formation in Dwarfs is Sensitive to Numerical Choices in Supernova Feedback Models](https://arxiv.org/abs/2406.10338v2); [Effect of dark matter annihilation on gas cooling and star formation](https://arxiv.org/abs/0612130v1); [A model for core formation in dark matter haloes and ultra diffuse galaxies by outflow episodes](https://arxiv.org/abs/1907.11726v2)
+
+**Its takeaways:**
+
+- Bose-Einstein condensate dark matter halos could provide observable signatures that help distinguish between dark matter models, which aligns with the need for more observational tests to validate dark matter theories.
+- A polytropic dark matter fluid with γ=3/2 can modify nonlinear halo structures while preserving ΛCDM predictions, suggesting potential for new models that could explain discrepancies in halo profiles.
+- Decaying dark matter and semi-cosmographic dark energy models offer a unified framework for understanding structure formation, which could be tested against observational data on nonlinear scales.
+- The reflex motion of the Milky Way halo induced by the LMC provides a method to constrain dark matter halo profiles, supporting the need for more precise measurements of halo structures.
+
+**Next test it wants:** Analyze the kinematics of dwarf galaxies to test the predictions of different dark matter models, particularly focusing on the mass-to-light ratios and the presence of dark matter subhalos.
+
+**Datasets it went looking for:** Chandra X-ray observations of galaxy clusters; SDSS halo mass-to-light ratio distributions; Planck CMB lensing data for large-scale structure
+
 ## 2027-01-02 05:58 UTC
 
 **Thinking:** The data consistently favor cores over cusps in dark matter halos, aligning with SIDM but conflicting with cold DM. MOND remains viable in some regimes, but its poor median fit suggests it’s incomplete. The key ambiguity is whether cores arise from SIDM, supernova feedback, or a combination. The recurring halo shape (flat core + r^-2 outer slope) hints at a universal density profile, but its origin remains unresolved.
@@ -1441,29 +1466,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Analyze the kinematics of globular clusters in dwarf galaxies using high-resolution simulations to determine whether MOND or CDM better explains their orbital decay.
 
 **Datasets it went looking for:** Gaia DR3 velocity dispersion profiles for dwarf galaxies; LZ dark matter detection limits with velocity-dependent cross-sections; SDSS galaxy cluster velocity anisotropy data
-
-## 2027-01-01 02:14 UTC
-
-**Thinking:** The results suggest that self-interacting dark matter (SIDM) with velocity-dependent cross-sections could explain core formation in halos, but supernova feedback remains a plausible alternative. However, MOND's failure in gamma-ray and wide binary tests weakens its case. The ambiguity lies in distinguishing between SIDM, feedback, and modified gravity, as no single model dominates all datasets.
-
-**Hypothesis:** Velocity dispersion profiles in dwarf galaxy cores will show a discontinuity at 1.5-2.0 kpc radii due to SIDM, refutable by Gaia DR3 data lacking such features.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a discontinuity at 1.5-2.0 kpc radii due to SIDM, refutable by no such feature in Gaia DR3 data.". Give a different one.
-
-**Not fixed:** The hypothesis repeats an earlier idea (100% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a discontinuity at 1.5-2.0 kpc radii due to SIDM, refutable by no such feature in Gaia DR3 data.". Give a different one.
-
-**What it needs:** Velocity dispersion profiles of dwarf galaxy cores; Velocity anisotropy measurements in galaxy clusters; Cross-section constraints for SIDM in different environments
-
-**Papers it read:** [Effective $J$-factors for Milky Way dwarf spheroidal galaxies with velocity-dependent annihilation](https://arxiv.org/abs/1909.13197v4); [Dark Matter Annihilation Rates with Velocity-Dependent Annihilation Cross Sections](https://arxiv.org/abs/0902.0362v3); [Limits on Collisional Dark Matter from Elliptical Galaxies in Clusters](https://arxiv.org/abs/0010436v2); [Cores in Dwarf Galaxies from Dark Matter with a Yukawa Potential](https://arxiv.org/abs/1011.6374v1)
-
-**Its takeaways:**
-
-- The study provides updated J-factors for velocity-dependent dark matter annihilation models, which could help constrain dark matter properties using gamma-ray data from dwarf galaxies.
-- Velocity-dependent annihilation cross sections, such as Sommerfeld enhancement, may explain observed high-energy positron excesses, suggesting potential dark matter interactions in the solar neighborhood.
-- Self-interacting dark matter is excluded for certain mass ranges due to the inability of elliptical galaxies in clusters to maintain their structure over cosmic time.
-- Dark matter with a Yukawa potential can explain galaxy cores without affecting larger structures, supporting the possibility of weakly interacting dark matter.
-
-**Next test it wants:** Analyze the gamma-ray data from dwarf galaxies for any excess that could indicate dark matter annihilation, considering velocity-dependent cross-section models.
-
-**Datasets it went looking for:** Gaia DR3 velocity dispersion data; SDSS galaxy cluster velocity profiles; Dark Energy Survey halo structure maps
 
