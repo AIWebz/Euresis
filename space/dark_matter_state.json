@@ -188037,6 +188037,22 @@
    "median": 3.618,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Fuzzy with Logarithmic Decay #32440": {
+   "expr": "1/(x*(1+x)**2*(1 + log(1 + x/5.0)/3.0))",
+   "median": 2.459,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Baryonic Feedback with Sinusoidal Decay #32441": {
+   "expr": "1/(x*(1+x)**2*(1 + sin(x/15.0)/4.0))",
+   "why": "not a valid halo density"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(4.79,3.38,0.31) with cut-off at 7.7 r_s": {
+   "expr": "x**(-0.31)*(1+x**4.79)**((0.31-3.38)/4.79)*exp(-x/7.7)",
+   "median": 4.219,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
