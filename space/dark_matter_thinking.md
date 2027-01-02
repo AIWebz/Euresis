@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2027-01-02 19:49 UTC
+
+**Thinking:** The recurring cored halo shape and SIDM's ability to produce cores suggest self-interaction, but MOND's better total likelihood complicates this. The lack of dark matter annihilation signals and Newtonian gravity at low accelerations challenge dark matter models. However, velocity-dependent SIDM cross-sections remain viable if subhalo mass distributions in streams show specific deviations.
+
+**Hypothesis:** The velocity dispersion in the outer 50 kpc of galaxy clusters will be 10% lower than NFW predictions if SIDM with velocity-dependent cross-sections dominates, detectable via X-ray gas distribution in Abell 2142.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (79% the same words): "The velocity dispersion in the inner 1 kpc of galaxy clusters will show a 12% lower value under SIDM (velocity-dependent cross-sections) compared to NFW predict". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (79% the same words): "The velocity dispersion in the inner 1 kpc of galaxy clusters will show a 12% lower value under SIDM (velocity-dependent cross-sections) compared to NFW predict". Give a different one.
+
+**What it needs:** velocity dispersion measurements in cluster outskirts; subhalo mass distribution in GD-1 streams; cross-section dependence on velocity in dwarf galaxy halos
+
+**Papers it read:** [Simulations of galaxy cluster mergers with velocity-dependent, rare and frequent self-interactions](https://arxiv.org/abs/2310.07769v2); [Self-interacting Dark Matter signatures from stars extremely magnified by galaxy clusters](https://arxiv.org/abs/2611.14800v1); [Searching for Dense Perturbers in Cold Dark Matter Simulations](https://arxiv.org/abs/2610.27236v1); [Tracing Red Giant Members of the Globular Cluster Palomar 5 with APOGEE and Gaia](https://arxiv.org/abs/2507.21212v1); [Segue 2 Recently Collided with the Cetus-Palca Stream: New Opportunities to Constrain Dark Matter in an Ultra-Faint Dwarf](https://arxiv.org/abs/2408.06415v2); [Star Stream Velocity Distributions in CDM and WDM Galactic Halos](https://arxiv.org/abs/2405.18522v2); [Constraints on dark matter models from the stellar cores observed in ultra-faint dwarf galaxies: Self-interacting dark matter](https://arxiv.org/abs/2510.05682v1); [The impact of cored density profiles on the observable quantities of dwarf spheroidal galaxies](https://arxiv.org/abs/1808.10451v1); [Self-Interacting Dark Matter with Mass Segregation: A Unified Explanation of Dwarf Cores and Small-Scale Lenses](https://arxiv.org/abs/2506.14898v3); [A giant dark matter core extending far beyond the stars of a dwarf galaxy](https://arxiv.org/abs/2611.15528v1)
+
+**Its takeaways:**
+
+- Velocity-dependent self-interacting dark matter (SIDM) in galaxy cluster mergers shows that anisotropic, small-angle scatterings can affect the dynamics of collision-less brightest cluster galaxies, suggesting that SIDM models need to consider velocity dependence for accurate predictions.
+- The spatial distribution of lensed star transients in galaxy clusters is sensitive to substructures predicted by different dark matter models, indicating that self-interacting dark matter could better explain observed lensing patterns compared to standard CDM models.
+- Observations of dense perturbers suggest that dark matter subhalos may have higher inner densities than predicted by standard CDM, implying a need to revise the density profiles of subhalos in simulations.
+- The tidal shredding of Palomar 5 provides a sensitive probe of the Milky Way's mass distribution, highlighting the importance of accurate modeling of dark matter halos in understanding galactic dynamics.
+
+**Next test it wants:** Analyze the kinematics of stars in the GD-1 stellar stream to determine if the density gap at phi1 ~ -20 deg is consistent with a dark subhalo encounter or other dark matter structures.
+
+**Datasets it went looking for:** Gaia DR3 velocity profiles for cluster outskirts; X-ray gas distribution in Abell 2142; GD-1 stream kinematics data
+
 ## 2027-01-02 19:19 UTC
 
 **Thinking:** The recurring core-like structure in halo shapes and SIDM's ability to produce cores suggest dark matter may have self-interactions. However, MOND's better total likelihood and Newtonian gravity in wide binaries complicate this. The ambiguity lies in reconciling core formation with galaxy-scale dynamics and resolving whether SIDM or modified gravity better explains the data.
@@ -1460,29 +1485,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Analyze the kinematic data of dwarf galaxies to determine if there is a correlation between their orbital properties and dark matter density that could support self-interacting dark matter models.
 
 **Datasets it went looking for:** Chandra Perseus Cluster velocity data; Dark Energy Survey substructure catalog; Gaia DR3 dwarf galaxy velocity profiles
-
-## 2027-01-01 15:03 UTC
-
-**Thinking:** The data consistently favors cored halos over cuspy NFW profiles, suggesting SIDM or supernova feedback mechanisms, but MOND's inconsistent results and failed replication challenge modified gravity. The recurring core-slope transition in halos points to SIDM or feedback-driven cores, but definitive proof requires new tests. The lack of clear dark matter signals in gamma rays or annihilation limits particle physics models.
-
-**Hypothesis:** Galaxy cluster velocity dispersion profiles at 10-20 Mpc radii will show a 15% excess core density compared to NFW predictions, detectable via X-ray gas distribution in SZ effect data, refuting cold dark matter cusps.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (75% the same words): "Velocity dispersion profiles in dwarf galaxy cores will show a discontinuity at 1.5-2.0 kpc radii due to SIDM, refutable by no such feature in Gaia DR3 data.". Give a different one.
-
-**Not fixed:** The hypothesis repeats an earlier idea (91% the same words): "The density profiles of galaxy clusters at 10-20 Mpc radii will show a 15% excess core density compared to NFW predictions, detectable via X-ray gas distributio". Give a different one.
-
-**What it needs:** X-ray SZ effect data for galaxy clusters at 10-20 Mpc; Velocity dispersion measurements in cluster outskirts; Cross-section parameters for SIDM in high-velocity regimes
-
-**Papers it read:** [Simulations of galaxy cluster mergers with velocity-dependent, rare and frequent self-interactions](https://arxiv.org/abs/2310.07769v2); [Thermal Instability & the Feedback Regulation of Hot Halos in Clusters, Groups, and Galaxies](https://arxiv.org/abs/1106.4816v1); [Type Ia supernovae from dark matter core collapse](https://arxiv.org/abs/1905.00395v1); [Core-collapse Supernova Constraint on the Origin of Sterile Neutrino Dark Matter via Neutrino Self-interactions](https://arxiv.org/abs/2207.14300v1); [Time-delayed neutrino emission from supernovae as a probe of dark matter-neutrino interactions](https://arxiv.org/abs/2204.09650v2); [Supernova cooling from neutrinophilic dark matter](https://arxiv.org/abs/2609.12821v1)
-
-**Its takeaways:**
-
-- Velocity-dependent self-interactions in dark matter can influence galaxy cluster mergers, suggesting that SIDM models with anisotropic scattering may better explain observed phenomena than velocity-independent models.
-- Local thermal instability in hot halos can produce cold filaments when the TI timescale is short relative to the free-fall timescale, which may explain the presence of cold gas and star formation in clusters.
-- Dark matter can trigger type Ia supernovae through core collapse, providing a mechanism for high-energy events and constraining dark matter properties such as mass and interaction strength.
-- Neutrino self-interactions can influence the relic abundance of sterile neutrino dark matter, with supernova cooling rates offering a new way to constrain these interactions.
-
-**Next test it wants:** Measure the impact of velocity-dependent self-interactions on the distribution of dark matter in galaxy clusters using high-resolution simulations and observational data from upcoming surveys.
-
-**Datasets it went looking for:** Chandra X-ray SZ effect cluster data; Planck galaxy cluster velocity dispersion; SDSS cluster outskirts kinematics
 
