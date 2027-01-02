@@ -1546,3 +1546,5 @@
 - 2027-01-02 10:19 dark-matter data feeds: 2837 datasets read so far, 0 confirmed relations this slice
 - 2027-01-02 10:33 segment end: 32579 halo shapes tried, 293 beat the standard models on half A (1385 s)
 - 2027-01-02 10:34 segment start (budget 30 min; 32579 halo shapes tried so far)
+- 2027-01-02 10:40 THINKING: SIDM with velocity-dependent cross-sections will predict a 10% lower velocity dispersion in the outer 10 kpc of Milky Way dwarf galaxy halos compared to NFW models, detectable via Gaia DR3 data. — needs: Precise velocity dispersion measurements in dwarf galaxy outskirts; Dark matter subhalo mass distribution in GD-1 streams; X-ray gas temperature profiles in massive galaxy clusters — read 9 new arXiv papers (393 s)
+- 2027-01-02 10:40 dark-matter data feeds: 2837 datasets read so far, 0 confirmed relations this slice
