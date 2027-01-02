@@ -187839,6 +187839,72 @@
    "median": 2.096,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Fuzzy Oscillatory Decay #32404": {
+   "expr": "1/(x*(1+x)**2*(1 + sin(x/8.0)/3.0))",
+   "why": "not a valid halo density"
+  },
+  "model: Warm Polynomial Tail": {
+   "expr": "1/(x*(1+x)**2*(1 + x**(-1.4)/4.5))",
+   "why": "not a valid halo density"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(4.18,2.18,0.69)": {
+   "expr": "x**(-0.69)*(1+x**4.18)**((0.69-2.18)/4.18)",
+   "median": 3.111,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1.03,4.18,0.1)": {
+   "expr": "x**(-0.1)*(1+x**1.03)**((0.1-4.18)/1.03)",
+   "median": 4.025,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Fuzzy Oscillatory Decay #32408": {
+   "expr": "1/(x*(1+x)**2*(1 + sin(x/10.0)/3.0))",
+   "why": "not a valid halo density"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1.9,3.43,0.57)": {
+   "expr": "x**(-0.57)*(1+x**1.9)**((0.57-3.43)/1.9)",
+   "median": 3.402,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(1.13,2.66,0.42) with cut-off at 24.7 r_s": {
+   "expr": "x**(-0.42)*(1+x**1.13)**((0.42-2.66)/1.13)*exp(-x/24.7)",
+   "median": 2.481,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.45,4.37,0.95)": {
+   "expr": "x**(-0.95)*(1+x**5.45)**((0.95-4.37)/5.45)",
+   "median": 6.003,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Fuzzy Wave Decay #32412": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x**2/50.0)/2.5))",
+   "median": 2.503,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(3.85,3.69,0.72)": {
+   "expr": "x**(-0.72)*(1+x**3.85)**((0.72-3.69)/3.85)",
+   "median": 4.321,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.96,2.5,1.23)": {
+   "expr": "x**(-1.23)*(1+x**5.96)**((1.23-2.5)/5.96)",
+   "median": 2.132,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(4.59,2.97,0.33)": {
+   "expr": "x**(-0.33)*(1+x**4.59)**((0.33-2.97)/4.59)",
+   "median": 2.885,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
