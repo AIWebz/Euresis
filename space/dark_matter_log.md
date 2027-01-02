@@ -1454,3 +1454,5 @@
 - 2027-01-02 02:33 segment start (budget 23 min; 30472 halo shapes tried so far)
 - 2027-01-02 02:41 THINKING: The phase-space density in the inner 1 kpc of dwarf galaxy halos will show a 12% higher density than SIDM predictions, detectable via Gaia DR3 velocity dispersion profiles of Milky Way satellites. — needs: Gaia DR3 velocity dispersion for Milky Way satellites; SIDM phase-space density models for dwarf galaxy cores; Supernova feedback efficiency in dwarf galaxy star formation — read 7 new arXiv papers (475 s)
 - 2027-01-02 02:41 dark-matter data feeds: 2822 datasets read so far, 0 confirmed relations this slice
+- 2027-01-02 02:53 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.14)*(1+x**4.55)**((0.14-2.13)/4.55) [Zhao (α,β,γ)=(4.55,2.13,0.14)] — half A: 1.51 vs pseudo-isothermal (cored) 1.874; replication half B: 1.686 vs pseudo-isothermal (cored) 1.881 (wins 0.507) [dar-4b2815f08e8a] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
+- 2027-01-02 02:56 segment end: 30539 halo shapes tried, 268 beat the standard models on half A (1353 s)
