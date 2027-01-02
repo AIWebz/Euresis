@@ -2,6 +2,31 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2027-01-02 04:56 UTC
+
+**Thinking:** The data consistently favor cored dark matter halos over cuspy ones, with SIDM or supernova feedback as plausible explanations. However, MOND's poor median fit and mixed model comparisons suggest unresolved tensions. The recurring halo shape with rho ~ r^-2 hints at non-standard dynamics, but replication failures indicate missing physics.
+
+**Hypothesis:** The central density of dark matter halos in Milky Way satellites will show a 15% lower core density than NFW predictions if supernova feedback is the primary mechanism, detectable via velocity dispersion profiles in the outskirts.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (88% the same words): "The phase-space density in the outer 5 kpc of Milky Way dwarf galaxy halos will show a 12% lower anisotropy than NFW models if SIDM with velocity-dependent cros". Give a different one.
+
+**Not fixed:** The hypothesis repeats an earlier idea (71% the same words): "Supernova feedback in Milky Way satellites will reduce dark matter core radii by 20% compared to NFW predictions, detectable via velocity dispersion profiles in". Give a different one.
+
+**What it needs:** Velocity dispersion measurements of Milky Way satellite outskirts; Core density estimates from galaxy cluster X-ray gas distributions; Supernova feedback rate metrics in dwarf galaxies
+
+**Papers it read:** [The Horizon Run 5 Cosmological Hydrodynamic Simulation: Probing Galaxy Formation from Kilo- to Giga-parsec Scales](https://arxiv.org/abs/2006.01039v3); [Evolution of Galaxy Shapes from Prolate to Oblate through Compaction Events](https://arxiv.org/abs/1512.06268v2); [I- A hydrodynamical CLONE of the Virgo cluster of galaxies to confirm observationally-driven formation scenarios](https://arxiv.org/abs/2104.13389v1); [Temperature and abundance profiles of hot gas in galaxy groups - I. Results and statistical analysis](https://arxiv.org/abs/0707.0717v1); [Simulations of galaxy cluster mergers with velocity-dependent, rare and frequent self-interactions](https://arxiv.org/abs/2310.07769v2); [Self-interacting Dark Matter signatures from stars extremely magnified by galaxy clusters](https://arxiv.org/abs/2611.14800v1); [The Signatures of Self-Interacting Dark Matter and Subhalo Disruption on Cluster Substructure](https://arxiv.org/abs/2106.08292v1)
+
+**Its takeaways:**
+
+- The simulation HR5 provides a detailed model of galaxy formation on large scales, which could help validate or challenge dark matter halo structures observed in our results.
+- The evolution of galaxy shapes suggests dark matter plays a key role in shaping galaxy morphology, aligning with our findings on dark matter's influence on galaxy formation.
+- The CLONE simulation of the Virgo cluster offers a way to test dark matter's role in cluster formation, which could refine our understanding of dark matter's behavior in dense environments.
+- The metallicity profiles of galaxy groups provide insights into the chemical enrichment history, which could be used to further constrain dark matter models.
+
+**Next test it wants:** Analyze the kinematics of dwarf galaxies in the context of MOND vs dark matter models using Gaia DR3 data to determine which theory better explains their observed dynamics.
+
+**Datasets it went looking for:** Gaia DR3 satellite velocity dispersion data; Chandra X-ray cluster density maps
+
 ## 2027-01-02 04:34 UTC
 
 **Thinking:** The recurring core structure and SIDM's ability to produce cores suggest self-interacting dark matter, but MOND's success in rotation curves and Newtonian gravity in wide binaries create tension. The key ambiguity lies in whether cores arise from SIDM or supernova feedback, and whether dark matter particles exist.
@@ -1441,29 +1466,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Conduct a detailed analysis of the kinematics of the GD-1 stellar stream to determine if the density gap at phi1 ~ -20 deg is consistent with dark matter subhalo encounters or alternative explanations.
 
 **Datasets it went looking for:** SDSS velocity dispersion profiles for galaxy clusters; Gaia DR3 data on cluster substructure; Fermi-LAT dwarf galaxy gamma-ray observations
-
-## 2027-01-01 00:43 UTC
-
-**Thinking:** The data suggests dark matter halos are cored (flat density at centers) rather than cuspy (steep density at centers), with SIDM or supernova feedback as possible explanations. However, MOND/RAR perform better in model comparisons but have worse median fits. The recurring core structure hints at a universal profile, but the lack of consensus on cored vs cuspy halos leaves ambiguity.
-
-**Hypothesis:** Dark matter halos in dwarf galaxies will exhibit a core radius of 1.0 ± 0.2 kpc, detectable via velocity dispersion profiles in Gaia DR3 data, refutable by no such feature in observed dwarf galaxy kinematics.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (82% the same words): "Dark matter halos in dwarf galaxies will show a core radius of 1.2 ± 0.3 kpc, detectable via velocity dispersion profiles in the Gaia DR3 dataset, refutable by ". Give a different one.
-
-**Not fixed:** The hypothesis repeats an earlier idea (82% the same words): "Dark matter halos in dwarf galaxies will show a core radius of 1.2 ± 0.3 kpc, detectable via velocity dispersion profiles in the Gaia DR3 dataset, refutable by ". Give a different one.
-
-**What it needs:** Velocity dispersion profiles of dwarf galaxies with precise stellar mass estimates; Cross-section constraints for SIDM in low-mass halos; Subhalo mass distribution in GD-1 stellar stream
-
-**Papers it read:** [Formation and Evolution of Self-Interacting Dark Matter Halos](https://arxiv.org/abs/0212575v1); [SIDM on FIRE: Hydrodynamical Self-Interacting Dark Matter simulations of low-mass dwarf galaxies](https://arxiv.org/abs/1706.07514v1); [Galactic satellite systems in CDM, WDM and SIDM](https://arxiv.org/abs/2208.07376v3); [Cosmological simulations of the same spiral galaxy: connecting the dark matter distribution of the host halo with the subgrid baryonic physics](https://arxiv.org/abs/2301.06189v2); [The First Billion Years project: dark matter haloes going from contraction to expansion and back again](https://arxiv.org/abs/1311.1109v2); [Dark-ages Reionization & Galaxy Formation Simulation VIII. Suppressed growth of dark matter halos during the Epoch of Reionization](https://arxiv.org/abs/1701.03538v2); [The impact of galaxy formation on the total mass, mass profile and abundance of haloes](https://arxiv.org/abs/1402.4461v2); [Constraint on the velocity dependent dark matter annihilation cross section from Fermi-LAT observations of dwarf galaxies](https://arxiv.org/abs/1601.02181v2); [Constraint on the velocity dependent dark matter annihilation cross section from gamma-ray and kinematic observations of ultrafaint dwarf galaxies](https://arxiv.org/abs/1711.04696v2); [Interpretation of the gamma-ray excess and AMS-02 antiprotons: Velocity dependent dark matter annihilations](https://arxiv.org/abs/1703.06938v4); [Prospects for measuring dark matter microphysics with observations of dwarf spheroidal galaxies](https://arxiv.org/abs/2103.11646v2)
-
-**Its takeaways:**
-
-- SIDM halos can flatten their density profiles due to thermal conductivity, which may help explain observed halo structures.
-- SIDM simulations show similar stellar masses to CDM in dwarf galaxies, suggesting self-interaction may not drastically alter galaxy formation.
-- SIDM leads to structural changes in halo cores, affecting the distribution of dark matter in galaxy halos.
-- Baryonic physics significantly influences halo morphology and subgrid galaxy formation, highlighting the interplay between dark matter and baryons.
-
-**Next test it wants:** Conduct a detailed analysis of the kinematics of stellar streams in the Milky Way to test for the presence of dark subhalos, which could provide evidence for SIDM's gravitational effects.
-
-**Datasets it went looking for:** Gaia DR3 velocity dispersion maps for dwarf galaxies; SDSS kinematic data for galaxy clusters; LZ dark matter detection limits for sub-GeV particles
 
