@@ -194827,6 +194827,66 @@
    "median": 2.635,
    "ok_A": false,
    "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Warm Oscillatory Profile #33665": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x/30.0)/2.0 + sin(x/10.0)**2/4.0))",
+   "why": "not a valid halo density"
+  },
+  "model: Fuzzy Wave Decay #33666": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x/40.0)/3.0 + x**(-1.5)/6.0))",
+   "why": "not a valid halo density"
+  },
+  "model: Self-Interacting Exponential #33667": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x/50.0)/2.0 + x**(-1.2)/5.0))",
+   "why": "not a valid halo density"
+  },
+  "model: Baryonic Feedback Decay #33668": {
+   "expr": "1/(x*(1+x)**2*(1 + log(1 + x/20.0)/5.0 + exp(-x/60.0)/2.0))",
+   "median": 2.572,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2.29,1.73,1.17)": {
+   "expr": "x**(-1.17)*(1+x**2.29)**((1.17-1.73)/2.29)",
+   "median": 2.674,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Self-Interacting Oscillatory #33670": {
+   "expr": "1/(x*(1+x)**2*(1 + sin(x/10.0)**2/4.0 + exp(-x/40.0)/3.0))",
+   "why": "not a valid halo density"
+  },
+  "model: Warm Oscillatory Profile #33671": {
+   "expr": "1/(x*(1+x)**2*(1 + sin(x/15.0)**2/5.0 + exp(-x/50.0)/2.0))",
+   "why": "not a valid halo density"
+  },
+  "model: Baryonic Feedback Decay #33672": {
+   "expr": "1/(x*(1+x)**2*(1 + exp(-x/25.0)/3.0 + x**(-1.2)/5.0))",
+   "why": "not a valid halo density"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(5.6,2.64,1.23)": {
+   "expr": "x**(-1.23)*(1+x**5.6)**((1.23-2.64)/5.6)",
+   "median": 2.298,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "model: Baryonic Feedback Decay #33674": {
+   "expr": "1/(x*(1+x)**2*(1 + log(1 + x/20.0)/5.0 + exp(-x/50.0)/2.0))",
+   "median": 2.569,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(2.26,1.7,1.12) with cut-off at 9.5 r_s": {
+   "expr": "x**(-1.12)*(1+x**2.26)**((1.12-1.7)/2.26)*exp(-x/9.5)",
+   "median": 2.536,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
+  },
+  "Zhao (\u03b1,\u03b2,\u03b3)=(4.71,2.92,0.21)": {
+   "expr": "x**(-0.21)*(1+x**4.71)**((0.21-2.92)/4.71)",
+   "median": 3.309,
+   "ok_A": false,
+   "why": "worse than pseudo-isothermal (cored) (1.874)"
   }
  },
  "done": {
