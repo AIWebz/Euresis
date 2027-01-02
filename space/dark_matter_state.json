@@ -199437,18 +199437,8 @@
   "10.5281/zenodo.25892169validated_exoplanets_batch_017_planets.csv",
   "10.5281/zenodo.25893923validated_exoplanets_batch_016_planets.csv"
  ],
- "feeds_query": 175,
+ "feeds_query": 176,
  "papers": [
-  {
-   "id": "1403.4352v1",
-   "title": "A tight scaling relation of dark matter in galaxy clusters",
-   "query": "dark matter core radius scaling relations"
-  },
-  {
-   "id": "2006.11111v4",
-   "title": "Fuzzy Dark Matter and Dark Matter Halo Cores",
-   "query": "dark matter core radius scaling relations"
-  },
   {
    "id": "1508.03339v1",
    "title": "Dark Matter Halos as Particle Colliders: A Unified Solution to Small-Scale Structure Puzzles from Dwarfs to Clusters",
@@ -200438,76 +200428,20 @@
    "id": "2509.15307v2",
    "title": "Kinematics of Stellar Streams from Globular Clusters Depend on Black Hole Retention and Star Mass: A Selection Effect for Dark Matter Inference",
    "query": "subhalo mass distribution in stellar streams"
+  },
+  {
+   "id": "2610.28745v1",
+   "title": "Gravothermal Evolution of Self-Interacting Dark Matter Halos across Knudsen Numbers",
+   "query": "Gravothermal collapse of SIDM with anisotropic velocities"
+  },
+  {
+   "id": "2610.16968v4",
+   "title": "Self-Interacting Dark Matter: From Particle Physics Theories to Structure Formation Simulations",
+   "query": "Gravothermal collapse of SIDM with anisotropic velocities"
   }
  ],
  "pending_queries": [],
  "thoughts": [
-  {
-   "time": "2027-01-01 14:42",
-   "thinking": "The data strongly favors core-like dark matter halos over cuspy NFW profiles, with SIDM and supernova feedback as plausible mechanisms. However, MOND's failure in median fits and gamma-ray nulls suggest dark matter is still needed. The recurring Zhao profile with sharp core transitions hints at a hybrid model, but the exact mechanism remains unresolved.",
-   "hypothesis": "The velocity dispersion profiles of high-redshift dwarf galaxies will show a 12% radial velocity dispersion discontinuity at 2-3 kpc radii, detectable via JWST data, contradicting collisionless dark matter predictions.",
-   "needs": [
-    "JWST velocity dispersion measurements for high-redshift dwarfs",
-    "SIDM core radius scaling with halo mass",
-    "Cross-section velocity dependence in high-velocity environments"
-   ],
-   "arxiv": [
-    [
-     "2510.05682v1",
-     "Constraints on dark matter models from the stellar cores observed in ultra-faint dwarf galaxies: Self-interacting dark matter"
-    ],
-    [
-     "2510.26545v2",
-     "A test of invariance of halo surface density for FIRE-2 simulations with cold dark matter and self-interacting dark matter"
-    ],
-    [
-     "2511.13929v1",
-     "Thermodynamic Origin of the Tully-Fisher Relation in Dark Matter Dominated Galaxies: A Theoretical-Empirical Derivation"
-    ],
-    [
-     "1811.03647v1",
-     "Evolution of star-forming dwarf galaxies in different environments"
-    ],
-    [
-     "1406.7003v2",
-     "The most metal-poor damped Lyman alpha systems: An insight into dwarf galaxies at high redshift"
-    ],
-    [
-     "9606006v1",
-     "Internal Kinematics of Galaxies at z=0.25-0.45"
-    ],
-    [
-     "2408.10559v1",
-     "An Accreting Supermassive Black Hole Buried in a Faint Dwarf Galaxy"
-    ],
-    [
-     "1403.4352v1",
-     "A tight scaling relation of dark matter in galaxy clusters"
-    ],
-    [
-     "0408184v2",
-     "Consequences of short range interactions between dark matter and protons in galaxy clusters"
-    ]
-   ],
-   "wikipedia": "Dark matter halo profiles",
-   "takeaways": [
-    "The observed stellar cores in ultra-faint dwarf galaxies suggest self-interacting dark matter (SIDM) cross-sections that align with existing literature, supporting SIDM as a viable model.",
-    "The surface density invariance of dark matter halos in both CDM and SIDM models for dwarf galaxies supports the robustness of these models, but further tests are needed to distinguish between them.",
-    "Scale-dependent self-interacting dark matter provides a theoretical framework that fits rotation curves of dark matter-dominated galaxies, addressing the cusp-core problem.",
-    "The evolution of star-forming dwarf galaxies in different environments highlights their role as laboratories for studying star formation under varying conditions, but does not directly impact dark matter models."
-   ],
-   "next_test": "Measure the kinematics of dwarf galaxy stellar streams to detect the gravitational influence of dark matter subhalos, which could provide direct evidence for the presence and distribution of dark matter.",
-   "dataset_queries": [
-    "JWST DR3 velocity dispersion maps",
-    "SDSS high-redshift galaxy cluster data",
-    "Planck satellite dark matter halo profiles"
-   ],
-   "model": "Qwen3-8B",
-   "corrected": [
-    "The hypothesis repeats an earlier idea (86% the same words): \"The velocity dispersion profiles of Milky Way dwarf galaxies will exhibit a 15% radial velocity anisotropy discrepancy at radii >1.5 kpc, detectable via Gaia DR\". Give a different one."
-   ],
-   "still_wrong": []
-  },
   {
    "time": "2027-01-01 15:03",
    "thinking": "The data consistently favors cored halos over cuspy NFW profiles, suggesting SIDM or supernova feedback mechanisms, but MOND's inconsistent results and failed replication challenge modified gravity. The recurring core-slope transition in halos points to SIDM or feedback-driven cores, but definitive proof requires new tests. The lack of clear dark matter signals in gamma rays or annihilation limits particle physics models.",
@@ -204284,6 +204218,43 @@
    ],
    "still_wrong": [
     "The hypothesis repeats an earlier idea (81% the same words): \"The radial velocity dispersion in the inner 1 kpc of dwarf galaxy halos will show a 15% higher anisotropy under SIDM (velocity-dependent cross-sections) compare\". Give a different one."
+   ]
+  },
+  {
+   "time": "2027-01-02 19:19",
+   "thinking": "The recurring core-like structure in halo shapes and SIDM's ability to produce cores suggest dark matter may have self-interactions. However, MOND's better total likelihood and Newtonian gravity in wide binaries complicate this. The ambiguity lies in reconciling core formation with galaxy-scale dynamics and resolving whether SIDM or modified gravity better explains the data.",
+   "hypothesis": "The velocity dispersion in the inner 1 kpc of dwarf galaxy halos will be 12% lower than NFW predictions if SIDM dominates, detectable via Gaia DR3 velocity profiles.",
+   "needs": [
+    "Velocity dispersion measurements in dwarf galaxy cores",
+    "Cross-section constraints from cluster outskirts",
+    "Subhalo mass distribution in GD-1 streams"
+   ],
+   "arxiv": [
+    [
+     "2610.28745v1",
+     "Gravothermal Evolution of Self-Interacting Dark Matter Halos across Knudsen Numbers"
+    ],
+    [
+     "2610.16968v4",
+     "Self-Interacting Dark Matter: From Particle Physics Theories to Structure Formation Simulations"
+    ]
+   ],
+   "wikipedia": "Dark matter halo structure",
+   "takeaways": [
+    "The study suggests that self-interacting dark matter halos may exhibit different behaviors in low-mass systems depending on the cross-section and velocity-dependent interactions, which could influence the structure formation simulations.",
+    "This work provides a comprehensive framework for connecting particle physics models of self-interacting dark matter to cosmological simulations, enabling more accurate modeling of dark matter's role in structure formation."
+   ],
+   "next_test": "Investigate the impact of self-interacting dark matter on the dynamics of dwarf galaxy stellar streams using high-resolution simulations and compare with observed features like density gaps.",
+   "dataset_queries": [
+    "Gaia DR3 velocity dispersion profiles for dwarf galaxy cores",
+    "X-ray gas distribution in massive clusters"
+   ],
+   "model": "Qwen3-8B",
+   "corrected": [
+    "The hypothesis repeats an earlier idea (90% the same words): \"The velocity dispersion profile of dwarf galaxy halos will show a 15% lower central density than NFW predictions if SIDM dominates, detectable via Gaia DR3 stel\". Give a different one."
+   ],
+   "still_wrong": [
+    "The hypothesis repeats an earlier idea (90% the same words): \"The velocity dispersion profile of dwarf galaxy halos will show a 15% lower central density than NFW predictions if SIDM dominates, detectable via Gaia DR3 stel\". Give a different one."
    ]
   }
  ],

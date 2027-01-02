@@ -1634,3 +1634,5 @@
 - 2027-01-02 18:49 dark-matter data feeds: 2939 datasets read so far, 0 confirmed relations this slice
 - 2027-01-02 19:12 segment end: 33826 halo shapes tried, 309 beat the standard models on half A (1847 s)
 - 2027-01-02 19:12 segment start (budget 30 min; 33826 halo shapes tried so far)
+- 2027-01-02 19:19 THINKING: The velocity dispersion in the inner 1 kpc of dwarf galaxy halos will be 12% lower than NFW predictions if SIDM dominates, detectable via Gaia DR3 velocity profiles. — needs: Velocity dispersion measurements in dwarf galaxy cores; Cross-section constraints from cluster outskirts; Subhalo mass distribution in GD-1 streams — read 2 new arXiv papers (375 s)
+- 2027-01-02 19:19 dark-matter data feeds: 2939 datasets read so far, 0 confirmed relations this slice
