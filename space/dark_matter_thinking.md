@@ -2,6 +2,29 @@
 
 _Each slice Euresis' thinking (an open model on this machine plus Euresis' own draft → check → self-criticism layer, until Euresis-Brain, its own model, is strong enough) reads every verified result, says what it thinks and what it needs, and Euresis fetches it from the internet (arXiv, Wikipedia, dataset archives). Newest first. The model's words are its own reasoning, not verified results — verified results are in `space/dark_matter.md`._
 
+## 2027-01-02 09:18 UTC
+
+**Thinking:** The data consistently favor dark matter halos with cores over cusps, suggesting SIDM or supernova feedback mechanisms. However, MOND's empirical success and the absence of gamma-ray signals complicate conclusions. The recurring flat core with a sharp outer slope implies non-standard dynamics, but verification requires new observational tests.
+
+**Hypothesis:** The dark matter subhalo mass distribution in GD-1 stellar streams will show a 20% higher frequency of subhalos >10^6 solar masses than NFW simulations, detectable via kinematic modeling of the density gap.
+
+**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (73% the same words): "The velocity dispersion profiles of dwarf galaxy cores will exhibit a 10% radial velocity anisotropy discontinuity at 1.2-1.8 kpc radii, detectable via Gaia DR3". Give a different one.
+
+**What it needs:** Kinematic modeling of GD-1 stream density gap; Core mass-halo mass relation in dwarf galaxies from SDSS; SIDM phase-space density measurements in cluster cores
+
+**Papers it read:** [Mass classification of dark matter perturbers of stellar tidal streams](https://arxiv.org/abs/2012.11482v2); [Stellar Wakes from Dark Matter Subhalos](https://arxiv.org/abs/1711.03554v1); [Impact of LSST systematics on stellar-stream density fluctuations for dark matter](https://arxiv.org/abs/2609.10897v1); [Novel constraints on the particle nature of dark matter from stellar streams](https://arxiv.org/abs/1911.02663v2); [The stellar mass-halo mass relation of isolated field dwarfs: a critical test of $Λ$CDM at the edge of galaxy formation](https://arxiv.org/abs/1607.03127v3); [A universal scaling relation incorporating the cusp-to-core transition of dark matter haloes](https://arxiv.org/abs/2407.03614v2); [Forged in FIRE: cusps, cores, and baryons in low-mass dwarf galaxies](https://arxiv.org/abs/1502.02036v2); [The Structure and Dark Halo Core Properties of Dwarf Spheroidal Galaxies](https://arxiv.org/abs/1501.06604v4)
+
+**Its takeaways:**
+
+- Stellar streams can be used to infer dark matter subhalo properties, supporting the idea that dark matter substructures affect galactic dynamics, which aligns with findings from stellar stream density fluctuations.
+- Stellar kinematic data can detect low-mass dark matter subhalos, suggesting that dark matter substructures are significant and can be probed through phase-space distributions, reinforcing the need for precise observational techniques.
+- Observational systematics in LSST data could impact the detection of dark matter through stellar streams, emphasizing the importance of accurate modeling and accounting for uncertainties in future dark matter studies.
+- Stellar streams provide constraints on dark matter models, showing that dark matter subhalos are necessary to explain observed perturbations, supporting the cold dark matter paradigm.
+
+**Next test it wants:** Analyze the impact of dark matter subhalo encounters on the kinematic data of stellar streams using Gaia DR3 data to test the predictions of different dark matter models.
+
+**Datasets it went looking for:** Gaia DR3 stellar stream kinematics; SDSS dwarf galaxy mass catalogs; Chandra X-ray cluster core density maps
+
 ## 2027-01-02 08:47 UTC
 
 **Thinking:** The data strongly indicate dark matter halos exhibit cores rather than cusps, with SIDM or supernova feedback as possible explanations. However, MOND's failure in binary star tests and gamma-ray null results favor real dark matter. The recurring Zhao core structure suggests a sharp transition in density profiles, but individual galaxy fits remain ambiguous.
@@ -1442,29 +1465,4 @@ _Each slice Euresis' thinking (an open model on this machine plus Euresis' own d
 **Next test it wants:** Conduct a detailed analysis of the gamma-ray emissions from dwarf galaxies to further test for dark matter annihilation signals.
 
 **Datasets it went looking for:** SDSS velocity dispersion profiles for galaxy clusters; Gaia DR3 dwarf galaxy velocity data; LZ dark matter detection limits
-
-## 2027-01-01 04:49 UTC
-
-**Thinking:** The data consistently points to dark matter halos with central cores (flat density) and sharp outer slopes, aligning with SIDM or supernova feedback. However, MOND's poor fit and the failure of fuzzy dark matter leave uncertainties. The recurring halo shape suggests SIDM with velocity-dependent cross-sections, but replication remains ambiguous. A key unresolved question is whether these cores arise from SIDM interactions or feedback mechanisms.
-
-**Hypothesis:** The velocity dispersion profiles of Milky Way dwarf galaxies will exhibit a 15% radial velocity anisotropy discrepancy at radii >1.5 kpc, detectable via Gaia DR3 data, confirming SIDM's velocity-dependent cross-sections over collisionless CDM.
-
-**Problems it found in its own first draft:** The hypothesis repeats an earlier idea (93% the same words): "SIDM with velocity-dependent cross-sections will produce a core-cusp transition in dwarf galaxy velocity dispersion profiles at 0.5-1.5 kpc radii, detectable vi". Give a different one.
-
-**Not fixed:** The hypothesis repeats an earlier idea (73% the same words): "SIDM with a velocity-dependent cross-section of 0.12 cm²/g at 198 km/s will produce a core-cusp transition in dwarf galaxy velocity dispersion profiles at 1.5-2". Give a different one.
-
-**What it needs:** Radial velocity anisotropy measurements in dwarf galaxy outskirts; Cross-section constraints from galaxy cluster velocity dispersion; Supernova feedback models linking core formation to halo mass
-
-**Papers it read:** [The Core-Cusp Problem in Cold Dark Matter Halos and Supernova Feedback: Effects of Oscillation](https://arxiv.org/abs/1206.5412v3); [The Characteristic Mass and Energy Conversion Efficiency in the Cusp-Core Transition of Dark Matter Haloes: Implications for Scaling Relations and Supernova feedbacks](https://arxiv.org/abs/2601.13868v3); [Dwarf Galaxies in Voids: Dark Matter Halos and Gas Cooling](https://arxiv.org/abs/1001.4721v1); [Dwarf Galaxies as Cosmological Probes](https://arxiv.org/abs/1809.07431v2); [On the structure and nature of dark matter halos](https://arxiv.org/abs/9904159v1); [The structure of dark matter halos. Observation versus theory](https://arxiv.org/abs/9703057v1)
-
-**Its takeaways:**
-
-- The study suggests that oscillating potentials from supernova feedback can influence dark matter halo structures, which may help explain the core-cusp problem in dwarf galaxies.
-- The energy conversion efficiency from supernova feedback to dark matter potential is approximately 0.01, indicating a significant role of baryonic processes in shaping dark matter halos.
-- Dark matter halos in voids may host dwarf galaxies, but observational challenges suggest that environmental factors or feedback mechanisms may suppress galaxy formation in these regions.
-- Dwarf galaxies are critical for testing cosmological models like LCDM, and while challenges exist, they do not conclusively refute the LCDM framework.
-
-**Next test it wants:** Analyze the kinematics of dwarf galaxy satellites in voids to determine if dark matter halos there exhibit core-like structures consistent with baryonic feedback models.
-
-**Datasets it went looking for:** Gaia DR3 radial velocity data for dwarf galaxy outskirts; SDSS galaxy cluster velocity anisotropy measurements; IllustrisTNG supernova feedback simulations
 

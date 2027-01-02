@@ -1531,3 +1531,5 @@
 - 2027-01-02 09:05 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.19)*(1+x**5.9)**((0.19-1.92)/5.9) [Zhao (α,β,γ)=(5.9,1.92,0.19)] — half A: 1.387 vs pseudo-isothermal (cored) 1.874; replication half B: 1.176 vs pseudo-isothermal (cored) 1.881 (wins 0.58) [dar-49a1ec791aef] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
 - 2027-01-02 09:09 segment end: 32272 halo shapes tried, 290 beat the standard models on half A (1823 s)
 - 2027-01-02 09:10 segment start (budget 30 min; 32272 halo shapes tried so far)
+- 2027-01-02 09:18 THINKING: The dark matter subhalo mass distribution in GD-1 stellar streams will show a 20% higher frequency of subhalos >10^6 solar masses than NFW simulations, detectable via kinematic modeling of the density — needs: Kinematic modeling of GD-1 stream density gap; Core mass-halo mass relation in dwarf galaxies from SDSS; SIDM phase-space density measurements in cluster cores — read 8 new arXiv papers (477 s)
+- 2027-01-02 09:18 dark-matter data feeds: 2837 datasets read so far, 0 confirmed relations this slice
