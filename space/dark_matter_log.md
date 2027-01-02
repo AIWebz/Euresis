@@ -1565,3 +1565,4 @@
 - 2027-01-02 12:15 THINKING: The velocity dispersion in the outer 10 kpc of Milky Way dwarf galaxy halos will differ by 15% between SIDM (velocity-dependent cross-section) and NFW models, detectable via Gaia DR3 data. — needs: Velocity dispersion anomalies in dark matter halos; Subhalo mass distribution in GD-1 stellar streams; Core radius correlation with supernova feedback efficiency — read 5 new arXiv papers (570 s)
 - 2027-01-02 12:16 dark-matter data feeds: 2851 datasets read so far, 3 confirmed relations this slice
 - 2027-01-02 12:28 segment end: 32847 halo shapes tried, 297 beat the standard models on half A (1340 s)
+- 2027-01-02 12:28 segment start (budget 30 min; 32847 halo shapes tried so far)
