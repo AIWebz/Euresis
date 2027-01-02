@@ -1441,3 +1441,5 @@
 - 2027-01-02 01:09 dark-matter data feeds: 2821 datasets read so far, 0 confirmed relations this slice
 - 2027-01-02 01:32 segment end: 30257 halo shapes tried, 264 beat the standard models on half A (1810 s)
 - 2027-01-02 01:33 segment start (budget 30 min; 30257 halo shapes tried so far)
+- 2027-01-02 01:41 THINKING: SIDM with velocity-dependent cross-sections will produce a 15% higher phase-space density in the inner 1 kpc of dwarf galaxies compared to NFW predictions, detectable via Gaia DR3 stellar stream kinem — needs: Phase-space density measurements of dwarf galaxy cores; SIDM cross-section constraints from low-acceleration environments; Gaia DR3 stellar stream stability analysis — read 9 new arXiv papers (473 s)
+- 2027-01-02 01:41 dark-matter data feeds: 2821 datasets read so far, 0 confirmed relations this slice
