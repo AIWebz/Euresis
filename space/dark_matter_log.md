@@ -1632,3 +1632,4 @@
 - 2027-01-02 18:41 segment start (budget 30 min; 33739 halo shapes tried so far)
 - 2027-01-02 18:48 THINKING: SIDM with velocity-dependent cross-sections will reduce the velocity dispersion in the inner 1 kpc of dwarf galaxy halos by 12% compared to NFW predictions, detectable via kinematic analysis of Gaia D — needs: Velocity dispersion measurements in dwarf galaxy cores from Gaia DR3; X-ray gas distribution in massive clusters to test SIDM predictions; Subhalo mass distribution in GD-1 streams with higher resolution — read 7 new arXiv papers (431 s)
 - 2027-01-02 18:49 dark-matter data feeds: 2939 datasets read so far, 0 confirmed relations this slice
+- 2027-01-02 19:12 segment end: 33826 halo shapes tried, 309 beat the standard models on half A (1847 s)
