@@ -1474,3 +1474,5 @@
 - 2027-01-02 04:27 segment start (budget 24 min; 30958 halo shapes tried so far)
 - 2027-01-02 04:34 THINKING: The phase-space density in the outer 5 kpc of Milky Way dwarf galaxy halos will show a 12% lower anisotropy than NFW models if SIDM with velocity-dependent cross-sections is present, detectable via Ga — needs: Phase-space density measurements in dwarf galaxy outskirts; SIDM cross-section velocity dependencies; Supernova feedback efficiency in dwarf galaxies — read 9 new arXiv papers (425 s)
 - 2027-01-02 04:34 dark-matter data feeds: 2822 datasets read so far, 0 confirmed relations this slice
+- 2027-01-02 04:46 CANDIDATE (refuted): halo shape ρ(x) = x**(-0.14)*(1+x**4.93)**((0.14-2.01)/4.93) [Zhao (α,β,γ)=(4.93,2.01,0.14)] — half A: 1.42 vs pseudo-isothermal (cored) 1.874; replication half B: 1.236 vs pseudo-isothermal (cored) 1.881 (wins 0.522) [dar-74e9184b6467] — KNOWN FAMILY: Zhao profiles are published (Zhao 1996; Einasto 1965; Navarro et al. 2004) — these exact parameters may not be
+- 2027-01-02 04:50 segment end: 31065 halo shapes tried, 272 beat the standard models on half A (1416 s)
